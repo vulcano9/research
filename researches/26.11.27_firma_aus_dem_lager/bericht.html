@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welche Firma steckt in meinem Lager?</title>
+<meta name="description" content="Recherchebericht vom 27.11.2026: Ersatzteil-Detektiv als Firmenidee, Marktzahlen, drei Risiken, ein 72-Stunden-Plan und ein Rechner für 5.000 € Gewinn.">
+<style>
+:root{
+  --paper:#fcfbf8;
+  --ink:#211f1b;
+  --muted:#66625a;
+  --rule:#e2ddd3;
+  --soft:#f4f1ea;
+  --card:#ffffff;
+  --link:#35586f;
+  --good:#4f7a5b;
+  --bad:#a9554b;
+  --badge-good-bg:#eef3ee;
+  --badge-good-bd:#c3d6c6;
+  --badge-good-ink:#3f6b4a;
+  --badge-mid-bg:#f6efe0;
+  --badge-mid-bd:#ddcba6;
+  --badge-mid-ink:#7a5a1f;
+  --badge-bad-bg:#f7eae7;
+  --badge-bad-bd:#d8b3ac;
+  --badge-bad-ink:#8e4038;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  font-size:17px;
+  line-height:1.65;
+}
+.wrap{max-width:840px;margin:0 auto;padding:24px 20px 64px}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:hover{color:#1f3d50}
+.back{display:inline-block;font-size:.88rem;color:var(--muted);text-decoration:none;margin-bottom:16px}
+.back:hover{color:var(--ink);text-decoration:underline}
+h1{font-size:clamp(1.75rem,4.4vw,2.3rem);line-height:1.18;letter-spacing:-.015em;font-weight:600;margin:0 0 12px}
+.sub{font-size:1rem;color:var(--muted);margin:0 0 24px;max-width:46em}
+h2{font-size:1.45rem;line-height:1.25;font-weight:600;letter-spacing:-.01em;margin:48px 0 12px;scroll-margin-top:16px}
+h3{font-size:1.08rem;line-height:1.35;font-weight:600;margin:28px 0 8px;scroll-margin-top:16px}
+p{margin:10px 0}
+ul,ol{padding-left:20px;margin:10px 0}
+li{margin:6px 0}
+strong{font-weight:600}
+.small{font-size:.88rem;color:var(--muted)}
+.summary{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:16px 20px 12px;margin:0 0 24px}
+.sumtitle{font-weight:600;margin:0 0 6px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0}
+.note{
+  background:#f7f4ed;border:1px solid var(--rule);border-radius:6px;
+  padding:12px 16px;font-size:.9rem;line-height:1.55;color:#48443c;margin:16px 0;
+}
+.note p{margin:0}
+.note p+p{margin-top:6px}
+.btn{
+  font:inherit;font-size:.88rem;line-height:1.2;
+  min-height:38px;padding:6px 12px;
+  border:1px solid #cdc6b8;border-radius:6px;
+  background:#fff;color:var(--ink);cursor:pointer;
+}
+.btn:hover{background:#f6f2ea}
+.btn.sm{font-size:.82rem;min-height:32px;padding:4px 10px}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+
+/* Quellenangaben im Text */
+.src{display:block;font-size:.82rem;line-height:1.5;color:var(--muted);margin-top:3px;word-break:break-word}
+.src a{font-size:.82rem}
+.src a+a{margin-left:12px}
+
+/* Tabellen */
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--card);margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+table.t3{min-width:560px}
+table.t4{min-width:780px}
+table.t5{min-width:780px}
+th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+thead th{font-weight:600;color:var(--muted);font-size:.78rem;line-height:1.3}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+table.t4 td:first-child{font-weight:600;width:17%}
+table.t4 td:nth-child(2){width:30%}
+table.t4 td:nth-child(3){width:22%}
+table.t4 td:nth-child(4){width:31%}
+table.t5 td:first-child{font-weight:600;width:23%}
+table.t5 td:last-child{width:26%}
+.srcblock a{display:block;font-size:.8rem;line-height:1.45;margin:0 0 4px;overflow-wrap:anywhere}
+.srcblock a:last-child{margin-bottom:0;color:var(--muted)}
+
+/* Rechner und Formulare */
+.tool{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:16px 20px;margin:16px 0}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.ctrl{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.88rem;line-height:1.35}
+.ctrl output{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.85rem;white-space:nowrap}
+.ctrl input[type="range"]{width:100%;height:28px;margin:6px 0 0;accent-color:#2a2824}
+.simstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.simstat b{display:block;font-size:1.35rem;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
+.simstat span{display:block;font-size:.8rem;color:var(--muted);line-height:1.4;margin-top:2px}
+.barmeta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.82rem;color:var(--muted);margin:20px 0 6px;font-variant-numeric:tabular-nums}
+.track2{height:12px;background:var(--soft);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.fill2{height:100%;width:0;background:#2a2824}
+.hint{margin:12px 0 0;font-size:.95rem;line-height:1.55}
+
+/* Checkliste */
+.checkgroup{border:1px solid var(--rule);border-radius:8px;background:var(--card);padding:14px 18px;margin:12px 0}
+.checkgroup h3{margin:0 0 6px;font-size:1rem}
+.check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efece4}
+.check:last-child{border-bottom:0;padding-bottom:0}
+.check input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:#2a2824}
+.check label{font-size:.94rem;line-height:1.5;cursor:pointer}
+.check input:checked+label{color:var(--muted);text-decoration:line-through}
+.fields{display:grid;gap:14px;margin:16px 0 0}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font-size:.82rem;color:var(--muted)}
+input[type="number"],textarea{
+  font:inherit;font-size:.92rem;padding:8px 10px;width:100%;
+  border:1px solid #cdc6b8;border-radius:6px;background:#fff;color:var(--ink);
+}
+textarea{resize:vertical;line-height:1.5}
+input[type="number"]{max-width:160px}
+.verdict{
+  margin:16px 0 0;background:var(--soft);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 14px;font-size:.95rem;line-height:1.5;font-weight:600;
+}
+.verdict .vcount{display:block;font-weight:400;font-size:.8rem;color:var(--muted);margin-top:2px}
+
+/* Werkzeug-Alarm */
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.twocol .box{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 18px}
+.twocol h3{margin:0 0 6px;font-size:.98rem}
+.twocol ul{margin:0;padding-left:20px}
+.twocol li{margin:4px 0;font-size:.94rem}
+.warn{
+  margin:16px 0 0;background:#f7f1e6;border:1px solid #e3d3b4;border-radius:6px;
+  padding:12px 16px;font-size:.95rem;line-height:1.55;color:#6b4f24;
+}
+.warn p{margin:0}
+
+/* Gründe */
+.rule{
+  background:var(--card);border:1px solid var(--rule);border-radius:8px;
+  padding:16px 20px;margin:0 0 12px;
+}
+.rule h3{font-size:1.05rem;font-weight:600;line-height:1.35;margin:0 0 6px}
+.rule p{margin:8px 0}
+.rule p:last-child{margin-bottom:0}
+.rmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:.85rem;color:var(--muted)}
+.badge{
+  display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid;
+  font-size:.75rem;line-height:1.5;white-space:nowrap;
+}
+.badge.mid{background:var(--badge-mid-bg);border-color:var(--badge-mid-bd);color:var(--badge-mid-ink)}
+.badge.bad{background:var(--badge-bad-bg);border-color:var(--badge-bad-bd);color:var(--badge-bad-ink)}
+
+/* Details */
+details{background:var(--card);border:1px solid var(--rule);border-radius:8px;margin:10px 0}
+details>summary{
+  cursor:pointer;padding:12px 16px;font-weight:600;font-size:.98rem;line-height:1.4;
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;list-style:none;
+}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";color:var(--muted);font-weight:400;font-size:1.1rem;flex:none}
+details[open]>summary::after{content:"−"}
+details>summary:hover{background:#faf8f3;border-radius:8px}
+.dbody{padding:0 16px 14px}
+.dbody p:first-child{margin-top:0}
+.dbody p:last-child{margin-bottom:0}
+
+/* Quellenliste */
+.sources{list-style:none;padding:0;margin:12px 0}
+.sources li{margin:0 0 10px;font-size:.9rem;line-height:1.5}
+.sources .loc{display:block;color:var(--muted);font-size:.8rem;word-break:break-word}
+.sources .loc a{color:var(--muted)}
+.foot{font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:32px;padding-top:16px;line-height:1.6}
+
+@media (max-width:700px){
+  .controls{grid-template-columns:minmax(0,1fr)}
+  .simstats{grid-template-columns:minmax(0,1fr);gap:10px}
+  .simstat{display:flex;align-items:baseline;gap:10px}
+  .simstat b{font-size:1.15rem}
+  .simstat span{margin-top:0}
+  .twocol{grid-template-columns:minmax(0,1fr)}
+  table.t3{min-width:520px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:20px 16px 48px}
+  h2{font-size:1.3rem;margin-top:40px}
+  .rule{padding:14px 16px}
+  .tool{padding:14px 16px}
+  table{font-size:.84rem}
+  table.t3{min-width:0}
+  table.t4{min-width:700px}
+  table.t5{min-width:700px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="../../index.html">← Zur Übersicht</a>
+
+<h1>Welche Firma steckt in meinem Lager?</h1>
+<p class="sub">Recherche vom 27.11.2026 · 5 Recherche-Agenten, 144 gespeicherte Quellen, Kernzahlen selbst nachgeprüft</p>
+
+<div class="summary">
+  <p class="sumtitle">Kurz gesagt</p>
+  <ul>
+    <li>Die Firma heißt vorerst <strong>Ersatzteil-Detektiv</strong>. Du schickst ein Foto und ein paar Maße eines kaputten Kunststoffteils. Ich finde das Originalteil mit geprüftem Link. Gibt es keins mehr, konstruiere ich das Teil neu und du bekommst eine druckfertige Datei oder das gedruckte Teil. Bezahlt wird nur bei Erfolg.</li>
+    <li>Meine erste Idee (KI-Simulationspatient für die Fachsprachprüfung von Ärzten) ist durchgefallen. Es gibt schon mindestens 12 Anbieter mit sprechendem KI-Patienten ab 9,99 € im Monat.</li>
+    <li>Größtes Risiko: Zahlungsbereitschaft. Ein lokaler Dienst in Hannover baut ein Ersatzteil schon für 25 €.</li>
+    <li>Ziel der nächsten 72 Stunden: bis Montag, 30.11., 16 Uhr eine echte Zahlung oder drei klare Absagen mit Grund.</li>
+  </ul>
+</div>
+
+<section id="warum">
+  <h2>Warum genau diese Firma</h2>
+  <p>Kein Teil deines Lagers ist allein schwer zu kopieren. Schwer wird es durch die Verbindung von zwei Dingen, die du schon geübt hast:</p>
+  <ol>
+    <li><strong>Geprüfte Produktsuche.</strong> In den letzten zwei Wochen hast du über zehn Produktsuchen gemacht. Du hast Links bis zur echten Produktseite aufgelöst, jeden Link auf Erreichbarkeit geprüft, Preise im Shop abgeglichen und Fehler in Gemini-Texten gefunden. Genau das ist Schritt 1, das Originalteil finden.</li>
+    <li><strong>CAD per Agent.</strong> Wenn es das Teil nicht mehr gibt, baut der CAD-Agent ein parametrisches Modell (STEP und STL). Das ist Schritt 2.</li>
+  </ol>
+  <p>Die Anbieter am Markt können nur eins von beiden. Suchdienste suchen (z. B. Bootsteil-Finder, nur Boote), Druckdienste bauen nach (z. B. Core Factory, 3D Druck Berlin). Eine Verbindung „erst suchen, dann nachbauen“ für Privatkunden hat die Recherche nicht gefunden. Achtung: nicht gefunden heißt nicht, dass es sie nicht gibt.</p>
+
+  <h3>Was aus dem Lager gebraucht wird</h3>
+  <div class="tablewrap">
+    <table class="t3">
+      <thead>
+        <tr><th>Teil des Lagers</th><th>Rolle in der Firma</th><th>In den 72 Stunden</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Recherche-Maschine (Produktsuche mit Linkprüfung)</td><td>Schritt 1: Originalteil finden</td><td>ja, so wie sie ist</td></tr>
+        <tr><td>CAD-Agent</td><td>Schritt 2: Teil konstruieren</td><td>ja, so wie er ist</td></tr>
+        <tr><td>Agenten-Fabrik (OpenCode Go, Subagenten)</td><td>billige Suche nach Teilenummern</td><td>ja, in einer normalen Sitzung</td></tr>
+        <tr><td>OptMem</td><td>später: jeder gelöste Fall wird ein Eintrag (Teil, Gerät, Quelle, Datei)</td><td>nein</td></tr>
+        <tr><td>scout</td><td>später: nachts Gesuche „Ersatzteil gesucht“ finden</td><td>nein, kein Umbau</td></tr>
+        <tr><td>Agent_Avatar</td><td>wird nicht gebraucht</td><td>nein</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <p><strong>Abstrakter Gedanke.</strong> Der eigentliche Wert wächst mit jedem Fall. Jedes gelöste Teil ist danach eine geprüfte Datei mit Gerät, Maßen und Quelle. Nach 300 Fällen hast du ein Archiv für Teile, die es nirgends mehr gibt. Das kann keiner schnell nachbauen, weil es aus echten Aufträgen entsteht. Achtung Designrecht: Nachbauten nur zur Reparatur und nur, wo die Form vorgegeben ist (siehe Risiko 3).</p>
+  </div>
+</section>
+
+<section id="zahlen">
+  <h2>Was die Zahlen sagen</h2>
+
+  <h3>Nachfrage</h3>
+  <ul>
+    <li>Rund 2.000 Reparatur-Initiativen (Repair Cafés) in Deutschland bis 2024, über 1.800 davon im Netzwerk.
+      <span class="src"><a href="https://anstiftung.de/praxis/reparieren" rel="noopener">anstiftung.de/praxis/reparieren</a><a href="sources/r5_anstiftung_reparieren.md">lokale Kopie</a></span>
+    </li>
+    <li>Das Netzwerk zählte am 09.09.2025 genau 1.669 Initiativen.
+      <span class="src"><a href="https://www.reparatur-initiativen.de/post/reparieren-verbindet-einblicke-in-deutschlands-reparatur-initiativen-2025" rel="noopener">reparatur-initiativen.de</a><a href="sources/r5_reparatur_initiativen_2025.md">lokale Kopie</a></span>
+    </li>
+    <li>Reparaturbonus Sachsen: rund 14.647 Anträge, 14.414 bewilligt.
+      <span class="src"><a href="https://mdr.de/nachrichten/sachsen/elektrogeraete-klima-zwischenbilanz-,reparaturbonus-120.html" rel="noopener">mdr.de</a><a href="sources/r5_mdr_sachsen_reparaturbonus.md">lokale Kopie</a></span>
+    </li>
+    <li>Reparaturbonus Thüringen: über 50.000 Elektrogeräte repariert.
+      <span class="src"><a href="https://www.vzth.de/reparaturbonus" rel="noopener">vzth.de/reparaturbonus</a><a href="sources/r5_vzth_reparaturbonus.md">lokale Kopie</a></span>
+    </li>
+    <li>Seit 23.07.2026 gilt § 479e BGB. Hersteller dürfen unabhängige Reparaturbetriebe nicht daran hindern, kompatible oder 3D-gedruckte Ersatzteile zu nutzen. Das gilt für Geräte im Anwendungsbereich von § 479a, etwa Waschmaschinen, Geschirrspüler und Kühlgeräte, nicht für Möbel oder Spielzeug.
+      <span class="src"><a href="https://dejure.org/gesetze/BGB/479e.html" rel="noopener">dejure.org, § 479e BGB</a><a href="sources/r5_bgb_479e_dejure.md">lokale Kopie</a><a href="https://repair.eu/news/the-right-to-repair-directive/" rel="noopener">repair.eu, Geltungsbereich</a><a href="sources/r5_eu_r2r_repair_eu.md">lokale Kopie</a></span>
+    </li>
+  </ul>
+
+  <h3>Preise am Markt</h3>
+  <div class="tablewrap">
+    <table class="t4">
+      <thead>
+        <tr><th>Anbieter</th><th>Leistung</th><th>Preis</th><th>Quelle</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bootsteil-Finder</td>
+          <td>Suche nach Bootsteil, Ergebnis in 3 Werktagen, ohne Fund Geld zurück</td>
+          <td>29 €</td>
+          <td class="srcblock"><a href="https://bootsteil-finder.com/suchauftrag" rel="noopener">bootsteil-finder.com</a><a href="sources/r5_bootsteil_finder_suchauftrag.md">lokale Kopie</a></td>
+        </tr>
+        <tr>
+          <td>3D Druck Hannover</td>
+          <td>Ersatzteil konstruiert und gedruckt</td>
+          <td>25 €</td>
+          <td class="srcblock"><a href="https://3ddh.de/ersatzteile/" rel="noopener">3ddh.de/ersatzteile</a><a href="sources/r5_3ddh_hannover_ersatzteile.md">lokale Kopie</a></td>
+        </tr>
+        <tr>
+          <td>eleven Engineering</td>
+          <td>Oldtimer-Teile, Festpreis vorab</td>
+          <td>ab 25 €</td>
+          <td class="srcblock"><a href="https://www.eleven-engineering.de/pages/3d-druck-ersatzteile" rel="noopener">eleven-engineering.de</a><a href="sources/r5_eleven_engineering_oldtimer.md">lokale Kopie</a></td>
+        </tr>
+        <tr>
+          <td>3D Druck Berlin</td>
+          <td>Modell nach Foto, Maßen oder Original</td>
+          <td>60 € je Stunde netto (meist 1 bis 2 h) plus Druck 10,59 bis 20 €</td>
+          <td class="srcblock"><a href="https://www.3ddruckberlin.org/ersatzteil-nach-foto-nachbauen" rel="noopener">3ddruckberlin.org</a><a href="sources/r5_3ddruckberlin_foto.md">lokale Kopie</a></td>
+        </tr>
+        <tr>
+          <td>Core Factory</td>
+          <td>Nachbau mit Musterteil</td>
+          <td>79 € / 129 € / ab 189 €</td>
+          <td class="srcblock"><a href="https://core-factory.de/ersatzteil-nachbauen-lassen" rel="noopener">core-factory.de</a><a href="sources/r5_core_factory_preise.md">lokale Kopie</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <p><strong>Vorschlag, nicht geprüft.</strong> Suche 29 € nur bei Fund (Anker Bootsteil-Finder). Nachkonstruktion als Datei 49 €, einfaches Teil gedruckt 79 € (Anker Core Factory). Unter 25 € nicht anbieten, sonst gewinnt der lokale Drucker.</p>
+  </div>
+
+  <h3>Rechner: Wie viele Aufträge für 5.000 €?</h3>
+  <div class="tool">
+    <div class="controls">
+      <div class="ctrl">
+        <label for="share">Anteil Suche <output id="shareOut" for="share">50 %</output></label>
+        <input type="range" id="share" min="0" max="100" step="5" value="50">
+      </div>
+      <div class="ctrl">
+        <label for="pSearch">Preis Suche <output id="pSearchOut" for="pSearch">29 €</output></label>
+        <input type="range" id="pSearch" min="10" max="60" step="1" value="29">
+      </div>
+      <div class="ctrl">
+        <label for="pBuild">Preis Nachbau <output id="pBuildOut" for="pBuild">69 €</output></label>
+        <input type="range" id="pBuild" min="20" max="150" step="1" value="69">
+      </div>
+      <div class="ctrl">
+        <label for="orders">Aufträge pro Woche <output id="ordersOut" for="orders">5</output></label>
+        <input type="range" id="orders" min="0" max="30" step="1" value="5">
+      </div>
+      <div class="ctrl">
+        <label for="cost">Kosten je Auftrag (Druck, Versand, Modelle) <output id="costOut" for="cost">8 €</output></label>
+        <input type="range" id="cost" min="0" max="30" step="1" value="8">
+      </div>
+    </div>
+
+    <div class="simstats">
+      <div class="simstat"><b id="revenue">0 €</b><span>Umsatz pro Monat</span></div>
+      <div class="simstat"><b id="profit">0 €</b><span>Gewinn vor Steuer pro Monat</span></div>
+      <div class="simstat"><b id="needed">0</b><span>nötige Aufträge pro Woche für 5.000 €</span></div>
+    </div>
+
+    <div class="barmeta"><span>Gewinn bis 5.000 €</span><span id="barLabel">0 %</span></div>
+    <div class="track2"><div class="fill2" id="bar"></div></div>
+
+    <p class="hint" id="sentence">Mit den Standardwerten brauchst du rund 29 Aufträge pro Woche.</p>
+    <p class="small">Privatkunden allein reichen dafür kaum. Der Weg zu 5.000 € führt über Stammkunden wie freie Reparaturbetriebe, Hausverwaltungen oder Oldtimer-Clubs. Das ist eine Annahme, nicht geprüft.</p>
+  </div>
+</section>
+
+<section id="risiken">
+  <h2>Drei Gründe, warum sie scheitert</h2>
+
+  <article class="rule">
+    <h3>1. Niemand zahlt genug</h3>
+    <p><strong>Beleg.</strong> 3D Druck Hannover macht ein Ersatzteil für 25 €. Repair Cafés helfen kostenlos. Bei kaputten Smartphones sagen 67 % derer, die nicht reparieren ließen: zu teuer (Bitkom). Das gilt für Smartphones, nicht für alle Geräte.</p>
+    <p class="src"><a href="https://3ddh.de/ersatzteile/" rel="noopener">3ddh.de</a><a href="sources/r5_3ddh_hannover_ersatzteile.md">lokale Kopie</a><a href="https://anstiftung.de/praxis/reparieren" rel="noopener">anstiftung.de</a><a href="sources/r5_anstiftung_reparieren.md">lokale Kopie</a><a href="https://www.bitkom.org/Presse/Presseinformation/Smartphone-defekt-Mehrwertsteuersenkung-Reparaturen" rel="noopener">bitkom.org, Umfrage</a><a href="sources/r5_bitkom_reparatur_umfrage.md">lokale Kopie</a></p>
+    <div class="rmeta">Wie stark: <span class="badge bad">hoch</span></div>
+    <p><strong>Gegenmittel.</strong> Nur bei Erfolg zahlen. Fälle wählen, bei denen das Gerät viel mehr wert ist als das Teil (Waschmaschine, Oldtimer, teure Küchengeräte).</p>
+    <p><strong>Test in den 72 Stunden.</strong> Nennt jemand den Preis zu hoch, frage: „Was wäre es dir wert?“ und schreibe die Zahl auf.</p>
+  </article>
+
+  <article class="rule">
+    <h3>2. Ein Foto reicht nicht für die Passform</h3>
+    <p><strong>Beleg.</strong> Core Factory schreibt „Muster schlägt Foto“. Festpreise gelten nur mit Musterteil, nach Foto und Maßen wird einzeln kalkuliert.</p>
+    <p class="src"><a href="https://core-factory.de/ersatzteil-nachbauen-lassen" rel="noopener">core-factory.de</a><a href="sources/r5_core_factory_preise.md">lokale Kopie</a></p>
+    <div class="rmeta">Wie stark: <span class="badge bad">hoch</span></div>
+    <p><strong>Gegenmittel.</strong> Messanleitung mit Messschieber oder Lineal, Foto mit Lineal daneben. Teil bei Bedarf per Brief einschicken lassen. Erst ein Probedruck oder eine Probedatei.</p>
+    <p><strong>Test in den 72 Stunden.</strong> Zähle, wie viele der ersten Fälle ohne Nachfrage passen.</p>
+  </article>
+
+  <article class="rule">
+    <h3>3. Haftung und Recht</h3>
+    <p><strong>Beleg.</strong> Wer die CAD-Datei macht, gilt als Hersteller und haftet für Fehler der Datei. Wer druckt, haftet auch. Designrecht: Nachbau nur bei formgebundenen Teilen zur Reparatur (§ 40a DesignG, BGH 09.10.2025, I ZR 116/24). Alle großen Anbieter lehnen Sicherheitsteile ab (Bremse, Lenkung, Gas, Kindersitz, Druckbehälter).</p>
+    <p class="src"><a href="https://www.legal500.com/intelligence/germany/consumer-protection/3d-druck-und-produkthaftung-wer-haftet" rel="noopener">legal500.com, Produkthaftung</a><a href="sources/r5_produkthaftung_3d_legal500.md">lokale Kopie</a><a href="https://www.gesetze-im-internet.de/geschmmg_2004/__40a.html" rel="noopener">gesetze-im-internet.de, § 40a DesignG</a><a href="sources/r5_designg_40a_aktuell.md">lokale Kopie</a><a href="https://cbh.de/news/geistiges-eigentum-medien-it/bgh-neues-zur-reparaturklausel-im-designrecht-engerer-anwendungsbereich-und-veraenderter-sorgfaltsmassstab" rel="noopener">cbh.de, BGH I ZR 116/24</a><a href="sources/r5_design_reparaturklausel_cbh.md">lokale Kopie</a><a href="sources/r5_3d_druck_beauftragen_ersatzteile.md">lokale Kopie 3d-druck-beauftragen.de</a><a href="https://core-factory.de/ersatzteil-nachbauen-lassen" rel="noopener">core-factory.de</a><a href="sources/r5_core_factory_preise.md">lokale Kopie</a></p>
+    <div class="rmeta">Wie stark: <span class="badge mid">mittel</span></div>
+    <p><strong>Gegenmittel.</strong> Ausschlussliste in jede Nachricht, keine Logos, keine Markenteile verkaufen, nur Einzelstücke zur Reparatur. Vor dem ersten Geld Gewerbe anmelden (online etwa 15 bis 65 €), Kleinunternehmerregelung (25.000 € Vorjahr / 100.000 € laufendes Jahr), Nebentätigkeit beim Arbeitgeber prüfen. Offen: ob die Nutzungsbedingungen deiner KI-Abos gewerbliche Nutzung erlauben, wurde nicht geprüft. Bei Unsicherheit Haftpflicht für Selbstständige fragen.</p>
+    <p class="src"><a href="https://www.selbststaendig.net/anmeldung/gewerbe-anmelden-kosten/" rel="noopener">selbststaendig.net, Gewerbeanmeldung</a><a href="sources/r3_legal_gewerbeanmeldung_kosten.md">lokale Kopie</a><a href="https://www.gesetze-im-internet.de/ustg_1980/__19.html" rel="noopener">gesetze-im-internet.de, § 19 UStG</a><a href="sources/r3_legal_ustg19.md">lokale Kopie</a><a href="https://www.ihk.de/koeln/hauptnavigation/gruendung-finanzierung-nachfolge/gruenden-im-nebenerwerb-5114718" rel="noopener">ihk.de, Nebenerwerb</a><a href="sources/r3_legal_ihk_nebenerwerb.md">lokale Kopie</a></p>
+  </article>
+</section>
+
+<section id="plan">
+  <h2>72 Stunden: Geld oder harte Absage</h2>
+  <p>Start Freitag 27.11., 16 Uhr. Ende Montag 30.11., 16 Uhr.</p>
+  <p><strong>Erfolg</strong> = eine echte Zahlung, egal wie klein. <strong>Harte Absage</strong> = drei Menschen mit einem echten kaputten Teil sagen klar Nein und nennen den Grund.</p>
+
+  <div class="checkgroup">
+    <h3>Freitag Abend (2 Stunden)</h3>
+    <div class="check"><input type="checkbox" id="c1"><label for="c1">Ein Satz für alles: „Kaputtes Kunststoffteil? Schick mir ein Foto mit Lineal daneben. Ich finde das Originalteil oder konstruiere es neu. Du zahlst nur, wenn es klappt.“</label></div>
+    <div class="check"><input type="checkbox" id="c2"><label for="c2">Preise festlegen: Suche 29 €, Datei 49 €, gedrucktes Teil 79 €. Nicht mehr ändern bis Montag.</label></div>
+    <div class="check"><input type="checkbox" id="c3"><label for="c3">Auf reparatur-initiativen.de die zwei nächsten Repair Cafés mit Termin am Samstag oder Sonntag heraussuchen.</label></div>
+    <div class="check"><input type="checkbox" id="c4"><label for="c4">Auf Kleinanzeigen eine Anzeige unter Dienstleistungen aufgeben (Text = der Satz oben, plus Ausschlussliste).</label></div>
+    <div class="check"><input type="checkbox" id="c5"><label for="c5">10 Gesuche „Ersatzteil gesucht“ auf Kleinanzeigen direkt anschreiben.</label></div>
+  </div>
+
+  <div class="checkgroup">
+    <h3>Samstag</h3>
+    <div class="check"><input type="checkbox" id="c6"><label for="c6">2 bis 3 Stunden ins Repair Café gehen. Fragen: „Welches Teil fehlt Ihnen?“ Mindestens 5 Fotos mit Maßen sammeln, Telefonnummer oder E-Mail notieren.</label></div>
+    <div class="check"><input type="checkbox" id="c7"><label for="c7">Bei jedem Fall sofort Preis nennen und Zusage holen: „Wenn ich es finde oder baue, zahlen Sie 29 € bzw. 49 €. Einverstanden?“</label></div>
+  </div>
+
+  <div class="checkgroup">
+    <h3>Sonntag</h3>
+    <div class="check"><input type="checkbox" id="c8"><label for="c8">Die besten 3 Fälle lösen: erst Suche (wie bei deinen Produktsuchen, Link geprüft), dann CAD, wenn nichts zu finden ist.</label></div>
+    <div class="check"><input type="checkbox" id="c9"><label for="c9">Ergebnis schicken: geprüfter Link oder Datei-Vorschau (Bild). Zahlung per Überweisung oder PayPal (Waren und Dienstleistungen) anfragen.</label></div>
+  </div>
+
+  <div class="checkgroup">
+    <h3>Montag bis 16 Uhr</h3>
+    <div class="check"><input type="checkbox" id="c10"><label for="c10">Gewerbe online anmelden, bevor Geld kommt (oder spätestens heute).</label></div>
+    <div class="check"><input type="checkbox" id="c11"><label for="c11">5 freie Reparaturbetriebe für Hausgeräte in deiner Nähe anrufen: „Ich finde nicht mehr lieferbare Teile in 48 Stunden oder konstruiere sie neu. Suche 29 €, nur bei Erfolg. Haben Sie gerade ein Gerät, bei dem ein Teil fehlt?“</label></div>
+    <div class="check"><input type="checkbox" id="c12"><label for="c12">Ergebnis eintragen: Zahlungen, Absagen mit Grund, genannte Wunschpreise.</label></div>
+  </div>
+
+  <p class="small" id="checkCount">0 von 12 erledigt</p>
+
+  <div class="tool">
+    <h3 style="margin-top:0">Ergebnis eintragen</h3>
+    <div class="fields">
+      <div class="field">
+        <label for="payments">Zahlungen (Anzahl)</label>
+        <input type="number" id="payments" min="0" step="1" value="0" inputmode="numeric">
+      </div>
+      <div class="field">
+        <label for="rejects">Absagen mit Grund</label>
+        <textarea id="rejects" rows="3" placeholder="Eine Absage pro Zeile"></textarea>
+      </div>
+      <div class="field">
+        <label for="wishes">Wunschpreise, die genannt wurden</label>
+        <textarea id="wishes" rows="3" placeholder="Eine Zahl pro Zeile"></textarea>
+      </div>
+    </div>
+    <p class="verdict" id="verdict" aria-live="polite">Noch offen.<span class="vcount" id="verdictCount">Absagen erkannt: 0</span></p>
+  </div>
+</section>
+
+<section id="alarm">
+  <h2>Werkzeug-Alarm</h2>
+  <p>In diesen 72 Stunden baust du nichts Neues. Wenn du eins davon anfängst, hör auf.</p>
+
+  <div class="twocol">
+    <div class="box">
+      <h3>Verboten</h3>
+      <ul>
+        <li>Website oder Landingpage</li>
+        <li>Bezahlseite oder Formular</li>
+        <li>Dashboard</li>
+        <li>Logo oder Domain</li>
+        <li>scout umbauen</li>
+        <li>ein Agent für die Auftragsannahme</li>
+        <li>Datenbank für Fälle</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Erlaubt</h3>
+      <ul>
+        <li>Kleinanzeigen</li>
+        <li>WhatsApp</li>
+        <li>E-Mail</li>
+        <li>Telefon</li>
+        <li>Repair Café</li>
+        <li>eine normale OpenCode-Sitzung</li>
+        <li>der CAD-Agent wie er ist</li>
+        <li>Überweisung oder PayPal</li>
+      </ul>
+    </div>
+  </div>
+
+  <p><button class="btn" type="button" id="alarmBtn" aria-expanded="false" aria-controls="alarmBox">Ich will gerade etwas bauen</button></p>
+  <div class="warn" id="alarmBox" hidden>
+    <p><strong>Stopp.</strong> Wem hast du heute schon geschrieben? Schreib erst drei Menschen an, dann darfst du nachdenken.</p>
+  </div>
+</section>
+
+<section id="raus">
+  <h2>Was rausgefallen ist</h2>
+  <div class="tablewrap">
+    <table class="t5">
+      <thead>
+        <tr><th>Kandidat</th><th>Warum raus</th><th>Quelle</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>KI-Simulationspatient für die Fachsprachprüfung (Ärzte)</td>
+          <td>Markt echt (Ärztekammer Nordrhein 2025: 3.352 Prüfungen, 44 % nicht bestanden), aber mindestens 12 KI-Anbieter mit Sprachpatient, z. B. FSPkurs 9,99 € im Monat, FSP Trainer 49 € im Monat, MedMeister 39,99 € für 30 Simulationen. Probeprüfung mit echtem Arzt 60 bis 78 €. Dazu Spracherkennung bei Akzent unsicher und die 3090 schafft nur ein Gespräch gleichzeitig.</td>
+          <td class="srcblock">
+            <a href="https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-21796.pdf" rel="noopener">Landtag NRW, Drucksache 18/21796</a><a href="sources/r1_landtag_nrw_18_21796.md">lokale Kopie</a>
+            <a href="https://fspkurs.de/pricing" rel="noopener">fspkurs.de/pricing</a><a href="sources/r2_23_fspkurs.de_pricing.md">lokale Kopie</a>
+            <a href="https://fsptrainer.com/preise" rel="noopener">fsptrainer.com/preise</a><a href="sources/r2_x_fsptrainer.com_preise.md">lokale Kopie</a>
+            <a href="https://medmeister.eu/preise" rel="noopener">medmeister.eu/preise</a><a href="sources/r2_medmeister_preise.md">lokale Kopie</a>
+            <a href="https://rbi-duesseldorf.de/produkt/pruefungssimulation-fsp" rel="noopener">rbi-duesseldorf.de</a><a href="sources/r2_19_rbi-duesseldorf.de_produkt_pruefungssimulation-fsp.md">lokale Kopie</a>
+            <a href="https://aerztesprech.de/simulation" rel="noopener">aerztesprech.de/simulation</a><a href="sources/r2_20_aerztesprech.de_simulation.md">lokale Kopie</a>
+          </td>
+        </tr>
+        <tr>
+          <td>KI-Testanrufe bei Firmen (Mystery Calls)</td>
+          <td>Ein KI-Anruf gilt nach vorsichtiger Lesart als automatische Anrufmaschine und braucht vorher ausdrückliche Einwilligung (§ 7 UWG). Aufnahme ohne Einwilligung ist strafbar (§ 201 StGB).</td>
+          <td class="srcblock">
+            <a href="https://www.krauss-gmbh.com/wissen/ki-anrufe-recht" rel="noopener">krauss-gmbh.com, KI-Anrufe</a><a href="sources/r4_ki_anrufe_recht_krauss.md">lokale Kopie</a>
+            <a href="https://www.gesetze-im-internet.de/uwg_2004/__7.html" rel="noopener">gesetze-im-internet.de, § 7 UWG</a><a href="sources/r4_uwg_7.md">lokale Kopie</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Prüfungssimulation Deutsch-Test für Zuwanderer (B1)</td>
+          <td>Großer Markt (2025: 318.550 Teilnehmende, 55 % erreichten B1, Sekundärquelle), aber Lernende zahlen wenig und Spracherkennung bei Akzent ist das gleiche Problem wie oben.</td>
+          <td class="srcblock">
+            <a href="https://viobean.com/de/immigration/dtz-ergebnisse-statistik" rel="noopener">viobean.com, DTZ-Statistik</a><a href="sources/r4_bamf_dtz_viobean.md">lokale Kopie</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Fachsprachprüfung Pflege (B2)</td>
+          <td>Zweitbester Kandidat. 2024 rund 22.400 Anerkennungsanträge Pflege. casuu ist schon da und belegt den Nutzen mit einer kleinen Studie (Kiel, 21 Pflegekräfte in der Prüfung: 25 % statt 66,7 % beim ersten Versuch durchgefallen). Besser als B2B-Pilot mit einem Sprachinstitut, nicht in 72 Stunden.</td>
+          <td class="srcblock">
+            <a href="https://www.bibb.de/de/211837.php" rel="noopener">bibb.de, Anerkennung 2024</a><a href="sources/r4_bibb_anerkennung_2024.md">lokale Kopie</a>
+            <a href="https://casuu.com/blog/ai-virtual-patients-german-language-learning-nurses-study" rel="noopener">casuu.com, Studie</a><a href="sources/r2_25_casuu.com_blog_ai-virtual-patients-german-language-learning-.md">lokale Kopie</a>
+          </td>
+        </tr>
+        <tr>
+          <td>Bewerbungsgespräch-Training über AVGS</td>
+          <td>Gut bezahlt (61,51 € je Maßnahmestunde), aber nur mit AZAV-Zulassung, die Monate dauert.</td>
+          <td class="srcblock">
+            <a href="https://azav-doku.de/bdks-rechner" rel="noopener">azav-doku.de, BDKS-Rechner</a><a href="sources/r4_avgs_bdks_2026.md">lokale Kopie</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="details">
+  <h2>Details</h2>
+
+  <details>
+    <summary>Warum Agent_Avatar diesmal nicht dabei ist</summary>
+    <div class="dbody">
+      <p>Die Sprach-KI ist das beeindruckendste Teil im Lager, aber für Sprachtraining gibt es zwei harte Belege dagegen. Whisper macht bei Nicht-Muttersprachlern in klinischer Sprache im Schnitt 11 Prozentpunkte mehr Fehler. Parakeet v3 erkennt die Sprache selbst und lässt sich nicht fest auf Deutsch stellen. Für akzentuiertes Deutsch gibt es für Parakeet keine veröffentlichte Messung. Eine falsche Korrektur ist beim Lernen schlimmer als keine.</p>
+      <p class="src"><a href="https://www.nature.com/articles/s41746-026-02490-z" rel="noopener">nature.com, Whisper und Akzent</a><a href="sources/r3_asr_nature_accent_clinical.md">lokale Kopie</a><a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3" rel="noopener">huggingface.co, Parakeet v3</a><a href="sources/r3_asr_parakeet_v3_wer.md">lokale Kopie</a></p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Fachsprachprüfung: Zahlen, die trotzdem nützlich sind</summary>
+    <div class="dbody">
+      <p>Ärztekammer Nordrhein 2025: 3.352 Prüfungen, 1.489 nicht bestanden (44 %). Westfalen-Lippe bis Ende 2023: 8.868 Prüfungen, langfristig rund 52 % nicht bestanden. Bayern 2025: 3.557 Prüfungen. 2024: 11.000 Anerkennungen Arzt, 32.500 Pflege. Der YouTube-Kanal Fachleiter empfiehlt, Arztbriefe kostenlos mit ChatGPT korrigieren zu lassen.</p>
+      <p class="src">
+        <a href="sources/r1_landtag_nrw_18_21796.md">lokale Kopie Landtag NRW</a>
+        <a href="https://www.blaek.de/blog/aktuelles/fachsprachenpruefung-aktuell-verkuerzte-wartezeiten-bei-pruefungsterminen" rel="noopener">blaek.de, FSP Bayern</a><a href="sources/r1_blaek_fsp_wartezeit.md">lokale Kopie</a>
+        <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/08/PD25_321_212.html" rel="noopener">destatis.de, Anerkennungen 2024</a><a href="sources/r1_destatis_anerkennung_2024.md">lokale Kopie</a>
+        <a href="https://fachleiter.org/fsp/" rel="noopener">fachleiter.org/fsp</a><a href="sources/r2_17_fachleiter.org_fsp_.md">lokale Kopie</a>
+      </p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Wie dieser Bericht entstand</summary>
+    <div class="dbody">
+      <p>5 Recherche-Agenten (DeepSeek V4.1 Flash) mit je einem Auftrag: Markt Fachsprachprüfung, Konkurrenz, Risiken, Gegenkandidaten, Ersatzteil-Idee. Zwei davon sollten die erste Idee aktiv angreifen. Kernzahlen (Nordrhein 3.352 / 44 %, Preise FSPkurs, FSP Trainer, MedMeister, Bootsteil-Finder, Core Factory, 3ddh, § 479e BGB, Produkthaftung) wurden in den gespeicherten Quellen Wort für Wort geprüft. Korrektur dabei: Die 3.352 Prüfungen gelten nur für die Ärztekammer Nordrhein, nicht für ganz NRW. Nicht abrufbar: Kleinanzeigen-Gesuche (Cookie-Sperre), daher keine Zahl dazu.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Quellen</summary>
+    <div class="dbody">
+      <ul class="sources">
+        <li><a href="https://anstiftung.de/praxis/reparieren" rel="noopener">anstiftung.de/praxis/reparieren</a><span class="loc">lokale Kopie: <a href="sources/r5_anstiftung_reparieren.md">r5_anstiftung_reparieren.md</a></span></li>
+        <li><a href="https://www.reparatur-initiativen.de/post/reparieren-verbindet-einblicke-in-deutschlands-reparatur-initiativen-2025" rel="noopener">reparatur-initiativen.de, Einblicke 2025</a><span class="loc">lokale Kopie: <a href="sources/r5_reparatur_initiativen_2025.md">r5_reparatur_initiativen_2025.md</a></span></li>
+        <li><a href="https://mdr.de/nachrichten/sachsen/elektrogeraete-klima-zwischenbilanz-,reparaturbonus-120.html" rel="noopener">mdr.de, Reparaturbonus Sachsen</a><span class="loc">lokale Kopie: <a href="sources/r5_mdr_sachsen_reparaturbonus.md">r5_mdr_sachsen_reparaturbonus.md</a></span></li>
+        <li><a href="https://www.vzth.de/reparaturbonus" rel="noopener">vzth.de/reparaturbonus</a><span class="loc">lokale Kopie: <a href="sources/r5_vzth_reparaturbonus.md">r5_vzth_reparaturbonus.md</a></span></li>
+        <li><a href="https://dejure.org/gesetze/BGB/479e.html" rel="noopener">dejure.org/gesetze/BGB/479e.html</a><span class="loc">lokale Kopie: <a href="sources/r5_bgb_479e_dejure.md">r5_bgb_479e_dejure.md</a></span></li>
+        <li><a href="https://repair.eu/news/the-right-to-repair-directive/" rel="noopener">repair.eu, Right to Repair Directive</a><span class="loc">lokale Kopie: <a href="sources/r5_eu_r2r_repair_eu.md">r5_eu_r2r_repair_eu.md</a></span></li>
+        <li><a href="https://bootsteil-finder.com/suchauftrag" rel="noopener">bootsteil-finder.com/suchauftrag</a><span class="loc">lokale Kopie: <a href="sources/r5_bootsteil_finder_suchauftrag.md">r5_bootsteil_finder_suchauftrag.md</a></span></li>
+        <li><a href="https://3ddh.de/ersatzteile/" rel="noopener">3ddh.de/ersatzteile</a><span class="loc">lokale Kopie: <a href="sources/r5_3ddh_hannover_ersatzteile.md">r5_3ddh_hannover_ersatzteile.md</a></span></li>
+        <li><a href="https://www.eleven-engineering.de/pages/3d-druck-ersatzteile" rel="noopener">eleven-engineering.de, 3D-Druck-Ersatzteile</a><span class="loc">lokale Kopie: <a href="sources/r5_eleven_engineering_oldtimer.md">r5_eleven_engineering_oldtimer.md</a></span></li>
+        <li><a href="https://www.3ddruckberlin.org/ersatzteil-nach-foto-nachbauen" rel="noopener">3ddruckberlin.org, Ersatzteil nach Foto</a><span class="loc">lokale Kopie: <a href="sources/r5_3ddruckberlin_foto.md">r5_3ddruckberlin_foto.md</a></span></li>
+        <li><a href="https://core-factory.de/ersatzteil-nachbauen-lassen" rel="noopener">core-factory.de, Ersatzteil nachbauen</a><span class="loc">lokale Kopie: <a href="sources/r5_core_factory_preise.md">r5_core_factory_preise.md</a></span></li>
+        <li><a href="https://www.bitkom.org/Presse/Presseinformation/Smartphone-defekt-Mehrwertsteuersenkung-Reparaturen" rel="noopener">bitkom.org, Smartphone-Reparatur</a><span class="loc">lokale Kopie: <a href="sources/r5_bitkom_reparatur_umfrage.md">r5_bitkom_reparatur_umfrage.md</a></span></li>
+        <li><a href="https://www.legal500.com/intelligence/germany/consumer-protection/3d-druck-und-produkthaftung-wer-haftet" rel="noopener">legal500.com, 3D-Druck und Produkthaftung</a><span class="loc">lokale Kopie: <a href="sources/r5_produkthaftung_3d_legal500.md">r5_produkthaftung_3d_legal500.md</a></span></li>
+        <li><a href="https://www.gesetze-im-internet.de/geschmmg_2004/__40a.html" rel="noopener">gesetze-im-internet.de, § 40a DesignG</a><span class="loc">lokale Kopie: <a href="sources/r5_designg_40a_aktuell.md">r5_designg_40a_aktuell.md</a></span></li>
+        <li><a href="https://cbh.de/news/geistiges-eigentum-medien-it/bgh-neues-zur-reparaturklausel-im-designrecht-engerer-anwendungsbereich-und-veraenderter-sorgfaltsmassstab" rel="noopener">cbh.de, BGH zur Reparaturklausel</a><span class="loc">lokale Kopie: <a href="sources/r5_design_reparaturklausel_cbh.md">r5_design_reparaturklausel_cbh.md</a></span></li>
+        <li><a href="https://3d-druck-beauftragen.de/3d-druck-service/3d-druck-ersatzteile" rel="noopener">3d-druck-beauftragen.de, Ersatzteile</a><span class="loc">lokale Kopie: <a href="sources/r5_3d_druck_beauftragen_ersatzteile.md">r5_3d_druck_beauftragen_ersatzteile.md</a></span></li>
+        <li><a href="https://www.selbststaendig.net/anmeldung/gewerbe-anmelden-kosten/" rel="noopener">selbststaendig.net, Gewerbe anmelden</a><span class="loc">lokale Kopie: <a href="sources/r3_legal_gewerbeanmeldung_kosten.md">r3_legal_gewerbeanmeldung_kosten.md</a></span></li>
+        <li><a href="https://www.gesetze-im-internet.de/ustg_1980/__19.html" rel="noopener">gesetze-im-internet.de, § 19 UStG</a><span class="loc">lokale Kopie: <a href="sources/r3_legal_ustg19.md">r3_legal_ustg19.md</a></span></li>
+        <li><a href="https://www.ihk.de/koeln/hauptnavigation/gruendung-finanzierung-nachfolge/gruenden-im-nebenerwerb-5114718" rel="noopener">ihk.de, Gründen im Nebenerwerb</a><span class="loc">lokale Kopie: <a href="sources/r3_legal_ihk_nebenerwerb.md">r3_legal_ihk_nebenerwerb.md</a></span></li>
+        <li><a href="https://www.nature.com/articles/s41746-026-02490-z" rel="noopener">nature.com, Whisper bei Akzent</a><span class="loc">lokale Kopie: <a href="sources/r3_asr_nature_accent_clinical.md">r3_asr_nature_accent_clinical.md</a></span></li>
+        <li><a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3" rel="noopener">huggingface.co, Parakeet TDT 0.6B v3</a><span class="loc">lokale Kopie: <a href="sources/r3_asr_parakeet_v3_wer.md">r3_asr_parakeet_v3_wer.md</a></span></li>
+        <li><a href="https://opal.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-21796.pdf" rel="noopener">Landtag NRW, Drucksache 18/21796</a><span class="loc">lokale Kopie: <a href="sources/r1_landtag_nrw_18_21796.md">r1_landtag_nrw_18_21796.md</a></span></li>
+        <li><a href="https://fspkurs.de/pricing" rel="noopener">fspkurs.de/pricing</a><span class="loc">lokale Kopie: <a href="sources/r2_23_fspkurs.de_pricing.md">r2_23_fspkurs.de_pricing.md</a></span></li>
+        <li><a href="https://fsptrainer.com/preise" rel="noopener">fsptrainer.com/preise</a><span class="loc">lokale Kopie: <a href="sources/r2_x_fsptrainer.com_preise.md">r2_x_fsptrainer.com_preise.md</a></span></li>
+        <li><a href="https://medmeister.eu/preise" rel="noopener">medmeister.eu/preise</a><span class="loc">lokale Kopie: <a href="sources/r2_medmeister_preise.md">r2_medmeister_preise.md</a></span></li>
+        <li><a href="https://rbi-duesseldorf.de/produkt/pruefungssimulation-fsp" rel="noopener">rbi-duesseldorf.de, Prüfungssimulation</a><span class="loc">lokale Kopie: <a href="sources/r2_19_rbi-duesseldorf.de_produkt_pruefungssimulation-fsp.md">r2_19_rbi-duesseldorf.de_produkt_pruefungssimulation-fsp.md</a></span></li>
+        <li><a href="https://aerztesprech.de/simulation" rel="noopener">aerztesprech.de/simulation</a><span class="loc">lokale Kopie: <a href="sources/r2_20_aerztesprech.de_simulation.md">r2_20_aerztesprech.de_simulation.md</a></span></li>
+        <li><a href="https://www.krauss-gmbh.com/wissen/ki-anrufe-recht" rel="noopener">krauss-gmbh.com, KI-Anrufe rechtlich</a><span class="loc">lokale Kopie: <a href="sources/r4_ki_anrufe_recht_krauss.md">r4_ki_anrufe_recht_krauss.md</a></span></li>
+        <li><a href="https://www.gesetze-im-internet.de/uwg_2004/__7.html" rel="noopener">gesetze-im-internet.de, § 7 UWG</a><span class="loc">lokale Kopie: <a href="sources/r4_uwg_7.md">r4_uwg_7.md</a></span></li>
+        <li><a href="https://viobean.com/de/immigration/dtz-ergebnisse-statistik" rel="noopener">viobean.com, DTZ-Ergebnisse</a><span class="loc">lokale Kopie: <a href="sources/r4_bamf_dtz_viobean.md">r4_bamf_dtz_viobean.md</a></span></li>
+        <li><a href="https://www.bibb.de/de/211837.php" rel="noopener">bibb.de, Anerkennung Pflege 2024</a><span class="loc">lokale Kopie: <a href="sources/r4_bibb_anerkennung_2024.md">r4_bibb_anerkennung_2024.md</a></span></li>
+        <li><a href="https://casuu.com/blog/ai-virtual-patients-german-language-learning-nurses-study" rel="noopener">casuu.com, Studie</a><span class="loc">lokale Kopie: <a href="sources/r2_25_casuu.com_blog_ai-virtual-patients-german-language-learning-.md">r2_25_casuu.com_blog_ai-virtual-patients-german-language-learning-.md</a></span></li>
+        <li><a href="https://azav-doku.de/bdks-rechner" rel="noopener">azav-doku.de, BDKS-Rechner</a><span class="loc">lokale Kopie: <a href="sources/r4_avgs_bdks_2026.md">r4_avgs_bdks_2026.md</a></span></li>
+        <li><a href="https://www.blaek.de/blog/aktuelles/fachsprachenpruefung-aktuell-verkuerzte-wartezeiten-bei-pruefungsterminen" rel="noopener">blaek.de, Fachsprachprüfung Bayern</a><span class="loc">lokale Kopie: <a href="sources/r1_blaek_fsp_wartezeit.md">r1_blaek_fsp_wartezeit.md</a></span></li>
+        <li><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/08/PD25_321_212.html" rel="noopener">destatis.de, Anerkennungen 2024</a><span class="loc">lokale Kopie: <a href="sources/r1_destatis_anerkennung_2024.md">r1_destatis_anerkennung_2024.md</a></span></li>
+        <li><a href="https://fachleiter.org/fsp/" rel="noopener">fachleiter.org/fsp</a><span class="loc">lokale Kopie: <a href="sources/r2_17_fachleiter.org_fsp_.md">r2_17_fachleiter.org_fsp_.md</a></span></li>
+      </ul>
+    </div>
+  </details>
+</section>
+
+<p class="foot">Stand 27.11.2026. Preise aus den Seiten der Anbieter an diesem Tag. Keine Rechts- oder Steuerberatung; Gewerbe, Haftung und Nebentätigkeit vor dem ersten Auftrag selbst klären.</p>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var nf = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 0 });
+  var nf2 = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 2 });
+
+  function eur(value) {
+    return nf.format(Math.round(value)) + " €";
+  }
+
+  var ids = ["share", "pSearch", "pBuild", "orders", "cost"];
+  var el = {};
+  ids.forEach(function (id) {
+    el[id] = document.getElementById(id);
+  });
+  var out = {
+    share: document.getElementById("shareOut"),
+    pSearch: document.getElementById("pSearchOut"),
+    pBuild: document.getElementById("pBuildOut"),
+    orders: document.getElementById("ordersOut"),
+    cost: document.getElementById("costOut")
+  };
+  var revenueEl = document.getElementById("revenue");
+  var profitEl = document.getElementById("profit");
+  var neededEl = document.getElementById("needed");
+  var barEl = document.getElementById("bar");
+  var barLabel = document.getElementById("barLabel");
+  var sentence = document.getElementById("sentence");
+
+  function isDefault() {
+    return +el.share.value === 50 &&
+      +el.pSearch.value === 29 &&
+      +el.pBuild.value === 69 &&
+      +el.orders.value === 5 &&
+      +el.cost.value === 8;
+  }
+
+  function calc() {
+    var share = +el.share.value / 100;
+    var ps = +el.pSearch.value;
+    var pb = +el.pBuild.value;
+    var orders = +el.orders.value;
+    var cost = +el.cost.value;
+
+    out.share.textContent = nf.format(+el.share.value) + " %";
+    out.pSearch.textContent = eur(ps);
+    out.pBuild.textContent = eur(pb);
+    out.orders.textContent = nf.format(orders);
+    out.cost.textContent = eur(cost);
+
+    var avg = share * ps + (1-share) * pb;
+    var perMonth = orders * 4.33;
+    var revenue = perMonth * avg;
+    var profit = revenue-(perMonth * cost);
+    var margin = avg-cost;
+    var needed = null;
+
+    if (margin > 0) {
+      needed = Math.ceil(5000 / (4.33 * margin));
+    }
+
+    revenueEl.textContent = eur(revenue);
+    profitEl.textContent = eur(profit);
+    neededEl.textContent = needed === null ? "nicht erreichbar" : nf.format(needed);
+
+    var pct = profit / 5000 * 100;
+    if (!isFinite(pct)) { pct = 0; }
+    pct = Math.max(0, Math.min(100, pct));
+    barEl.style.width = pct.toFixed(1) + "%";
+    barLabel.textContent = nf.format(Math.round(pct)) + " %";
+
+    var avgText = nf2.format(avg) + " €";
+    if (needed === null) {
+      sentence.textContent = "Mit diesen Werten ist 5.000 € Gewinn nicht erreichbar, weil die Kosten je Auftrag über dem Durchschnittspreis von " + avgText + " liegen.";
+    } else if (isDefault()) {
+      sentence.textContent = "Mit den Standardwerten brauchst du rund " + nf.format(needed) + " Aufträge pro Woche.";
+    } else {
+      sentence.textContent = "Mit den eingestellten Werten brauchst du rund " + nf.format(needed) + " Aufträge pro Woche.";
+    }
+  }
+
+  ids.forEach(function (id) {
+    el[id].addEventListener("input", calc);
+  });
+  calc();
+
+  var KEY = "firma72";
+  var state = { checks: {}, payments: "0", rejects: "", wishes: "" };
+
+  try {
+    var raw = window.localStorage.getItem(KEY);
+    if (raw) {
+      var parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object") {
+        if (parsed.checks && typeof parsed.checks === "object") { state.checks = parsed.checks; }
+        if (typeof parsed.payments === "string" || typeof parsed.payments === "number") { state.payments = String(parsed.payments); }
+        if (typeof parsed.rejects === "string") { state.rejects = parsed.rejects; }
+        if (typeof parsed.wishes === "string") { state.wishes = parsed.wishes; }
+      }
+    }
+  } catch (err) {}
+
+  var boxes = Array.prototype.slice.call(document.querySelectorAll(".check input[type='checkbox']"));
+  var paymentsEl = document.getElementById("payments");
+  var rejectsEl = document.getElementById("rejects");
+  var wishesEl = document.getElementById("wishes");
+  var verdictEl = document.getElementById("verdict");
+  var verdictCount = document.getElementById("verdictCount");
+  var checkCount = document.getElementById("checkCount");
+
+  function save() {
+    try {
+      window.localStorage.setItem(KEY, JSON.stringify(state));
+    } catch (err) {}
+  }
+
+  function rejectCount() {
+    return state.rejects.split("\n").filter(function (line) {
+      return line.trim().length > 0;
+    }).length;
+  }
+
+  function updateVerdict() {
+    var pay = parseInt(state.payments, 10);
+    if (isNaN(pay) || pay < 0) { pay = 0; }
+    var lines = rejectCount();
+    var text;
+
+    if (pay >= 1) {
+      text = "Weiter. Nächstes Ziel: 10 bezahlte Fälle bis 27.12.";
+    } else if (lines >= 3) {
+      text = "Harte Absage. Schreib die Gründe auf und prüfe den nächsten Kandidaten (Pflege-Fachsprachprüfung als B2B-Pilot).";
+    } else {
+      text = "Noch offen.";
+    }
+
+    verdictEl.firstChild.nodeValue = text;
+    verdictCount.textContent = "Absagen erkannt: " + nf.format(lines);
+  }
+
+  function updateCheckCount() {
+    var done = boxes.filter(function (box) { return box.checked; }).length;
+    checkCount.textContent = nf.format(done) + " von " + nf.format(boxes.length) + " erledigt";
+  }
+
+  boxes.forEach(function (box) {
+    box.checked = state.checks[box.id] === true;
+    box.addEventListener("change", function () {
+      state.checks[box.id] = box.checked;
+      save();
+      updateCheckCount();
+    });
+  });
+
+  paymentsEl.value = state.payments;
+  rejectsEl.value = state.rejects;
+  wishesEl.value = state.wishes;
+
+  paymentsEl.addEventListener("input", function () {
+    state.payments = paymentsEl.value;
+    save();
+    updateVerdict();
+  });
+  rejectsEl.addEventListener("input", function () {
+    state.rejects = rejectsEl.value;
+    save();
+    updateVerdict();
+  });
+  wishesEl.addEventListener("input", function () {
+    state.wishes = wishesEl.value;
+    save();
+  });
+
+  updateVerdict();
+  updateCheckCount();
+
+  var alarmBtn = document.getElementById("alarmBtn");
+  var alarmBox = document.getElementById("alarmBox");
+
+  alarmBtn.addEventListener("click", function () {
+    var open = alarmBox.hidden;
+    alarmBox.hidden = !open;
+    alarmBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+})();
+</script>
+</body>
+</html>
