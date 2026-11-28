@@ -1,0 +1,58 @@
+# Functional requirements for the axiomatic design matrix (`sentrux matrix`).
+# FRs say what the code must do; `entry` is where that work starts in the code.
+
+[[requirement]]
+id    = "FR1"
+name    = "Build the offline report"
+text  = "The code must render the complete single-file HTML report from the template and the read-only JSON sources, embedding ideas, images and the universe payload without external requests."
+entry = "researches/26.11.21_scifi_idea_bank/work/build_html.py::main"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR2"
+name    = "Compute the semantic idea map"
+text  = "The code must embed every idea, cluster the embeddings, project them to 2D coordinates and write the map with neighbours and cluster samples."
+entry = "researches/26.11.21_scifi_idea_bank/work/data/build_map.py::main"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR3"
+name    = "Check and merge translations"
+text  = "The code must verify each translated chunk against its source for missing ids, empty fields and leftover English, and merge all valid chunks into one translation file."
+entry = "researches/26.11.21_scifi_idea_bank/work/translate/check.py::main"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR4"
+name    = "Build the universe payload"
+text  = "The code must assemble the compact idea payload and the embedded WebP images for the universe, falling back to a clearly marked placeholder map when the real map is missing."
+entry = "researches/26.11.21_scifi_idea_bank/work/universe/build_payload.py::build_payload"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR5"
+name    = "Render a standalone universe preview"
+text  = "The code must write a self-contained preview page that shows the universe section, its styles, its payload and its script outside the full report."
+entry = "researches/26.11.21_scifi_idea_bank/work/universe/preview.py::main"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR6"
+name    = "Explore the idea universe"
+text  = "The code must draw all ideas on a zoomable, pannable canvas that supports search, filters, colour modes, a detail drawer and a year timeline."
+entry = "researches/26.11.21_scifi_idea_bank/work/universe/universe.js::boot"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR7"
+name    = "Trace a path between two ideas"
+text  = "The code must find the shortest chain of neighbour ideas between a chosen start and target and show that chain on the map."
+entry = "researches/26.11.21_scifi_idea_bank/work/universe/universe.js::buildBridge"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
+
+[[requirement]]
+id    = "FR8"
+name    = "Verify the built pages"
+text  = "The code must load the finished pages in a headless browser and confirm that the universe renders, reacts to input and reports no page errors."
+entry = "researches/26.11.21_scifi_idea_bank/work/universe/test/report_test.js"
+dp    = "researches/26.11.21_scifi_idea_bank/work"
