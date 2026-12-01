@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was hält uns von Typ II ab?</title>
+<meta name="description" content="Recherche vom 01.12.2026: Warum die Menschheit keine Typ-II-Zivilisation ist. Abwärme, Raketengleichung, Selbstvermehrung, Wärmeabfuhr, Chips, Geld und Recht, mit zwei Rechnern.">
+<style>
+:root{
+  --paper:#fcfbf8;
+  --ink:#211f1b;
+  --muted:#66625a;
+  --rule:#e2ddd3;
+  --soft:#f4f1ea;
+  --card:#ffffff;
+  --link:#35586f;
+  --good:#4f7a5b;
+  --bad:#a9554b;
+  --badge-good-bg:#eef3ee;
+  --badge-good-bd:#c3d6c6;
+  --badge-good-ink:#3f6b4a;
+  --badge-mid-bg:#f6efe0;
+  --badge-mid-bd:#ddcba6;
+  --badge-mid-ink:#7a5a1f;
+  --badge-bad-bg:#f7eae7;
+  --badge-bad-bd:#d8b3ac;
+  --badge-bad-ink:#8e4038;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  font-size:17px;
+  line-height:1.65;
+}
+.wrap{max-width:840px;margin:0 auto;padding:24px 20px 64px}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:hover{color:#1f3d50}
+.back{display:inline-block;font-size:.88rem;color:var(--muted);text-decoration:none;margin-bottom:16px}
+.back:hover{color:var(--ink);text-decoration:underline}
+h1{font-size:clamp(1.75rem,4.4vw,2.3rem);line-height:1.18;letter-spacing:-.015em;font-weight:600;margin:0 0 12px}
+.sub{font-size:1rem;color:var(--muted);margin:0 0 24px;max-width:46em}
+h2{font-size:1.45rem;line-height:1.25;font-weight:600;letter-spacing:-.01em;margin:48px 0 12px;scroll-margin-top:16px}
+h3{font-size:1.08rem;line-height:1.35;font-weight:600;margin:28px 0 8px;scroll-margin-top:16px}
+p{margin:10px 0}
+ul,ol{padding-left:20px;margin:10px 0}
+li{margin:6px 0}
+strong{font-weight:600}
+.small{font-size:.88rem;color:var(--muted)}
+.summary{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:16px 20px 12px;margin:0 0 24px}
+.sumtitle{font-weight:600;margin:0 0 6px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0}
+.note{
+  background:#f7f4ed;border:1px solid var(--rule);border-radius:6px;
+  padding:12px 16px;font-size:.9rem;line-height:1.55;color:#48443c;margin:16px 0;
+}
+.note p{margin:0}
+.note p+p{margin-top:6px}
+.btn{
+  font:inherit;font-size:.88rem;line-height:1.2;
+  min-height:38px;padding:6px 12px;
+  border:1px solid #cdc6b8;border-radius:6px;
+  background:#fff;color:var(--ink);cursor:pointer;
+}
+.btn:hover{background:#f6f2ea}
+.btn.sm{font-size:.82rem;min-height:32px;padding:4px 10px}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+
+/* Quellenangaben im Text */
+.src{display:block;font-size:.82rem;line-height:1.5;color:var(--muted);margin-top:3px;word-break:break-word}
+.src a{font-size:.82rem}
+.src a+a{margin-left:0}
+
+/* Tabellen */
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--card);margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+table.t3{min-width:560px}
+table.t4{min-width:780px}
+table.t5{min-width:780px}
+th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+thead th{font-weight:600;color:var(--muted);font-size:.78rem;line-height:1.3}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+table.t4 td:first-child{font-weight:600;width:20%}
+table.t4 td:nth-child(2){width:28%}
+table.t4 td:nth-child(3){width:27%}
+table.t4 td:nth-child(4){width:25%}
+table.t5 td:first-child{font-weight:600;width:23%}
+table.t5 td:last-child{width:26%}
+.srcblock a{display:block;font-size:.8rem;line-height:1.45;margin:0 0 4px;overflow-wrap:anywhere}
+.srcblock a:last-child{margin-bottom:0;color:var(--muted)}
+
+/* Rechner und Formulare */
+.tool{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:16px 20px;margin:16px 0}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.ctrl{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.88rem;line-height:1.35}
+.ctrl output{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.85rem;white-space:nowrap}
+.ctrl input[type="range"]{width:100%;height:28px;margin:6px 0 0;accent-color:#2a2824}
+.simstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.simstats.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.simstat b{display:block;font-size:1.35rem;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
+.simstat span{display:block;font-size:.8rem;color:var(--muted);line-height:1.4;margin-top:2px}
+.barmeta{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.82rem;color:var(--muted);margin:20px 0 6px;font-variant-numeric:tabular-nums}
+.track2{height:12px;background:var(--soft);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.fill2{height:100%;width:0;background:#2a2824}
+.hint{margin:12px 0 0;font-size:.95rem;line-height:1.55}
+
+/* Checkliste */
+.checkgroup{border:1px solid var(--rule);border-radius:8px;background:var(--card);padding:14px 18px;margin:12px 0}
+.checkgroup h3{margin:0 0 6px;font-size:1rem}
+.check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #efece4}
+.check:last-child{border-bottom:0;padding-bottom:0}
+.check input{margin:4px 0 0;width:18px;height:18px;flex:none;accent-color:#2a2824}
+.check label{font-size:.94rem;line-height:1.5;cursor:pointer}
+.check input:checked+label{color:var(--muted);text-decoration:line-through}
+.fields{display:grid;gap:14px;margin:16px 0 0}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font-size:.82rem;color:var(--muted)}
+input[type="number"],textarea{
+  font:inherit;font-size:.92rem;padding:8px 10px;width:100%;
+  border:1px solid #cdc6b8;border-radius:6px;background:#fff;color:var(--ink);
+}
+textarea{resize:vertical;line-height:1.5}
+input[type="number"]{max-width:160px}
+.verdict{
+  margin:16px 0 0;background:var(--soft);border:1px solid var(--rule);border-radius:6px;
+  padding:10px 14px;font-size:.95rem;line-height:1.5;font-weight:600;
+}
+.verdict .vcount{display:block;font-weight:400;font-size:.8rem;color:var(--muted);margin-top:2px}
+
+/* Werkzeug-Alarm */
+.twocol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.twocol .box{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 18px}
+.twocol h3{margin:0 0 6px;font-size:.98rem}
+.twocol ul{margin:0;padding-left:20px}
+.twocol li{margin:4px 0;font-size:.94rem}
+.warn{
+  margin:16px 0 0;background:#f7f1e6;border:1px solid #e3d3b4;border-radius:6px;
+  padding:12px 16px;font-size:.95rem;line-height:1.55;color:#6b4f24;
+}
+.warn p{margin:0}
+
+/* Gründe */
+.rule{
+  background:var(--card);border:1px solid var(--rule);border-radius:8px;
+  padding:16px 20px;margin:0 0 12px;
+}
+.rule h3{font-size:1.05rem;font-weight:600;line-height:1.35;margin:0 0 6px}
+.rule p{margin:8px 0}
+.rule p:last-child{margin-bottom:0}
+.rmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px;font-size:.85rem;color:var(--muted)}
+.badge{
+  display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid;
+  font-size:.75rem;line-height:1.5;white-space:nowrap;
+}
+.badge.mid{background:var(--badge-mid-bg);border-color:var(--badge-mid-bd);color:var(--badge-mid-ink)}
+.badge.bad{background:var(--badge-bad-bg);border-color:var(--badge-bad-bd);color:var(--badge-bad-ink)}
+
+/* Details */
+details{background:var(--card);border:1px solid var(--rule);border-radius:8px;margin:10px 0}
+details>summary{
+  cursor:pointer;padding:12px 16px;font-weight:600;font-size:.98rem;line-height:1.4;
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;list-style:none;
+}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";color:var(--muted);font-weight:400;font-size:1.1rem;flex:none}
+details[open]>summary::after{content:"−"}
+details>summary:hover{background:#faf8f3;border-radius:8px}
+.dbody{padding:0 16px 14px}
+.dbody p:first-child{margin-top:0}
+.dbody p:last-child{margin-bottom:0}
+
+/* Quellenliste */
+.sources{list-style:none;padding:0;margin:12px 0}
+.sources li{margin:0 0 10px;font-size:.9rem;line-height:1.5}
+.sources .loc{display:block;color:var(--muted);font-size:.8rem;word-break:break-word}
+.sources .loc a{color:var(--muted)}
+.foot{font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:32px;padding-top:16px;line-height:1.6}
+
+/* Nur für Screenreader */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Kardaschow-Leiter */
+.ladder{margin:18px 0 6px;border-top:1px solid var(--rule)}
+.lrow{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px;align-items:center;padding:10px 0;border-bottom:1px solid #efece4}
+.llab b{display:block;font-size:.9rem;font-weight:600;line-height:1.3}
+.llab span{display:block;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.4}
+.ltrack{position:relative;height:12px;min-width:0}
+.ltrack::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--rule)}
+.ldot{position:absolute;top:1px;width:9px;height:9px;border-radius:50%;background:var(--ink);transform:translateX(-50%)}
+.ldot.hollow{top:0;width:10px;height:10px;background:var(--card);border:2px solid var(--ink)}
+.laxis{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px;align-items:start}
+.laxis .ticks{position:relative;height:20px;font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.laxis .ticks span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.laxis .ticks span:first-child{transform:none}
+.laxis .ticks span:last-child{transform:translateX(-100%)}
+
+/* Fünf Mauern */
+.walls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:16px 0 0}
+.wall{
+  font:inherit;color:inherit;text-align:left;cursor:pointer;
+  background:var(--card);border:1px solid var(--rule);border-radius:8px;
+  padding:12px 12px 10px;display:flex;flex-direction:column;gap:6px;min-height:124px;
+}
+.wall:hover{background:#faf8f3}
+.wall[aria-expanded="true"]{background:var(--soft);border-color:#bdb5a5}
+.wall .wl{font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+.wall .wt{font-size:.95rem;font-weight:600;line-height:1.25}
+.wall .wd{font-size:.8rem;color:var(--muted);line-height:1.4;margin-top:auto}
+.wallpanel{margin:12px 0 0}
+.wallpanel h3{margin:0 0 6px}
+.wallpanel p{margin:8px 0}
+.wallnums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--rule)}
+.wallnums div{font-size:.86rem;line-height:1.45}
+.wallnums b{display:block;font-size:.98rem;font-weight:600}
+
+/* Flaschenhälse */
+.fbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 6px}
+.fbar .lbl{font-size:.82rem;color:var(--muted);margin-right:2px}
+.btn[aria-pressed="true"]{background:#2a2824;color:#fff;border-color:#2a2824}
+.btn[aria-pressed="true"]:hover{background:#3a3730}
+.fcount{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+.fhlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.fcard{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px}
+.fcard h3{font-size:1rem;margin:0 0 4px;line-height:1.3}
+.fmeta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:.78rem;color:var(--muted);margin:0 0 8px}
+.sboxes{display:inline-flex;gap:2px}
+.sb{width:12px;height:8px;border:1px solid #cdc6b8;border-radius:1px;background:var(--card)}
+.sb.on{background:#2a2824;border-color:#2a2824}
+.fcard p{font-size:.9rem;line-height:1.55;margin:6px 0}
+.fcard p b{font-weight:600}
+.fcard .src{margin-top:8px;padding-top:8px;border-top:1px solid #efece4}
+
+/* Abhängigkeitsbild */
+.dep{margin:18px 0 8px}
+.depgroup{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.depnode{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:7px 10px;font-size:.84rem;line-height:1.3}
+.deprail{height:16px;position:relative}
+.deprail::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--rule)}
+.depcenter{background:var(--soft);border:1px solid #bdb5a5;border-radius:8px;padding:12px 18px;font-weight:600;text-align:center;margin:0 auto;max-width:340px}
+.depcap{font-size:.76rem;color:var(--muted);text-align:center;margin:0 0 8px}
+.depcap.below{margin:8px 0 0}
+
+/* Plan */
+.steps li{margin:14px 0}
+.steps .cond{display:block;font-size:.86rem;color:var(--muted);margin-top:2px}
+
+/* Diagramm */
+.chart{width:100%;height:240px;display:block;margin:14px 0 2px}
+.chartcap{font-size:.8rem;color:var(--muted);margin:0}
+
+@media (max-width:760px){
+  .walls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wall{min-height:0}
+  .fhlist{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .controls{grid-template-columns:minmax(0,1fr)}
+  .simstats{grid-template-columns:minmax(0,1fr);gap:10px}
+  .simstats.two{grid-template-columns:minmax(0,1fr)}
+  .simstat{display:block}
+  .simstat b{font-size:1.25rem}
+  .simstat span{margin-top:2px}
+  .twocol{grid-template-columns:minmax(0,1fr)}
+  table.t3{min-width:520px}
+  .lrow,.laxis{grid-template-columns:minmax(0,1fr);gap:4px}
+  .laxis{grid-template-columns:minmax(0,1fr);gap:0}
+  .laxis .ticks{margin:0 1px}
+  .wallnums{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:20px 16px 48px}
+  h2{font-size:1.3rem;margin-top:40px}
+  .rule{padding:14px 16px}
+  .tool{padding:14px 16px}
+  table{font-size:.84rem}
+  table.t3{min-width:0}
+  table.t4{min-width:700px}
+  table.t5{min-width:700px}
+  .laxis .ticks{font-size:.68rem}
+}
+@media (max-width:430px){
+  .walls{grid-template-columns:minmax(0,1fr)}
+  .laxis .ticks span:nth-child(even){display:none}
+}
+
+/* Auswahlfeld im Rechner */
+select{font:inherit;font-size:.9rem;padding:8px 10px;width:100%;border:1px solid #cdc6b8;border-radius:6px;background:#fff;color:var(--ink)}
+.ctrl.wide{grid-column:1/-1}
+
+.simstat b.txt{font-size:1.05rem;line-height:1.35}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="../../index.html">← Zur Übersicht</a>
+
+<h1>Was hält uns von Typ II ab?</h1>
+<p class="sub">Recherche vom 01.12.2026 · 4 Recherche-Agenten, 108 gespeicherte Quellen, Kernzahlen selbst nachgeprüft</p>
+
+<div class="summary">
+  <p class="sumtitle">Kurz gesagt</p>
+  <ul>
+    <li>Die Menschheit nutzt rund 19 TW. Typ II heißt: die ganze Leistung der Sonne, 3,8 × 10<sup>26</sup> W. Das ist 20 Billionen Mal mehr, ein Faktor von 2 × 10<sup>13</sup>.</li>
+    <li>Auf der Erde geht das nicht. Jede genutzte Energie wird zu Wärme. Schon bei 1 % der Sonnenstrahlung, die auf die Erde fällt (rund 90-mal heute), wärmt die Abwärme allein die Erde um etwa 1 Grad.</li>
+    <li>Von der Erde aus geht es auch nicht. Die Menschheit bringt rund 3.200 t pro Jahr in den Orbit. Selbst ein Schwarm für 1 % der Sonne bräuchte bei dünner Folie 2,9 × 10<sup>20</sup> kg.</li>
+    <li>Der eigentliche Flaschenhals ist eine Maschine, die es noch nicht gibt: eine Fabrik im All, die sich aus Gestein und Sonnenlicht selbst nachbaut. Fehlen ihr auch nur 1 % Teile von der Erde, wächst sie nicht mehr exponentiell, sondern nur so schnell wie die Raketen liefern.</li>
+    <li>Am schwersten wiegen dafür Chips im All (eine Chipfabrik wiegt rund 35.000-mal mehr als die Chips, die sie herstellt), Wärmeabfuhr im Vakuum und autonome Roboter. Geld, Recht und Startgenehmigungen bremsen zusätzlich.</li>
+  </ul>
+</div>
+
+<h2>Wo wir stehen</h2>
+
+<p>Die Kardaschow-Skala ordnet Zivilisationen nach Leistung. Typ I ist der Verbrauch der Menschheit, Typ II die Leistung des eigenen Sterns. Die Leiter ist logarithmisch: jeder Abschnitt ist eine Zehnerpotenz, also das Zehnfache.</p>
+
+<div class="ladder">
+<div class="lrow"><div class="llab"><b>Typ I, Kardaschow 1964</b><span>4 × 10<sup>12</sup> W, damaliger Weltverbrauch</span></div><div class="ltrack"><span class="ldot" style="left:4.0%"></span></div></div>
+<div class="lrow"><div class="llab"><b>Menschheit 2025</b><span>1,9 × 10<sup>13</sup> W aus 600 EJ Primärenergie</span></div><div class="ltrack"><span class="ldot hollow" style="left:8.5%"></span></div></div>
+<div class="lrow"><div class="llab"><b>Sonnenlicht auf der Erde</b><span>1,74 × 10<sup>17</sup> W, das ist Typ I heute</span></div><div class="ltrack"><span class="ldot" style="left:34.9%"></span></div></div>
+<div class="lrow"><div class="llab"><b>Sonne, also Typ II</b><span>3,83 × 10<sup>26</sup> W</span></div><div class="ltrack"><span class="ldot hollow" style="left:97.2%"></span></div></div>
+<div class="laxis"><div></div><div class="ticks">
+<span style="left:0%">10<sup>12</sup></span>
+<span style="left:20%">10<sup>15</sup></span>
+<span style="left:40%">10<sup>18</sup></span>
+<span style="left:60%">10<sup>21</sup></span>
+<span style="left:80%">10<sup>24</sup></span>
+<span style="left:100%">10<sup>27</sup></span>
+</div></div></div>
+
+<p class="src"><a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute releases 2026 Statistical Review of World Energy</a> (<a href="sources/A_dieselnet_ei2026.md">lokale Kopie</a>) · <a href="https://de.wikipedia.org/wiki/Kardaschow-Skala">Kardaschow-Skala – Wikipedia (dt.)</a> (<a href="sources/A_wikipedia_kardashev_de.md">lokale Kopie</a>)</p>
+
+<p>Der Sprung von 1964 bis heute war eine Zehnerpotenz. Von heute bis zur Sonne sind es 13,3. Bei 1,7 % Wachstum pro Jahr dauert das rund 1.800 Jahre. Das ist die gute Nachricht. Der Rest dieser Seite erklärt, warum sie nichts nützt.</p>
+
+<div class="tool">
+  <div class="controls">
+    <div class="ctrl wide">
+      <label for="kGrowth">Wachstum des Energieverbrauchs pro Jahr <output id="kOut" for="kGrowth">1,7 %</output></label>
+      <input type="range" id="kGrowth" min="0.5" max="5" step="0.1" value="1.7">
+      <p class="small" style="margin:2px 0 0">2025 waren es 1,7 %, im 10-Jahres-Schnitt 1,4 %.</p>
+    </div>
+  </div>
+  <div class="simstats">
+    <div class="simstat"><b id="k1">1.802 Jahre</b><span id="k1s">bis Typ II</span></div>
+    <div class="simstat"><b id="k2">264 Jahre</b><span id="k2s">bis die Abwärme die Erde um 1 Grad wärmt</span></div>
+    <div class="simstat"><b id="k3">550 Jahre</b><span id="k3s">bis die Erdoberfläche kocht</span></div>
+  </div>
+</div>
+
+<p class="hint">Die Wand kommt Jahrhunderte vor dem Ziel. Wer weiter wachsen will, muss die Energie im All nutzen.</p>
+
+<h3>Abwärme auf der Erde</h3>
+
+<p>Jedes Watt, das auf der Erde verbraucht wird, wird am Ende zu Wärme. Die Erde wird sie nur über ihre Oberfläche los, und die strahlt mit der vierten Potenz der Temperatur.</p>
+
+<div class="tool">
+  <div class="controls">
+    <div class="ctrl wide">
+      <label for="hPower">Leistung, die auf der Erde verbraucht wird <output id="hOut" for="hPower">19 TW</output></label>
+      <input type="range" id="hPower" min="0" max="1000" step="1" value="64">
+      <p class="small" style="margin:2px 0 0">Von 10 TW bis 220.000 TW. Heute sind es rund 19 TW, die Erdoberfläche empfängt 174.000 TW von der Sonne.</p>
+    </div>
+  </div>
+  <div class="simstats">
+    <div class="simstat"><b id="hQ">0,04 W/m²</b><span>zusätzliche Wärme pro Quadratmeter Erdoberfläche</span></div>
+    <div class="simstat"><b id="hT">+0,01 K</b><span>Erwärmung durch diese Wärme allein</span></div>
+    <div class="simstat"><b id="hMean">288,0 K</b><span>Mitteltemperatur der Erde</span></div>
+  </div>
+</div>
+
+<p class="small">Grobe Rechnung ohne Wolken und Eis: Q = P / 5,1 × 10<sup>14</sup> m², ΔT = 288 K × (((240 + Q) / 240)<sup>0,25</sup> − 1). Vergleich: Treibhausgase treiben heute mit 2,7 W/m². Bei 1 % der Sonneneinstrahlung (1,7 × 10<sup>15</sup> W) sind es 3,3 W/m² und +1,0 K, bei 10 % sind es +9,7 K.</p>
+
+<div class="note">
+  <p>Sagans Formel K = (log10 P − 6) / 10 ergibt heute 0,73. Nach derselben Formel hat die Sonne 2,06, nicht 2,0. Formel und Typen passen nicht genau zusammen. Hier gilt: Typ II = Leistung der Sonne, 3,83 × 10<sup>26</sup> W.</p>
+</div>
+
+<h2>Fünf Mauern hintereinander</h2>
+
+<p>Von der Erde bis zur Sonne stehen fünf Mauern. Die Reihenfolge ist logisch, nicht dekorativ: wer die Fabrik im All schafft, umgeht die Startrampe und die Abwärme der Erde. Tippe auf eine Mauer.</p>
+
+<div class="walls">
+<button class="wall" data-i="0" data-j="0" aria-expanded="false" aria-controls="wp0"><span class="wl">Mauer 1</span><span class="wt">Die Erde</span><span class="wd">Abwärme</span></button>
+<button class="wall" data-i="1" data-j="1" aria-expanded="false" aria-controls="wp1"><span class="wl">Mauer 2</span><span class="wt">Die Startrampe</span><span class="wd">Raketengleichung</span></button>
+<button class="wall" data-i="2" data-j="2" aria-expanded="false" aria-controls="wp2"><span class="wl">Mauer 3</span><span class="wt">Die Fabrik</span><span class="wd">Selbstvermehrung</span></button>
+<button class="wall" data-i="3" data-j="3" aria-expanded="false" aria-controls="wp3"><span class="wl">Mauer 4</span><span class="wt">Die Fläche</span><span class="wd">kg/m² und Wärme</span></button>
+<button class="wall" data-i="4" data-j="4" aria-expanded="false" aria-controls="wp4"><span class="wl">Mauer 5</span><span class="wt">Die Menschen</span><span class="wd">Geld, Recht, Überleben</span></button>
+</div>
+<div class="wallpanel" id="wp0" hidden>
+<h3>Die Erde</h3>
+<p>Jedes Watt, das hier verbraucht wird, kommt als Wärme an. Die Erde strahlt sie nur über ihre Oberfläche ab, und das geht mit der vierten Potenz der Temperatur. Bei 1 % der Sonneneinstrahlung ist die Abwärme allein so stark wie die ganze Treibhausgas-Erwärmung heute.</p>
+<div class="wallnums"><div><b>+0,04 W/m²</b>Abwärme heute, gegen 2,7 W/m² Treibhausgase</div><div><b>+1,0 K</b>bei 1 % der Sonneneinstrahlung, rund 90-mal heute</div></div>
+<p class="src"><a href="https://arxiv.org/html/2409.06737v1">Waste Heat and Habitability, arXiv:2409.06737</a> (<a href="sources/A_waste_heat_habitability_2024.md">lokale Kopie</a>)</p>
+</div>
+<div class="wallpanel" id="wp1" hidden>
+<h3>Die Startrampe</h3>
+<p>Von der Startmasse einer chemischen Rakete kommen nur 6,5 % in den Orbit, der Rest ist Treibstoff und Struktur. Jede Tonne im All kostet deshalb ein Vielfaches ihres Gewichts, und dieser Faktor lässt sich nicht wegsubventionieren.</p>
+<div class="wallnums"><div><b>6,5 %</b>der Startmasse erreichen den Orbit, bei 9,4 km/s</div><div><b>3.193 t</b>Masse im Orbit 2025, nach Flight Atlas 2.877 t</div></div>
+<p class="src"><a href="https://en.wikipedia.org/wiki/Delta-v_budget">Wikipedia: Delta-v budget</a> (<a href="sources/B_wikipedia_deltav.md">lokale Kopie</a>) · <a href="https://www.flightatlas.org/history/2025/statistics">Flight Atlas 2025</a> (<a href="sources/B_flightatlas_stats.md">lokale Kopie</a>)</p>
+</div>
+<div class="wallpanel" id="wp2" hidden>
+<h3>Die Fabrik</h3>
+<p>Kein System auf der Welt baut sich selbst nach. Studien kommen auf 90 bis 96 % Schließgrad, der Rest sind Teile, die von der Erde kommen müssen. Genau dieser Rest entscheidet, ob das Wachstum exponentiell ist oder am Nachschub hängt.</p>
+<div class="wallnums"><div><b>90 bis 96 %</b>Schließgrad in Bootstrapping-Studien, nicht 100 %</div><div><b>35.000 : 1</b>so viel wiegt eine Chipfabrik gegenüber ihren Chips</div></div>
+<p class="src"><a href="http://www.molecularassembler.com/KSRM/5.6.htm">KSRM §5.6</a> (<a href="sources/C_ksrm_closure.md">lokale Kopie</a>)</p>
+</div>
+<div class="wallpanel" id="wp3" hidden>
+<h3>Die Fläche</h3>
+<p>Ein Schwarm hängt am Gewicht pro Quadratmeter, nicht an der Gesamtmasse. Bei 42 kg/m² deckt das ganze Merkur-Material nur 1,4 % einer Hülle bei Erdabstand. Und jedes Watt, das im All ankommt, muss als Wärme wieder weg, über eine Fläche, die mit der vierten Potenz der Temperatur schrumpft.</p>
+<div class="wallnums"><div><b>42 kg/m²</b>Merkur deckt damit 1,4 % einer Hülle bei Erdabstand</div><div><b>400 zu 450 W/m²</b>Solarfläche zu Radiatorfläche im All</div></div>
+<p class="src"><a href="https://gizmodo.com/how-to-build-a-dyson-sphere-in-five-relatively-easy-s-5902205">How to build a Dyson sphere in five (relatively) easy steps</a> (<a href="sources/C_gizmodo_dyson.md">lokale Kopie</a>) · <a href="https://spectrum.ieee.org/orbital-data-centers-heat">IEEE Spectrum, Why Thermodynamics Rules Future Orbital Data Centers</a> (<a href="sources/D_ieee_orbital_heat.md">lokale Kopie</a>)</p>
+</div>
+<div class="wallpanel" id="wp4" hidden>
+<h3>Die Menschen</h3>
+<p>Raumfahrt ist ein halbes Prozent der Weltwirtschaft, und der Weltraumvertrag verbietet die Aneignung von Himmelskörpern. Wer im All baut, braucht Geld, Recht und eine Zivilisation, die lange genug hält.</p>
+<div class="wallnums"><div><b>0,58 %</b>Anteil der Raumfahrt am Welt-BIP, 686 von 118.350 Mrd. $</div><div><b>Artikel II</b>Weltraumvertrag 1967, dazu 76 Artemis-Unterzeichner</div></div>
+<p class="src"><a href="https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026.V2.-FOR-RELEASE.pdf">Space Foundation, The State of the Global Space Economy 2026</a> (<a href="sources/D_spacefoundation_gse2026.md">lokale Kopie</a>) · <a href="https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html">UNOOSA, Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space</a> (<a href="sources/D_ost_unoosa.md">lokale Kopie</a>)</p>
+</div>
+
+<h2>Alle Flaschenhälse</h2>
+
+<p>26 Einträge aus den vier Dossiers. Die Stärke ist eine Einschätzung aus der Recherche, keine Messung: 5 heißt, der Eintrag blockiert Typ II vollständig, bis er gelöst ist.</p>
+
+<div class="fbar">
+  <span class="lbl">Bereich</span>
+  <button class="btn sm" data-filter="alle" aria-pressed="true">Alle</button>
+  <button class="btn sm" data-filter="Energie auf der Erde" aria-pressed="false">Energie auf der Erde</button>
+  <button class="btn sm" data-filter="Weg ins All" aria-pressed="false">Weg ins All</button>
+  <button class="btn sm" data-filter="Fabrik im All" aria-pressed="false">Fabrik im All</button>
+  <button class="btn sm" data-filter="Physik im All" aria-pressed="false">Physik im All</button>
+  <button class="btn sm" data-filter="Gesellschaft" aria-pressed="false">Gesellschaft</button>
+</div>
+<div class="fbar">
+  <span class="lbl">Sortierung</span>
+  <button class="btn sm" data-sortby="staerke" aria-pressed="true">nach Stärke</button>
+  <button class="btn sm" data-sortby="bereich" aria-pressed="false">nach Bereich</button>
+</div>
+<p class="fcount" id="fcount" aria-live="polite">26 Einträge</p>
+
+<div class="fhlist" id="fhlist"></div>
+<noscript><p class="note">Die Liste der Flaschenhälse wird mit JavaScript aufgebaut. Ohne JavaScript bleibt sie leer. Die Quellen stehen unten im Abschnitt Details.</p></noscript>
+
+<h2>Der Schließgrad-Rechner</h2>
+
+<p>Eine Fabrik im All wächst exponentiell nur, wenn sie alle Teile selbst baut. Jedes Teil, das sie nicht bauen kann, muss mit der Rakete kommen. Dann wächst sie höchstens so schnell, wie Nachschub kommt, geteilt durch den fehlenden Anteil.</p>
+
+<div class="tool">
+  <div class="controls">
+    <div class="ctrl">
+      <label for="cClose">Schließgrad, also der Anteil der Teile, die sie selbst herstellt <output id="cCloseOut" for="cClose">96 %</output></label>
+      <input type="range" id="cClose" min="0" max="5" step="1" value="1">
+    </div>
+    <div class="ctrl">
+      <label for="cTau">Verdopplungszeit der Fabrik <output id="cTauOut" for="cTau">1 Jahr</output></label>
+      <input type="range" id="cTau" min="0.25" max="10" step="0.25" value="1">
+    </div>
+    <div class="ctrl">
+      <label for="cSup">Nachschub von der Erde <output id="cSupOut" for="cSup">3.200 t/Jahr</output></label>
+      <input type="range" id="cSup" min="0" max="1000" step="1" value="126">
+    </div>
+    <div class="ctrl">
+      <label for="cGrow">Wachstum der Startkapazität pro Jahr <output id="cGrowOut" for="cGrow">0 %</output></label>
+      <input type="range" id="cGrow" min="0" max="20" step="1" value="0">
+    </div>
+    <div class="ctrl wide">
+      <label for="cTarget">Ziel</label>
+      <select id="cTarget">
+        <option value="2.9e20" selected>1 % der Sonne, 0,1 kg/m²: 2,9 × 10²⁰ kg</option>
+        <option value="2.9e22">Ganze Sonne, 0,1 kg/m²: 2,9 × 10²² kg</option>
+        <option value="1.7e23">Merkur, nutzbar: 1,7 × 10²³ kg</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="simstats">
+    <div class="simstat"><b id="cYears">51,4 Jahre</b><span>Jahre bis zum Ziel</span></div>
+    <div class="simstat"><b id="cWhen">im Jahr 2076</b><span>Erreicht im Jahr</span></div>
+    <div class="simstat"><b id="cWhat" class="txt">die Fabrik selbst</b><span>Was bremst</span></div>
+  </div>
+
+  <canvas id="cChart" class="chart" role="img" aria-label="Masse der Fabrik über die Zeit, logarithmische Achse. Die Kurve startet bei 100 Tonnen und steigt bis zum Ziel."></canvas>
+  <p class="chartcap">Masse der Fabrik in Kilogramm, logarithmisch, für die ersten Jahre bis zum Ziel (höchstens 300). Startmasse 100 t, wie in der NASA-Studie von 1980. Bei kleinem Schließgrad bleibt die Kurve in 300 Jahren fast flach.</p>
+
+  <div class="fbar">
+    <span class="lbl">Szenario</span>
+    <button class="btn sm" data-scenario="heute">Heute (96 %, 3.200 t)</button>
+    <button class="btn sm" data-scenario="starship">Starship-Traum (99 %, 1 Mio. t/Jahr, +10 %/Jahr)</button>
+    <button class="btn sm" data-scenario="saat">Vollständige Saat (100 %)</button>
+  </div>
+</div>
+
+<p>Mit 100 % braucht die Saat von 100 t bei einer Verdopplung pro Jahr rund 52 Jahre bis zum 1-%-Schwarm. Mit 96 % und heutigem Nachschub wären es rund 3,6 × 10<sup>12</sup> Jahre (Ziel × 4 % ÷ 3.200 t/Jahr), länger als das Alter des Universums. Der Unterschied zwischen 96 % und 100 % ist größer als jeder Fortschritt bei Raketen.</p>
+
+<p class="src"><a href="http://www.molecularassembler.com/KSRM/3.13.2.2.htm">Kinematic Self-Replicating Machines, §3.13.2.2</a> (<a href="sources/C_ksrm_seed_100t.md">lokale Kopie</a>) · <a href="http://www.molecularassembler.com/KSRM/5.6.htm">KSRM §5.6</a> (<a href="sources/C_ksrm_closure.md">lokale Kopie</a>)</p>
+
+<h2>Was am meisten hilft</h2>
+
+<p>Alles hängt an einer Maschine. Wenn sie sich selbst nachbaut, werden die Mauern davor zu Details.</p>
+
+<div class="dep">
+  <p class="depcap">braucht</p>
+  <div class="depgroup">
+    <span class="depnode">Chips im All</span>
+    <span class="depnode">Autonomie</span>
+    <span class="depnode">Wärmeabfuhr</span>
+    <span class="depnode">Bergbau und ISRU</span>
+  </div>
+  <div class="deprail"></div>
+  <p class="depcenter">Selbstvermehrende Fabrik</p>
+  <div class="deprail"></div>
+  <p class="depcap below">macht überflüssig oder entschärft</p>
+  <div class="depgroup">
+    <span class="depnode">Raketengleichung</span>
+    <span class="depnode">Startgenehmigungen</span>
+    <span class="depnode">Abwärme der Erde</span>
+    <span class="depnode">Kapital</span>
+    <span class="depnode">Rohstoff-Konzentration</span>
+  </div>
+</div>
+
+<div class="tablewrap">
+  <table class="t4">
+    <thead>
+      <tr><th>Hebel</th><th>Was er löst</th><th>Stand heute</th><th>Quelle</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Betankung im Orbit</td>
+        <td>Raketen fliegen vollgetankt weiter, statt alles von der Erde zu tragen</td>
+        <td>noch nie versucht, Test frühestens Q1 2027</td>
+        <td><a href="https://en.wikipedia.org/wiki/Starship_Propellant_Transfer_Demonstration">Wikipedia</a></td>
+      </tr>
+      <tr>
+        <td>Massentreiber auf dem Mond</td>
+        <td>Das Delta-v der Erde fällt weg, Gestein fliegt billig in den Orbit</td>
+        <td>O'Neill rechnete 1974 mit 1,8 kt bis 3,3 Mt pro Jahr. Gebaut wurde nie einer.</td>
+        <td><a href="https://nss.org/l5-news-mass-driver-update/">NSS</a></td>
+      </tr>
+      <tr>
+        <td>Chipfabrik im All</td>
+        <td>Der Schließgrad kann 100 % erreichen, die Saat bleibt autark</td>
+        <td>NASA 1980: 7 t und 20 kW in der 100-t-Saat, nie gebaut</td>
+        <td><a href="http://www.molecularassembler.com/KSRM/3.13.2.2.htm">KSRM</a></td>
+      </tr>
+      <tr>
+        <td>Heiße Radiatoren</td>
+        <td>Die Kühlfläche sinkt mit der vierten Potenz der Temperatur</td>
+        <td>Die ISS führt 70 kW ab, ein Radiator schafft 14 kW auf 42 m²</td>
+        <td><a href="https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf">NASA</a></td>
+      </tr>
+      <tr>
+        <td>Robotik</td>
+        <td>Autonomie ohne Menschen, Bergbau und Montage im All</td>
+        <td>2025 rund 13.000 humanoide Roboter ausgeliefert. Bei den Trainingsdaten fehlen über 99 %.</td>
+        <td><a href="https://embodiedwire.com/humanoid-shipments-by-company">Embodied Wire</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Ein unvernünftig ehrgeiziger Plan</h2>
+
+<p class="note">Gedankenexperiment, eigene Ableitung aus den Quellen, keine Prognose.</p>
+
+<ol class="steps">
+  <li><strong>Raketen tanken im Orbit und starten täglich.</strong> Ohne diesen Schritt kommt nichts Schweres weiter als bis in den niedrigen Orbit.
+    <span class="cond">Bedingung: 25 Starship-Starts pro Jahr sind heute genehmigt, 456 sind beantragt.</span></li>
+  <li><strong>Eine 100-t-Saat landet auf dem Mond, die Chips kommen noch von der Erde.</strong> Der Mond hat ein Sechstel der Erdschwerkraft und keine Atmosphäre.
+    <span class="cond">Bedingung: vom Mond in den Orbit braucht es 1,87 km/s statt 9,4 km/s von der Erde.</span></li>
+  <li><strong>Ein Massentreiber schießt Mondgestein in den Orbit.</strong> Damit wird der Treibstoff für den Rest des Plans bezahlbar.
+    <span class="cond">Bedingung: 1,8 kt bis 3,3 Mt pro Jahr Durchsatz. Gebaut hat das noch niemand.</span></li>
+  <li><strong>Die Saat lernt, Chips zu bauen. Schließgrad 100 %.</strong> Das ist der eigentliche Durchbruch, alles davor ist Logistik.
+    <span class="cond">Bedingung: eine Chipfabrik mit 7 t und 20 kW, die ihre eigenen Chips herstellt.</span></li>
+  <li><strong>Ableger fliegen zu Merkur und zu Asteroiden.</strong> Erst dort gibt es genug Material für einen echten Schwarm.
+    <span class="cond">Bedingung: Merkur hat 3,3 × 10<sup>23</sup> kg, gut die Hälfte davon ist nutzbar.</span></li>
+  <li><strong>Der Schwarm wächst: rund 52 Verdopplungen von 100 t bis 1 % der Sonne.</strong> Bei einer Verdopplung pro Jahr sind das rund 52 Jahre, wie im Rechner.
+    <span class="cond">Bedingung: die Verdopplung gilt weiter, auch als der Schwarm größer als ein Planet ist.</span></li>
+</ol>
+
+<p>Kein Schritt braucht neue Physik. Jeder braucht eine Maschine, die es noch nicht gibt.</p>
+
+<h2>Details</h2>
+
+<details>
+  <summary>Wo die Quellen sich widersprechen</summary>
+  <div class="dbody">
+    <ul>
+      <li><strong>Masse im Orbit 2025:</strong> 2.877 t (Flight Atlas) gegen 3.193 t (Jonathan McDowell, GCAT). Der Unterschied kommt von Starlink-Massen, Simulator-Satelliten und Nachträgen.</li>
+      <li><strong>Shuttle-Preis pro kg:</strong> 14.186 $ (Grenzkosten), 54.500 $ (Vollkosten), 60.000 $ (mit Entwicklung, 2008), 79.100 $ (in Preisen von 2025). Vier Rechnungen, vier Ergebnisse.</li>
+      <li><strong>Tankflüge pro Mondlandung:</strong> 6 bis 8 laut Musk, 20 laut NASA-Planung.</li>
+      <li><strong>Taiwan-Anteil an Spitzenchips:</strong> 68 bis 80 % sind belegt. Die oft genannte Zahl von 90 % hat keine Primärquelle.</li>
+      <li><strong>Artemis-Accords:</strong> 76 Unterzeichner (NASA, 28.09.2026) oder 77 (Sekundärquellen, Oktober 2026).</li>
+      <li><strong>Humanoide Roboter 2025:</strong> 7.000 bis 19.000, je nachdem ob nur Beine, auch Rollen, produziert oder ausgeliefert gezählt wird.</li>
+      <li><strong>Armstrong gegen Mijic:</strong> 40 Jahre für den halben Merkur gegen 10 Tage pro Verdopplung in der Frühphase, oder 10 Jahre pro Schub. Beide Zahlen sind Modellrechnungen.</li>
+      <li><strong>Sandbergs 42 kg/m²:</strong> plausibel, aber die Quelle nennt die Bezugsmasse nicht. Als Obergrenze lesen.</li>
+      <li><strong>Tritium-Vorrat:</strong> 25 kg zivil genutzt (2024) gegen 35 bis 48 kg in einer Modellstudie.</li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>Selbst korrigiert</summary>
+  <div class="dbody">
+    <p>Dossier C nannte 382 kg als alles, was die Menschheit aus dem All geholt hat. Das ist nur Apollo. Dazu kommen Luna (301 g), Chang'e 5 (1.731 g), Chang'e 6 (1.935 g) und Asteroidenproben (127 g). Zusammen sind es rund 386 kg. Der Asteroiden-Anteil liegt bei 0,03 %.</p>
+    <p>Die Zahl der Starlink-Satelliten lag Ende November 2026 bei 11.174 aktiven von 13.122 gestarteten (KeepTrack, 28.11.2026).</p>
+  </div>
+</details>
+
+<details>
+  <summary>Stand der Dinge Ende 2026</summary>
+  <div class="dbody">
+    <ul>
+      <li>Starship Flug 15 am 13./14.11.2026: erster Turm-Fang der Oberstufe. Betankung im Orbit wurde nie versucht, Test frühestens Q1 2027.</li>
+      <li>Artemis III fliegt im Sommer 2027 und landet nicht auf dem Mond. Die erste Landung ist Artemis IV, derzeit 2028.</li>
+      <li>ITER startet den Deuterium-Tritium-Betrieb 2039.</li>
+      <li>Helion liefert die 50 MW aus dem Microsoft-Vertrag nicht 2028, sondern 2029 oder 2030.</li>
+      <li>Starts 2026 bis 1. Dezember: 284. Das sind 7 weniger als 2025 zum gleichen Datum.</li>
+    </ul>
+  </div>
+</details>
+
+<details>
+  <summary>Quellen</summary>
+  <div class="dbody">
+    <p class="small">108 Einträge, gruppiert nach Teil. Jeder Eintrag hat die Originaladresse und eine lokale Kopie im Ordner <code>sources/</code>.</p>
+    <h3>A · Energie auf der Erde</h3>
+<ul class="sources">
+<li><a href="https://dieselnet.com/news/2026/07energyreview.php">Energy Institute releases 2026 Statistical Review of World Energy</a><span class="loc"><a href="sources/A_dieselnet_ei2026.md">lokale Kopie</a></span></li>
+<li><a href="https://eneken.ieej.or.jp/data/13392.pdf">IEEJ: EI統計に見る2025年の国際エネルギー情勢 (PDF)</a><span class="loc"><a href="sources/A_ieej_ei2026_consumption.pdf">lokale Kopie</a></span></li>
+<li><a href="https://assets.kpmg.com/content/dam/kpmgsites/sg/pdf/2025/08/2025-statistical-review-of-world-energy.pdf">EI Statistical Review of World Energy 2025 (Volltext-PDF, KPMG-Spiegel)</a><span class="loc"><a href="sources/A_ei_statistical_review_2025_kpmg.pdf">lokale Kopie</a></span></li>
+<li><a href="https://michaelminn.net/tutorials/data/2026-ei-statistical-review.html">Energy Institute Statistical Review 2026 – Datensatzbeschreibung</a><span class="loc"><a href="sources/A_minn_ei2026.md">lokale Kopie</a></span></li>
+<li><a href="https://arxiv.org/html/2409.06737v1">Waste Heat and Habitability, arXiv:2409.06737</a><span class="loc"><a href="sources/A_waste_heat_habitability_2024.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Kardashev_scale">Kardashev scale – Wikipedia (engl.)</a><span class="loc"><a href="sources/A_wikipedia_kardashev.md">lokale Kopie</a></span></li>
+<li><a href="https://de.wikipedia.org/wiki/Kardaschow-Skala">Kardaschow-Skala – Wikipedia (dt.)</a><span class="loc"><a href="sources/A_wikipedia_kardashev_de.md">lokale Kopie</a></span></li>
+<li><a href="https://dothemath.ucsd.edu/2011/07/galactic-scale-energy">Galactic-Scale Energy, Do the Math</a><span class="loc"><a href="sources/A_murphy_galactic_energy.md">lokale Kopie</a></span></li>
+<li><a href="https://flanner.engin.umich.edu/wp-content/uploads/sites/544/2021/09/ppr_ener.pdf">Integrating anthropogenic heat flux with global climate models (PDF)</a><span class="loc"><a href="sources/A_flanner_2009_ahf.pdf">lokale Kopie</a></span></li>
+<li><a href="https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2008EO280001">Chaisson, Long-Term Global Heating from Energy Usage, Eos 89(28), 2008</a><span class="loc"><a href="sources/A_chaisson_2008_eos.pdf">lokale Kopie</a></span></li>
+<li><a href="https://kleinmanenergy.upenn.edu/commentary/blog/tritium-a-few-kilograms-can-make-or-break-nuclear-fusion">Tritium: A Few Kilograms Can Make or Break Nuclear Fusion (Kleinman Center)</a><span class="loc"><a href="sources/A_tritium_kleinman.md">lokale Kopie</a></span></li>
+<li><a href="https://www.iter.org/sites/default/files/media/2026-02/vol.1_ch.09_gaps_to_fill_beyond_iter_e5ynb7.pdf">ITER Engineering Basis Handbook, Vol.1 Ch.9 „Gaps to fill beyond ITER" (PDF)</a><span class="loc"><a href="sources/A_iter_handbook_ch9_tritium.pdf">lokale Kopie</a></span></li>
+<li><a href="https://indico.jacow.org/event/117/contributions/15405/attachments/2544/9176/WE1A002-Ivan_Podadera.pdf">Overview and Current Status of the IFMIF-DONES Accelerator Systems, LINAC2026 (PDF)</a><span class="loc"><a href="sources/A_dones_linac2026.md">lokale Kopie</a></span></li>
+<li><a href="https://www.scsp.ai/wp-content/uploads/2025/12/Fusion-Supply-Chain-Report.pdf">Fusion Supply Chain Report (SCSP, Dez 2025, PDF)</a><span class="loc"><a href="sources/A_fusion_supply_chain_2025.pdf">lokale Kopie</a></span></li>
+<li><a href="https://growthmarketreports.com/report/rebco-superconducting-tape-for-fusion-magnets-market">REBCO Superconducting Tape for Fusion Magnets Market 2026</a><span class="loc"><a href="sources/A_rebco_market.md">lokale Kopie</a></span></li>
+<li><a href="https://www.iter.org/few-lines">ITER – Few lines (Baseline-Update)</a><span class="loc"><a href="sources/A_iter_baseline.md">lokale Kopie</a></span></li>
+<li><a href="https://blog.cfs.energy/how-cfs-will-rev-up-our-sparc-tokamak-for-its-q1-fusion-moment/">How CFS will rev up our SPARC tokamak</a><span class="loc"><a href="sources/A_sparc_cfs.md">lokale Kopie</a></span></li>
+<li><a href="https://www.insidedeeptech.com/helion-energy-polaris-orion-fusion-full-guide/">Helion Energy: Full Guide to Polaris, Orion, and Microsoft PPA</a><span class="loc"><a href="sources/A_helion_guide.md">lokale Kopie</a></span></li>
+<li><a href="https://www.pv-magazine.com/2026/09/28/global-solar-additions-hit-690-gw-in-2025">Global solar additions hit 690 GW in 2025 (pv magazine)</a><span class="loc"><a href="sources/A_pvmag_690gw.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Swanson%27s_law">Swanson's law – Wikipedia</a><span class="loc"><a href="sources/A_swanson.md">lokale Kopie</a></span></li>
+<li><a href="https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf">World Silver Survey 2026 (PDF)</a><span class="loc"><a href="sources/A_world_silver_survey_2026.pdf">lokale Kopie</a></span></li>
+<li><a href="https://iea-pvps.org/wp-content/uploads/2026/09/IEA-PVPS-T12-34-2026-EXEC-SUMM-Material-Flows-PV.pdf">IEA-PVPS T12: Material Flows for Silicon-based PV (PDF)</a><span class="loc"><a href="sources/A_iea_pvps_material_flows_2026.pdf">lokale Kopie</a></span></li>
+<li><a href="https://www.csis.org/analysis/chinas-solar-industry-upheaval-effects-will-be-global">China's Solar Industry Is in Upheaval (CSIS)</a><span class="loc"><a href="sources/A_csis_china_solar.md">lokale Kopie</a></span></li>
+<li><a href="https://emp.lbl.gov/sites/default/files/2025-12/Queued%20Up%202025%20Edition%20-%2012.15.2025.pdf">Queued Up: 2025 Edition (PDF, LBNL)</a><span class="loc"><a href="sources/A_lbnl_queued_up_2025.pdf">lokale Kopie</a></span></li>
+<li><a href="http://transformerleadtimes.com/?class=dist">Transformer lead times 2026 – Tracker</a><span class="loc"><a href="sources/A_transformer_leadtimes.md">lokale Kopie</a></span></li>
+<li><a href="https://iea.blob.core.windows.net/assets/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf">World Energy Investment 2026 (IEA, PDF)</a><span class="loc"><a href="sources/A_iea_wei_2026.pdf">lokale Kopie</a></span></li>
+<li><a href="https://www.nuclearchain.net/fuel/enrichment">Who enriches uranium (NuclearChain, Daten Aug. 2026)</a><span class="loc"><a href="sources/A_enrichment_nuclearchain.md">lokale Kopie</a></span></li>
+<li><a href="https://www.environmentenergyleader.com/articles/45474-smr-buyers-face-a-fuel-supply-still-under-construction">SMR Buyers Face a Fuel Supply Still Under Construction</a><span class="loc"><a href="sources/A_haleu_eel.md">lokale Kopie</a></span></li>
+</ul>
+<h3>B · Weg ins All</h3>
+<ul class="sources">
+<li><a href="https://ntrs.nasa.gov/api/citations/20180007067/downloads/20180007067.pdf">NASA/NTRS: The Impact of Lower Launch Cost on Space Life Support (2018)</a><span class="loc"><a href="sources/B_nasa_eclss.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Criticism_of_the_Space_Shuttle_program">Wikipedia: Criticism of the Space Shuttle program</a><span class="loc"><a href="sources/B_shuttle_cost_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://www.flightatlas.org/launch-cost-per-kg">Flight Atlas: Launch cost per kg</a><span class="loc"><a href="sources/B_flightatlas_cost.md">lokale Kopie</a></span></li>
+<li><a href="https://newspaceeconomy.ca/2026/06/21/how-accurate-were-elon-musks-falcon-9-and-starship-kg-claims">New Space Economy: How Accurate Were Musk's $/kg Claims? (21.6.2026)</a><span class="loc"><a href="sources/B_musk_kg_claims.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Falcon_Heavy">Wikipedia: Falcon Heavy</a><span class="loc"><a href="sources/B_falcon_heavy_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://www.orbitalintel.org/launch/starship-launch-cost/">OrbitalIntel: Starship Launch Cost (10.9.2026)</a><span class="loc"><a href="sources/B_starship_cost.md">lokale Kopie</a></span></li>
+<li><a href="https://www.tikr.com/blog/musk-starships-fuel-bill-will-drop-below-500k-a-flight-with-payload-over-200-tons">TIKR: Musk: Starship's Fuel Bill Below $500k (23.11.2026)</a><span class="loc"><a href="sources/B_tikr_musk_fuel.md">lokale Kopie</a></span></li>
+<li><a href="https://www.nextbigfuture.com/2024/01/how-will-spacex-bring-the-cost-to-space-down-to-10-per-kilogram-from-over-1000-per-kilogram.html">NextBigFuture (19.1.2024), zitiert PayloadSpace</a><span class="loc"><a href="sources/B_nbf_10dollar.md">lokale Kopie</a></span></li>
+<li><a href="https://agihunt.info/en/p/1a1fe7b0d5bb1fb084e9d3ae749">AGI Hunt: ARK projects Starship marginal launch cost (21.11.2026)</a><span class="loc"><a href="sources/B_ark_starship.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/SpaceX_Starship_flight_tests">Wikipedia: SpaceX Starship flight tests</a><span class="loc"><a href="sources/B_starship_flights_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch">Spaceflight Now (13.11.2026)</a><span class="loc"><a href="sources/B_flight15.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Starship_Propellant_Transfer_Demonstration">Wikipedia: Starship Propellant Transfer Demonstration</a><span class="loc"><a href="sources/B_prop_transfer_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/">Ars Technica (Nov. 2026)</a><span class="loc"><a href="sources/B_ars_artemis.md">lokale Kopie</a></span></li>
+<li><a href="https://exponentialtracker.com/curve/payload_mass_to_orbit">Exponential Tracker / GCAT (McDowell)</a><span class="loc"><a href="sources/B_mass_to_orbit.md">lokale Kopie</a></span></li>
+<li><a href="https://www.flightatlas.org/history/2025/statistics">Flight Atlas 2025</a><span class="loc"><a href="sources/B_flightatlas_stats.md">lokale Kopie</a></span></li>
+<li><a href="https://www.flightatlas.org/history/2026/statistics">Flight Atlas 2026</a><span class="loc"><a href="sources/B_stats_2026.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Delta-v_budget">Wikipedia: Delta-v budget</a><span class="loc"><a href="sources/B_wikipedia_deltav.md">lokale Kopie</a></span></li>
+<li><a href="https://arxiv.org/abs/2109.11443">Viability of a Dyson Swarm (arXiv 2109.11443)</a><span class="loc"><a href="sources/B_dyson_viability.md">lokale Kopie</a></span></li>
+<li><a href="https://spacedaily.com/t-starship-large-scale-orbital-refuelling-mars">Space Daily (27.8.2026)</a><span class="loc"><a href="sources/B_spacedaily_refuel.md">lokale Kopie</a></span></li>
+<li><a href="https://vester.si/our-elements/elements/xenon/production">Vester: How xenon is produced (13.10.2026), zitiert USGS/DERA</a><span class="loc"><a href="sources/B_xenon_production.md">lokale Kopie</a></span></li>
+<li><a href="https://www.procurementresource.com/resource-center/xenon-price-trends">Procurement Resource: Xenon Price Trend (Aug. 2026)</a><span class="loc"><a href="sources/B_xenon_price.md">lokale Kopie</a></span></li>
+<li><a href="https://nss.org/l5-news-mass-driver-update/">NSS: L5 News Mass Driver Update</a><span class="loc"><a href="sources/B_massdriver_nss.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Space_elevator">Wikipedia: Space elevator</a><span class="loc"><a href="sources/B_space_elevator_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20963.htm">Federal Register, Notice of Intent PEIS (14.10.2026)</a><span class="loc"><a href="sources/B_faa_peis.md">lokale Kopie</a></span></li>
+<li><a href="https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025">ESA: Space Environment Report 2025</a><span class="loc"><a href="sources/B_esa_env_2025.md">lokale Kopie</a></span></li>
+<li><a href="https://www.newscientist.com/article/2512470-spacexs-starlink-dodged-300000-satellite-collisions-in-2025/">New Scientist (23.1.2026)</a><span class="loc"><a href="sources/B_starlink_maneuvers.md">lokale Kopie</a></span></li>
+<li><a href="https://orbitalradar.com/space-economy/launch-cost-trends">Orbital Radar (1.12.2026)</a><span class="loc"><a href="sources/B_launch_cost_radar.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Health_threat_from_cosmic_rays">Wikipedia: Health threat from cosmic rays</a><span class="loc"><a href="sources/B_cosmic_rays_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://wsn.spaceflight.esa.int/docs/Factsheets/30%20ECLSS%20LR.pdf">ESA ECLSS Factsheet</a><span class="loc"><a href="sources/B_esa_eclss.md">lokale Kopie</a></span></li>
+</ul>
+<h3>C · Rohstoffe und Fabrik</h3>
+<ul class="sources">
+<li><a href="https://www.lesswrong.com/posts/gYRsmb9dPreur626t/what-are-the-claims-arguments-made-in-eternity-in-six-hours">What are the claims/arguments made in Eternity in Six Hours?</a><span class="loc"><a href="sources/C_lesswrong_eternity.md">lokale Kopie</a></span></li>
+<li><a href="https://gizmodo.com/how-to-build-a-dyson-sphere-in-five-relatively-easy-s-5902205">How to build a Dyson sphere in five (relatively) easy steps</a><span class="loc"><a href="sources/C_gizmodo_dyson.md">lokale Kopie</a></span></li>
+<li><a href="https://github.com/RokoMijic/MercurialDyson/blob/main/written_report.md">Mercurial Dyson</a><span class="loc"><a href="sources/C_mercurial_dyson.md">lokale Kopie</a></span></li>
+<li><a href="http://www.molecularassembler.com/KSRM/3.13.2.2.htm">Kinematic Self-Replicating Machines, §3.13.2.2</a><span class="loc"><a href="sources/C_ksrm_seed_100t.md">lokale Kopie</a></span></li>
+<li><a href="http://www.molecularassembler.com/KSRM/5.6.htm">KSRM §5.6</a><span class="loc"><a href="sources/C_ksrm_closure.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Self-replicating_machine">Wikipedia: Self-replicating machine</a><span class="loc"><a href="sources/C_wiki_self_replicating.md">lokale Kopie</a></span></li>
+<li><a href="http://www.molecularassembler.com/KSRM/3.15.htm">KSRM §3.15</a><span class="loc"><a href="sources/C_ksrm_auxons.md">lokale Kopie</a></span></li>
+<li><a href="https://curator.jsc.nasa.gov/lunar/">Lunar Rocks and Soils from Apollo Missions (NASA JSC)</a><span class="loc"><a href="sources/C_apollo_382kg.md">lokale Kopie</a></span></li>
+<li><a href="https://www.isas.jaxa.jp/topics/002526.html">ISAS: 約5.4グラム</a><span class="loc"><a href="sources/C_hayabusa2_54g.md">lokale Kopie</a></span></li>
+<li><a href="https://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass">NASA Announces OSIRIS-REx Bulk Sample Mass</a><span class="loc"><a href="sources/C_osirisrex_mass.md">lokale Kopie</a></span></li>
+<li><a href="http://thespacereview.com/article/4955/1">The Space Review: The new wave of asteroid mining ventures</a><span class="loc"><a href="sources/C_spacereview_asteroid_mining.md">lokale Kopie</a></span></li>
+<li><a href="https://www.technologyreview.com/2019/06/26/134510/asteroid-mining-bubble-burst-history">How the asteroid-mining bubble burst</a><span class="loc"><a href="sources/C_techreview_asteroid_bubble.md">lokale Kopie</a></span></li>
+<li><a href="https://www.orbitalintel.org/technology/astroforge-explained">AstroForge Explained</a><span class="loc"><a href="sources/C_astroforge_2026_status.md">lokale Kopie</a></span></li>
+<li><a href="https://www.astroforge.com/updates-collection/odint-mission-debrief">Odin't: A Complete Debrief</a><span class="loc"><a href="sources/C_astroforge_odin.md">lokale Kopie</a></span></li>
+<li><a href="https://scienceblog.com/d-for-the-first-time-in-history-oxygen-was-produced-on-the-surface-of-another-planet-not-by-astronauts-but-by-a-toaster-sized-nasa-device-aboard-the-perseverance-rover-running-quietly-betwe">How NASA's MOXIE made oxygen on Mars</a><span class="loc"><a href="sources/C_moxie_122g.md">lokale Kopie</a></span></li>
+<li><a href="https://aerospaceamerica.aiaa.org/departments/from-moon-dust-to-moon-colonies/">From moon dust to moon colonies (AIAA)</a><span class="loc"><a href="sources/C_aiaa_moondust.md">lokale Kopie</a></span></li>
+<li><a href="https://www.bbc.com/news/articles/cr5j40ezgz4o">What is Nasa's Artemis III mission? – BBC, 27.10.2026</a><span class="loc"><a href="sources/C_bbc_artemis3.md">lokale Kopie</a></span></li>
+<li><a href="https://www.usgs.gov/centers/national-minerals-information-center/china">China – USGS National Minerals Information Center</a><span class="loc"><a href="sources/C_usgs_china_99_gallium.md">lokale Kopie</a></span></li>
+<li><a href="https://www.iea.org/reports/rare-earth-elements/executive-summary">Rare Earth Elements – IEA Executive Summary</a><span class="loc"><a href="sources/C_iea_rare_earth_summary.md">lokale Kopie</a></span></li>
+<li><a href="https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary">Global Critical Minerals Outlook 2025 – Executive Summary</a><span class="loc"><a href="sources/C_iea_critical_minerals_2025.md">lokale Kopie</a></span></li>
+<li><a href="https://www.argusmedia.com/en/news-and-insights/latest-market-news/2714854-european-ga-ge-prices-surge-on-supply-squeeze">European Ga, Ge prices surge (Argus, 28.07.2025)</a><span class="loc"><a href="sources/C_argus_gallium_prices.md">lokale Kopie</a></span></li>
+<li><a href="https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals">Global Critical Minerals Outlook 2025 – Overview</a><span class="loc"><a href="sources/C_iea_overview_minerals.md">lokale Kopie</a></span></li>
+<li><a href="https://www.bbc.com/news/articles/ce8jmg2e4kro">What is Helium-3 and could we get it from the moon? – BBC</a><span class="loc"><a href="sources/C_bbc_helium3.md">lokale Kopie</a></span></li>
+<li><a href="https://www.theregister.com/offbeat/2024/02/23/material-processed-in-orbit-return-to-earth-in-varda-capsule/400979">Material processed in orbit return to Earth in Varda capsule – The Register</a><span class="loc"><a href="sources/C_register_varda_w1.md">lokale Kopie</a></span></li>
+<li><a href="https://www.space.com/space-exploration/launches-spacecraft/2-spacecraft-in-orbit-and-8-more-coming-soon-varda-has-big-plans-for-in-space-manufacturing">2 spacecraft in orbit and 8 more coming soon – Space.com</a><span class="loc"><a href="sources/C_varda_spacecom.md">lokale Kopie</a></span></li>
+<li><a href="https://rdw.com/newsroom/additive-manufacturing-facility-celebrates-one-year-anniversary-operating-aboard-international-space-station">Additive Manufacturing Facility Celebrates One Year</a><span class="loc"><a href="sources/C_redwire_amf.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Chang%27e_5">Chang'e 5 – Wikipedia (1.731 g Mondproben)</a><span class="loc"><a href="sources/C_change5_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Chang%27e_6">Chang'e 6 – Wikipedia (1.935,3 g Mondproben, Rückseite)</a><span class="loc"><a href="sources/C_change6_wiki.md">lokale Kopie</a></span></li>
+<li><a href="https://en.wikipedia.org/wiki/Moon_rock">Moon rock – Wikipedia (Luna-Sonden: 301 g)</a><span class="loc"><a href="sources/C_moon_rock_wiki.md">lokale Kopie</a></span></li>
+<li><a href="http://www.molecularassembler.com/KSRM/5.2.htm">Freitas & Merkle, Kinematic Self-Replicating Machines, Kap. 5.2</a><span class="loc"><a href="sources/C_ksrm_replication_time.md">lokale Kopie</a></span></li>
+</ul>
+<h3>D · Chips, Wärme, Geld, Recht</h3>
+<ul class="sources">
+<li><a href="https://ourbrand.asml.com/m/6ea363f69344ebd4/original/asml-2025-annual-report-based-on-ifrs.pdf">ASML Annual Report 2025</a><span class="loc"><a href="sources/D_asml_ar2025_auszug.txt">lokale Kopie</a></span></li>
+<li><a href="https://www.cnbc.com/2025/05/22/exclusive-look-at-high-na-asmls-new-400-million-chipmaking-colossus.html">CNBC, 22.05.2025</a><span class="loc"><a href="sources/D_asml_highna_cnbc.md">lokale Kopie</a></span></li>
+<li><a href="https://safeguard.sh/resources/blog/taiwan-semiconductor-supply-chain-what-tsmc-filings-say-2026">Taiwan and the chip supply chain (Auswertung von TSMC-20-F und Annual Report 2025)</a><span class="loc"><a href="sources/D_tsmc_taiwan_share.md">lokale Kopie</a></span></li>
+<li><a href="https://www.iea.org/reports/energy-and-ai/executive-summary">IEA, Energy and AI: Executive Summary</a><span class="loc"><a href="sources/D_iea_energy_ai.md">lokale Kopie</a></span></li>
+<li><a href="https://embodiedwire.com/humanoid-shipments-by-company">Humanoid robot shipments by company, 2025 und H1 2026 (Embodied Wire, 21.11.2026)</a><span class="loc"><a href="sources/D_humanoid_shipments_2026.md">lokale Kopie</a></span></li>
+<li><a href="https://futurex.capital/en/ai-lab/reports/embodied-ai-humanoid-robots-2026">Humanoid Robots 2026 (FutureX Capital, Stand 11.10.2026)</a><span class="loc"><a href="sources/D_humanoid_futurex.md">lokale Kopie</a></span></li>
+<li><a href="https://ntrs.nasa.gov/api/citations/20230012950/downloads/Mars%20Communications%20Disruption%20and%20Delay.pdf">NASA, Mars Communications Disruption and Delay (2023)</a><span class="loc"><a href="sources/D_mars_delay_nasa.md">lokale Kopie</a></span></li>
+<li><a href="https://www.nasa.gov/game-changing-development-projects/high-performance-spaceflight-computing-hpsc">NASA, HPSC-Projektseite</a><span class="loc"><a href="sources/D_hpsc_nasa_page.md">lokale Kopie</a></span></li>
+<li><a href="https://spectrum.ieee.org/orbital-data-centers-heat">IEEE Spectrum, Why Thermodynamics Rules Future Orbital Data Centers</a><span class="loc"><a href="sources/D_ieee_orbital_heat.md">lokale Kopie</a></span></li>
+<li><a href="https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf">NASA, ISS ATCS Overview</a><span class="loc"><a href="sources/D_iss_atcs_nasa.md">lokale Kopie</a></span></li>
+<li><a href="https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/">Google Research Blog</a><span class="loc"><a href="sources/D_suncatcher_blog.md">lokale Kopie</a></span></li>
+<li><a href="https://www.starcloud.com/">Starcloud</a><span class="loc"><a href="sources/D_starcloud_site.md">lokale Kopie</a></span></li>
+<li><a href="https://www.nsf-shrec.org/sites/default/files/2024-03/Comparative_Benchmarking_Analysis_of_Next-Generation_Space_Processors-1.pdf">Comparative Benchmarking Analysis of Next-Generation Space Processors (IEEE/NSF SHREC, 2019)</a><span class="loc"><a href="sources/D_space_processors_benchmark.md">lokale Kopie</a></span></li>
+<li><a href="https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026.V2.-FOR-RELEASE.pdf">Space Foundation, The State of the Global Space Economy 2026</a><span class="loc"><a href="sources/D_spacefoundation_gse2026.md">lokale Kopie</a></span></li>
+<li><a href="https://datacatalogfiles.worldbank.org/ddh-published/0038130/DR0046441/GDP.pdf">World Bank, GDP 2025</a><span class="loc"><a href="sources/D_worldbank_gdp2025.md">lokale Kopie</a></span></li>
+<li><a href="https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html">UNOOSA, Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space</a><span class="loc"><a href="sources/D_ost_unoosa.md">lokale Kopie</a></span></li>
+<li><a href="https://www.govinfo.gov/content/pkg/USCODE-2015-title51/html/USCODE-2015-title51-subtitleV-chap513.htm">51 U.S.C. § 51303 (govinfo)</a><span class="loc"><a href="sources/D_spaceact_51303.md">lokale Kopie</a></span></li>
+<li><a href="https://www.nasa.gov/news-release/nasa-celebrates-as-artemis-accords-surpasses-75-signatories">NASA, 28.09.2026</a><span class="loc"><a href="sources/D_artemis_75_nasa.md">lokale Kopie</a></span></li>
+<li><a href="https://keeptrack.space/starlink-satellite-count">KeepTrack, Stand 28.11.2026</a><span class="loc"><a href="sources/D_starlink_count.md">lokale Kopie</a></span></li>
+<li><a href="https://mason.gmu.edu/~rhanson/greatfilter.html">Robin Hanson, The Great Filter: Are We Almost Past It? (15.09.1998)</a><span class="loc"><a href="sources/D_hanson_greatfilter.md">lokale Kopie</a></span></li>
+<li><a href="https://www.mdpi.com/1996-1073/2/1/25">Hall et al., What is the Minimum EROI that a Sustainable Society Must Have? (Energies 2009)</a><span class="loc"><a href="sources/D_eroi_minimum.md">lokale Kopie</a></span></li>
+</ul>
+  </div>
+</details>
+
+<p class="foot">Recherche: 4 Agenten (DeepSeek V4.1 Flash) mit ketch, Zusammenführung und Prüfung: Claude. Stand 01.12.2026. Die Stärke-Werte sind Einschätzungen. Rechner sind vereinfachte eigene Modelle.</p>
+
+</div>
+
+<script type="application/json" id="fhdata">[{"n": "Abwärme der Erde", "a": "Energie auf der Erde", "s": 5, "w": "Jedes Watt, das auf der Erde verbraucht wird, wird am Ende Wärme. Die Erde wird sie nur über ihre Oberfläche los, und das begrenzt jede Leistung, egal woher sie kommt.", "h": "Heute +0,04 W/m², Treibhausgase treiben mit 2,7 W/m². Bei 10 % der Sonneneinstrahlung sind es +9 K, bei voller Einstrahlung rund 86 °C Mittelwert.", "l": "Nur die Verlagerung ins All: Rechenzentren im Orbit, Industrie auf Monden und Asteroiden. Kein Kühlturm hilft gegen eine Kugel, die abstrahlen muss.", "src": ["sources/A_waste_heat_habitability_2024.md", "sources/A_flanner_2009_ahf.pdf"]}, {"n": "Tritium für Fusion", "a": "Energie auf der Erde", "s": 5, "w": "Die Deuterium-Tritium-Fusion verbrennt Tritium, das es kaum gibt. Die Bruttechnik, die mehr Tritium erzeugt als verbraucht, ist nirgends demonstriert.", "h": "Weltvorrat rund 25 kg, Verbrauch 55,8 kg pro 1.000 MW und Jahr, Produktion aus CANDU-Reaktoren rund 2 kg pro Jahr. Halbwertszeit 12,3 Jahre.", "l": "Brutblankets mit Lithium-6, Beryllium als Neutronenvervielfacher, oder andere Brennstoffe wie D-D und D-He3. Alles unbewiesen.", "src": ["sources/A_tritium_kleinman.md", "sources/A_iter_handbook_ch9_tritium.pdf"]}, {"n": "Werkstoffe unter Fusionsneutronen", "a": "Energie auf der Erde", "s": 4, "w": "Kein Strukturwerkstoff ist im Fusionsspektrum bei 20 bis 50 dpa qualifiziert. Die Testanlage dafür steht noch im Bau.", "h": "ITER sammelt 1 bis 3 dpa, ein Kraftwerk braucht 20 bis 50 dpa. IFMIF-DONES startet die Vorbetriebstests 2028.", "l": "Messdaten aus DONES ab etwa 2030, danach 10 bis 20 Jahre Qualifizierung. Oder kleinere Wandlast und damit größere, teurere Reaktoren.", "src": ["sources/A_dones_linac2026.md", "sources/A_fusion_supply_chain_2025.pdf"]}, {"n": "Supraleiterband HTS", "a": "Energie auf der Erde", "s": 3, "w": "Kompakte Fusionsmaschinen leben von REBCO-Magneten. Die Weltproduktion ist für eine Handvoll Maschinen ausgelegt.", "h": "Rund 3.000 km pro Jahr beim Weltmarktführer, SPARC allein braucht etwa 10.000 km. Eine Prototypflotte bräuchte rund 300.000 km.", "l": "Kapazitätsausbau, höhere Stromdichte pro Band, oder klassische Tieftemperatur-Supraleiter, die größer und teurer sind.", "src": ["sources/A_fusion_supply_chain_2025.pdf", "sources/A_rebco_market.md"]}, {"n": "Silber und Kupfer für Solar", "a": "Energie auf der Erde", "s": 3, "w": "Die Lernkurve macht Module billig, aber nicht materialarm. Silber fällt als Nebenprodukt der Minenwirtschaft an und reagiert kaum auf den Preis.", "h": "6,8 t Silber pro GW heute. Bei hohem Ausbau bindet die Photovoltaik 44 % des Silbers und 25 % des Kupfers, Kupfer 7 bis 15 Mt pro Jahr.", "l": "Kupfermetallisierung mit unter 1 mg/W, Silberrecycling, Perowskit-Tandems, neue Minen mit 10 bis 20 Jahren Vorlauf.", "src": ["sources/A_world_silver_survey_2026.pdf", "sources/C_iea_overview_minerals.md"]}, {"n": "Stromnetz und Transformatoren", "a": "Energie auf der Erde", "s": 3, "w": "Erzeugung wächst in Monaten, Netze in Jahrzehnten. Die Warteschlange für den Netzanschluss ist der eigentliche Engpass.", "h": "2.290 GW warten in den USA auf den Anschluss, nur 13 % der Kapazität wird je gebaut, typische Dauer 55 Monate. Transformatoren brauchen 128 bis 160 Wochen statt 30 bis 60.", "l": "Netzausbau mit rund 550 Mrd. $ pro Jahr, Speicher und Gleichstromleitungen, schnellere Anschlussverfahren, Erzeugung vor Ort.", "src": ["sources/A_lbnl_queued_up_2025.pdf", "sources/A_transformer_leadtimes.md"]}, {"n": "Ein Land liefert fast alles", "a": "Energie auf der Erde", "s": 3, "w": "Kein physikalisches Limit, sondern ein geopolitischer Schalter. Ein Land kann die Energiewende anderer Länder anhalten.", "h": "China hält 93,2 % des Polysiliziums, 96,6 % der Wafer, 99 % des Galliums und 91 % der Raffination Seltener Erden.", "l": "Diversifizierung nach Indien, in die USA und die EU, Handelsabkommen. Das dauert 5 bis 10 Jahre und ist vor allem Politik.", "src": ["sources/A_csis_china_solar.md", "sources/C_usgs_china_99_gallium.md"]}, {"n": "Uran-Anreicherung und HALEU", "a": "Energie auf der Erde", "s": 2, "w": "Spaltung ist der Puffer für die Zeit bis zur Fusion, aber der Brennstoffkreislauf hängt an wenigen Anbietern. Kleine Reaktoren brauchen HALEU, das es kaum gibt.", "h": "Rosatom hält 42,8 % der Weltanreicherung. Die USA haben bis Mitte 2026 rund 1,9 t HALEU erzeugt, geplant sind 12 t pro Jahr ab 2029.", "l": "Ausbau bei Centrus, Orano und General Matter, Uran aus Australien, Kanada und Kasachstan, Wiederaufarbeitung.", "src": ["sources/A_enrichment_nuclearchain.md", "sources/A_haleu_eel.md"]}, {"n": "Raketengleichung und Startkosten", "a": "Weg ins All", "s": 5, "w": "Von der Startmasse einer chemischen Rakete kommen nur 6,5 % in den Orbit, der Rest ist Treibstoff und Struktur. Jede Tonne im All kostet ein Vielfaches ihres Gewichts.", "h": "9,4 km/s Delta-v, Massenverhältnis 15,5 bei 350 s spezifischem Impuls. Falcon 9 kostet rund 3.200 $/kg, das Starship-Ziel liegt bei 100 bis 200 $/kg und ist nicht erreicht.", "l": "Volle Wiederverwendung und über 500 Starts pro Jahr. Danach ein Massentreiber, der das Delta-v der Erde ganz umgeht.", "src": ["sources/B_wikipedia_deltav.md", "sources/B_flightatlas_cost.md"]}, {"n": "Betankung im Orbit", "a": "Weg ins All", "s": 5, "w": "Ohne Betankung erreicht das Starship nur den niedrigen Orbit. Mond, Mars und Asteroiden hängen an einem Schritt, der noch nie versucht wurde.", "h": "1.600 t Treibstoff pro Schiff, 6 bis 8 Tankflüge pro Mondmission laut Musk, 20 laut NASA-Planung. Test frühestens Q1 2027, zwei Jahre Verzug.", "l": "Ein geglückter Transfer von Schiff zu Schiff mit vertretbarem Verdampfungsverlust, danach Depots mit aktiver Kühlung.", "src": ["sources/B_prop_transfer_wiki.md", "sources/B_ars_artemis.md"]}, {"n": "Startgenehmigungen", "a": "Weg ins All", "s": 4, "w": "Nicht die Rakete begrenzt die Kadenz, sondern die Erlaubnis. Jede Verzehnfachung braucht ein neues Umweltverfahren.", "h": "In Starbase sind 25 Starts pro Jahr genehmigt, beantragt sind 456. Die ganze Welt flog 2026 bis 1. Dezember 284 Starts.", "l": "Mehrere unabhängige Startplätze, programmatische statt projektbezogene Prüfungen, standardisierte Lizenzen.", "src": ["sources/B_faa_peis.md"]}, {"n": "Xenon für Ionenantriebe", "a": "Weg ins All", "s": 4, "w": "Elektrische Antriebe sind der einzige Weg zu hohem spezifischem Impuls, aber ihr Treibstoff ist ein Nebenprodukt der Luftzerlegung. Die Menge ist gedeckelt, nicht der Preis.", "h": "71 t Xenon pro Jahr weltweit, das trägt rechnerisch 0,6 MW Dauerleistung. Preis rund 390 $/kg.", "l": "Krypton, Argon und Iod, die etwas Impuls und Lebensdauer kosten. Starlink fliegt schon mit Argon.", "src": ["sources/B_xenon_production.md", "sources/B_xenon_price.md"]}, {"n": "Weltraumschrott", "a": "Weg ins All", "s": 4, "w": "Die Trümmerdichte wächst auch ohne neue Starts. Megastrukturen können nicht ausweichen, jede Kollision erzeugt Teile, die Jahrzehnte bleiben.", "h": "Rund 40.000 verfolgte Objekte, über 1,2 Mio. größer als 1 cm, 300.000 Ausweichmanöver von Starlink im Jahr 2025, über 3.000 neue Objekte durch Fragmentierungen 2024.", "l": "Aktives Räumen im Maßstab Tausender Objekte, harte Regeln für das Lebensende, und große Bauten außerhalb dichter Orbits.", "src": ["sources/B_esa_env_2025.md", "sources/B_starlink_maneuvers.md"]}, {"n": "Material für den Weltraumlift", "a": "Weg ins All", "s": 3, "w": "Das Seil scheitert an einer einzigen Zahl. Ohne Lift bleibt jede Tonne im Schwerefeld der Erde teuer.", "h": "Nötig sind 30 bis 80 MegaYuri, Kohlenstoffnanoröhren schaffen theoretisch 100. Einen perfekten Faden über 1 m Länge fand Google X 2014 nicht.", "l": "Makroskopische Fäden aus Kohlenstoff in Kilometerlänge, oder Verzicht: Mond-Massentreiber statt Erd-Lift.", "src": ["sources/B_space_elevator_wiki.md"]}, {"n": "Selbstvermehrung fehlt", "a": "Fabrik im All", "s": 5, "w": "Jede Dyson-Rechnung setzt voraus, dass eine Fabrik sich ohne Menschen nachbaut. Das existiert nicht, in keiner Form. Ohne sie ist die Verdopplungszeit unendlich, weil jedes Teil von der Erde kommt.", "h": "In Bootstrapping-Studien sind 90 bis 96 % Schließgrad erreicht, nicht 100 %. RepRap schafft fast 100 % nur als Sammlung von Maschinen mit Menschen daneben.", "l": "Automatisierte Fertigung im Vakuum, additive Verfahren mit Metall und Keramik, Bauteile ganz ohne Mikroelektronik, langfristig molekulare Fertigung.", "src": ["sources/C_ksrm_closure.md", "sources/C_wiki_self_replicating.md"]}, {"n": "Chips im All, Schließgrad", "a": "Fabrik im All", "s": 4, "w": "96 % klingt nach fast fertig, ist aber der Unterschied zwischen Fabrik und autarker Zivilisation. Vier Prozent fehlende Teile pro Generation summieren sich über 58 Verdopplungen.", "h": "Eine Chipfabrik wiegt rund 35.000-mal mehr als die Chips, die sie herstellt. Die NASA-Saat von 1980 packt dafür 7 t und 20 kW in 100 t Startmasse.", "l": "Weniger Teilevielfalt, Verzicht auf Halbleiter wo möglich, oder eine Vitamin-Lieferkette, die nur alle paar Generationen fliegt.", "src": ["sources/C_ksrm_closure.md", "sources/C_ksrm_seed_100t.md"]}, {"n": "Bergbau auf Asteroiden", "a": "Fabrik im All", "s": 4, "w": "Nach 14 Jahren und rund 110 Mio. $ privater Finanzierung sind null Gramm Asteroidenmetall auf der Erde. Es fehlt nicht die Idee, sondern die Infrastruktur.", "h": "Von 386 kg zurückgebrachter Materie sind 127 g Asteroidenmaterial, also 0,03 %. OSIRIS-REx kostete 1,2 Mrd. $ für 121,6 g.", "l": "Verarbeitung im All statt Rücktransport, öffentliche Abnahmegarantien, und ein Ziel, das im All Wert hat: Treibstoff und Baumaterial.", "src": ["sources/C_osirisrex_mass.md", "sources/C_spacereview_asteroid_mining.md"]}, {"n": "Rohstoffe vor Ort, ISRU", "a": "Fabrik im All", "s": 3, "w": "Die Chemie funktioniert, die Rate nicht. Was im Labor Gramm pro Stunde schafft, muss auf dem Mond Tonnen pro Tag schaffen.", "h": "MOXIE erzeugte 12 g Sauerstoff pro Stunde, insgesamt 122 g. Für den Aufstieg von vier Astronauten wären 25 t nötig.", "l": "Skalierte Reaktoren, solarthermische Öfen statt Elektrolyse, und ein Mondprogramm, das nicht alle zwei Jahre umgeplant wird.", "src": ["sources/C_moxie_122g.md", "sources/C_aiaa_moondust.md"]}, {"n": "Chipfertigung auf der Erde, ASML", "a": "Fabrik im All", "s": 5, "w": "Die Weltspitze hängt an einer Firma, einem Optikpartner und einer Insel. Die Rate der Rechenleistung ist damit physisch gedeckelt.", "h": "2025 wurden 48 EUV-Anlagen umsatzwirksam, das reicht für 4 bis 6 neue Spitzen-Fabs pro Jahr. Eine High-NA-Anlage kostet über 400 Mio. $.", "l": "Neue Belichtungsverfahren, verteilte Fabriken, oder Verzicht auf kleinere Strukturen zugunsten von Stapelung und Spezialchips.", "src": ["sources/D_asml_ar2025_auszug.txt", "sources/D_asml_highna_cnbc.md"]}, {"n": "Autonome, strahlungsfeste Rechner", "a": "Fabrik im All", "s": 4, "w": "Die Lichtlaufzeit macht Teleoperation unmöglich, Entscheidungen müssen an Bord fallen. Die Prozessoren dort sind zwei bis drei Größenordnungen langsamer als Zuhause.", "h": "RAD750: 400 DMIPS. Ein moderner Rechner: über 100.000 DMIPS. Mars: bis 22 Minuten Laufzeit, Mond: 1,28 Sekunden.", "l": "HPSC mit rund 100-facher Leistung, strahlungstolerante Serienchips mit Software-Redundanz, KI direkt auf dem Gerät.", "src": ["sources/D_space_processors_benchmark.md", "sources/D_hpsc_nasa_page.md"]}, {"n": "Wärmeabfuhr im Vakuum", "a": "Physik im All", "s": 5, "w": "Im Vakuum gibt es nur Strahlung. Kühlung wird zur Flächenfrage, Fläche heißt Masse, und Masse heißt Startkosten.", "h": "Rund 2.000 bis 2.200 m² Radiator pro MW. Solar liefert 400 W/m², ein Radiator wirft 450 W/m² ab. Die ISS führt insgesamt 70 kW ab.", "l": "Heiß kühlen, weil die Fläche mit der vierten Potenz der Temperatur sinkt. Radiatoren aus Asteroidenmaterial vor Ort statt Import von der Erde.", "src": ["sources/D_ieee_orbital_heat.md", "sources/D_iss_atcs_nasa.md"]}, {"n": "Gewicht pro Fläche", "a": "Physik im All", "s": 4, "w": "Die Machbarkeit eines Schwarms hängt fast linear am Gewicht pro Quadratmeter, nicht an der Gesamtmasse. Zwischen 1 g/m² und 20 kg/m² liegt der Unterschied zwischen einem Asteroiden und dem ganzen Sonnensystem.", "h": "Bei 42 kg/m² deckt Merkur nur 1,4 % einer Hülle bei Erdabstand. Für 1 % der Sonne bei 0,1 kg/m² braucht man 2,9 × 10²⁰ kg.", "l": "Dünnfilmzellen auf Folie, freitragende Leichtbauten, Spiegel mit kompakten thermischen Empfängern statt flächiger Photovoltaik.", "src": ["sources/C_gizmodo_dyson.md", "sources/C_mercurial_dyson.md"]}, {"n": "Strahlung für Menschen", "a": "Physik im All", "s": 3, "w": "Abschirmung ist Masse, Masse sind Startkosten. Für Menschen ist das All nur mit großem Aufwand bewohnbar, was die Besiedlung begrenzt, nicht die Industrie.", "h": "72 mSv pro sechs Monaten auf der ISS, über 1.000 mSv für eine Marsmission. Die NASA erlaubt 3 % zusätzliches Lebenszeitrisiko.", "l": "Roboter zuerst, regenerative Lebenserhaltung, Abschirmung mit Wasserstoff oder Polyethylen, später Siedlungen unter Regolith.", "src": ["sources/B_cosmic_rays_wiki.md"]}, {"n": "Kapital und langer Atem", "a": "Gesellschaft", "s": 4, "w": "Raumfahrt ist ein halbes Prozent der Weltwirtschaft, und der Markt bestraft Projekte, die erst in Jahrzehnten zahlen. Selbstvermehrung braucht 2 bis 20 Jahre Vorlauf ohne Erträge.", "h": "686 Mrd. $ Raumfahrt gegen 118.350 Mrd. $ Welt-BIP, also 0,58 %. Staatlich sind es 141 Mrd. $ oder 0,12 %.", "l": "Staatsverträge mit Jahrhunderthorizont, dauerhafte Finanzierung, fallende Startkosten unter 200 $/kg als Katalysator.", "src": ["sources/D_spacefoundation_gse2026.md", "sources/C_ksrm_replication_time.md"]}, {"n": "Recht im All", "a": "Gesellschaft", "s": 3, "w": "Das Weltraumrecht verbietet die Aneignung von Himmelskörpern, nicht ihre Nutzung. Eine Instanz, die Nutzungskonflikte entscheidet, gibt es nicht.", "h": "Artikel II des Weltraumvertrags von 1967 verbietet Landnahme. 76 Staaten haben die Artemis-Accords unterzeichnet, sie sind nicht bindend. 11.174 Starlink-Satelliten belegen schon heute einen großen Teil des niedrigen Orbits.", "l": "Verbindliche Regeln für Zonen und Ressourcen, eine stärkere Rolle der ITU. Oder eine faktische Lösung durch wenige dominante Akteure, dann aber konfliktträchtig.", "src": ["sources/D_ost_unoosa.md", "sources/D_starlink_count.md"]}, {"n": "Überleben lange genug", "a": "Gesellschaft", "s": 5, "w": "Ein Projekt über tausend Jahre setzt eine Zivilisation voraus, die tausend Jahre hält. Die Wahrscheinlichkeit multipliziert sich mit jedem Jahrhundert.", "h": "Keine belastbare Zahl. Hanson liefert 1998 ein Argument aus der Beobachtung, keine Messung. Wer hier eine Prozentzahl nennt, erfindet sie.", "l": "Risiken senken bei Atomkrieg, Pandemie und Klima, Redundanz und Backup-Zivilisationen. Einen technischen Hebel gibt es nicht.", "src": ["sources/D_hanson_greatfilter.md"]}]</script>
+<script type="application/json" id="srcmap">{"sources/A_dieselnet_ei2026.md": {"t": "Energy Institute releases 2026 Statistical Review of World Energy", "u": "https://dieselnet.com/news/2026/07energyreview.php"}, "sources/A_ieej_ei2026_consumption.pdf": {"t": "IEEJ: EI統計に見る2025年の国際エネルギー情勢 (PDF)", "u": "https://eneken.ieej.or.jp/data/13392.pdf"}, "sources/A_ei_statistical_review_2025_kpmg.pdf": {"t": "EI Statistical Review of World Energy 2025 (Volltext-PDF, KPMG-Spiegel)", "u": "https://assets.kpmg.com/content/dam/kpmgsites/sg/pdf/2025/08/2025-statistical-review-of-world-energy.pdf"}, "sources/A_minn_ei2026.md": {"t": "Energy Institute Statistical Review 2026 – Datensatzbeschreibung", "u": "https://michaelminn.net/tutorials/data/2026-ei-statistical-review.html"}, "sources/A_waste_heat_habitability_2024.md": {"t": "Waste Heat and Habitability, arXiv:2409.06737", "u": "https://arxiv.org/html/2409.06737v1"}, "sources/A_wikipedia_kardashev.md": {"t": "Kardashev scale – Wikipedia (engl.)", "u": "https://en.wikipedia.org/wiki/Kardashev_scale"}, "sources/A_wikipedia_kardashev_de.md": {"t": "Kardaschow-Skala – Wikipedia (dt.)", "u": "https://de.wikipedia.org/wiki/Kardaschow-Skala"}, "sources/A_murphy_galactic_energy.md": {"t": "Galactic-Scale Energy, Do the Math", "u": "https://dothemath.ucsd.edu/2011/07/galactic-scale-energy"}, "sources/A_flanner_2009_ahf.pdf": {"t": "Integrating anthropogenic heat flux with global climate models (PDF)", "u": "https://flanner.engin.umich.edu/wp-content/uploads/sites/544/2021/09/ppr_ener.pdf"}, "sources/A_chaisson_2008_eos.pdf": {"t": "Chaisson, Long-Term Global Heating from Energy Usage, Eos 89(28), 2008", "u": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2008EO280001"}, "sources/A_tritium_kleinman.md": {"t": "Tritium: A Few Kilograms Can Make or Break Nuclear Fusion (Kleinman Center)", "u": "https://kleinmanenergy.upenn.edu/commentary/blog/tritium-a-few-kilograms-can-make-or-break-nuclear-fusion"}, "sources/A_iter_handbook_ch9_tritium.pdf": {"t": "ITER Engineering Basis Handbook, Vol.1 Ch.9 „Gaps to fill beyond ITER\" (PDF)", "u": "https://www.iter.org/sites/default/files/media/2026-02/vol.1_ch.09_gaps_to_fill_beyond_iter_e5ynb7.pdf"}, "sources/A_dones_linac2026.md": {"t": "Overview and Current Status of the IFMIF-DONES Accelerator Systems, LINAC2026 (PDF)", "u": "https://indico.jacow.org/event/117/contributions/15405/attachments/2544/9176/WE1A002-Ivan_Podadera.pdf"}, "sources/A_fusion_supply_chain_2025.pdf": {"t": "Fusion Supply Chain Report (SCSP, Dez 2025, PDF)", "u": "https://www.scsp.ai/wp-content/uploads/2025/12/Fusion-Supply-Chain-Report.pdf"}, "sources/A_rebco_market.md": {"t": "REBCO Superconducting Tape for Fusion Magnets Market 2026", "u": "https://growthmarketreports.com/report/rebco-superconducting-tape-for-fusion-magnets-market"}, "sources/A_iter_baseline.md": {"t": "ITER – Few lines (Baseline-Update)", "u": "https://www.iter.org/few-lines"}, "sources/A_sparc_cfs.md": {"t": "How CFS will rev up our SPARC tokamak", "u": "https://blog.cfs.energy/how-cfs-will-rev-up-our-sparc-tokamak-for-its-q1-fusion-moment/"}, "sources/A_helion_guide.md": {"t": "Helion Energy: Full Guide to Polaris, Orion, and Microsoft PPA", "u": "https://www.insidedeeptech.com/helion-energy-polaris-orion-fusion-full-guide/"}, "sources/A_pvmag_690gw.md": {"t": "Global solar additions hit 690 GW in 2025 (pv magazine)", "u": "https://www.pv-magazine.com/2026/09/28/global-solar-additions-hit-690-gw-in-2025"}, "sources/A_swanson.md": {"t": "Swanson's law – Wikipedia", "u": "https://en.wikipedia.org/wiki/Swanson%27s_law"}, "sources/A_world_silver_survey_2026.pdf": {"t": "World Silver Survey 2026 (PDF)", "u": "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf"}, "sources/A_iea_pvps_material_flows_2026.pdf": {"t": "IEA-PVPS T12: Material Flows for Silicon-based PV (PDF)", "u": "https://iea-pvps.org/wp-content/uploads/2026/09/IEA-PVPS-T12-34-2026-EXEC-SUMM-Material-Flows-PV.pdf"}, "sources/A_csis_china_solar.md": {"t": "China's Solar Industry Is in Upheaval (CSIS)", "u": "https://www.csis.org/analysis/chinas-solar-industry-upheaval-effects-will-be-global"}, "sources/A_lbnl_queued_up_2025.pdf": {"t": "Queued Up: 2025 Edition (PDF, LBNL)", "u": "https://emp.lbl.gov/sites/default/files/2025-12/Queued%20Up%202025%20Edition%20-%2012.15.2025.pdf"}, "sources/A_transformer_leadtimes.md": {"t": "Transformer lead times 2026 – Tracker", "u": "http://transformerleadtimes.com/?class=dist"}, "sources/A_iea_wei_2026.pdf": {"t": "World Energy Investment 2026 (IEA, PDF)", "u": "https://iea.blob.core.windows.net/assets/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf"}, "sources/A_enrichment_nuclearchain.md": {"t": "Who enriches uranium (NuclearChain, Daten Aug. 2026)", "u": "https://www.nuclearchain.net/fuel/enrichment"}, "sources/A_haleu_eel.md": {"t": "SMR Buyers Face a Fuel Supply Still Under Construction", "u": "https://www.environmentenergyleader.com/articles/45474-smr-buyers-face-a-fuel-supply-still-under-construction"}, "sources/B_nasa_eclss.md": {"t": "NASA/NTRS: The Impact of Lower Launch Cost on Space Life Support (2018)", "u": "https://ntrs.nasa.gov/api/citations/20180007067/downloads/20180007067.pdf"}, "sources/B_shuttle_cost_wiki.md": {"t": "Wikipedia: Criticism of the Space Shuttle program", "u": "https://en.wikipedia.org/wiki/Criticism_of_the_Space_Shuttle_program"}, "sources/B_flightatlas_cost.md": {"t": "Flight Atlas: Launch cost per kg", "u": "https://www.flightatlas.org/launch-cost-per-kg"}, "sources/B_musk_kg_claims.md": {"t": "New Space Economy: How Accurate Were Musk's $/kg Claims? (21.6.2026)", "u": "https://newspaceeconomy.ca/2026/06/21/how-accurate-were-elon-musks-falcon-9-and-starship-kg-claims"}, "sources/B_falcon_heavy_wiki.md": {"t": "Wikipedia: Falcon Heavy", "u": "https://en.wikipedia.org/wiki/Falcon_Heavy"}, "sources/B_starship_cost.md": {"t": "OrbitalIntel: Starship Launch Cost (10.9.2026)", "u": "https://www.orbitalintel.org/launch/starship-launch-cost/"}, "sources/B_tikr_musk_fuel.md": {"t": "TIKR: Musk: Starship's Fuel Bill Below $500k (23.11.2026)", "u": "https://www.tikr.com/blog/musk-starships-fuel-bill-will-drop-below-500k-a-flight-with-payload-over-200-tons"}, "sources/B_nbf_10dollar.md": {"t": "NextBigFuture (19.1.2024), zitiert PayloadSpace", "u": "https://www.nextbigfuture.com/2024/01/how-will-spacex-bring-the-cost-to-space-down-to-10-per-kilogram-from-over-1000-per-kilogram.html"}, "sources/B_ark_starship.md": {"t": "AGI Hunt: ARK projects Starship marginal launch cost (21.11.2026)", "u": "https://agihunt.info/en/p/1a1fe7b0d5bb1fb084e9d3ae749"}, "sources/B_starship_flights_wiki.md": {"t": "Wikipedia: SpaceX Starship flight tests", "u": "https://en.wikipedia.org/wiki/SpaceX_Starship_flight_tests"}, "sources/B_flight15.md": {"t": "Spaceflight Now (13.11.2026)", "u": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch"}, "sources/B_prop_transfer_wiki.md": {"t": "Wikipedia: Starship Propellant Transfer Demonstration", "u": "https://en.wikipedia.org/wiki/Starship_Propellant_Transfer_Demonstration"}, "sources/B_ars_artemis.md": {"t": "Ars Technica (Nov. 2026)", "u": "https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/"}, "sources/B_mass_to_orbit.md": {"t": "Exponential Tracker / GCAT (McDowell)", "u": "https://exponentialtracker.com/curve/payload_mass_to_orbit"}, "sources/B_flightatlas_stats.md": {"t": "Flight Atlas 2025", "u": "https://www.flightatlas.org/history/2025/statistics"}, "sources/B_stats_2026.md": {"t": "Flight Atlas 2026", "u": "https://www.flightatlas.org/history/2026/statistics"}, "sources/B_wikipedia_deltav.md": {"t": "Wikipedia: Delta-v budget", "u": "https://en.wikipedia.org/wiki/Delta-v_budget"}, "sources/B_dyson_viability.md": {"t": "Viability of a Dyson Swarm (arXiv 2109.11443)", "u": "https://arxiv.org/abs/2109.11443"}, "sources/B_spacedaily_refuel.md": {"t": "Space Daily (27.8.2026)", "u": "https://spacedaily.com/t-starship-large-scale-orbital-refuelling-mars"}, "sources/B_xenon_production.md": {"t": "Vester: How xenon is produced (13.10.2026), zitiert USGS/DERA", "u": "https://vester.si/our-elements/elements/xenon/production"}, "sources/B_xenon_price.md": {"t": "Procurement Resource: Xenon Price Trend (Aug. 2026)", "u": "https://www.procurementresource.com/resource-center/xenon-price-trends"}, "sources/B_massdriver_nss.md": {"t": "NSS: L5 News Mass Driver Update", "u": "https://nss.org/l5-news-mass-driver-update/"}, "sources/B_space_elevator_wiki.md": {"t": "Wikipedia: Space elevator", "u": "https://en.wikipedia.org/wiki/Space_elevator"}, "sources/B_faa_peis.md": {"t": "Federal Register, Notice of Intent PEIS (14.10.2026)", "u": "https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20963.htm"}, "sources/B_esa_env_2025.md": {"t": "ESA: Space Environment Report 2025", "u": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025"}, "sources/B_starlink_maneuvers.md": {"t": "New Scientist (23.1.2026)", "u": "https://www.newscientist.com/article/2512470-spacexs-starlink-dodged-300000-satellite-collisions-in-2025/"}, "sources/B_launch_cost_radar.md": {"t": "Orbital Radar (1.12.2026)", "u": "https://orbitalradar.com/space-economy/launch-cost-trends"}, "sources/B_cosmic_rays_wiki.md": {"t": "Wikipedia: Health threat from cosmic rays", "u": "https://en.wikipedia.org/wiki/Health_threat_from_cosmic_rays"}, "sources/B_esa_eclss.md": {"t": "ESA ECLSS Factsheet", "u": "https://wsn.spaceflight.esa.int/docs/Factsheets/30%20ECLSS%20LR.pdf"}, "sources/C_lesswrong_eternity.md": {"t": "What are the claims/arguments made in Eternity in Six Hours?", "u": "https://www.lesswrong.com/posts/gYRsmb9dPreur626t/what-are-the-claims-arguments-made-in-eternity-in-six-hours"}, "sources/C_gizmodo_dyson.md": {"t": "How to build a Dyson sphere in five (relatively) easy steps", "u": "https://gizmodo.com/how-to-build-a-dyson-sphere-in-five-relatively-easy-s-5902205"}, "sources/C_mercurial_dyson.md": {"t": "Mercurial Dyson", "u": "https://github.com/RokoMijic/MercurialDyson/blob/main/written_report.md"}, "sources/C_ksrm_seed_100t.md": {"t": "Kinematic Self-Replicating Machines, §3.13.2.2", "u": "http://www.molecularassembler.com/KSRM/3.13.2.2.htm"}, "sources/C_ksrm_closure.md": {"t": "KSRM §5.6", "u": "http://www.molecularassembler.com/KSRM/5.6.htm"}, "sources/C_wiki_self_replicating.md": {"t": "Wikipedia: Self-replicating machine", "u": "https://en.wikipedia.org/wiki/Self-replicating_machine"}, "sources/C_ksrm_auxons.md": {"t": "KSRM §3.15", "u": "http://www.molecularassembler.com/KSRM/3.15.htm"}, "sources/C_apollo_382kg.md": {"t": "Lunar Rocks and Soils from Apollo Missions (NASA JSC)", "u": "https://curator.jsc.nasa.gov/lunar/"}, "sources/C_hayabusa2_54g.md": {"t": "ISAS: 約5.4グラム", "u": "https://www.isas.jaxa.jp/topics/002526.html"}, "sources/C_osirisrex_mass.md": {"t": "NASA Announces OSIRIS-REx Bulk Sample Mass", "u": "https://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass"}, "sources/C_spacereview_asteroid_mining.md": {"t": "The Space Review: The new wave of asteroid mining ventures", "u": "http://thespacereview.com/article/4955/1"}, "sources/C_techreview_asteroid_bubble.md": {"t": "How the asteroid-mining bubble burst", "u": "https://www.technologyreview.com/2019/06/26/134510/asteroid-mining-bubble-burst-history"}, "sources/C_astroforge_2026_status.md": {"t": "AstroForge Explained", "u": "https://www.orbitalintel.org/technology/astroforge-explained"}, "sources/C_astroforge_odin.md": {"t": "Odin't: A Complete Debrief", "u": "https://www.astroforge.com/updates-collection/odint-mission-debrief"}, "sources/C_moxie_122g.md": {"t": "How NASA's MOXIE made oxygen on Mars", "u": "https://scienceblog.com/d-for-the-first-time-in-history-oxygen-was-produced-on-the-surface-of-another-planet-not-by-astronauts-but-by-a-toaster-sized-nasa-device-aboard-the-perseverance-rover-running-quietly-betwe"}, "sources/C_aiaa_moondust.md": {"t": "From moon dust to moon colonies (AIAA)", "u": "https://aerospaceamerica.aiaa.org/departments/from-moon-dust-to-moon-colonies/"}, "sources/C_bbc_artemis3.md": {"t": "What is Nasa's Artemis III mission? – BBC, 27.10.2026", "u": "https://www.bbc.com/news/articles/cr5j40ezgz4o"}, "sources/C_usgs_china_99_gallium.md": {"t": "China – USGS National Minerals Information Center", "u": "https://www.usgs.gov/centers/national-minerals-information-center/china"}, "sources/C_iea_rare_earth_summary.md": {"t": "Rare Earth Elements – IEA Executive Summary", "u": "https://www.iea.org/reports/rare-earth-elements/executive-summary"}, "sources/C_iea_critical_minerals_2025.md": {"t": "Global Critical Minerals Outlook 2025 – Executive Summary", "u": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary"}, "sources/C_argus_gallium_prices.md": {"t": "European Ga, Ge prices surge (Argus, 28.07.2025)", "u": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2714854-european-ga-ge-prices-surge-on-supply-squeeze"}, "sources/C_iea_overview_minerals.md": {"t": "Global Critical Minerals Outlook 2025 – Overview", "u": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals"}, "sources/C_bbc_helium3.md": {"t": "What is Helium-3 and could we get it from the moon? – BBC", "u": "https://www.bbc.com/news/articles/ce8jmg2e4kro"}, "sources/C_register_varda_w1.md": {"t": "Material processed in orbit return to Earth in Varda capsule – The Register", "u": "https://www.theregister.com/offbeat/2024/02/23/material-processed-in-orbit-return-to-earth-in-varda-capsule/400979"}, "sources/C_varda_spacecom.md": {"t": "2 spacecraft in orbit and 8 more coming soon – Space.com", "u": "https://www.space.com/space-exploration/launches-spacecraft/2-spacecraft-in-orbit-and-8-more-coming-soon-varda-has-big-plans-for-in-space-manufacturing"}, "sources/C_redwire_amf.md": {"t": "Additive Manufacturing Facility Celebrates One Year", "u": "https://rdw.com/newsroom/additive-manufacturing-facility-celebrates-one-year-anniversary-operating-aboard-international-space-station"}, "sources/C_change5_wiki.md": {"t": "Chang'e 5 – Wikipedia (1.731 g Mondproben)", "u": "https://en.wikipedia.org/wiki/Chang%27e_5"}, "sources/C_change6_wiki.md": {"t": "Chang'e 6 – Wikipedia (1.935,3 g Mondproben, Rückseite)", "u": "https://en.wikipedia.org/wiki/Chang%27e_6"}, "sources/C_moon_rock_wiki.md": {"t": "Moon rock – Wikipedia (Luna-Sonden: 301 g)", "u": "https://en.wikipedia.org/wiki/Moon_rock"}, "sources/D_asml_ar2025_auszug.txt": {"t": "ASML Annual Report 2025", "u": "https://ourbrand.asml.com/m/6ea363f69344ebd4/original/asml-2025-annual-report-based-on-ifrs.pdf"}, "sources/D_asml_highna_cnbc.md": {"t": "CNBC, 22.05.2025", "u": "https://www.cnbc.com/2025/05/22/exclusive-look-at-high-na-asmls-new-400-million-chipmaking-colossus.html"}, "sources/D_tsmc_taiwan_share.md": {"t": "Taiwan and the chip supply chain (Auswertung von TSMC-20-F und Annual Report 2025)", "u": "https://safeguard.sh/resources/blog/taiwan-semiconductor-supply-chain-what-tsmc-filings-say-2026"}, "sources/D_iea_energy_ai.md": {"t": "IEA, Energy and AI: Executive Summary", "u": "https://www.iea.org/reports/energy-and-ai/executive-summary"}, "sources/D_humanoid_shipments_2026.md": {"t": "Humanoid robot shipments by company, 2025 und H1 2026 (Embodied Wire, 21.11.2026)", "u": "https://embodiedwire.com/humanoid-shipments-by-company"}, "sources/D_humanoid_futurex.md": {"t": "Humanoid Robots 2026 (FutureX Capital, Stand 11.10.2026)", "u": "https://futurex.capital/en/ai-lab/reports/embodied-ai-humanoid-robots-2026"}, "sources/D_mars_delay_nasa.md": {"t": "NASA, Mars Communications Disruption and Delay (2023)", "u": "https://ntrs.nasa.gov/api/citations/20230012950/downloads/Mars%20Communications%20Disruption%20and%20Delay.pdf"}, "sources/D_hpsc_nasa_page.md": {"t": "NASA, HPSC-Projektseite", "u": "https://www.nasa.gov/game-changing-development-projects/high-performance-spaceflight-computing-hpsc"}, "sources/C_ksrm_replication_time.md": {"t": "Freitas & Merkle, Kinematic Self-Replicating Machines, Kap. 5.2", "u": "http://www.molecularassembler.com/KSRM/5.2.htm"}, "sources/D_ieee_orbital_heat.md": {"t": "IEEE Spectrum, Why Thermodynamics Rules Future Orbital Data Centers", "u": "https://spectrum.ieee.org/orbital-data-centers-heat"}, "sources/D_iss_atcs_nasa.md": {"t": "NASA, ISS ATCS Overview", "u": "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf"}, "sources/D_suncatcher_blog.md": {"t": "Google Research Blog", "u": "https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/"}, "sources/D_starcloud_site.md": {"t": "Starcloud", "u": "https://www.starcloud.com/"}, "sources/D_space_processors_benchmark.md": {"t": "Comparative Benchmarking Analysis of Next-Generation Space Processors (IEEE/NSF SHREC, 2019)", "u": "https://www.nsf-shrec.org/sites/default/files/2024-03/Comparative_Benchmarking_Analysis_of_Next-Generation_Space_Processors-1.pdf"}, "sources/D_spacefoundation_gse2026.md": {"t": "Space Foundation, The State of the Global Space Economy 2026", "u": "https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026.V2.-FOR-RELEASE.pdf"}, "sources/D_worldbank_gdp2025.md": {"t": "World Bank, GDP 2025", "u": "https://datacatalogfiles.worldbank.org/ddh-published/0038130/DR0046441/GDP.pdf"}, "sources/D_ost_unoosa.md": {"t": "UNOOSA, Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space", "u": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html"}, "sources/D_spaceact_51303.md": {"t": "51 U.S.C. § 51303 (govinfo)", "u": "https://www.govinfo.gov/content/pkg/USCODE-2015-title51/html/USCODE-2015-title51-subtitleV-chap513.htm"}, "sources/D_artemis_75_nasa.md": {"t": "NASA, 28.09.2026", "u": "https://www.nasa.gov/news-release/nasa-celebrates-as-artemis-accords-surpasses-75-signatories"}, "sources/D_starlink_count.md": {"t": "KeepTrack, Stand 28.11.2026", "u": "https://keeptrack.space/starlink-satellite-count"}, "sources/D_hanson_greatfilter.md": {"t": "Robin Hanson, The Great Filter: Are We Almost Past It? (15.09.1998)", "u": "https://mason.gmu.edu/~rhanson/greatfilter.html"}, "sources/D_eroi_minimum.md": {"t": "Hall et al., What is the Minimum EROI that a Sustainable Society Must Have? (Energies 2009)", "u": "https://www.mdpi.com/1996-1073/2/1/25"}}</script>
+<script>
+(function () {
+  "use strict";
+
+  var FONT = '-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif';
+  var SUPCHARS = { "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹", "-": "⁻" };
+
+  function fmt(n, d) {
+    if (!isFinite(n)) { return "unendlich"; }
+    var digits = (d === undefined) ? 0 : d;
+    return n.toLocaleString("de-DE", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  }
+
+  function uniSup(v) {
+    return String(v).replace(/[0-9-]/g, function (c) { return SUPCHARS[c]; });
+  }
+
+  function pow10(x, d) {
+    if (!isFinite(x)) { return "unendlich"; }
+    if (x <= 0) { return "0"; }
+    var e = Math.floor(Math.log10(x));
+    var m = x / Math.pow(10, e);
+    if (m >= 9.995) { m = 1; e = e + 1; }
+    return fmt(m, (d === undefined) ? 1 : d) + " × 10<sup>" + e + "</sup>";
+  }
+
+  function years(t) {
+    if (!isFinite(t)) { return "unendlich viele Jahre"; }
+    if (t < 10000) { return fmt(Math.round(t)) + " Jahre"; }
+    return pow10(t, 1) + " Jahre";
+  }
+
+  function yearOf(t) {
+    if (!isFinite(t)) { return "nie"; }
+    if (t < 10000) { return "im Jahr " + fmt(2025 + Math.round(t)); }
+    return "in " + pow10(t, 1) + " Jahren";
+  }
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function readJSON(id, fallback) {
+    var el = document.getElementById(id);
+    if (!el) { return fallback; }
+    try { return JSON.parse(el.textContent); } catch (err) { return fallback; }
+  }
+
+  var SRC = readJSON("srcmap", {});
+
+  function srcLine(paths) {
+    var out = [];
+    for (var i = 0; i < paths.length; i++) {
+      var s = SRC[paths[i]];
+      if (!s) { continue; }
+      out.push('<a href="' + esc(s.u) + '">' + esc(s.t) + "</a>");
+      out.push('<a href="' + esc(paths[i]) + '">lokale Kopie</a>');
+    }
+    return out.join(" ");
+  }
+
+  /* Kardaschow-Leiter: Rechner unter der Grafik */
+  var kGrowth = document.getElementById("kGrowth");
+  if (kGrowth) {
+    var kOut = document.getElementById("kOut");
+    var k1 = document.getElementById("k1");
+    var k1s = document.getElementById("k1s");
+    var k2 = document.getElementById("k2");
+    var k2s = document.getElementById("k2s");
+    var k3 = document.getElementById("k3");
+    var k3s = document.getElementById("k3s");
+
+    var updateK = function () {
+      var pct = parseFloat(kGrowth.value);
+      var r = pct / 100;
+      kOut.textContent = fmt(pct, 1) + " %";
+      var t2 = Math.log(3.83e26 / 1.9e13) / r;
+      var tHeat = Math.log(1.7e15 / 1.9e13) / r;
+      var tBoil = Math.log(2.2e17 / 1.9e13) / r;
+      k1.innerHTML = years(t2);
+      k1s.innerHTML = "bis Typ II, " + yearOf(t2);
+      k2.innerHTML = years(tHeat);
+      k2s.innerHTML = "bis die Abwärme die Erde um 1 Grad wärmt, " + yearOf(tHeat);
+      k3.innerHTML = years(tBoil);
+      k3s.innerHTML = "bis die Erdoberfläche kocht, " + yearOf(tBoil);
+    };
+    kGrowth.addEventListener("input", updateK);
+    updateK();
+  }
+
+  /* Abwärme auf der Erde */
+  var hPower = document.getElementById("hPower");
+  if (hPower) {
+    var hOut = document.getElementById("hOut");
+    var hQ = document.getElementById("hQ");
+    var hT = document.getElementById("hT");
+    var hMean = document.getElementById("hMean");
+    var HMAX = Math.log10(220000);
+
+    var updateH = function () {
+      var v = parseFloat(hPower.value) / 1000;
+      var tw = Math.pow(10, 1 + v * (HMAX - 1));
+      var q = (tw * 1e12) / 5.1e14;
+      var dT = 288 * (Math.pow((240 + q) / 240, 0.25) - 1);
+      hOut.textContent = fmt(tw, 0) + " TW";
+      hQ.innerHTML = (q < 10 ? fmt(q, 2) : (q < 1000 ? fmt(q, 1) : fmt(q, 0))) + " W/m²";
+      hT.innerHTML = (dT < 0.1 ? "+" + fmt(dT, 2) : "+" + fmt(dT, 1)) + " K";
+      hMean.innerHTML = fmt(288 + dT, 1) + " K";
+    };
+    hPower.addEventListener("input", updateH);
+    updateH();
+  }
+
+  /* Fünf Mauern */
+  var wallBtns = Array.prototype.slice.call(document.querySelectorAll(".wall"));
+  wallBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var i = btn.getAttribute("data-i");
+      var wasOpen = btn.getAttribute("aria-expanded") === "true";
+      wallBtns.forEach(function (b) {
+        var j = b.getAttribute("data-j");
+        var panel = document.getElementById("wp" + j);
+        var open = (j === i) && !wasOpen;
+        b.setAttribute("aria-expanded", open ? "true" : "false");
+        if (panel) { panel.hidden = !open; }
+      });
+    });
+  });
+
+  /* Flaschenhälse */
+  var FH = readJSON("fhdata", []);
+  var list = document.getElementById("fhlist");
+  if (list && FH.length) {
+    var countEl = document.getElementById("fcount");
+    var fstate = { area: "alle", sort: "staerke" };
+    var AREA_ORDER = { "Energie auf der Erde": 0, "Weg ins All": 1, "Fabrik im All": 2, "Physik im All": 3, "Gesellschaft": 4 };
+
+    var boxes = function (s) {
+      var out = '<span class="sboxes" aria-hidden="true">';
+      for (var i = 1; i <= 5; i++) {
+        out += '<span class="sb' + (i <= s ? " on" : "") + '"></span>';
+      }
+      return out + "</span>";
+    };
+
+    var render = function () {
+      var items = FH.filter(function (f) {
+        return fstate.area === "alle" || f.a === fstate.area;
+      });
+      items.sort(function (x, y) {
+        if (fstate.sort === "bereich") {
+          var d = AREA_ORDER[x.a] - AREA_ORDER[y.a];
+          if (d !== 0) { return d; }
+        }
+        if (y.s !== x.s) { return y.s - x.s; }
+        return x.n.localeCompare(y.n, "de");
+      });
+      var html = "";
+      for (var i = 0; i < items.length; i++) {
+        var f = items[i];
+        html += '<article class="fcard">';
+        html += "<h3>" + esc(f.n) + "</h3>";
+        html += '<p class="fmeta"><span>' + esc(f.a) + "</span>" + boxes(f.s) +
+          "<span>Stärke " + f.s + " von 5</span></p>";
+        html += "<p><b>Warum er bremst.</b> " + esc(f.w) + "</p>";
+        html += "<p><b>Harte Zahl.</b> " + esc(f.h) + "</p>";
+        html += "<p><b>Was helfen könnte.</b> " + esc(f.l) + "</p>";
+        html += '<p class="src">' + srcLine(f.src) + "</p>";
+        html += "</article>";
+      }
+      list.innerHTML = html;
+      if (countEl) {
+        countEl.textContent = fmt(items.length) + (items.length === 1 ? " Eintrag" : " Einträge") +
+          (fstate.area === "alle" ? "" : " in " + fstate.area);
+      }
+    };
+
+    Array.prototype.slice.call(document.querySelectorAll("[data-filter]")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        fstate.area = b.getAttribute("data-filter");
+        Array.prototype.slice.call(document.querySelectorAll("[data-filter]")).forEach(function (x) {
+          x.setAttribute("aria-pressed", x === b ? "true" : "false");
+        });
+        render();
+      });
+    });
+    Array.prototype.slice.call(document.querySelectorAll("[data-sortby]")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        fstate.sort = b.getAttribute("data-sortby");
+        Array.prototype.slice.call(document.querySelectorAll("[data-sortby]")).forEach(function (x) {
+          x.setAttribute("aria-pressed", x === b ? "true" : "false");
+        });
+        render();
+      });
+    });
+    render();
+  }
+
+  /* Schließgrad-Rechner */
+  var cClose = document.getElementById("cClose");
+  if (cClose) {
+    var CLOSE = [0.90, 0.96, 0.99, 0.999, 0.9999, 1];
+    var CLOSELABEL = ["90 %", "96 %", "99 %", "99,9 %", "99,99 %", "100 %"];
+    var cCloseOut = document.getElementById("cCloseOut");
+    var cTau = document.getElementById("cTau");
+    var cTauOut = document.getElementById("cTauOut");
+    var cSup = document.getElementById("cSup");
+    var cSupOut = document.getElementById("cSupOut");
+    var cGrow = document.getElementById("cGrow");
+    var cGrowOut = document.getElementById("cGrowOut");
+    var cTarget = document.getElementById("cTarget");
+    var cYears = document.getElementById("cYears");
+    var cWhen = document.getElementById("cWhen");
+    var cWhat = document.getElementById("cWhat");
+    var chart = document.getElementById("cChart");
+    var cs = {};
+
+    var readState = function () {
+      cs.idx = parseInt(cClose.value, 10);
+      cs.c = CLOSE[cs.idx];
+      cs.tau = parseFloat(cTau.value);
+      cs.s0 = Math.pow(10, 3 + (parseFloat(cSup.value) / 1000) * 4);
+      cs.g = parseFloat(cGrow.value) / 100;
+      cs.tgtKg = parseFloat(cTarget.value);
+      cs.tgtT = cs.tgtKg / 1000;
+    };
+
+    var binding = function (m, t) {
+      var rExp = m * Math.LN2 / cs.tau;
+      if (cs.c >= 1) { return true; }
+      var rSup = cs.s0 * Math.exp(cs.g * t) / (1 - cs.c);
+      return rExp <= rSup;
+    };
+
+    var stepExact = function (m, h, t) {
+      var mExp = m * Math.pow(2, h / cs.tau);
+      if (cs.c >= 1) { return { m: mExp, exp: true }; }
+      var add;
+      if (cs.g === 0) {
+        add = cs.s0 * h / (1 - cs.c);
+      } else {
+        add = cs.s0 * Math.exp(cs.g * t) * (Math.exp(cs.g * h) - 1) / ((1 - cs.c) * cs.g);
+      }
+      if (mExp <= m + add) { return { m: mExp, exp: true }; }
+      return { m: m + add, exp: false };
+    };
+
+    var solve = function () {
+      var m = 100;
+      var t = 0;
+      var lastExp = true;
+      var guard = 0;
+      while (t < 2000 && m < cs.tgtT && guard < 400000) {
+        var h = (t < 50) ? 0.02 : (t < 500 ? 0.1 : 1);
+        var r = stepExact(m, h, t);
+        lastExp = r.exp;
+        if (r.m >= cs.tgtT) {
+          var frac = (cs.tgtT - m) / (r.m - m);
+          t += h * Math.max(0, Math.min(1, frac));
+          m = cs.tgtT;
+          break;
+        }
+        m = r.m;
+        t += h;
+        guard++;
+      }
+      if (m >= cs.tgtT * (1 - 1e-12)) {
+        return { t: t, exp: lastExp };
+      }
+      if (binding(m, t)) {
+        return { t: t + cs.tau * Math.log2(cs.tgtT / m), exp: true };
+      }
+      if (cs.g === 0) {
+        return { t: t + (cs.tgtT - m) * (1 - cs.c) / cs.s0, exp: false };
+      }
+      var et = Math.exp(cs.g * t);
+      return { t: t + Math.log(1 + (cs.tgtT - m) * (1 - cs.c) * cs.g / (cs.s0 * et)) / cs.g, exp: false };
+    };
+
+    var series = function (tmax, n) {
+      var m = 100, t = 0, out = [[0, m]];
+      var sdt = Math.max(0.005, Math.min(0.02, cs.tau / 20));
+      var nextT = tmax / n, k = 1, guard = 0;
+      while (t < tmax - 1e-9 && m < cs.tgtT && guard < 400000) {
+        var h = Math.min(sdt, tmax - t);
+        var r = stepExact(m, h, t);
+        m = Math.min(r.m, cs.tgtT);
+        t += h;
+        guard++;
+        while (k <= n && t >= nextT - 1e-9) {
+          out.push([nextT, m]);
+          k++;
+          nextT = k * tmax / n;
+        }
+      }
+      while (k <= n) {
+        out.push([k * tmax / n, m]);
+        k++;
+      }
+      return out;
+    };
+
+    var draw = function () {
+      if (!chart) { return; }
+      var w = chart.clientWidth || 600;
+      var h = 240;
+      var dpr = window.devicePixelRatio || 1;
+      chart.width = Math.round(w * dpr);
+      chart.height = Math.round(h * dpr);
+      var ctx = chart.getContext("2d");
+      if (!ctx) { return; }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, w, h);
+      ctx.font = "12px " + FONT;
+      ctx.textBaseline = "alphabetic";
+
+      var res = solve();
+      var tmax = Math.min(res.t, 300);
+      if (!(tmax > 0)) { tmax = 1; }
+      var pts = series(tmax, 240);
+
+      var pad = { l: 62, r: 14, t: 20, b: 32 };
+      var pw = w - pad.l - pad.r;
+      var ph = h - pad.t - pad.b;
+      var lo = 5;
+      var hi = Math.log10(cs.tgtKg);
+      if (hi - lo < 2) { hi = lo + 2; }
+
+      var X = function (t) { return pad.l + (t / tmax) * pw; };
+      var Y = function (kg) {
+        var v = (Math.log10(Math.max(kg, 1)) - lo) / (hi - lo);
+        return pad.t + (1 - v) * ph;
+      };
+
+      ctx.strokeStyle = "#e2ddd3";
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(pad.l, pad.t);
+      ctx.lineTo(pad.l, pad.t + ph);
+      ctx.lineTo(pad.l + pw, pad.t + ph);
+      ctx.stroke();
+
+      ctx.fillStyle = "#66625a";
+      var stepY = (hi - lo) > 12 ? 5 : ((hi - lo) > 6 ? 2 : 1);
+      var ticks = [];
+      for (var e = Math.ceil(lo); e <= Math.floor(hi); e += stepY) { ticks.push(e); }
+      if (ticks.length === 0 || ticks[ticks.length - 1] !== Math.floor(hi)) { ticks.push(Math.floor(hi)); }
+
+      ctx.textAlign = "right";
+      for (var i = 0; i < ticks.length; i++) {
+        var yy = Y(Math.pow(10, ticks[i]));
+        ctx.strokeStyle = "#efece4";
+        ctx.beginPath();
+        ctx.moveTo(pad.l + 1, yy);
+        ctx.lineTo(pad.l + pw, yy);
+        ctx.stroke();
+        ctx.fillStyle = "#66625a";
+        ctx.fillText("10" + uniSup(ticks[i]), pad.l - 7, yy + 4);
+      }
+
+      ctx.textAlign = "center";
+      var xt = [0, tmax / 2, tmax];
+      for (var j = 0; j < xt.length; j++) {
+        var label = (xt[j] === 0) ? "0" : fmt(xt[j], xt[j] < 10 ? 1 : 0);
+        ctx.fillText(label, X(xt[j]), pad.t + ph + 16);
+      }
+      ctx.textAlign = "right";
+      ctx.fillText("Jahre", pad.l + pw, pad.t + ph + 29);
+
+      ctx.textAlign = "left";
+      ctx.fillStyle = "#66625a";
+      ctx.fillText("kg", pad.l, pad.t - 7);
+
+      var ty = Y(cs.tgtKg);
+      ctx.strokeStyle = "#a9a29a";
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(pad.l, Math.max(ty, pad.t + 1));
+      ctx.lineTo(pad.l + pw, Math.max(ty, pad.t + 1));
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.fillStyle = "#66625a";
+      ctx.textAlign = "right";
+      var mass = cs.tgtKg;
+      var mant = mass / Math.pow(10, Math.round(Math.log10(mass)));
+      var texp = Math.round(Math.log10(mass));
+      if (mant > 9.95) { mant = 1; texp = texp + 1; }
+      ctx.fillText("Ziel " + fmt(mant, 1) + " × 10" + uniSup(texp) + " kg", pad.l + pw, pad.t - 7);
+
+      ctx.strokeStyle = "#211f1b";
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      for (var p = 0; p < pts.length; p++) {
+        var px = X(pts[p][0]);
+        var py = Y(pts[p][1] * 1000);
+        if (p === 0) { ctx.moveTo(px, py); } else { ctx.lineTo(px, py); }
+      }
+      ctx.stroke();
+
+      var mid = pts[Math.floor(pts.length * 0.4)];
+      var lx = X(mid[0]) + 8;
+      var ly = Y(mid[1] * 1000) - 8;
+      ctx.fillStyle = "#211f1b";
+      ctx.textAlign = "left";
+      if (lx + 110 > pad.l + pw) { lx = X(mid[0]) - 8; ctx.textAlign = "right"; }
+      if (ly < pad.t + 12) { ly = pad.t + 12; }
+      ctx.fillText("Masse der Fabrik", lx, ly);
+    };
+
+    var updateC = function () {
+      readState();
+      cCloseOut.textContent = CLOSELABEL[cs.idx];
+      var tauNum = Math.round(cs.tau * 100) / 100;
+      cTauOut.textContent = fmt(cs.tau, (tauNum % 1 === 0) ? 0 : (cs.tau < 1 ? 2 : 1)) + (cs.tau === 1 ? " Jahr" : " Jahre");
+      cSupOut.textContent = fmt(Math.round(cs.s0), 0) + " t/Jahr";
+      cGrowOut.textContent = fmt(cs.g * 100, 0) + " %";
+      var res = solve();
+      cYears.innerHTML = (res.t < 100) ? (fmt(res.t, 1) + " Jahre") : years(res.t);
+      cWhen.innerHTML = yearOf(res.t);
+      cWhat.textContent = res.exp ? "die Fabrik selbst" : "der Nachschub von der Erde";
+      draw();
+    };
+
+    cClose.addEventListener("input", updateC);
+    cTau.addEventListener("input", updateC);
+    cSup.addEventListener("input", updateC);
+    cGrow.addEventListener("input", updateC);
+    cTarget.addEventListener("change", updateC);
+
+    Array.prototype.slice.call(document.querySelectorAll("[data-scenario]")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        var k = b.getAttribute("data-scenario");
+        cTarget.value = "2.9e20";
+        if (k === "heute") {
+          cClose.value = "1"; cTau.value = "1"; cSup.value = "126"; cGrow.value = "0";
+        } else if (k === "starship") {
+          cClose.value = "2"; cTau.value = "1"; cSup.value = "750"; cGrow.value = "10";
+        } else {
+          cClose.value = "5"; cTau.value = "1"; cSup.value = "126"; cGrow.value = "0";
+        }
+        updateC();
+      });
+    });
+
+    var rt;
+    window.addEventListener("resize", function () {
+      clearTimeout(rt);
+      rt = setTimeout(draw, 150);
+    });
+
+    updateC();
+  }
+})();
+</script>
+</body>
+</html>

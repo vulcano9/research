@@ -1,0 +1,542 @@
+[
+ {
+  "title": "Energy Institute releases 2026 Statistical Review of World Energy",
+  "url": "https://dieselnet.com/news/2026/07energyreview.php",
+  "local": "sources/A_dieselnet_ei2026.md"
+ },
+ {
+  "title": "IEEJ: EI統計に見る2025年の国際エネルギー情勢 (PDF)",
+  "url": "https://eneken.ieej.or.jp/data/13392.pdf",
+  "local": "sources/A_ieej_ei2026_consumption.pdf"
+ },
+ {
+  "title": "EI Statistical Review of World Energy 2025 (Volltext-PDF, KPMG-Spiegel)",
+  "url": "https://assets.kpmg.com/content/dam/kpmgsites/sg/pdf/2025/08/2025-statistical-review-of-world-energy.pdf",
+  "local": "sources/A_ei_statistical_review_2025_kpmg.pdf"
+ },
+ {
+  "title": "Energy Institute Statistical Review 2026 – Datensatzbeschreibung",
+  "url": "https://michaelminn.net/tutorials/data/2026-ei-statistical-review.html",
+  "local": "sources/A_minn_ei2026.md"
+ },
+ {
+  "title": "Waste Heat and Habitability, arXiv:2409.06737",
+  "url": "https://arxiv.org/html/2409.06737v1",
+  "local": "sources/A_waste_heat_habitability_2024.md"
+ },
+ {
+  "title": "Kardashev scale – Wikipedia (engl.)",
+  "url": "https://en.wikipedia.org/wiki/Kardashev_scale",
+  "local": "sources/A_wikipedia_kardashev.md"
+ },
+ {
+  "title": "Kardaschow-Skala – Wikipedia (dt.)",
+  "url": "https://de.wikipedia.org/wiki/Kardaschow-Skala",
+  "local": "sources/A_wikipedia_kardashev_de.md"
+ },
+ {
+  "title": "Galactic-Scale Energy, Do the Math",
+  "url": "https://dothemath.ucsd.edu/2011/07/galactic-scale-energy",
+  "local": "sources/A_murphy_galactic_energy.md"
+ },
+ {
+  "title": "Integrating anthropogenic heat flux with global climate models (PDF)",
+  "url": "https://flanner.engin.umich.edu/wp-content/uploads/sites/544/2021/09/ppr_ener.pdf",
+  "local": "sources/A_flanner_2009_ahf.pdf"
+ },
+ {
+  "title": "Chaisson, Long-Term Global Heating from Energy Usage, Eos 89(28), 2008",
+  "url": "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2008EO280001",
+  "local": "sources/A_chaisson_2008_eos.pdf"
+ },
+ {
+  "title": "Tritium: A Few Kilograms Can Make or Break Nuclear Fusion (Kleinman Center)",
+  "url": "https://kleinmanenergy.upenn.edu/commentary/blog/tritium-a-few-kilograms-can-make-or-break-nuclear-fusion",
+  "local": "sources/A_tritium_kleinman.md"
+ },
+ {
+  "title": "ITER Engineering Basis Handbook, Vol.1 Ch.9 „Gaps to fill beyond ITER\" (PDF)",
+  "url": "https://www.iter.org/sites/default/files/media/2026-02/vol.1_ch.09_gaps_to_fill_beyond_iter_e5ynb7.pdf",
+  "local": "sources/A_iter_handbook_ch9_tritium.pdf"
+ },
+ {
+  "title": "Overview and Current Status of the IFMIF-DONES Accelerator Systems, LINAC2026 (PDF)",
+  "url": "https://indico.jacow.org/event/117/contributions/15405/attachments/2544/9176/WE1A002-Ivan_Podadera.pdf",
+  "local": "sources/A_dones_linac2026.md"
+ },
+ {
+  "title": "Fusion Supply Chain Report (SCSP, Dez 2025, PDF)",
+  "url": "https://www.scsp.ai/wp-content/uploads/2025/12/Fusion-Supply-Chain-Report.pdf",
+  "local": "sources/A_fusion_supply_chain_2025.pdf"
+ },
+ {
+  "title": "REBCO Superconducting Tape for Fusion Magnets Market 2026",
+  "url": "https://growthmarketreports.com/report/rebco-superconducting-tape-for-fusion-magnets-market",
+  "local": "sources/A_rebco_market.md"
+ },
+ {
+  "title": "ITER – Few lines (Baseline-Update)",
+  "url": "https://www.iter.org/few-lines",
+  "local": "sources/A_iter_baseline.md"
+ },
+ {
+  "title": "How CFS will rev up our SPARC tokamak",
+  "url": "https://blog.cfs.energy/how-cfs-will-rev-up-our-sparc-tokamak-for-its-q1-fusion-moment/",
+  "local": "sources/A_sparc_cfs.md"
+ },
+ {
+  "title": "Helion Energy: Full Guide to Polaris, Orion, and Microsoft PPA",
+  "url": "https://www.insidedeeptech.com/helion-energy-polaris-orion-fusion-full-guide/",
+  "local": "sources/A_helion_guide.md"
+ },
+ {
+  "title": "Global solar additions hit 690 GW in 2025 (pv magazine)",
+  "url": "https://www.pv-magazine.com/2026/09/28/global-solar-additions-hit-690-gw-in-2025",
+  "local": "sources/A_pvmag_690gw.md"
+ },
+ {
+  "title": "Swanson's law – Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Swanson%27s_law",
+  "local": "sources/A_swanson.md"
+ },
+ {
+  "title": "World Silver Survey 2026 (PDF)",
+  "url": "https://silverinstitute.org/wp-content/uploads/2026/04/World-Silver-Survey-2026.pdf",
+  "local": "sources/A_world_silver_survey_2026.pdf"
+ },
+ {
+  "title": "IEA-PVPS T12: Material Flows for Silicon-based PV (PDF)",
+  "url": "https://iea-pvps.org/wp-content/uploads/2026/09/IEA-PVPS-T12-34-2026-EXEC-SUMM-Material-Flows-PV.pdf",
+  "local": "sources/A_iea_pvps_material_flows_2026.pdf"
+ },
+ {
+  "title": "China's Solar Industry Is in Upheaval (CSIS)",
+  "url": "https://www.csis.org/analysis/chinas-solar-industry-upheaval-effects-will-be-global",
+  "local": "sources/A_csis_china_solar.md"
+ },
+ {
+  "title": "Queued Up: 2025 Edition (PDF, LBNL)",
+  "url": "https://emp.lbl.gov/sites/default/files/2025-12/Queued%20Up%202025%20Edition%20-%2012.15.2025.pdf",
+  "local": "sources/A_lbnl_queued_up_2025.pdf"
+ },
+ {
+  "title": "Transformer lead times 2026 – Tracker",
+  "url": "http://transformerleadtimes.com/?class=dist",
+  "local": "sources/A_transformer_leadtimes.md"
+ },
+ {
+  "title": "World Energy Investment 2026 (IEA, PDF)",
+  "url": "https://iea.blob.core.windows.net/assets/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf",
+  "local": "sources/A_iea_wei_2026.pdf"
+ },
+ {
+  "title": "Who enriches uranium (NuclearChain, Daten Aug. 2026)",
+  "url": "https://www.nuclearchain.net/fuel/enrichment",
+  "local": "sources/A_enrichment_nuclearchain.md"
+ },
+ {
+  "title": "SMR Buyers Face a Fuel Supply Still Under Construction",
+  "url": "https://www.environmentenergyleader.com/articles/45474-smr-buyers-face-a-fuel-supply-still-under-construction",
+  "local": "sources/A_haleu_eel.md"
+ },
+ {
+  "title": "NASA/NTRS: The Impact of Lower Launch Cost on Space Life Support (2018)",
+  "url": "https://ntrs.nasa.gov/api/citations/20180007067/downloads/20180007067.pdf",
+  "local": "sources/B_nasa_eclss.md"
+ },
+ {
+  "title": "Wikipedia: Criticism of the Space Shuttle program",
+  "url": "https://en.wikipedia.org/wiki/Criticism_of_the_Space_Shuttle_program",
+  "local": "sources/B_shuttle_cost_wiki.md"
+ },
+ {
+  "title": "Flight Atlas: Launch cost per kg",
+  "url": "https://www.flightatlas.org/launch-cost-per-kg",
+  "local": "sources/B_flightatlas_cost.md"
+ },
+ {
+  "title": "New Space Economy: How Accurate Were Musk's $/kg Claims? (21.6.2026)",
+  "url": "https://newspaceeconomy.ca/2026/06/21/how-accurate-were-elon-musks-falcon-9-and-starship-kg-claims",
+  "local": "sources/B_musk_kg_claims.md"
+ },
+ {
+  "title": "Wikipedia: Falcon Heavy",
+  "url": "https://en.wikipedia.org/wiki/Falcon_Heavy",
+  "local": "sources/B_falcon_heavy_wiki.md"
+ },
+ {
+  "title": "OrbitalIntel: Starship Launch Cost (10.9.2026)",
+  "url": "https://www.orbitalintel.org/launch/starship-launch-cost/",
+  "local": "sources/B_starship_cost.md"
+ },
+ {
+  "title": "TIKR: Musk — Starship's Fuel Bill Below $500k (23.11.2026)",
+  "url": "https://www.tikr.com/blog/musk-starships-fuel-bill-will-drop-below-500k-a-flight-with-payload-over-200-tons",
+  "local": "sources/B_tikr_musk_fuel.md"
+ },
+ {
+  "title": "NextBigFuture (19.1.2024), zitiert PayloadSpace",
+  "url": "https://www.nextbigfuture.com/2024/01/how-will-spacex-bring-the-cost-to-space-down-to-10-per-kilogram-from-over-1000-per-kilogram.html",
+  "local": "sources/B_nbf_10dollar.md"
+ },
+ {
+  "title": "AGI Hunt: ARK projects Starship marginal launch cost (21.11.2026)",
+  "url": "https://agihunt.info/en/p/1a1fe7b0d5bb1fb084e9d3ae749",
+  "local": "sources/B_ark_starship.md"
+ },
+ {
+  "title": "Wikipedia: SpaceX Starship flight tests",
+  "url": "https://en.wikipedia.org/wiki/SpaceX_Starship_flight_tests",
+  "local": "sources/B_starship_flights_wiki.md"
+ },
+ {
+  "title": "Spaceflight Now (13.11.2026)",
+  "url": "https://spaceflightnow.com/2026/11/13/live-coverage-starship-flight-15-attempts-to-recover-full-vehicle-in-double-launch-pad-catch",
+  "local": "sources/B_flight15.md"
+ },
+ {
+  "title": "Wikipedia: Starship Propellant Transfer Demonstration",
+  "url": "https://en.wikipedia.org/wiki/Starship_Propellant_Transfer_Demonstration",
+  "local": "sources/B_prop_transfer_wiki.md"
+ },
+ {
+  "title": "Ars Technica (Nov. 2026)",
+  "url": "https://arstechnica.com/space/2026/11/nasas-new-moon-plan-is-taking-shape-but-some-big-questions-remain/",
+  "local": "sources/B_ars_artemis.md"
+ },
+ {
+  "title": "Exponential Tracker / GCAT (McDowell)",
+  "url": "https://exponentialtracker.com/curve/payload_mass_to_orbit",
+  "local": "sources/B_mass_to_orbit.md"
+ },
+ {
+  "title": "Flight Atlas 2025",
+  "url": "https://www.flightatlas.org/history/2025/statistics",
+  "local": "sources/B_flightatlas_stats.md"
+ },
+ {
+  "title": "Flight Atlas 2026",
+  "url": "https://www.flightatlas.org/history/2026/statistics",
+  "local": "sources/B_stats_2026.md"
+ },
+ {
+  "title": "Wikipedia: Delta-v budget",
+  "url": "https://en.wikipedia.org/wiki/Delta-v_budget",
+  "local": "sources/B_wikipedia_deltav.md"
+ },
+ {
+  "title": "Viability of a Dyson Swarm (arXiv 2109.11443)",
+  "url": "https://arxiv.org/abs/2109.11443",
+  "local": "sources/B_dyson_viability.md"
+ },
+ {
+  "title": "Space Daily (27.8.2026)",
+  "url": "https://spacedaily.com/t-starship-large-scale-orbital-refuelling-mars",
+  "local": "sources/B_spacedaily_refuel.md"
+ },
+ {
+  "title": "Vester: How xenon is produced (13.10.2026), zitiert USGS/DERA",
+  "url": "https://vester.si/our-elements/elements/xenon/production",
+  "local": "sources/B_xenon_production.md"
+ },
+ {
+  "title": "Procurement Resource: Xenon Price Trend (Aug. 2026)",
+  "url": "https://www.procurementresource.com/resource-center/xenon-price-trends",
+  "local": "sources/B_xenon_price.md"
+ },
+ {
+  "title": "NSS: L5 News Mass Driver Update",
+  "url": "https://nss.org/l5-news-mass-driver-update/",
+  "local": "sources/B_massdriver_nss.md"
+ },
+ {
+  "title": "Wikipedia: Space elevator",
+  "url": "https://en.wikipedia.org/wiki/Space_elevator",
+  "local": "sources/B_space_elevator_wiki.md"
+ },
+ {
+  "title": "Federal Register, Notice of Intent PEIS (14.10.2026)",
+  "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-14/html/2026-20963.htm",
+  "local": "sources/B_faa_peis.md"
+ },
+ {
+  "title": "ESA: Space Environment Report 2025",
+  "url": "https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025",
+  "local": "sources/B_esa_env_2025.md"
+ },
+ {
+  "title": "New Scientist (23.1.2026)",
+  "url": "https://www.newscientist.com/article/2512470-spacexs-starlink-dodged-300000-satellite-collisions-in-2025/",
+  "local": "sources/B_starlink_maneuvers.md"
+ },
+ {
+  "title": "Orbital Radar (1.12.2026)",
+  "url": "https://orbitalradar.com/space-economy/launch-cost-trends",
+  "local": "sources/B_launch_cost_radar.md"
+ },
+ {
+  "title": "Wikipedia: Health threat from cosmic rays",
+  "url": "https://en.wikipedia.org/wiki/Health_threat_from_cosmic_rays",
+  "local": "sources/B_cosmic_rays_wiki.md"
+ },
+ {
+  "title": "ESA ECLSS Factsheet",
+  "url": "https://wsn.spaceflight.esa.int/docs/Factsheets/30%20ECLSS%20LR.pdf",
+  "local": "sources/B_esa_eclss.md"
+ },
+ {
+  "title": "What are the claims/arguments made in Eternity in Six Hours?",
+  "url": "https://www.lesswrong.com/posts/gYRsmb9dPreur626t/what-are-the-claims-arguments-made-in-eternity-in-six-hours",
+  "local": "sources/C_lesswrong_eternity.md"
+ },
+ {
+  "title": "How to build a Dyson sphere in five (relatively) easy steps",
+  "url": "https://gizmodo.com/how-to-build-a-dyson-sphere-in-five-relatively-easy-s-5902205",
+  "local": "sources/C_gizmodo_dyson.md"
+ },
+ {
+  "title": "Mercurial Dyson",
+  "url": "https://github.com/RokoMijic/MercurialDyson/blob/main/written_report.md",
+  "local": "sources/C_mercurial_dyson.md"
+ },
+ {
+  "title": "Kinematic Self-Replicating Machines, §3.13.2.2",
+  "url": "http://www.molecularassembler.com/KSRM/3.13.2.2.htm",
+  "local": "sources/C_ksrm_seed_100t.md"
+ },
+ {
+  "title": "KSRM §5.6",
+  "url": "http://www.molecularassembler.com/KSRM/5.6.htm",
+  "local": "sources/C_ksrm_closure.md"
+ },
+ {
+  "title": "Wikipedia: Self-replicating machine",
+  "url": "https://en.wikipedia.org/wiki/Self-replicating_machine",
+  "local": "sources/C_wiki_self_replicating.md"
+ },
+ {
+  "title": "KSRM §3.15",
+  "url": "http://www.molecularassembler.com/KSRM/3.15.htm",
+  "local": "sources/C_ksrm_auxons.md"
+ },
+ {
+  "title": "Lunar Rocks and Soils from Apollo Missions (NASA JSC)",
+  "url": "https://curator.jsc.nasa.gov/lunar/",
+  "local": "sources/C_apollo_382kg.md"
+ },
+ {
+  "title": "ISAS: 約5.4グラム",
+  "url": "https://www.isas.jaxa.jp/topics/002526.html",
+  "local": "sources/C_hayabusa2_54g.md"
+ },
+ {
+  "title": "NASA Announces OSIRIS-REx Bulk Sample Mass",
+  "url": "https://science.nasa.gov/blogs/osiris-rex/2024/02/15/nasa-announces-osiris-rex-bulk-sample-mass",
+  "local": "sources/C_osirisrex_mass.md"
+ },
+ {
+  "title": "The Space Review: The new wave of asteroid mining ventures",
+  "url": "http://thespacereview.com/article/4955/1",
+  "local": "sources/C_spacereview_asteroid_mining.md"
+ },
+ {
+  "title": "How the asteroid-mining bubble burst",
+  "url": "https://www.technologyreview.com/2019/06/26/134510/asteroid-mining-bubble-burst-history",
+  "local": "sources/C_techreview_asteroid_bubble.md"
+ },
+ {
+  "title": "AstroForge Explained",
+  "url": "https://www.orbitalintel.org/technology/astroforge-explained",
+  "local": "sources/C_astroforge_2026_status.md"
+ },
+ {
+  "title": "Odin't: A Complete Debrief",
+  "url": "https://www.astroforge.com/updates-collection/odint-mission-debrief",
+  "local": "sources/C_astroforge_odin.md"
+ },
+ {
+  "title": "How NASA's MOXIE made oxygen on Mars",
+  "url": "https://scienceblog.com/d-for-the-first-time-in-history-oxygen-was-produced-on-the-surface-of-another-planet-not-by-astronauts-but-by-a-toaster-sized-nasa-device-aboard-the-perseverance-rover-running-quietly-betwe",
+  "local": "sources/C_moxie_122g.md"
+ },
+ {
+  "title": "From moon dust to moon colonies (AIAA)",
+  "url": "https://aerospaceamerica.aiaa.org/departments/from-moon-dust-to-moon-colonies/",
+  "local": "sources/C_aiaa_moondust.md"
+ },
+ {
+  "title": "What is Nasa's Artemis III mission? – BBC, 27.10.2026",
+  "url": "https://www.bbc.com/news/articles/cr5j40ezgz4o",
+  "local": "sources/C_bbc_artemis3.md"
+ },
+ {
+  "title": "China – USGS National Minerals Information Center",
+  "url": "https://www.usgs.gov/centers/national-minerals-information-center/china",
+  "local": "sources/C_usgs_china_99_gallium.md"
+ },
+ {
+  "title": "Rare Earth Elements – IEA Executive Summary",
+  "url": "https://www.iea.org/reports/rare-earth-elements/executive-summary",
+  "local": "sources/C_iea_rare_earth_summary.md"
+ },
+ {
+  "title": "Global Critical Minerals Outlook 2025 – Executive Summary",
+  "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/executive-summary",
+  "local": "sources/C_iea_critical_minerals_2025.md"
+ },
+ {
+  "title": "European Ga, Ge prices surge (Argus, 28.07.2025)",
+  "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2714854-european-ga-ge-prices-surge-on-supply-squeeze",
+  "local": "sources/C_argus_gallium_prices.md"
+ },
+ {
+  "title": "Global Critical Minerals Outlook 2025 – Overview",
+  "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2025/overview-of-outlook-for-key-minerals",
+  "local": "sources/C_iea_overview_minerals.md"
+ },
+ {
+  "title": "What is Helium-3 and could we get it from the moon? – BBC",
+  "url": "https://www.bbc.com/news/articles/ce8jmg2e4kro",
+  "local": "sources/C_bbc_helium3.md"
+ },
+ {
+  "title": "Material processed in orbit return to Earth in Varda capsule – The Register",
+  "url": "https://www.theregister.com/offbeat/2024/02/23/material-processed-in-orbit-return-to-earth-in-varda-capsule/400979",
+  "local": "sources/C_register_varda_w1.md"
+ },
+ {
+  "title": "2 spacecraft in orbit and 8 more coming soon – Space.com",
+  "url": "https://www.space.com/space-exploration/launches-spacecraft/2-spacecraft-in-orbit-and-8-more-coming-soon-varda-has-big-plans-for-in-space-manufacturing",
+  "local": "sources/C_varda_spacecom.md"
+ },
+ {
+  "title": "Additive Manufacturing Facility Celebrates One Year",
+  "url": "https://rdw.com/newsroom/additive-manufacturing-facility-celebrates-one-year-anniversary-operating-aboard-international-space-station",
+  "local": "sources/C_redwire_amf.md"
+ },
+ {
+  "title": "Chang'e 5 – Wikipedia (1.731 g Mondproben)",
+  "url": "https://en.wikipedia.org/wiki/Chang%27e_5",
+  "local": "sources/C_change5_wiki.md"
+ },
+ {
+  "title": "Chang'e 6 – Wikipedia (1.935,3 g Mondproben, Rückseite)",
+  "url": "https://en.wikipedia.org/wiki/Chang%27e_6",
+  "local": "sources/C_change6_wiki.md"
+ },
+ {
+  "title": "Moon rock – Wikipedia (Luna-Sonden: 301 g)",
+  "url": "https://en.wikipedia.org/wiki/Moon_rock",
+  "local": "sources/C_moon_rock_wiki.md"
+ },
+ {
+  "title": "ASML Annual Report 2025",
+  "url": "https://ourbrand.asml.com/m/6ea363f69344ebd4/original/asml-2025-annual-report-based-on-ifrs.pdf",
+  "local": "sources/D_asml_ar2025_auszug.txt"
+ },
+ {
+  "title": "CNBC, 22.05.2025",
+  "url": "https://www.cnbc.com/2025/05/22/exclusive-look-at-high-na-asmls-new-400-million-chipmaking-colossus.html",
+  "local": "sources/D_asml_highna_cnbc.md"
+ },
+ {
+  "title": "Taiwan and the chip supply chain (Auswertung von TSMC-20-F und Annual Report 2025)",
+  "url": "https://safeguard.sh/resources/blog/taiwan-semiconductor-supply-chain-what-tsmc-filings-say-2026",
+  "local": "sources/D_tsmc_taiwan_share.md"
+ },
+ {
+  "title": "IEA, Energy and AI — Executive Summary",
+  "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+  "local": "sources/D_iea_energy_ai.md"
+ },
+ {
+  "title": "Humanoid robot shipments by company, 2025 und H1 2026 (Embodied Wire, 21.11.2026)",
+  "url": "https://embodiedwire.com/humanoid-shipments-by-company",
+  "local": "sources/D_humanoid_shipments_2026.md"
+ },
+ {
+  "title": "Humanoid Robots 2026 (FutureX Capital, Stand 11.10.2026)",
+  "url": "https://futurex.capital/en/ai-lab/reports/embodied-ai-humanoid-robots-2026",
+  "local": "sources/D_humanoid_futurex.md"
+ },
+ {
+  "title": "NASA, Mars Communications Disruption and Delay (2023)",
+  "url": "https://ntrs.nasa.gov/api/citations/20230012950/downloads/Mars%20Communications%20Disruption%20and%20Delay.pdf",
+  "local": "sources/D_mars_delay_nasa.md"
+ },
+ {
+  "title": "NASA, HPSC-Projektseite",
+  "url": "https://www.nasa.gov/game-changing-development-projects/high-performance-spaceflight-computing-hpsc",
+  "local": "sources/D_hpsc_nasa_page.md"
+ },
+ {
+  "title": "Freitas & Merkle, Kinematic Self-Replicating Machines, Kap. 5.2",
+  "url": "http://www.molecularassembler.com/KSRM/5.2.htm",
+  "local": "sources/C_ksrm_replication_time.md"
+ },
+ {
+  "title": "IEEE Spectrum, Why Thermodynamics Rules Future Orbital Data Centers",
+  "url": "https://spectrum.ieee.org/orbital-data-centers-heat",
+  "local": "sources/D_ieee_orbital_heat.md"
+ },
+ {
+  "title": "NASA, ISS ATCS Overview",
+  "url": "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+  "local": "sources/D_iss_atcs_nasa.md"
+ },
+ {
+  "title": "Google Research Blog",
+  "url": "https://research.google/blog/exploring-a-space-based-scalable-ai-infrastructure-system-design/",
+  "local": "sources/D_suncatcher_blog.md"
+ },
+ {
+  "title": "Starcloud",
+  "url": "https://www.starcloud.com/",
+  "local": "sources/D_starcloud_site.md"
+ },
+ {
+  "title": "Comparative Benchmarking Analysis of Next-Generation Space Processors (IEEE/NSF SHREC, 2019)",
+  "url": "https://www.nsf-shrec.org/sites/default/files/2024-03/Comparative_Benchmarking_Analysis_of_Next-Generation_Space_Processors-1.pdf",
+  "local": "sources/D_space_processors_benchmark.md"
+ },
+ {
+  "title": "Space Foundation, The State of the Global Space Economy 2026",
+  "url": "https://www.spacefoundation.org/wp-content/uploads/2026/07/SF-GSE-REPORT-2026.V2.-FOR-RELEASE.pdf",
+  "local": "sources/D_spacefoundation_gse2026.md"
+ },
+ {
+  "title": "World Bank, GDP 2025",
+  "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038130/DR0046441/GDP.pdf",
+  "local": "sources/D_worldbank_gdp2025.md"
+ },
+ {
+  "title": "UNOOSA, Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space",
+  "url": "https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties/outerspacetreaty.html",
+  "local": "sources/D_ost_unoosa.md"
+ },
+ {
+  "title": "51 U.S.C. § 51303 (govinfo)",
+  "url": "https://www.govinfo.gov/content/pkg/USCODE-2015-title51/html/USCODE-2015-title51-subtitleV-chap513.htm",
+  "local": "sources/D_spaceact_51303.md"
+ },
+ {
+  "title": "NASA, 28.09.2026",
+  "url": "https://www.nasa.gov/news-release/nasa-celebrates-as-artemis-accords-surpasses-75-signatories",
+  "local": "sources/D_artemis_75_nasa.md"
+ },
+ {
+  "title": "KeepTrack, Stand 28.11.2026",
+  "url": "https://keeptrack.space/starlink-satellite-count",
+  "local": "sources/D_starlink_count.md"
+ },
+ {
+  "title": "Robin Hanson, The Great Filter — Are We Almost Past It? (15.09.1998)",
+  "url": "https://mason.gmu.edu/~rhanson/greatfilter.html",
+  "local": "sources/D_hanson_greatfilter.md"
+ },
+ {
+  "title": "Hall et al., What is the Minimum EROI that a Sustainable Society Must Have? (Energies 2009)",
+  "url": "https://www.mdpi.com/1996-1073/2/1/25",
+  "local": "sources/D_eroi_minimum.md"
+ }
+]

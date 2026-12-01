@@ -8,6 +8,7 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 
 | Datum | Thema | Bericht |
 | --- | --- | --- |
+| 01.12.2026 | Was hält uns von Typ II ab? 26 Flaschenhälse auf dem Weg zur Kardaschow-Zivilisation (Energie, Raumfahrt, Fabrik im All, Chips, Recht), Kernthese Schließgrad der Selbstvermehrung, mit Wachstums-, Abwärme- und Schließgrad-Rechner und 108 Quellen | [bericht.html](researches/26.12.01_kardaschow_typ2_flaschenhaelse/bericht.html) |
 | 30.11.2026 | Wie viel API-Wert steckt in einem KI-Abo? Grafik von Priors (28.11.2026): API-Dollar pro bezahltem Dollar für Claude, Google, ChatGPT, X, Kimi, Devin, OpenCode Go und weitere, mit kurzer Leseanleitung | [bericht.html](researches/26.11.30_abo_wert_api_dollar/bericht.html) |
 | 27.11.2026 | Welche Firma steckt in meinem Lager? Ersatzteil-Detektiv (Originalteil finden oder per CAD-Agent nachbauen), KI-Patient für die Fachsprachprüfung verworfen (12 Konkurrenten), 3 Gründe fürs Scheitern mit Quellen, Auftragsrechner und 72-Stunden-Checkliste | [bericht.html](researches/26.11.27_firma_aus_dem_lager/bericht.html) |
 | 27.11.2026 | Heizhose: günstigerer Ersatz für den Lenz-Akku rcB 2000 oder neue Hose in Größe M: Lenz Heat Pants 1.0 + Heat Pack 2.0 vs. HeatPerformance ADVANCE (Produktsuche, mit Akku-Rechner) | [bericht.html](researches/26.11.27_heizhose_akku_ersatz_groesse_m/bericht.html) |
