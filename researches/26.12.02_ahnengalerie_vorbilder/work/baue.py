@@ -140,6 +140,7 @@ h1{
 .tzq p{margin:0}
 .tzq .zorig{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.02rem;color:#f0e6cf}
 .tzq .zde{font-family:Georgia,"Times New Roman",serif;font-size:.92rem;color:#bdb197;margin-top:5px}
+.tzq .zerkl{font-family:Georgia,"Times New Roman",serif;font-size:.88rem;line-height:1.5;color:#bdb197;margin-top:6px}
 .tzmeta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:9px}
 .tzname{
   appearance:none;border:0;background:none;padding:0;cursor:pointer;
@@ -225,6 +226,11 @@ h1{
 .kartenzitat p{margin:0}
 .kartenzitat .zorig{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:.97rem;line-height:1.55;color:#e4d9bf}
 .kartenzitat .zde{font-family:Georgia,"Times New Roman",serif;font-size:.9rem;line-height:1.5;color:#b4a88d;margin-top:8px}
+.kartenzitat .zerkl{font-family:Georgia,"Times New Roman",serif;font-size:.86rem;line-height:1.5;color:#a99d83;margin-top:7px}
+
+.figuren{margin-top:58px;padding-top:34px;border-top:1px solid rgba(230,200,115,.18)}
+.figurentitel{margin-bottom:6px}
+.figurerklaerung{margin:0 0 26px;color:#b4a88d;font-size:.92rem;max-width:760px;line-height:1.6}
 
 /* Frag die Galerie */
 .frag{margin-top:64px;padding-top:36px;border-top:1px solid rgba(230,200,115,.18)}
@@ -264,6 +270,8 @@ h2.abschnitt{
 .wname:hover{color:#fff2d0}
 .zcard .zorig{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:.98rem;color:#eee4cc;margin:0}
 .zcard .zde{font-family:Georgia,"Times New Roman",serif;font-size:.9rem;color:#b8ac92;margin:7px 0 0}
+.zcard .zerkl{font-family:Georgia,"Times New Roman",serif;font-size:.88rem;line-height:1.5;color:#b8ac92;margin:7px 0 0}
+.zcard .hinweis{font-size:.82rem;line-height:1.45;color:#a89c80;margin:8px 0 0}
 .zcard .quelle{font-size:.8rem;color:#a89c80;margin:10px 0 0}
 .zcard .quelle a{color:#d9bd77;text-decoration:none;border-bottom:1px solid rgba(217,189,119,.4)}
 .zcard .quelle a:hover{color:#fff2d0}
@@ -318,6 +326,7 @@ dialog#person::backdrop{background:rgba(6,9,7,.78)}
 .hauptzitat p{margin:0}
 .hauptzitat .zorig{font-family:Georgia,"Times New Roman",serif;font-size:1.16rem;line-height:1.6;color:#241d0f;font-style:italic}
 .hauptzitat .zde{font-family:Georgia,"Times New Roman",serif;font-size:1rem;line-height:1.6;color:#4a3f26;margin-top:10px}
+.hauptzitat .zerkl{font-size:.95rem;line-height:1.6;color:#5e5233;margin-top:10px}
 .hauptquelle{
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   font-size:.82rem;color:#6b5a33;margin:14px 0 0;
@@ -340,6 +349,8 @@ h3{
 }
 .zit .zorig{font-family:Georgia,"Times New Roman",serif;font-size:1rem;line-height:1.58;color:#241d0f;margin:0}
 .zit .zde{font-family:Georgia,"Times New Roman",serif;font-size:.94rem;line-height:1.56;color:#4e4429;margin:9px 0 0}
+.zit .zerkl{font-size:.9rem;line-height:1.55;color:#5e5233;margin:9px 0 0}
+.vorspann{font-size:.82em;font-weight:600;letter-spacing:.01em}
 .zit .quelle{font-size:.81rem;color:#6b5a33;margin:10px 0 0}
 .zit .quelle a{color:#6b4f14;text-decoration:none;border-bottom:1px solid rgba(107,79,20,.35);white-space:nowrap}
 .zit .hinweis{font-size:.81rem;color:#6d5f3d;margin:4px 0 0;line-height:1.45}
@@ -456,6 +467,7 @@ JS = r"""
     var out = [];
     if (p.sprache === 'de') {
       out.push({ text: '\u201e' + q.original + '\u201c', art: 'orig' });
+      if (q.erklaerung) out.push({ text: q.erklaerung, art: 'erkl' });
       return out;
     }
     if (modus === 'de' && q.deutsch) {
@@ -464,12 +476,34 @@ JS = r"""
     }
     out.push({ text: '\u201c' + q.original + '\u201d', art: 'orig' });
     if (q.deutsch) out.push({ text: '\u201e' + q.deutsch + '\u201c', art: 'de' });
+    else if (q.erklaerung) out.push({ text: q.erklaerung, art: 'erkl' });
     return out;
+  }
+
+  function textMitUmbruch(text) {
+    var teile = String(text).split(' / ');
+    if (teile.length === 1) return document.createTextNode(text);
+    var frag = document.createDocumentFragment();
+    teile.forEach(function (t, i) {
+      if (i) frag.append(document.createElement('br'));
+      frag.append(document.createTextNode(t));
+    });
+    return frag;
   }
 
   function fuelleZitat(box, p, q) {
     zitatZeilen(p, q).forEach(function (row) {
-      box.append(el('p', row.art === 'de' ? 'zde' : 'zorig', row.text));
+      if (row.art === 'erkl') {
+        var pe = el('p', 'zerkl');
+        pe.append(el('span', 'vorspann', 'Heute gesagt:'));
+        pe.append(document.createTextNode(' '));
+        pe.append(textMitUmbruch(row.text));
+        box.append(pe);
+      } else {
+        var pp = el('p', row.art === 'de' ? 'zde' : 'zorig');
+        pp.append(textMitUmbruch(row.text));
+        box.append(pp);
+      }
     });
     return box;
   }
@@ -509,8 +543,10 @@ JS = r"""
 
   /* Galerie */
   function baueGalerie() {
-    var g = document.getElementById('galerie');
-    g.textContent = '';
+    var echt = document.getElementById('galerie');
+    var figuren = document.getElementById('galerie-figuren');
+    echt.textContent = '';
+    figuren.textContent = '';
     personen.forEach(function (p, i) {
       var karte = el('div', 'karte');
       var btn = el('button', 'portraitbtn');
@@ -529,8 +565,9 @@ JS = r"""
       fuelleZitat(zblock, p, p.hauptzitat);
 
       add(karte, btn, schild, zblock);
-      g.append(karte);
+      (p.gruppe === 'figur' ? figuren : echt).append(karte);
     });
+    document.getElementById('figuren-abschnitt').hidden = figuren.children.length === 0;
   }
 
   /* Zitat des Tages */
@@ -688,7 +725,9 @@ JS = r"""
 
   /* Kopieren */
   function kopiereZitat(p, q, btn) {
-    var zeilen = zitatZeilen(p, q).map(function (r) { return r.text; });
+    var zeilen = zitatZeilen(p, q).map(function (r) {
+      return (r.art === 'erkl' ? 'Heute gesagt: ' : '') + r.text.replace(/ \/ /g, '\n');
+    });
     var text = p.name + '\n' + zeilen.join('\n') + '\n\n' + q.quelle + (q.url ? '\n' + q.url : '');
     var erledigt = false;
     var abschluss = function () {
@@ -762,7 +801,7 @@ JS = r"""
     inhalt.append(kopf, zitat);
 
     if (p.lehre && p.lehre.length) {
-      inhalt.append(el('h3', null, 'Was ihn auszeichnet'));
+      inhalt.append(el('h3', null, p.pronomen === 'sie' ? 'Was sie auszeichnet' : 'Was ihn auszeichnet'));
       var ul = el('ul', 'lehre');
       p.lehre.forEach(function (l) {
         var li = el('li');
@@ -810,9 +849,10 @@ JS = r"""
 
     if (p.bild) {
       var bn = el('p', 'bildnachweis');
-      var teile = ['Bild: ' + p.bild.autor];
-      if (p.bild.lizenz) teile.push(p.bild.lizenz);
-      bn.append(document.createTextNode(teile.join(', ') + '. '));
+      var satz = 'Bild: ' + p.bild.autor;
+      if (p.bild.lizenz) satz += ', ' + p.bild.lizenz;
+      bn.append(document.createTextNode(satz + '. '));
+      if (p.bild.motiv) bn.append(document.createTextNode(p.bild.motiv + '. '));
       if (p.bild.lizenz_url) {
         bn.append(quellLink(p.bild.lizenz_url, 'Lizenz'));
         bn.append(document.createTextNode(' '));
@@ -989,6 +1029,12 @@ VORLAGE = r"""<!DOCTYPE html>
 
   <main>
     <section class="galerie" id="galerie" aria-label="Porträts"></section>
+
+    <section class="figuren" id="figuren-abschnitt" aria-labelledby="figurentitel">
+      <h2 class="abschnitt figurentitel" id="figurentitel">Aus Star Trek</h2>
+      <p class="figurerklaerung">Erfundene Figuren. Die Fotos zeigen ihre Darsteller, die Zitate stehen wörtlich im Drehbuch.</p>
+      <div class="galerie" id="galerie-figuren"></div>
+    </section>
 
     <section class="frag" aria-labelledby="fragtitel">
       <h2 class="abschnitt" id="fragtitel">Frag die Galerie</h2>
