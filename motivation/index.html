@@ -217,6 +217,71 @@
     font-size: 0.75rem;
     color: #666;
   }
+
+  .buffett {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 12px 12px 8px;
+  }
+  .buffett h2 {
+    margin: 20px 0 4px;
+    font-size: 1.35rem;
+    font-weight: 700;
+  }
+  .buffett > p {
+    margin: 0 0 16px;
+    font-size: 0.85rem;
+    color: #8a8a8a;
+    line-height: 1.4;
+  }
+  .advice {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 10px;
+  }
+  .advice li {
+    display: flex;
+    gap: 14px;
+    background: #181818;
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .advice .nr {
+    flex: none;
+    width: 1.6em;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    line-height: 1.1;
+    color: #e0a030;
+    text-align: right;
+  }
+  .advice .en {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+    line-height: 1.45;
+    color: #f2f2f2;
+  }
+  .advice .de {
+    margin: 6px 0 0;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: #a8a8a8;
+  }
+  body.only-de .advice .de {
+    margin-top: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.1rem;
+    color: #f2f2f2;
+  }
+  @media (max-width: 400px) {
+    .advice {
+      grid-template-columns: 1fr;
+    }
+  }
 </style>
 </head>
 <body>
@@ -231,6 +296,27 @@
   <a href="https://mynoise.net/NoiseMachines/intergalacticSoundscapeGenerator.php?l=00007556005656000000&amp;a=1&amp;am=s&amp;title=Black%20Hole" target="_blank" rel="noopener"><img src="mynoise-blackhole.png" alt="myNoise: Black Hole" loading="lazy"></a>
   <a href="https://mynoise.net/NoiseMachines/auralScannerNoiseGenerator.php?l=56005600560056005600&amp;a=1&amp;am=s&amp;title=Aural%20Scan" target="_blank" rel="noopener"><img src="mynoise-aural-scan.png" alt="myNoise: Aural Scan" loading="lazy"></a>
 </div>
+<section class="buffett">
+  <h2>10 Ratschläge von Warren Buffett an seine Kinder</h2>
+  <p>So wie sie im Netz kursieren; eine Quelle von Buffett selbst ist nicht bekannt.</p>
+  <div class="lang" role="group" aria-label="Sprache">
+    <button type="button" data-lang="both" aria-pressed="true">Beide</button>
+    <button type="button" data-lang="en" aria-pressed="false">English</button>
+    <button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
+  </div>
+  <ol class="advice" style="margin-top:14px">
+    <li><span class="nr">1</span><div><p class="en">Buy a house as soon as you can.</p><p class="de">Kauf dir ein Haus, sobald du kannst.</p></div></li>
+    <li><span class="nr">2</span><div><p class="en">Your car doesn't need to be expensive. It just needs to get you where you're going.</p><p class="de">Dein Auto muss nicht teuer sein. Es muss dich nur ans Ziel bringen.</p></div></li>
+    <li><span class="nr">3</span><div><p class="en">Buy good-quality things you'll use for a long time.</p><p class="de">Kauf gute Dinge, die du lange benutzt.</p></div></li>
+    <li><span class="nr">4</span><div><p class="en">Don't work with relatives or friends.</p><p class="de">Arbeite nicht mit Verwandten oder Freunden zusammen.</p></div></li>
+    <li><span class="nr">5</span><div><p class="en">You must exercise.</p><p class="de">Du musst Sport treiben.</p></div></li>
+    <li><span class="nr">6</span><div><p class="en">Start a business if you get the chance. Don't work for someone else.</p><p class="de">Gründe eine Firma, wenn du die Chance hast. Arbeite nicht für andere.</p></div></li>
+    <li><span class="nr">7</span><div><p class="en">Learn how to give a speech.</p><p class="de">Lerne, eine Rede zu halten.</p></div></li>
+    <li><span class="nr">8</span><div><p class="en">Get used to being alone.</p><p class="de">Gewöhn dich daran, allein zu sein.</p></div></li>
+    <li><span class="nr">9</span><div><p class="en">Make a habit of reading.</p><p class="de">Mach Lesen zur Gewohnheit.</p></div></li>
+    <li><span class="nr">10</span><div><p class="en">Be a mature adult who keeps your emotions in check. Don't let a single remark from someone else rob you of today's happiness.</p><p class="de">Sei ein reifer Erwachsener, der seine Gefühle im Griff hat. Lass dir nicht von einer einzigen Bemerkung eines anderen das Glück des Tages nehmen.</p></div></li>
+  </ol>
+</section>
 <section class="bruce">
   <div class="bruce-head">
     <h1>Fragen an Bruce Lee</h1>
@@ -357,7 +443,7 @@ const cards = QA.map(item => {
 
 document.querySelectorAll(".lang button").forEach(btn => {
   btn.addEventListener("click", () => {
-    document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+    document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === btn.dataset.lang)));
     document.body.classList.toggle("only-en", btn.dataset.lang === "en");
     document.body.classList.toggle("only-de", btn.dataset.lang === "de");
   });

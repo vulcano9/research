@@ -39,7 +39,7 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 ```
 .
 ├── index.html                      Übersichtsseite mit Suchfeld, nach Kategorien gegliedert
-├── motivation/index.html           Motivationsseite: Bilder aus motivation/ als Grid, darunter Fragen an Bruce Lee (EN/DE) und am Ende das Video
+├── motivation/index.html           Motivationsseite: Bilder aus motivation/ als Grid, 10 Ratschläge von Warren Buffett (EN/DE), Fragen an Bruce Lee (EN/DE) und am Ende das Video
 ├── habits/index.html               Habits: Flywheel-Gewohnheiten mit Tages-Checkliste, Videos zu Hüftmobilität, Nacken-Drill und Wand-Dehnung gegen den Nackenbuckel
 ├── planung/                        Planungsseiten (z. B. Reiseanreise)
 ├── .nojekyll                       GitHub Pages ohne Jekyll
