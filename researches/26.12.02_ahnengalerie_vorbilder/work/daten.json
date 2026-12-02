@@ -1,0 +1,301 @@
+{
+  "stand": "02.12.2026",
+  "personen": [
+    {
+      "slug": "buffett",
+      "name": "Warren Buffett",
+      "lebensdaten": "1930 – 2026",
+      "rolle": "Investor, Berkshire Hathaway",
+      "sprache": "en",
+      "profil": "Warren Buffett wurde am 30. August 1930 in Omaha geboren und starb am 1. Dezember 2026 mit 96 Jahren. Er machte aus einer kriselnden Textilfirma die Holding Berkshire Hathaway und führte sie von 1965 bis Ende 2025. Seine Regeln waren einfach: Eine Aktie ist ein Stück einer echten Firma. Kaufe nur, was du verstehst. Sei geduldig. Mehr als 60 Milliarden Dollar seines Vermögens hat er verschenkt. Seine jährlichen Briefe an die Aktionäre sind bis heute die beste Schule für Anleger.",
+      "hauptzitat": {
+        "original": "Choose your heroes very carefully and then emulate them. You will never be perfect, but you can always be better.",
+        "deutsch": "Wähle deine Vorbilder sehr sorgfältig und ahme sie dann nach. Du wirst nie perfekt sein, aber du kannst immer besser werden.",
+        "quelle": "Thanksgiving-Brief an die Aktionäre, 10. November 2025",
+        "url": "https://www.berkshirehathaway.com/news/nov1025.pdf"
+      },
+      "lehre": [
+        {"titel": "Eine Aktie ist ein Stück Firma", "text": "Wer eine Aktie kauft, kauft einen Anteil an einem echten Geschäft. Die Frage ist nicht, wie der Kurs steigt, sondern was die Firma wert ist."},
+        {"titel": "Bleib in deinem Kompetenzkreis", "text": "Du musst nicht alles verstehen. Du musst aber genau wissen, wo dein Wissen aufhört, und dort bleiben."},
+        {"titel": "Gute Firma vor billigem Preis", "text": "Lieber eine hervorragende Firma zu einem fairen Preis lange halten als eine mittelmäßige billig kaufen. Die Zeit arbeitet für gute Firmen."},
+        {"titel": "Geduld ist eine Stärke", "text": "Der Markt macht jeden Tag neue Preise. Du musst nicht reagieren. Oft ist Nichtstun die klügste Entscheidung."},
+        {"titel": "Gegen die Masse denken", "text": "Wenn alle gierig sind, wird es gefährlich. Wenn alle Angst haben, gibt es Gelegenheiten."},
+        {"titel": "Charakter zählt mehr als Geld", "text": "Ehrlichkeit, Freundlichkeit und gute Vorbilder machen ein Leben reich. In seinem letzten Brief schrieb er darüber mehr als über Geld."}
+      ],
+      "zitate": [
+        {"original": "Price is what you pay, value is what you get.", "deutsch": "Der Preis ist, was du zahlst. Der Wert ist, was du bekommst.", "quelle": "Aktionärsbrief 2013", "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf", "hinweis": "Buffett nennt den Satz eine Weisheit seines Lehrers Benjamin Graham.", "themen": ["Geld", "Denken"]},
+        {"original": "We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.", "deutsch": "Wir versuchen einfach, ängstlich zu sein, wenn andere gierig sind, und nur dann gierig, wenn andere ängstlich sind.", "quelle": "Aktionärsbrief 1986", "url": "https://www.berkshirehathaway.com/letters/1986.html", "themen": ["Geld", "Mut"]},
+        {"original": "When we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever.", "deutsch": "Wenn wir Anteile an hervorragenden Firmen mit hervorragenden Managern besitzen, ist unsere liebste Haltedauer: für immer.", "quelle": "Aktionärsbrief 1988", "url": "https://www.berkshirehathaway.com/letters/1988.html", "themen": ["Geld", "Geduld"]},
+        {"original": "It's only when the tide goes out that you learn who's been swimming naked.", "deutsch": "Erst wenn die Flut zurückgeht, sieht man, wer nackt geschwommen ist.", "quelle": "Aktionärsbrief 1992", "url": "https://www.berkshirehathaway.com/letters/1992.html", "themen": ["Geld", "Ehrlichkeit"]},
+        {"original": "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.", "deutsch": "Es ist viel besser, eine wunderbare Firma zu einem fairen Preis zu kaufen als eine mittelmäßige Firma zu einem wunderbaren Preis.", "quelle": "Aktionärsbrief 1989", "url": "https://www.berkshirehathaway.com/letters/1989.html", "themen": ["Geld", "Fehler"]},
+        {"original": "You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital.", "deutsch": "Du musst nur Firmen in deinem Kompetenzkreis beurteilen können. Wie groß der Kreis ist, ist nicht so wichtig. Seine Grenzen zu kennen, ist aber entscheidend.", "quelle": "Aktionärsbrief 1996", "url": "https://www.berkshirehathaway.com/letters/1996.html", "themen": ["Denken", "Lernen"]},
+        {"original": "Inactivity strikes us as intelligent behavior.", "deutsch": "Nichtstun halten wir für intelligentes Verhalten.", "quelle": "Aktionärsbrief 1996", "url": "https://www.berkshirehathaway.com/letters/1996.html", "themen": ["Geduld", "Denken"]},
+        {"original": "Time is the friend of the wonderful business.", "deutsch": "Die Zeit ist die Freundin der wunderbaren Firma.", "quelle": "Aktionärsbrief 2010", "url": "https://www.berkshirehathaway.com/letters/2010ltr.pdf", "themen": ["Geduld", "Geld"]},
+        {"original": "Should you find yourself in a chronically-leaking boat, energy devoted to changing vessels is likely to be more productive than energy devoted to patching leaks.", "deutsch": "Wenn du in einem Boot sitzt, das ständig leckt, bringt die Kraft für einen Bootswechsel wahrscheinlich mehr als die Kraft fürs Flicken.", "quelle": "Aktionärsbrief 1985", "url": "https://www.berkshirehathaway.com/letters/1985.html", "hinweis": "Er schrieb das über die alte Textilfabrik von Berkshire, die er zu lange behalten hatte.", "themen": ["Fehler", "Mut"]},
+        {"original": "Kindness is costless but also priceless.", "deutsch": "Freundlichkeit kostet nichts und ist doch unbezahlbar.", "quelle": "Thanksgiving-Brief an die Aktionäre, 10. November 2025", "url": "https://www.berkshirehathaway.com/news/nov1025.pdf", "themen": ["Leben"]},
+        {"original": "Never bet against America.", "deutsch": "Wette nie gegen Amerika.", "quelle": "Aktionärsbrief 2020", "url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf", "themen": ["Geld", "Zuversicht"]}
+      ],
+      "steckbrief": [
+        {"fakt": "Geboren am 30. August 1930 in Omaha, Nebraska", "url": "https://en.wikipedia.org/wiki/Warren_Buffett"},
+        {"fakt": "Gestorben am 1. Dezember 2026 mit 96 Jahren, gemeldet von Berkshire Hathaway", "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"},
+        {"fakt": "Chef von Berkshire Hathaway 1965 bis Ende 2025, Nachfolger Greg Abel. Im September 2026 gab er auch den Vorsitz im Verwaltungsrat an seinen Sohn Howard ab.", "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"},
+        {"fakt": "Berkshire wuchs 1965 bis 2024 um 19,9 % pro Jahr, der S&P 500 mit Dividenden um 10,4 %", "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf"},
+        {"fakt": "1972 kaufte Berkshire See's Candies für 25 Millionen Dollar. Bis 2014 verdiente die Firma rund 1,9 Milliarden Dollar vor Steuern.", "url": "https://www.berkshirehathaway.com/letters/2014ltr.pdf"},
+        {"fakt": "Versprach 2006, 99 % seines Vermögens zu verschenken, und gab mehr als 60 Milliarden Dollar", "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"}
+      ],
+      "bild": {"datei": "sources/portrait_buffett.jpg", "crop": [0.07, 0.0, 0.68], "autor": "USA International Trade Administration (SelectUSA Investment Summit, 2015)", "lizenz": "Public Domain", "lizenz_url": "", "seite": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg"},
+      "quellen": [
+        {"titel": "Berkshire Hathaway: alle Aktionärsbriefe seit 1977", "url": "https://www.berkshirehathaway.com/letters/letters.html"},
+        {"titel": "Thanksgiving-Brief, 10. November 2025", "url": "https://www.berkshirehathaway.com/news/nov1025.pdf"},
+        {"titel": "Berkshire Hathaway: Mitteilung zu Buffetts Tod, 1. Dezember 2026", "url": "https://www.berkshirehathaway.com/news/dec0126.pdf"},
+        {"titel": "CNBC: Warren Buffett dies at age 96 (1. Dezember 2026)", "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"},
+        {"titel": "Wikipedia: Warren Buffett", "url": "https://en.wikipedia.org/wiki/Warren_Buffett"}
+      ]
+    },
+    {
+      "slug": "munger",
+      "name": "Charlie Munger",
+      "lebensdaten": "1924 – 2023",
+      "rolle": "Investor und Denker",
+      "sprache": "en",
+      "profil": "Charlie Munger wurde am 1. Januar 1924 in Omaha geboren und starb am 28. November 2023, 33 Tage vor seinem 100. Geburtstag. Er war Anwalt, Investor und von 1978 bis zu seinem Tod Vizechef von Berkshire Hathaway. Buffett nannte ihn den Architekten des heutigen Berkshire: Munger brachte ihn dazu, wunderbare Firmen zu fairen Preisen zu kaufen. Berühmt sind seine Reden über Denkfehler, über Denkmodelle aus vielen Fächern und über das Umdrehen von Problemen.",
+      "hauptzitat": {
+        "original": "The safest way to try to get what you want is to try to deserve what you want.",
+        "deutsch": "Der sicherste Weg zu bekommen, was du willst, ist, es zu verdienen.",
+        "quelle": "Abschlussrede an der USC Law School, 13. Mai 2007",
+        "url": "https://travishellstrom.com/speeches/charlie-munger-usc-2007/"
+      },
+      "lehre": [
+        {"titel": "Ein Gitter aus Denkmodellen", "text": "Wer nur ein Fach kennt, sieht in jedem Problem einen Nagel. Munger sammelte die großen Ideen aus Mathematik, Physik, Biologie, Psychologie und Geschichte und prüfte jedes Problem mit mehreren davon."},
+        {"titel": "Umdrehen", "text": "Statt zu fragen, wie man Erfolg hat, fragt man, was sicher scheitern lässt, und vermeidet genau das."},
+        {"titel": "Dummheit vermeiden statt Genie suchen", "text": "Man muss nicht brillant sein. Es reicht, die üblichen teuren Fehler nicht zu machen, und das Jahrzehnte lang."},
+        {"titel": "Anreize erklären fast alles", "text": "Menschen tun, wofür sie belohnt werden. Wer ein Ergebnis verstehen will, schaut zuerst auf die Anreize."},
+        {"titel": "Lebenslang lernen", "text": "Die Erfolgreichen sind Lernmaschinen. Sie gehen jeden Abend etwas klüger ins Bett, als sie am Morgen aufgestanden sind."}
+      ],
+      "zitate": [
+        {"original": "It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.", "deutsch": "Es ist erstaunlich, wie viel Vorsprung Leute wie wir auf lange Sicht dadurch gewonnen haben, dass wir immer versucht haben, nicht dumm zu sein, statt sehr intelligent sein zu wollen.", "quelle": "Brief an die Aktionäre von Wesco Financial, Jahresbericht 1989", "url": "https://quoteinvestigator.com/2025/08/25/not-stupid/", "themen": ["Fehler", "Denken"]},
+        {"original": "Never, ever, think about something else when you should be thinking about the power of incentives.", "deutsch": "Denk niemals, wirklich niemals, an etwas anderes, wenn du an die Macht der Anreize denken solltest.", "quelle": "The Psychology of Human Misjudgment, in Poor Charlie's Almanack (2005)", "url": "https://fs.blog/psychology-human-misjudgment", "themen": ["Denken", "Menschen"]},
+        {"original": "To the man with a hammer, every problem tends to look pretty much like a nail.", "deutsch": "Für den Mann mit dem Hammer sieht fast jedes Problem wie ein Nagel aus.", "quelle": "Rede The Psychology of Human Misjudgment, Harvard, Juni 1995", "url": "https://ia601504.us.archive.org/3/items/umesh-heendeniya-files_202206/The%20Psychology%20of%20Human%20Misjudgment%20by%20Charles%20T.%20Munger%20-%20To%20HBS%20in%20June%2C%201995.pdf", "hinweis": "Munger nennt es ein altes Sprichwort und warnt damit vor Denken in nur einem Fach.", "themen": ["Denken", "Lernen"]},
+        {"original": "Invert, always invert.", "deutsch": "Dreh es um, dreh es immer um.", "quelle": "The Psychology of Human Misjudgment, in Poor Charlie's Almanack (2005)", "url": "https://fs.blog/psychology-human-misjudgment", "hinweis": "Munger zitiert hier den Mathematiker Carl Gustav Jacob Jacobi.", "themen": ["Denken"]},
+        {"original": "They go to bed every night a little wiser than they were that morning.", "deutsch": "Sie gehen jeden Abend ein wenig klüger ins Bett, als sie am Morgen waren.", "quelle": "Abschlussrede an der USC Law School, 13. Mai 2007", "url": "https://travishellstrom.com/speeches/charlie-munger-usc-2007/", "hinweis": "Er spricht über Menschen, die er Lernmaschinen nennt, zum Beispiel Warren Buffett.", "themen": ["Lernen", "Geduld"]},
+        {"original": "It is not greed that drives the world, but envy.", "deutsch": "Nicht Gier treibt die Welt an, sondern Neid.", "quelle": "The Psychology of Human Misjudgment, in Poor Charlie's Almanack (2005)", "url": "https://fs.blog/psychology-human-misjudgment", "hinweis": "Munger gibt hier einen Satz wieder, den er oft von Warren Buffett gehört hat.", "themen": ["Menschen"]},
+        {"original": "You fix what can be fixed, and what can't be fixed you endure.", "deutsch": "Was sich reparieren lässt, reparierst du. Was sich nicht reparieren lässt, erträgst du.", "quelle": "Daily Journal Jahresversammlung, 24. Februar 2021 (Video, bei 1:09:20)", "url": "https://www.youtube.com/watch?v=Pp4CvjNw-9Y", "themen": ["Leben", "Mut"]},
+        {"original": "What I would say is the single most important thing, if you want to avoid all the stupid errors, is knowing where you're competent and where you aren't.", "deutsch": "Das Allerwichtigste, wenn du alle dummen Fehler vermeiden willst: zu wissen, wo du etwas kannst und wo nicht.", "quelle": "Gespräch an der Caltech, 17. Dezember 2020 (Video, bei 18:20)", "url": "https://www.youtube.com/watch?v=WaDU1J91hY8", "themen": ["Fehler", "Denken"]},
+        {"original": "The hard part of the process for most people is the first $100,000.", "deutsch": "Für die meisten Menschen ist der schwere Teil die ersten 100.000 Dollar.", "quelle": "Berkshire-Hauptversammlung 1999, Nachmittag", "url": "https://buffett.cnbc.com/video/1999/05/03/afternoon-session---1999-berkshire-hathaway-annual-meeting.html", "themen": ["Geld", "Geduld"]},
+        {"original": "But when you analyze what happened, the big money's been made in high-quality businesses.", "deutsch": "Aber wenn man genau hinschaut, wurde das große Geld mit hochwertigen Firmen gemacht.", "quelle": "Vortrag A Lesson on Elementary, Worldly Wisdom, USC Business School, 1994", "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/", "themen": ["Geld"]}
+      ],
+      "steckbrief": [
+        {"fakt": "Geboren am 1. Januar 1924 in Omaha, gestorben am 28. November 2023", "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"},
+        {"fakt": "Meteorologe im Zweiten Weltkrieg, 1948 Abschluss an der Harvard Law School", "url": "https://en.wikipedia.org/wiki/Charlie_Munger"},
+        {"fakt": "Lernte Buffett 1959 kennen. Die beiden waren 64 Jahre lang Partner und Freunde.", "url": "https://www.berkshirehathaway.com/news/nov1025.pdf"},
+        {"fakt": "Vizechef von Berkshire Hathaway von 1978 bis 2023", "url": "https://en.wikipedia.org/wiki/Charlie_Munger"},
+        {"fakt": "Mitgründer der Anwaltskanzlei Munger, Tolles & Olson, Chef von Wesco Financial und der Daily Journal Corporation", "url": "https://en.wikipedia.org/wiki/Charlie_Munger"},
+        {"fakt": "Sein Buch Poor Charlie's Almanack (2005) sammelt seine Reden und Denkmodelle", "url": "https://en.wikipedia.org/wiki/Poor_Charlie%27s_Almanack"}
+      ],
+      "bild": {"datei": "sources/portrait_munger.jpg", "crop": [0.0, 0.06, 0.70], "autor": "Nick (Flickr), Berkshire-Hauptversammlung 2010", "lizenz": "CC BY 2.0", "lizenz_url": "https://creativecommons.org/licenses/by/2.0", "seite": "https://commons.wikimedia.org/wiki/File:Charlie_Munger.jpg"},
+      "quellen": [
+        {"titel": "The Psychology of Human Misjudgment (Volltext)", "url": "https://fs.blog/psychology-human-misjudgment"},
+        {"titel": "USC-Rede 2007 (Text)", "url": "https://travishellstrom.com/speeches/charlie-munger-usc-2007/"},
+        {"titel": "A Lesson on Elementary, Worldly Wisdom (1994)", "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/"},
+        {"titel": "Quote Investigator: consistently not stupid", "url": "https://quoteinvestigator.com/2025/08/25/not-stupid/"},
+        {"titel": "Buffetts Nachruf im Aktionärsbrief 2023", "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"},
+        {"titel": "Wikiquote: Charlie Munger", "url": "https://en.wikiquote.org/wiki/Charlie_Munger"}
+      ]
+    },
+    {
+      "slug": "lesch",
+      "name": "Harald Lesch",
+      "lebensdaten": "geb. 1960",
+      "rolle": "Astrophysiker und Erklärer",
+      "sprache": "de",
+      "profil": "Harald Lesch wurde am 28. Juli 1960 in Gießen geboren. Seit 1995 ist er Professor für Astrophysik an der LMU München. Bekannt wurde er mit der Sendung alpha-Centauri, heute erklärt er in Leschs Kosmos und Terra X Lesch & Co. die Welt. Er erklärt mit Bildern und Geschichten und mischt sich deutlich ein, wenn Fakten verdreht werden, vor allem beim Klima.",
+      "hauptzitat": {
+        "original": "Die Tatsache, dass man etwas über den Himmel weiß, ändert an seinem Zauber nichts.",
+        "quelle": "Interview in Die Welt, 17. März 2009",
+        "url": "https://www.welt.de/wissenschaft/weltraum/article3391503/Warum-Gott-auf-Bonsaigroesse-schrumpft.html"
+      },
+      "lehre": [
+        {"titel": "Zweifel ist die Methode", "text": "Wissenschaft weiß nicht alles. Sie prüft und verwirft. Genau das macht sie stark."},
+        {"titel": "Wissen macht das Staunen größer", "text": "Wer versteht, warum ein Stern leuchtet, verliert den Zauber nicht. Er staunt mehr."},
+        {"titel": "Die Natur verhandelt nicht", "text": "Naturgesetze gelten überall. Der Klimawandel ist darum keine Meinung, sondern eine Messung."},
+        {"titel": "Wissenschaft gehört zu den Menschen", "text": "Forschung wird von allen bezahlt. Darum sollen Forscher verständlich reden und sich einmischen."},
+        {"titel": "Zuversicht ist Pflicht", "text": "Ein ernstes Problem ist wie eine Diagnose vom Arzt. Man kann etwas tun, und man kann sofort anfangen."}
+      ],
+      "zitate": [
+        {"original": "Der Zweifel. Er ist die produktivste menschliche Kraft.", "quelle": "Interview in Die Welt, 17. März 2009", "url": "https://www.welt.de/wissenschaft/weltraum/article3391503/Warum-Gott-auf-Bonsaigroesse-schrumpft.html", "themen": ["Denken", "Neugier"]},
+        {"original": "Aber es zählen eben nicht Meinungen, sondern Messungen.", "quelle": "Interview mit TAG24, 2. März 2026", "url": "https://www.tag24.de/unterhaltung/promis/harald-lesch-vor-auftritt-in-dresden-klar-kann-man-fordern-dass-die-sonne-nicht-mehr-im-osten-aufgehen-soll-3475542", "themen": ["Ehrlichkeit", "Denken"]},
+        {"original": "Mit der Natur kann man nicht verhandeln.", "quelle": "Interview mit TAG24, 2. März 2026", "url": "https://www.tag24.de/unterhaltung/promis/harald-lesch-vor-auftritt-in-dresden-klar-kann-man-fordern-dass-die-sonne-nicht-mehr-im-osten-aufgehen-soll-3475542", "themen": ["Natur", "Ehrlichkeit"]},
+        {"original": "Optimismus ist Pflicht, Resignation können wir uns nicht leisten.", "quelle": "Interview mit TAG24, 2. März 2026", "url": "https://www.tag24.de/unterhaltung/promis/harald-lesch-vor-auftritt-in-dresden-klar-kann-man-fordern-dass-die-sonne-nicht-mehr-im-osten-aufgehen-soll-3475542", "themen": ["Zuversicht", "Mut"]},
+        {"original": "Nein, beim Klimawandel handelt es sich um eine naturwissenschaftlich nachgewiesene Tatsache, keine Glaubensfrage.", "quelle": "Interview mit UBTaktuell, Universität Bayreuth, 18. November 2024", "url": "https://ubtaktuell.uni-bayreuth.de/interview-harald-lesch", "themen": ["Natur", "Ehrlichkeit"]},
+        {"original": "Wir können das Universum nicht erklären, sondern nur beschreiben; und wir wissen nicht, ob unsere Theorien wahr sind, wir wissen nur, dass sie nicht falsch sind.", "quelle": "GEO 11/2006, S. 28 (nach Wikiquote)", "url": "https://de.wikiquote.org/wiki/Harald_Lesch", "themen": ["Denken", "Natur"]},
+        {"original": "He, wenn unsere Naturgesetze falsch sind, dann sind sie verdammt gut falsch.", "quelle": "Interview mit astronomie.de, 2001", "url": "http://web.archive.org/web/20100813085934/http://www.astronomie.de/bibliothek/interview/lesch/lesch.htm", "themen": ["Denken", "Natur"]},
+        {"original": "Ich als Astronom kann hingegen sagen: Das sind die Fakten; da gibt es nichts zu interpretieren.", "quelle": "Interview mit astronomie.de, 2001", "url": "http://web.archive.org/web/20100813085934/http://www.astronomie.de/bibliothek/interview/lesch/lesch.htm", "themen": ["Ehrlichkeit"]},
+        {"original": "Das Schlimmste ist, so zu tun, als gäbe es nichts anderes in dieser Welt als Physik.", "quelle": "Interview im missio magazin, 25. Oktober 2022", "url": "http://www.missio.com/aktuelles/nachrichten/interviews/harald-lesch", "themen": ["Leben", "Denken"]}
+      ],
+      "steckbrief": [
+        {"fakt": "Geboren am 28. Juli 1960 in Gießen", "url": "https://de.wikipedia.org/wiki/Harald_Lesch"},
+        {"fakt": "1987 Doktor in Bonn, Thema Plasmaprozesse in aktiven Galaxienkernen", "url": "https://de.wikipedia.org/wiki/Harald_Lesch"},
+        {"fakt": "Seit 1995 Professor für Astrophysik an der LMU München", "url": "https://de.wikipedia.org/wiki/Harald_Lesch"},
+        {"fakt": "alpha-Centauri: 217 Folgen von 1998 bis 2007 im BR", "url": "https://de.wikipedia.org/wiki/Alpha-Centauri"},
+        {"fakt": "Seit 2008 im ZDF, seit 2014 mit Leschs Kosmos", "url": "https://de.wikipedia.org/wiki/Harald_Lesch"},
+        {"fakt": "Forscht zu kosmischen Plasmen, Schwarzen Löchern und Neutronensternen", "url": "https://de.wikipedia.org/wiki/Harald_Lesch"}
+      ],
+      "bild": {"datei": "sources/portrait_lesch.jpg", "crop": [0.0, 0.0, 1.0], "autor": "Photo MF, Festival der Zukunft München, 2024", "lizenz": "CC BY-SA 4.0", "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0", "seite": "https://commons.wikimedia.org/wiki/File:Harald_Lesch,_2024,_M%C3%BCnchen,_Festival_der_Zukunft.jpg"},
+      "quellen": [
+        {"titel": "Die Welt: Warum Gott auf Bonsaigröße schrumpft (2009)", "url": "https://www.welt.de/wissenschaft/weltraum/article3391503/Warum-Gott-auf-Bonsaigroesse-schrumpft.html"},
+        {"titel": "TAG24-Interview (2026)", "url": "https://www.tag24.de/unterhaltung/promis/harald-lesch-vor-auftritt-in-dresden-klar-kann-man-fordern-dass-die-sonne-nicht-mehr-im-osten-aufgehen-soll-3475542"},
+        {"titel": "UBTaktuell-Interview (2024)", "url": "https://ubtaktuell.uni-bayreuth.de/interview-harald-lesch"},
+        {"titel": "missio magazin-Interview (2022)", "url": "http://www.missio.com/aktuelles/nachrichten/interviews/harald-lesch"},
+        {"titel": "astronomie.de-Interview (2001, Archiv)", "url": "http://web.archive.org/web/20100813085934/http://www.astronomie.de/bibliothek/interview/lesch/lesch.htm"},
+        {"titel": "Wikiquote: Harald Lesch", "url": "https://de.wikiquote.org/wiki/Harald_Lesch"},
+        {"titel": "Wikipedia: Harald Lesch", "url": "https://de.wikipedia.org/wiki/Harald_Lesch"}
+      ]
+    },
+    {
+      "slug": "gassner",
+      "name": "Josef M. Gaßner",
+      "lebensdaten": "geb. 1966",
+      "rolle": "Kosmologe und YouTube-Lehrer",
+      "sprache": "de",
+      "profil": "Josef M. Gaßner wurde am 19. Mai 1966 in Landshut geboren. Er ist Astrophysiker und Mathematiker und machte 2008 seinen Doktor bei Harald Lesch in München. Seit 2014 erklärt er auf dem YouTube-Kanal Urknall, Weltall und das Leben den Kosmos, oft zusammen mit Lesch. Seine Vorträge sind lang und ruhig, ohne Effekte, aber sehr sorgfältig und voller Bilder, die man sich vorstellen kann.",
+      "hauptzitat": {
+        "original": "Unser wissenschaftliches Weltbild war und ist fehlerhaft, aber es wird stetig besser. Wir irren uns empor!",
+        "quelle": "Interview in Hallo München, 18. März 2015",
+        "url": "https://www.hallo-muenchen.de/muenchen/josef-gassner-kosmologe-4829084.html"
+      },
+      "lehre": [
+        {"titel": "Wir irren uns empor", "text": "Unser Weltbild ist nie fertig. Es wird besser, weil wir Fehler finden und korrigieren."},
+        {"titel": "Vereinfachen, aber nicht verfälschen", "text": "So einfach wie möglich erklären, aber nur so weit, wie es physikalisch noch stimmt."},
+        {"titel": "Erst das Bild, dann die Formel", "text": "Er erklärt mit Bildern zum Anschauen, etwa einem elastischen Tuch für den wachsenden Raum, statt mit Gleichungen."},
+        {"titel": "Zweifel bleibt erlaubt", "text": "Auch wenn alle einer Meinung sind, können alle irren. Andersdenkende überzeugt man mit Argumenten, nicht mit Mehrheit."},
+        {"titel": "Wir sind der Normalfall", "text": "Die Erde ist nicht der Mittelpunkt. Das macht demütig und zeigt, wie wertvoll Leben ist."}
+      ],
+      "zitate": [
+        {"original": "Naturwissenschaftler sind Innenarchitekten im Kosmos. Wir beobachten, vermessen und erforschen das Mobiliar. Über einen möglichen Erbauer des Gebäudes oder gar dessen Intentionen wissen wir nichts.", "quelle": "Buch Urknall, Weltall und das Leben (mit Harald Lesch), zitiert in der Süddeutschen Zeitung, 4. Oktober 2016", "url": "https://www.sueddeutsche.de/muenchen/es-geht-ums-ganze-wunderer-im-raetseluniversum-1.3190002", "themen": ["Natur", "Denken"]},
+        {"original": "So weit wie möglich vereinfacht, aber nicht weiter, als es noch korrekt ist.", "quelle": "Landshuter Zeitung, 10. April 2021", "url": "https://www.haw-landshut.de/aktuelles/beitrag/ein-youtuber-mit-doktortitel", "themen": ["Lernen", "Ehrlichkeit"]},
+        {"original": "Selbst wenn alle einer Meinung sind, so können doch alle irren – deshalb ist der Zweifel stets legitim und wir können Andersdenkende nicht überstimmen.", "quelle": "Landshuter Zeitung, 10. April 2021", "url": "https://www.haw-landshut.de/aktuelles/beitrag/ein-youtuber-mit-doktortitel", "themen": ["Denken", "Mut"]},
+        {"original": "Wenn ich unser naturwissenschaftliches Weltbild betrachte, dann ist es glasklar, dass es falsch ist. Es ist nur verdammt gut falsch.", "quelle": "Süddeutsche Zeitung, 4. Oktober 2016", "url": "https://www.sueddeutsche.de/muenchen/es-geht-ums-ganze-wunderer-im-raetseluniversum-1.3190002", "themen": ["Denken", "Natur"]},
+        {"original": "Man kann den Urknall nicht in acht Minuten erklären, das wäre Schwachsinn.", "quelle": "Süddeutsche Zeitung, 4. Oktober 2016", "url": "https://www.sueddeutsche.de/muenchen/es-geht-ums-ganze-wunderer-im-raetseluniversum-1.3190002", "themen": ["Lernen", "Geduld"]},
+        {"original": "Es sollte für jeden Wissenschaftler möglich sein, die Dinge so zu erklären, dass sie jeder versteht, der sich dafür interessiert.", "quelle": "Interview in Hallo München, 18. März 2015", "url": "https://www.hallo-muenchen.de/muenchen/josef-gassner-kosmologe-4829084.html", "themen": ["Lernen"]},
+        {"original": "Wir sind nicht der Mittelpunkt des Universums, wir sind auch nicht der Mittelpunkt unseres Sonnensystems. Wir sind der 08/15-Normalfall.", "quelle": "alpha-Forum, ARD alpha, 29. April 2015", "url": "https://www.br.de/fernsehen/ard-alpha/sendungen/alpha-forum/josef-gassner-gespraech-100.html", "themen": ["Natur", "Leben"]},
+        {"original": "Das Universum wäre aus meiner Sicht ja armselig, wenn es dort nicht weiteres Leben gäbe. Leben ist etwas Wunderbares in diesem Universum.", "quelle": "alpha-Forum, ARD alpha, 29. April 2015", "url": "https://www.br.de/fernsehen/ard-alpha/sendungen/alpha-forum/josef-gassner-gespraech-100.html", "themen": ["Leben", "Neugier"]},
+        {"original": "Vielleicht ist es ja evolutionär gar kein Zufall, dass wir über Gehirne verfügen, die uns all diese Erkenntnisse ermöglichen. Vielleicht ist Demut gegenüber unserer Welt und Achtsamkeit im Umgang mit den vielfältigen Lebensformen darin sogar dringend notwendig, um als Spezies langfristig zu überleben.", "quelle": "Buch Urknall, Weltall und das Leben, zitiert in der Süddeutschen Zeitung, 4. Oktober 2016", "url": "https://www.sueddeutsche.de/muenchen/es-geht-ums-ganze-wunderer-im-raetseluniversum-1.3190002", "themen": ["Leben", "Natur"]}
+      ],
+      "steckbrief": [
+        {"fakt": "Geboren am 19. Mai 1966 in Landshut", "url": "https://www.br.de/fernsehen/ard-alpha/sendungen/alpha-forum/josef-gassner-sendung-100.html"},
+        {"fakt": "2008 Doktor bei Harald Lesch an der LMU München, Thema Entstehung der ersten Atomkerne nach dem Urknall", "url": "https://edoc.ub.uni-muenchen.de/9621/1/Gassner_Josef.pdf"},
+        {"fakt": "2012 Buch Urknall, Weltall und das Leben, zusammen mit Harald Lesch", "url": "https://de.wikipedia.org/wiki/Josef_M._Ga%C3%9Fner"},
+        {"fakt": "YouTube-Kanal Urknall, Weltall und das Leben seit 17. September 2014", "url": "https://de.wikipedia.org/wiki/Urknall,_Weltall_und_das_Leben"},
+        {"fakt": "2019 Buch Können wir die Welt verstehen? mit Jörn Müller, 672 Seiten", "url": "https://www.fischerverlage.de/buch/josef-m-gassner-joern-mueller-koennen-wir-die-welt-verstehen-9783103974812"},
+        {"fakt": "2022 Bundesverdienstkreuz am Bande, zusammen mit seinen Eltern, für die Indien-Hilfe Schritt für Schritt", "url": "https://de.wikipedia.org/wiki/Josef_M._Ga%C3%9Fner"}
+      ],
+      "bild": {"datei": "sources/portrait_gassner.jpg", "crop": [0.08, 0.0, 0.80], "autor": "Josef M. Gaßner (eigenes Werk), 2018", "lizenz": "CC BY-SA 4.0", "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0", "seite": "https://commons.wikimedia.org/wiki/File:Josef_M_Gassner_1024_678_(cropped).jpg"},
+      "quellen": [
+        {"titel": "alpha-Forum mit Josef M. Gaßner (2015)", "url": "https://www.br.de/fernsehen/ard-alpha/sendungen/alpha-forum/josef-gassner-gespraech-100.html"},
+        {"titel": "Süddeutsche Zeitung: Wunderer im Rätseluniversum (2016)", "url": "https://www.sueddeutsche.de/muenchen/es-geht-ums-ganze-wunderer-im-raetseluniversum-1.3190002"},
+        {"titel": "Landshuter Zeitung: Ein Youtuber mit Doktortitel (2021)", "url": "https://www.haw-landshut.de/aktuelles/beitrag/ein-youtuber-mit-doktortitel"},
+        {"titel": "Hallo München: Kosmologe von A bis Z (2015)", "url": "https://www.hallo-muenchen.de/muenchen/josef-gassner-kosmologe-4829084.html"},
+        {"titel": "Wikipedia: Josef M. Gaßner", "url": "https://de.wikipedia.org/wiki/Josef_M._Ga%C3%9Fner"}
+      ]
+    },
+    {
+      "slug": "feynman",
+      "name": "Richard Feynman",
+      "lebensdaten": "1918 – 1988",
+      "rolle": "Physiker, Nobelpreis 1965",
+      "sprache": "en",
+      "profil": "Richard Feynman wurde am 11. Mai 1918 in New York geboren und starb am 15. Februar 1988 in Los Angeles. 1965 bekam er den Nobelpreis für Physik für seine Arbeit zur Quantenelektrodynamik. Berühmt wurde er als Lehrer: mit den Feynman Lectures, mit lustigen Erzählbüchern und 1986 in der Challenger-Kommission, als er mit einem Gummiring in Eiswasser zeigte, warum die Raumfähre zerbrach. Seine wichtigste Regel: Mach dir selbst nichts vor.",
+      "hauptzitat": {
+        "original": "The first principle is that you must not fool yourself and you are the easiest person to fool.",
+        "deutsch": "Das erste Prinzip ist, dass du dich nicht selbst täuschen darfst, und du bist der Mensch, den man am leichtesten täuscht.",
+        "quelle": "Rede Cargo Cult Science, Caltech, 1974",
+        "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"
+      },
+      "lehre": [
+        {"titel": "Täusche dich nicht selbst", "text": "Suche absichtlich nach allem, was gegen deine Idee spricht, nicht nur nach dem, was dafür spricht."},
+        {"titel": "Nichtwissen aushalten", "text": "Ich weiß es nicht ist ehrlicher als eine falsche Antwort und der Anfang jeder echten Suche."},
+        {"titel": "Ein Name ist noch kein Verstehen", "text": "Wer den Namen eines Vogels in allen Sprachen kennt, weiß noch nichts über den Vogel."},
+        {"titel": "Die Natur hat das letzte Wort", "text": "Keine Autorität und keine schöne Theorie zählt, wenn das Experiment etwas anderes zeigt."},
+        {"titel": "Verstehen statt auswendig lernen", "text": "Auswendig gelerntes Wissen ist zerbrechlich. Was du selbst bauen kannst, hast du verstanden."}
+      ],
+      "zitate": [
+        {"original": "For a successful technology, reality must take precedence over public relations, for nature cannot be fooled.", "deutsch": "Damit Technik gelingt, muss die Wirklichkeit vor der Werbung kommen, denn die Natur lässt sich nicht täuschen.", "quelle": "Challenger-Bericht (Rogers Commission), Band 2, Anhang F, 1986", "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm", "themen": ["Ehrlichkeit", "Natur"]},
+        {"original": "I can live with doubt and uncertainty and not knowing. I think it's much more interesting to live not knowing than to have answers which might be wrong.", "deutsch": "Ich kann mit Zweifel, Unsicherheit und Nichtwissen leben. Ich finde es viel interessanter, nicht zu wissen, als Antworten zu haben, die falsch sein könnten.", "quelle": "BBC-Interview The Pleasure of Finding Things Out, 1981", "url": "https://learning.media.mit.edu/courses/mas713/readings/Finding_Things_Out.pdf", "themen": ["Denken", "Neugier"]},
+        {"original": "I've already got the prize: the prize is the pleasure of finding the thing out, the kick in the discovery, the observation that other people use it. Those are the real things.", "deutsch": "Ich habe den Preis schon: Der Preis ist die Freude, etwas herauszufinden, der Kick der Entdeckung und zu sehen, dass andere es nutzen. Das sind die echten Dinge.", "quelle": "BBC-Interview The Pleasure of Finding Things Out, 1981", "url": "https://learning.media.mit.edu/courses/mas713/readings/Finding_Things_Out.pdf", "hinweis": "Er spricht über den Nobelpreis, der ihm wenig bedeutete.", "themen": ["Neugier", "Leben"]},
+        {"original": "You can know the name of that bird in all the languages of the world, but when you're finished, you'll know absolutely nothing whatever about the bird. … I learned very early the difference between knowing the name of something and knowing something.", "deutsch": "Du kannst den Namen dieses Vogels in allen Sprachen der Welt kennen und weißt danach trotzdem gar nichts über den Vogel. … Ich habe sehr früh gelernt, dass es ein Unterschied ist, den Namen einer Sache zu kennen oder die Sache zu kennen.", "quelle": "BBC-Interview The Pleasure of Finding Things Out, 1981", "url": "https://learning.media.mit.edu/courses/mas713/readings/Finding_Things_Out.pdf", "hinweis": "Das hat ihm als Kind sein Vater beigebracht.", "themen": ["Lernen", "Denken"]},
+        {"original": "I don't know what's the matter with people: they don't learn by understanding; they learn by some other way, by rote or something. Their knowledge is so fragile!", "deutsch": "Ich weiß nicht, was mit den Leuten los ist: Sie lernen nicht durch Verstehen, sondern irgendwie anders, durch Auswendiglernen oder so. Ihr Wissen ist so zerbrechlich!", "quelle": "Buch Surely You're Joking, Mr. Feynman! (1985), Kapitel Who Stole the Door?", "url": "https://en.wikiquote.org/wiki/Richard_Feynman", "themen": ["Lernen"]},
+        {"original": "You have no responsibility to live up to what other people think you ought to accomplish. I have no responsibility to be like they expect me to be. It's their mistake, not my failing.", "deutsch": "Du musst nicht erfüllen, was andere glauben, dass du leisten solltest. Ich muss nicht so sein, wie sie es von mir erwarten. Das ist ihr Fehler, nicht mein Versagen.", "quelle": "Buch Surely You're Joking, Mr. Feynman! (1985), Kapitel The Dignified Professor, S. 172", "url": "https://en.wikiquote.org/wiki/Richard_Feynman", "hinweis": "So kam er aus einer Schaffenskrise und fand wieder Freude an der Physik.", "themen": ["Mut", "Leben"]},
+        {"original": "Science is the belief in the ignorance of experts.", "deutsch": "Wissenschaft ist der Glaube daran, dass Experten sich irren können.", "quelle": "Vortrag What Is Science?, 1966", "url": "https://feynman.com/science/what-is-science/", "themen": ["Denken", "Mut"]},
+        {"original": "What I cannot create, I do not understand.", "deutsch": "Was ich nicht erschaffen kann, verstehe ich nicht.", "quelle": "Feynmans Tafel bei seinem Tod 1988, Caltech Archives", "url": "https://collections.archives.caltech.edu/repositories/2/digital_objects/17241", "themen": ["Lernen", "Bauen"]},
+        {"original": "If it disagrees with experiment it is wrong. In that simple statement is the key to science.", "deutsch": "Wenn es dem Experiment widerspricht, ist es falsch. In diesem einfachen Satz steckt der Schlüssel zur Wissenschaft.", "quelle": "Buch The Character of Physical Law (1965), Kapitel 7 Seeking New Laws", "url": "https://en.wikiquote.org/wiki/Richard_Feynman", "themen": ["Natur", "Ehrlichkeit"]}
+      ],
+      "steckbrief": [
+        {"fakt": "Geboren am 11. Mai 1918 in New York, gestorben am 15. Februar 1988 in Los Angeles", "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/"},
+        {"fakt": "1942 Doktor in Princeton", "url": "https://en.wikipedia.org/wiki/Richard_Feynman"},
+        {"fakt": "1965 Nobelpreis für Physik, zusammen mit Julian Schwinger und Shin'ichirō Tomonaga", "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/"},
+        {"fakt": "Lehrte am Caltech in Pasadena bis zu seinem Tod", "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/"},
+        {"fakt": "Aus seinen Vorlesungen 1961 bis 1963 entstanden die Feynman Lectures on Physics, heute kostenlos online", "url": "https://www.feynmanlectures.caltech.edu/"},
+        {"fakt": "1986 zeigte er in der Challenger-Kommission mit einem Gummiring in Eiswasser, dass die Dichtungen bei Kälte versagen", "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm"}
+      ],
+      "bild": {"datei": "sources/portrait_feynman.jpg", "crop": [0.0, 0.0, 1.0], "autor": "Caltech-Jahrbuch The Big T, 1959", "lizenz": "Public Domain", "lizenz_url": "", "seite": "https://commons.wikimedia.org/wiki/File:Richard_Feynman_1959.png"},
+      "quellen": [
+        {"titel": "Cargo Cult Science (Volltext, Caltech)", "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm"},
+        {"titel": "Challenger-Bericht, Anhang F (NASA)", "url": "https://www.nasa.gov/history/rogersrep/v2appf.htm"},
+        {"titel": "BBC-Interview 1981 (Transkript, MIT)", "url": "https://learning.media.mit.edu/courses/mas713/readings/Finding_Things_Out.pdf"},
+        {"titel": "What Is Science? (feynman.com)", "url": "https://feynman.com/science/what-is-science/"},
+        {"titel": "Nobelpreis 1965: Fakten", "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/facts/"},
+        {"titel": "Wikiquote: Richard Feynman", "url": "https://en.wikiquote.org/wiki/Richard_Feynman"},
+        {"titel": "Quote Investigator: ein falsch zugeschriebenes Feynman-Zitat", "url": "https://quoteinvestigator.com/2024/10/22/question-answer"}
+      ]
+    },
+    {
+      "slug": "hotz",
+      "name": "George Hotz",
+      "lebensdaten": "geb. 1989",
+      "rolle": "Hacker, comma.ai und tiny corp",
+      "sprache": "en",
+      "profil": "George Hotz, im Netz geohot, wurde am 2. Oktober 1989 in New Jersey geboren. Mit 17 knackte er 2007 als Erster die SIM-Sperre des iPhone, später die PlayStation 3. Sony verklagte ihn dafür. 2015 gründete er comma.ai, das mit openpilot offene Fahrhilfe-Software für normale Autos baut. Seit 2022 baut er mit tiny corp das schlanke KI-Framework tinygrad und eigene KI-Computer. Sein Prinzip: alles selbst bauen, von Grund auf, so klein wie möglich.",
+      "hauptzitat": {
+        "original": "I think a lot of how software is thought about is wrong.",
+        "deutsch": "Ich glaube, vieles daran, wie man über Software denkt, ist falsch.",
+        "quelle": "Blog: Five years of tinygrad, 29. Dezember 2025",
+        "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html"
+      },
+      "lehre": [
+        {"titel": "Selbst bauen, von Grund auf", "text": "Vom Treiber bis zum Framework baut er den ganzen Stapel selbst. Nur so versteht man, was wirklich passiert."},
+        {"titel": "Weniger ist die Arbeit", "text": "Die meisten Programme bestehen aus Umwegen um andere Umwege. Er streicht lieber eine Anforderung, als sie zu erfüllen."},
+        {"titel": "Erst die Software, dann der Chip", "text": "Einen Chip zu bauen ist teuer, aber nicht das Schwere. Wer die Software beherrscht, für den ist der Chip einfach."},
+        {"titel": "Beitrag statt Zeugnis", "text": "Bei tiny corp wird eingestellt, wer guten Code beiträgt. Fast alles ist öffentlich, auf GitHub und Discord."}
+      ],
+      "zitate": [
+        {"original": "Our mission is to commoditize the petaflop.", "deutsch": "Unser Ziel ist, Rechenleistung im Petaflop-Bereich zur billigen Massenware zu machen.", "quelle": "Blog: Five years of tinygrad, 29. Dezember 2025", "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html", "themen": ["Bauen", "Mut"]},
+        {"original": "Only a fool begins by taping out a chip; it's expensive and not the hard part. Once you have a fully sovereign software stack capable of training SOTA models, the chip is so easy.", "deutsch": "Nur ein Narr fängt damit an, einen Chip zu fertigen. Das ist teuer und nicht der schwierige Teil. Wenn du eine ganz eigene Software hast, die die besten Modelle trainieren kann, ist der Chip ganz einfach.", "quelle": "Blog: Five years of tinygrad, 29. Dezember 2025", "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html", "themen": ["Bauen", "Denken"]},
+        {"original": "I think this is so bad that 98% of lines of software are basically this in some way shape or form.", "deutsch": "Ich glaube, es ist so schlimm, dass 98 % aller Codezeilen im Grunde genau das sind, auf die eine oder andere Weise.", "quelle": "Blog: Five years of tinygrad, 29. Dezember 2025", "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html", "hinweis": "Mit das meint er Code, der nur Fehler in anderem Code umgeht.", "themen": ["Bauen", "Fehler"]},
+        {"original": "People get hired by contributing to the repo. It's a very self directed job, with one meeting a week and a goal of making tinygrad better.", "deutsch": "Eingestellt wird, wer zum Code beiträgt. Es ist ein sehr selbstbestimmter Job, mit einem Meeting pro Woche und einem Ziel: tinygrad besser machen.", "quelle": "Blog: Five years of tinygrad, 29. Dezember 2025", "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html", "themen": ["Arbeit"]},
+        {"original": "Line count is not a perfect proxy for complexity, but when you have differences of multiple orders of magnitude, it might mean something.", "deutsch": "Die Zahl der Codezeilen ist kein perfektes Maß für Komplexität. Aber wenn der Unterschied das Hundert- oder Tausendfache beträgt, bedeutet das vielleicht etwas.", "quelle": "Blog: Can tinygrad win?, 6. Juli 2025", "url": "https://geohot.github.io/blog/jekyll/update/2025/07/06/can-tinygrad-win.html", "hinweis": "tinygrad hatte damals rund 14.500 Zeilen, PyTorch rund 3,3 Millionen.", "themen": ["Bauen", "Denken"]},
+        {"original": "I want to get Turing completeness out of the stack entirely.", "deutsch": "Ich will die Turing-Vollständigkeit ganz aus dem Software-Stapel herausbekommen.", "quelle": "Lex Fridman Podcast #387, 2023, bei 00:43:58", "url": "https://lexfridman.com/george-hotz-3-transcript/", "hinweis": "Sein Grund: Programme ohne beliebige Schleifen kann man vollständig prüfen und verstehen.", "themen": ["Bauen", "Denken"]},
+        {"original": "You never cared about technology. You cared about enriching yourself.", "deutsch": "Dir war Technik nie wichtig. Dir war wichtig, reich zu werden.", "quelle": "Blog: Get Out of Technology, 13. September 2025", "url": "https://geohot.github.io/blog/jekyll/update/2025/09/13/get-out-of-technology.html", "hinweis": "Eine Wutrede gegen Leute, die nur wegen Geld und Status in die Tech-Branche kamen. Sein Gegenmittel: alles kostenlos für alle freigeben.", "themen": ["Arbeit", "Ehrlichkeit"]},
+        {"original": "The future belongs to the people who successfully navigate it.", "deutsch": "Die Zukunft gehört den Menschen, die sich in ihr zurechtfinden.", "quelle": "Blog: AI has no moat, 22. April 2026", "url": "https://geohot.github.io/blog/jekyll/update/2026/04/22/ai-has-no-moat.html", "themen": ["Zuversicht", "Mut"]},
+        {"original": "A home for poorly researched ideas that I find myself repeating a lot anyway.", "deutsch": "Ein Zuhause für schlecht recherchierte Ideen, die ich sowieso dauernd wiederhole.", "quelle": "Untertitel seines Blogs the singularity is nearer", "url": "https://geohot.github.io/blog/", "themen": ["Ehrlichkeit"]}
+      ],
+      "steckbrief": [
+        {"fakt": "Geboren am 2. Oktober 1989 in Glen Rock, New Jersey", "url": "https://en.wikipedia.org/wiki/George_Hotz"},
+        {"fakt": "2007 hob er mit 17 als Erster die SIM-Sperre des iPhone auf", "url": "https://en.wikipedia.org/wiki/George_Hotz"},
+        {"fakt": "2010 knackte er die PlayStation 3. Sony verklagte ihn 2011, im April 2011 einigten sie sich.", "url": "https://en.wikipedia.org/wiki/George_Hotz"},
+        {"fakt": "2015 Gründung von comma.ai, 2016 wird openpilot Open Source. 2025 läuft es auf über 300 Automodellen.", "url": "https://en.wikipedia.org/wiki/George_Hotz"},
+        {"fakt": "November 2022 Gründung von tiny corp, 2023 sammelt sie 5,1 Millionen Dollar ein", "url": "https://en.wikipedia.org/wiki/George_Hotz"},
+        {"fakt": "Ende 2025 hat tiny corp 6 Leute, tinygrad hat 18.935 Zeilen Code, der Verkauf von Computern bringt rund 2 Millionen Dollar Umsatz pro Jahr", "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html"}
+      ],
+      "bild": {"datei": "sources/portrait_hotz.jpg", "crop": [0.2, 0.0, 0.8], "autor": "Steve Jennings / Getty Images für TechCrunch, Disrupt SF 2016", "lizenz": "CC BY 2.0", "lizenz_url": "https://creativecommons.org/licenses/by/2.0", "seite": "https://commons.wikimedia.org/wiki/File:George_Hotz_at_TechCrunch_Disrupt.jpg"},
+      "quellen": [
+        {"titel": "Blog: Five years of tinygrad (2025)", "url": "https://geohot.github.io/blog/jekyll/update/2025/12/29/five-years-of-tinygrad.html"},
+        {"titel": "Blog: Can tinygrad win? (2025)", "url": "https://geohot.github.io/blog/jekyll/update/2025/07/06/can-tinygrad-win.html"},
+        {"titel": "Blog: Get Out of Technology (2025)", "url": "https://geohot.github.io/blog/jekyll/update/2025/09/13/get-out-of-technology.html"},
+        {"titel": "Blog: AI has no moat (2026)", "url": "https://geohot.github.io/blog/jekyll/update/2026/04/22/ai-has-no-moat.html"},
+        {"titel": "Lex Fridman Podcast #387 (Transkript)", "url": "https://lexfridman.com/george-hotz-3-transcript/"},
+        {"titel": "tinygrad", "url": "https://tinygrad.org/"},
+        {"titel": "Wikipedia: George Hotz", "url": "https://en.wikipedia.org/wiki/George_Hotz"}
+      ]
+    }
+  ]
+}

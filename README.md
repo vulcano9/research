@@ -8,6 +8,7 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 
 | Datum | Thema | Bericht |
 | --- | --- | --- |
+| 02.12.2026 | Ahnengalerie: Porträts meiner Vorbilder (Buffett, Munger, Lesch, Gaßner, Feynman, Hotz) mit geprüften Hauptzitaten, weiteren Zitaten, Lehren und Steckbrief, „Frag die Galerie“ nach Themen und Zitat des Tages | [bericht.html](researches/26.12.02_ahnengalerie_vorbilder/bericht.html) |
 | 01.12.2026 | Was hält uns von Typ II ab? 26 Flaschenhälse auf dem Weg zur Kardaschow-Zivilisation (Energie, Raumfahrt, Fabrik im All, Chips, Recht), Kernthese Schließgrad der Selbstvermehrung, mit Wachstums-, Abwärme- und Schließgrad-Rechner und 108 Quellen | [bericht.html](researches/26.12.01_kardaschow_typ2_flaschenhaelse/bericht.html) |
 | 30.11.2026 | Wie viel API-Wert steckt in einem KI-Abo? Grafik von Priors (28.11.2026): API-Dollar pro bezahltem Dollar für Claude, Google, ChatGPT, X, Kimi, Devin, OpenCode Go und weitere, mit kurzer Leseanleitung | [bericht.html](researches/26.11.30_abo_wert_api_dollar/bericht.html) |
 | 27.11.2026 | Welche Firma steckt in meinem Lager? Ersatzteil-Detektiv (Originalteil finden oder per CAD-Agent nachbauen), KI-Patient für die Fachsprachprüfung verworfen (12 Konkurrenten), 3 Gründe fürs Scheitern mit Quellen, Auftragsrechner und 72-Stunden-Checkliste | [bericht.html](researches/26.11.27_firma_aus_dem_lager/bericht.html) |
