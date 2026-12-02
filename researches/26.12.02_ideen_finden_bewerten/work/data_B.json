@@ -1,0 +1,1188 @@
+{
+  "dossier": "B",
+  "methods": [
+    {
+      "id": "B01",
+      "name": "In der Zukunft leben und bauen, was fehlt",
+      "name_orig": "Live in the future, then build what's missing",
+      "who": "Paul Graham, zitiert Paul Buchheit",
+      "year": "2012",
+      "work": "Essay „How to Get Startup Ideas“, November 2012",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Technik-Nachrichten, Produktforen und Reddit verfolgen und fehlende Werkzeuge vorschlagen; ob man selbst in der Zukunft lebt, kann er nicht ersetzen.",
+      "summary": "Man beobachtet eine Technik oder Lebensweise, die sich gerade schnell verändert und die man selbst täglich benutzt. Dann baut man das, was dort offensichtlich fehlt.",
+      "steps": [
+        "Suche eine Technologie oder Lebensweise, die sich gerade schnell verändert und die du selbst täglich benutzt.",
+        "Frage nicht „Welche Firma könnte ich gründen?“, sondern „Was fehlt hier offensichtlich?“.",
+        "Schalte den Filter „Kann das eine große Firma werden?“ vorübergehend aus, weil er gute Ideen zu früh tötet.",
+        "Beobachte ein Jahr lang nebenbei Lücken und Merkwürdigkeiten, statt an einem Tag zu brainstormen.",
+        "Prüfe erst danach, ob daraus ein Geschäft werden kann."
+      ],
+      "evidence": "Graham nennt Einzelfälle: Altair führte zu Microsoft, der USB-Stick zu Dropbox. Eine kontrollierte Studie mit Zahlen ist nicht bekannt.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "Live in the future, then build what's missing.",
+        "de": "Lebe in der Zukunft und baue dann, was fehlt.",
+        "where": "Graham 2012, Abschnitt „Live in the future“"
+      },
+      "sources": [
+        {"title": "How to Get Startup Ideas", "url": "https://paulgraham.com/startupideas.html", "local": "sources/B_pg_startupideas.md"}
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "Brunnen statt flacher See",
+      "name_orig": "Well vs. broad and shallow",
+      "who": "Paul Graham",
+      "year": "2012",
+      "work": "Essay „How to Get Startup Ideas“",
+      "phase": "bewerten",
+      "kind": "rechnen",
+      "auto": "ja",
+      "auto_how": "Ein Programm kann Nutzergruppen, Suchvolumen, Zahlungsbereitschaft und Beschwerde-Intensität schätzen und Ideen nach Tiefe sortieren.",
+      "summary": "Wenige Menschen mit einem sehr starken Bedürfnis sind besser als viele Menschen mit einem schwachen. Man wählt den schmalen, tiefen Brunnen.",
+      "steps": [
+        "Zeichne zwei Achsen: Zahl der möglichen Nutzer (x) und Stärke des Bedürfnisses (y).",
+        "Vergleiche zwei Formen: viele Menschen wollen es ein bisschen, oder wenige wollen es sehr stark.",
+        "Wähle die zweite Form, also einen schmalen, tiefen Brunnen.",
+        "Prüfe mit der Frage: „Wer will das sofort so sehr, dass er sogar eine schlechte erste Version von einer unbekannten Zwei-Personen-Firma benutzt?“",
+        "Prüfe danach, ob es einen Weg aus der Nische in einen größeren Markt gibt."
+      ],
+      "evidence": "Graham argumentiert mit Microsoft (wenige Tausend Altair-Besitzer) und Facebook (nur Harvard). Das ist ein Muster aus Erfolgsgeschichten, eine Studie ist nicht bekannt.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "You can either build something a large number of people want a small amount, or something a small number of people want a large amount. Choose the latter.",
+        "de": "Du kannst entweder etwas bauen, das viele Menschen ein bisschen wollen, oder etwas, das wenige Menschen sehr wollen. Wähle Letzteres.",
+        "where": "Graham 2012, „How to Get Startup Ideas“"
+      },
+      "sources": [
+        {"title": "How to Get Startup Ideas", "url": "https://paulgraham.com/startupideas.html", "local": "sources/B_pg_startupideas.md"}
+      ]
+    },
+    {
+      "id": "B03",
+      "name": "Erfundene Ideen erkennen (Sitcom-Ideen)",
+      "name_orig": "made-up ideas / sitcom ideas",
+      "who": "Paul Graham, Jared Friedman (Begriff „solution in search of a problem“)",
+      "year": "2012",
+      "work": "Essay „How to Get Startup Ideas“",
+      "phase": "bewerten",
+      "kind": "kopf",
+      "auto": "ja",
+      "auto_how": "Ein Sprachmodell kann eine Idee gegen feste Kriterien prüfen: Wer hat das Problem heute, was kostet es ihn, was benutzt er stattdessen, wie oft beschwert er sich.",
+      "summary": "Man erkennt Ideen, die nur plausibel klingen, aber niemanden akut stören. Gute Ideen löst ein Problem, das heute schon Geld oder Zeit kostet.",
+      "steps": [
+        "Schreibe die Idee so auf, wie sie in einer Fernsehserie klingen würde: „Eine App, die …“.",
+        "Frage: Würden meine Freunde sagen „Ja, könnte ich mir irgendwann vorstellen“? Das ist ein schlechtes Zeichen.",
+        "Suche stattdessen Menschen, die heute schon unter dem Problem leiden und dafür Geld oder Zeit ausgeben.",
+        "Prüfe, ob die Alternative heute „nichts“ ist oder ein schlechter Behelf.",
+        "Verwirf Ideen, die nur plausibel klingen, aber niemanden akut stören."
+      ],
+      "evidence": "CB Insights untersuchte 431 geschlossene, VC-finanzierte Start-ups (2023 bis 2026); bei 385 waren die Gründe bestimmbar: 43 % scheiterten an fehlendem Product-Market-Fit, 29 % an schlechtem Timing, 70 % am ausgehenden Geld (Mehrfachnennungen).",
+      "strength": "studie",
+      "quote": {
+        "orig": "At YC we call these ‘made-up’ or ‘sitcom’ startup ideas.",
+        "de": "Bei YC nennen wir das ‚erfundene‘ oder ‚Sitcom‘-Startup-Ideen.",
+        "where": "Graham 2012, „How to Get Startup Ideas“"
+      },
+      "sources": [
+        {"title": "How to Get Startup Ideas", "url": "https://paulgraham.com/startupideas.html", "local": "sources/B_pg_startupideas.md"},
+        {"title": "The Top Reasons Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/B_cbinsights_failure.md"}
+      ]
+    },
+    {
+      "id": "B04",
+      "name": "Blindheit für mühsame Arbeit",
+      "name_orig": "Schlep Blindness",
+      "who": "Paul Graham",
+      "year": "2012",
+      "work": "Essay „Schlep Blindness“, Januar 2012",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann je Idee die mühsamen Aufgaben auflisten und bewerten, wie schwer sie sind; ob man sie aushält, kann er nicht messen.",
+      "summary": "Viele gute Ideen bleiben liegen, weil die Arbeit dahinter unangenehm ist. Genau dort ist die Konkurrenz klein.",
+      "steps": [
+        "Schreibe auf, welche unangenehmen Arbeiten eine Idee mit sich bringt: Verträge, Behördengänge, Support, Geldtransport, Datenpflege.",
+        "Frage nicht „Welches Problem soll ich lösen?“, sondern „Welches Problem wünschte ich, dass jemand anderes für mich löst?“.",
+        "Nimm die Ideen, bei denen andere wegen der Mühe wegschauen.",
+        "Prüfe, ob du die unangenehme Arbeit wenigstens eine Zeit lang selbst machen würdest.",
+        "Suche Partner für die Teile, die du gar nicht kannst."
+      ],
+      "evidence": "Graham erklärt damit, warum jahrelang niemand Stripe baute, obwohl alle Online-Zahlungen hassten: Banken, Betrug und Regulierung wirkten abschreckend. Das ist eine Einzelfall-Erklärung, keine Studie.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "A company is defined by the schleps it will undertake.",
+        "de": "Ein Unternehmen wird durch die mühsamen Aufgaben definiert, die es auf sich nimmt.",
+        "where": "Graham 2012, „Schlep Blindness“"
+      },
+      "sources": [
+        {"title": "Schlep Blindness", "url": "https://paulgraham.com/schlep.html", "local": "sources/B_pg_schlep.md"}
+      ]
+    },
+    {
+      "id": "B05",
+      "name": "Ideen aus dem eigenen Leben",
+      "name_orig": "Organic Startup Ideas",
+      "who": "Paul Graham",
+      "year": "2010",
+      "work": "Essay „Organic Startup Ideas“, April 2010",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "nein",
+      "auto_how": "Ein Tagebuch-Assistent kann Fragen stellen und Muster finden, aber das eigene Leben nicht ersetzen.",
+      "summary": "Man baut zuerst für sich selbst, was man sich schon lange wünscht. Weil man das eigene Problem genauer kennt als jeder Marktforscher, hat man einen Wissensvorsprung.",
+      "steps": [
+        "Frage dich: „Was wünschte ich, dass jemand für mich baut?“.",
+        "Achte auf Dinge, die dich täglich ärgern und die du schon hinnimmst.",
+        "Baue zuerst für dich selbst, ohne an eine Firma zu denken.",
+        "Zeige es anderen; wenn sie es auch wollen, ist es vielleicht eine Firma.",
+        "Nimm „Spielzeug“-Vorwürfe gelassen, denn sie sind oft ein Zeichen, dass andere die Idee übersehen."
+      ],
+      "evidence": "Grahams Beispiele sind Apple (Wozniak wollte einen Computer) und Facebook (Zuckerberg baute zunächst ein Projekt, keine Firma). Eine Studie ist nicht bekannt.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "The best way to come up with startup ideas is to ask yourself the question: what do you wish someone would make for you?",
+        "de": "Der beste Weg, Startup-Ideen zu finden, ist die Frage an sich selbst: Was wünschst du dir, dass jemand für dich baut?",
+        "where": "Graham 2010, „Organic Startup Ideas“"
+      },
+      "sources": [
+        {"title": "Organic Startup Ideas", "url": "https://paulgraham.com/organic.html", "local": "sources/B_pg_organic.md"}
+      ]
+    },
+    {
+      "id": "B06",
+      "name": "Erschreckend große Ideen",
+      "name_orig": "Frighteningly Ambitious Startup Ideas",
+      "who": "Paul Graham",
+      "year": "2012",
+      "work": "Essay „Frighteningly Ambitious Startup Ideas“, März 2012",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "nein",
+      "auto_how": "Ein Agent kann solche Ideen vorschlagen, aber nicht die Angst nehmen und nicht die jahrelange Ausdauer liefern.",
+      "summary": "Man nimmt bewusst Ideen, vor denen andere zurückschrecken, weil sie zu groß oder zu peinlich wirken. Dort ist die Konkurrenz kleiner.",
+      "steps": [
+        "Sammle Ideen, bei denen du innerlich sofort zurückschreckst.",
+        "Prüfe, ob das Abschreckende in der Sache liegt (viel Arbeit, Macht, Geld) oder nur in deinem Kopf.",
+        "Nimm bewusst eine Idee, die andere Gründer meiden, weil sie zu groß oder zu peinlich ist.",
+        "Zerlege sie in einen kleinen ersten Schritt, der trotzdem in diese Richtung geht.",
+        "Suche Mitgründer, die die Größe nicht kleinreden."
+      ],
+      "evidence": "Grahams These: Große Ideen sagen innerlich „If you ever got me, you wouldn't have a clue what to do with me.“ Weil wenige sie anfassen, ist die Konkurrenz kleiner. Das ist ein Argument, keine gemessene Studie.",
+      "strength": "keine",
+      "quote": {
+        "orig": "The best ideas are just on the right side of impossible.",
+        "de": "Die besten Ideen liegen knapp auf der richtigen Seite des Unmöglichen.",
+        "where": "Graham 2012, „Frighteningly Ambitious Startup Ideas“"
+      },
+      "sources": [
+        {"title": "Frighteningly Ambitious Startup Ideas", "url": "https://paulgraham.com/ambitious.html", "local": "sources/B_pg_ambitious.md"}
+      ]
+    },
+    {
+      "id": "B07",
+      "name": "Zehn Prüffragen an jede Idee",
+      "name_orig": "How to Get Startup Ideas (10 questions)",
+      "who": "Jared Friedman, Y Combinator",
+      "year": "2020",
+      "work": "Vortrag bei der YC Startup School",
+      "phase": "bewerten",
+      "kind": "rechnen",
+      "auto": "ja",
+      "auto_how": "Ein Programm kann die Fragen 2 bis 7 und 9 mit Daten füllen (Marktzahlen, Wettbewerber, Suchtrends, App-Store-Bewertungen) und die Fragen 1, 5 und 8 nur dem Gründer stellen. Die Endnote darf nicht das Modell allein vergeben.",
+      "summary": "Zehn Fragen prüfen eine Idee systematisch. Die wichtigste ist der Founder-Market-Fit: Ist der Gründer der richtige Mensch für dieses Problem?",
+      "steps": [
+        "Beantworte den Founder-Market-Fit: Bist du das richtige Team für dieses Problem?",
+        "Prüfe die Marktgröße: Ist der Markt heute groß oder klein, aber schnell wachsend?",
+        "Prüfe die Akutheit: Ist das Problem dringend, und gibt es heute buchstäblich keine Lösung?",
+        "Prüfe den Wettbewerb: Gute Ideen haben fast immer Konkurrenz.",
+        "Prüfe, ob etwas Neues (Technik, Regeln, Verhalten) die Idee jetzt erst möglich macht, und ob eine große Firma anderswo etwas Ähnliches macht.",
+        "Prüfe Ausdauer und Skalierbarkeit: Würdest du jahrelang daran arbeiten, und wächst der Aufwand langsamer als der Umsatz?",
+        "Prüfe den Idea Space: Ist das Umfeld ein Feld mit hoher Trefferquote?"
+      ],
+      "evidence": "YC hat nach eigener Aussage „thousands of startups“ und „thousands of ideas“ gesehen und daraus Muster abgeleitet; das ist Erfahrungswissen, keine veröffentlichte Studie. Fintech-Infrastruktur und vertikale Enterprise-SaaS brachten in zehn Jahren viel mehr Milliardenfirmen hervor als Consumer-Hardware, soziale Netze oder AdTech.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "It doesn't matter if something is a good startup idea for someone else. ... you may as well just look for ideas that you would actually be good at executing.",
+        "de": "Es ist egal, ob etwas für jemand anderen eine gute Startup-Idee ist. … Du kannst genauso gut nach Ideen suchen, die du wirklich gut umsetzen könntest.",
+        "where": "Friedman, YC Startup School 2020, Volltranskript"
+      },
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    },
+    {
+      "id": "B08",
+      "name": "Sieben YC-Rezepte für Ideen",
+      "name_orig": "Seven recipes for startup ideas",
+      "who": "Jared Friedman, Y Combinator",
+      "year": "2020",
+      "work": "Vortrag bei der YC Startup School",
+      "phase": "finden",
+      "kind": "kombinieren",
+      "auto": "teilweise",
+      "auto_how": "Die Rezepte 4, 5 und 7 lassen sich automatisieren (neue Technik verfolgen, erfolgreiche Produkte in andere Märkte spiegeln, kaputte Branchen aus Beschwerden finden); die Rezepte 1, 2 und 6 brauchen einen Menschen mit Geschichte und Zugang.",
+      "summary": "Sieben erprobte Wege zu einer Idee, vom eigenen Fachwissen bis zum Gespräch mit Kunden in einer gewählten Nische.",
+      "steps": [
+        "Gehe von deiner eigenen Expertise aus, denn das erzeugt automatisch Founder-Market-Fit (Beispiel Rezi, Gründer aus Immobilien und Finanzierung).",
+        "Löse ein eigenes Problem, das du in einer ungewöhnlichen Position siehst (Beispiel VetCove, Söhne eines Tierarztes).",
+        "Wünsche dir, dass etwas existiert (Beispiel DoorDash für Studenten), oder suche Veränderungen, die neue Möglichkeiten schaffen (Corona führte zu GatherTown).",
+        "Baue Variationen erfolgreicher Firmen (NuvoCargo als „Flexport für Lateinamerika“).",
+        "Wähle zuerst eine fruchtbare Idea Space und befrage dann Kunden und Gründer in diesem Feld (Beispiel AtoB, Fuel-Karten für Trucker).",
+        "Suche große, kaputte Branchen; als Bonus einen Mitgründer, der schon eine Idee hat."
+      ],
+      "evidence": "Die Rezepte sind aus YC-Erfahrung destilliert, eine kontrollierte Studie ist nicht bekannt. Rezept 6 ist durch AtoB belegt: Die Gründer fuhren zu Truck-Stopps und redeten mit Fahrern, statt zu raten.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Typically the only way to know for sure if your startup idea is good is to just launch it and find out.",
+        "de": "Normalerweise ist der einzige Weg, sicher zu wissen, ob eine Startup-Idee gut ist, sie zu starten und es herauszufinden.",
+        "where": "Friedman, YC Startup School 2020, Volltranskript"
+      },
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    },
+    {
+      "id": "B09",
+      "name": "Wunschliste der Investoren (Requests for Startups)",
+      "name_orig": "Requests for Startups",
+      "who": "Y Combinator, begonnen von Paul Graham",
+      "year": "2008",
+      "work": "„Startup Ideas We'd Like to Fund“, heute „Requests for Startups“",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann Wunschlisten, Förderprogramme, Ausschreibungen und Investoren-Thesen laufend einlesen und mit den eigenen Fähigkeiten abgleichen.",
+      "summary": "YC veröffentlicht regelmäßig Themen, die es gern finanziert. Man liest die Liste als Themenkatalog und leitet eigene Varianten ab.",
+      "steps": [
+        "Lies die Wunschliste als Themenkatalog, nicht als Auftrag.",
+        "Suche in jedem Thema nach dem Teil, der zu deinem Können passt.",
+        "Prüfe, ob du einen echten Zugang zu diesem Markt hast.",
+        "Nutze die Liste als Bestätigung, dass ein Feld für möglich gehalten wird, aber nicht als Beweis, dass es für dich passt.",
+        "Leite eigene Varianten ab, denn YC sagt ausdrücklich, dass die Liste nur ein Bruchteil dessen ist, was sie finanzieren."
+      ],
+      "evidence": "Keine Studie. 2008 listete Graham mindestens 23 Themen in der gespeicherten Fassung, darunter „Auktionen“, „Software für Finanzen von Kleinunternehmen“ und einen „web-basierten Excel/Datenbank-Hybrid“.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "It may be that recipes for ideas are the most useful form anyway, because imaginative people will take them in directions we didn't anticipate.",
+        "de": "Vielleicht sind Rezepte für Ideen sowieso die nützlichste Form, weil fantasievolle Menschen sie in Richtungen führen, die wir nicht vorhergesehen haben.",
+        "where": "Y Combinator Wunschliste 2008"
+      },
+      "sources": [
+        {"title": "Startup Ideas We'd Like to Fund (2008)", "url": "https://web.archive.org/web/20080728153340/http:/ycombinator.com/ideas.html", "local": "sources/B_pg_rfs_2008.md"},
+        {"title": "Requests for Startups", "url": "https://www.ycombinator.com/rfs", "local": "sources/B_yc_rfs.md"}
+      ]
+    },
+    {
+      "id": "B10",
+      "name": "Das Geheimnis und die konträre Wahrheit",
+      "name_orig": "Secrets",
+      "who": "Peter Thiel mit Blake Masters",
+      "year": "2014",
+      "work": "„Zero to One“, Kapitel 8; Vorlesung CS183, Class 1 (2012)",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Widersprüche in öffentlichen Aussagen finden („alle sagen X, die Daten sagen Y“); das eigentliche Geheimnis entsteht aus Erfahrung, nicht aus Textsuche.",
+      "summary": "Man sucht eine wichtige Wahrheit, der kaum jemand zustimmt. Wer etwas weiß, was andere nicht wissen, hat einen Vorsprung.",
+      "steps": [
+        "Frage dich: „Welche wichtige Wahrheit würden nur sehr wenige Menschen mit mir teilen?“.",
+        "Prüfe die Antwort: Wenn viele zustimmen („Bildung ist kaputt“), ist es keine konträre Wahrheit.",
+        "Suche die Form „Die meisten glauben X, aber die Wahrheit ist Nicht-X“.",
+        "Frage: Was weiß ich durch meinen Beruf, meine Herkunft oder meine Erfahrung, was andere nicht wissen?",
+        "Baue daraus ein Geschäft, das nur mit diesem Wissen funktioniert."
+      ],
+      "evidence": "Thiels These: Wer nur allgemein Bekanntes umsetzt, tritt in einen Wettbewerb, in dem alle dasselbe wissen. Das ist eine Theorie, keine gemessene Studie.",
+      "strength": "keine",
+      "quote": {
+        "orig": "The best entrepreneurs know this: every great business is built around a secret that's hidden from the outside. A great company is a conspiracy to change the world; when you share your secret, the recipient becomes a fellow conspirator.",
+        "de": "Die besten Unternehmer wissen das: Jedes große Geschäft ist um ein Geheimnis herum gebaut, das von außen verborgen ist. Eine große Firma ist eine Verschwörung, um die Welt zu verändern; wenn du dein Geheimnis teilst, wird der Empfänger ein Mitverschwörer.",
+        "where": "Zero to One, S. 83"
+      },
+      "sources": [
+        {"title": "Peter Thiel: Seven Questions That Every Business Must Answer", "url": "https://photogenicthoughts.com/2014/12/03/peter-thiel-seven-questions-that-every-business-must-answer/", "local": "sources/B_thiel_seven_questions.md"},
+        {"title": "Thiel Zitat zu Secrets", "url": "https://www.azquotes.com/quote/929109", "local": "sources/B_thiel_secret_quote.md"},
+        {"title": "CS183 Class 1", "url": "https://web.archive.org/web/20120408192030/http://blakemasters.tumblr.com/post/20400301508/cs183class1", "local": "sources/B_thiel_cs183_class1.md"}
+      ]
+    },
+    {
+      "id": "B11",
+      "name": "Sieben Fragen an jedes Geschäft",
+      "name_orig": "The Seven Questions",
+      "who": "Peter Thiel",
+      "year": "2014",
+      "work": "„Zero to One“, S. 153 bis 154",
+      "phase": "bewerten",
+      "kind": "rechnen",
+      "auto": "ja",
+      "auto_how": "Ein Programm kann die Fragen 1, 3, 5, 6 und 7 mit Markt- und Wettbewerbsdaten vorbereiten; Team und Timing brauchen ein Urteil.",
+      "summary": "Sieben Fragen decken die wichtigsten Teile eines Geschäfts ab. Wer keine guten Antworten hat, erlebt Pech, das eigentlich hausgemacht ist.",
+      "steps": [
+        "Engineering: Kannst du eine echte technische Neuerung bauen statt einer kleinen Verbesserung?",
+        "Timing: Ist jetzt der richtige Zeitpunkt?",
+        "Monopol: Startest du mit einem großen Anteil an einem kleinen Markt?",
+        "People: Hast du das richtige Team?",
+        "Distribution: Hast du einen Weg, das Produkt auch zu den Kunden zu bringen?",
+        "Durability: Hält deine Position 10 und 20 Jahre, und hast du ein Secret, das andere nicht sehen?"
+      ],
+      "evidence": "Thiel entwickelt die Fragen aus seiner Erfahrung als Investor und Unternehmer. Das ist eine Fallanalyse, keine Studie.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "Whatever your industry, any great business plan must address every one of them.",
+        "de": "In welcher Branche auch immer: Jeder gute Geschäftsplan muss sich mit allen diesen Fragen befassen.",
+        "where": "Zero to One, S. 154"
+      },
+      "sources": [
+        {"title": "Peter Thiel: Seven Questions That Every Business Must Answer", "url": "https://photogenicthoughts.com/2014/12/03/peter-thiel-seven-questions-that-every-business-must-answer/", "local": "sources/B_thiel_seven_questions.md"}
+      ]
+    },
+    {
+      "id": "B12",
+      "name": "Eigenes Problem, zwölf Starts in zwölf Monaten, früh verkaufen",
+      "name_orig": "12 Startups in 12 Months",
+      "who": "Pieter Levels",
+      "year": "2014",
+      "work": "„I'm Launching 12 Startups in 12 Months“, Vortrag 2016, Buch „MAKE“",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann die wiederholte Suche und den Start beschleunigen, Landingpages und Kaufknöpfe bauen und Zahlen auswerten; das eigene ungewöhnliche Leben und der öffentliche Auftritt bleiben menschlich.",
+      "summary": "Man löst das eigene Problem, baut klein, verkauft früh und wiederholt das viele Male, statt an einer Idee zu kleben.",
+      "steps": [
+        "Löse dein eigenes Problem, denn du bist der Experte dafür.",
+        "Wenn dein Leben gewöhnlich ist, ändere es: reisen, ungewöhnliche Jobs annehmen, Tabuthemen anschauen.",
+        "Baue klein an: kein Raumschiff, erst eine kleine Rakete.",
+        "Setze einen Kaufknopf ein, bevor das Produkt fertig ist, und miss, wie viele wirklich zahlen würden.",
+        "Starte öffentlich mit einer bestehenden Zuhörerschaft und warte nicht auf Perfektion.",
+        "Wiederhole das viele Male, statt an einer Idee zu kleben."
+      ],
+      "evidence": "Levels’ eigene Zahlen: 2016 erreichten Nomad List und Remote OK zusammen 40.000 USD pro Monat; im September 2024 meldete er einen Rekord von 420.000 USD pro Monat, bei etwa 80 % Gewinn. Das sind selbst veröffentlichte Zahlen, nicht von Dritten geprüft.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "Solve your own problems. You're the expert on your own problems.",
+        "de": "Löse deine eigenen Probleme. Du bist der Experte für deine eigenen Probleme.",
+        "where": "Levels, „Bootstrapping side projects into profitable startups“ (2016)"
+      },
+      "sources": [
+        {"title": "12 Startups in 12 Months", "url": "https://levels.io/12-startups-12-months", "local": "sources/B_levels_12_startups.md"},
+        {"title": "Bootstrapping side projects into profitable startups", "url": "https://levels.io/bootstrapping", "local": "sources/B_levels_bootstrapping.md"},
+        {"title": "New 420k per month revenue record", "url": "https://levels.io/new-420k-mo-revenue-record-lex-fridman", "local": "sources/B_levels_420k.md"}
+      ]
+    },
+    {
+      "id": "B13",
+      "name": "Stufenweg und Nischen-Regeln",
+      "name_orig": "The Stair Step Method of Bootstrapping",
+      "who": "Rob Walling",
+      "year": "2015",
+      "work": "„The Stair Step Method“, „Start Small, Stay Small“ (2010), „The SaaS Playbook“ (2023)",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann App-Stores und Plugin-Verzeichnisse nach Nischen mit vielen Beschwerden und wenig guten Anbietern durchsuchen und die Nischengröße schätzen.",
+      "summary": "Man steigt in kleinen Stufen auf: erst ein kleines Zusatzprodukt in einem bestehenden Ökosystem, dann Wiederholung, erst danach ein Abo-Produkt. Die Nische ist vertikal und für große Firmen zu klein.",
+      "steps": [
+        "Stufe 1: Baue kein eigenständiges SaaS als erstes Produkt, sondern ein kleines Zusatzprodukt in einem bestehenden Ökosystem (WordPress-Plugin, Shopify-App, Theme, E-Book), mit genau einem Traffic-Kanal.",
+        "Stufe 2: Wiederhole das, bis du deine Zeit bezahlen kannst, und wachse oder starte ein zweites Produkt.",
+        "Stufe 3: Gehe erst dann zu wiederkehrendem Umsatz (Abo/SaaS) über, wenn die früheren Stufen stabil laufen.",
+        "Wähle eine vertikale Nische (eine Branche, ein Hobby), nicht eine horizontale.",
+        "Wähle eine Nische, die groß genug für dich, aber zu klein für eine große Firma ist: 10.000 bis 20.000 USD pro Monat als Ziel, denn 500 bis 2.000 USD Monatsumsatz werden von großen Firmen ignoriert."
+      ],
+      "evidence": "Walling beobachtete das Muster über „hundreds“ von Bootstrappern und nannte es 2013 „Stair Step“. Eine kontrollierte Studie gibt es nicht.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "The strategy that seems to give people the best chance of success is creating a simple product, with a simple marketing plan — one that only requires a single traffic channel.",
+        "de": "Die Strategie, die Menschen die beste Chance zu geben scheint, ist ein einfaches Produkt mit einem einfachen Marketingplan, einer, der nur einen einzigen Traffic-Kanal braucht.",
+        "where": "Walling, „The Stair Step Method of Bootstrapping“ (2015)"
+      },
+      "sources": [
+        {"title": "The Stair Step Method of Bootstrapping", "url": "https://robwalling.com/essays/2015/03/26/the-stair-step-method-of-bootstrapping", "local": "sources/B_walling_stairstep.md"},
+        {"title": "Startups for the Rest of Us, Episode 5: How to Find a Niche", "url": "https://www.startupsfortherestofus.com/episodes/episode-5-how-to-find-niche", "local": "sources/B_walling_find_niche.md"},
+        {"title": "Start Small, Stay Small, Kapitel 1", "url": "https://startsmall.com/s/StartSmall-Chapter1.pdf", "local": "sources/B_walling_startsmall_ch1.pdf"}
+      ]
+    },
+    {
+      "id": "B14",
+      "name": "Micro-SaaS-Ideen systematisch finden",
+      "name_orig": "Finding Micro-SaaS Business Ideas",
+      "who": "Tyler Tringas",
+      "year": "2016",
+      "work": "„The Micro-SaaS Ebook“, Kapitel 3",
+      "phase": "finden",
+      "kind": "kombinieren",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann App-Store- und Foren-Beschwerden sammeln, wiederkehrende manuelle Aufgaben erkennen, Plattform-Lücken finden und Ideen nach Nischengröße sortieren.",
+      "summary": "Micro-SaaS ist die Nischen-Version eines großen Produkts. Man wirft viele Ideen weg und behält die, die eine kleine Branche gut bedient, die große Anbieter ignorieren.",
+      "steps": [
+        "Wirf viele Ideen weg, denn das Aussortieren ist der wichtigste Teil.",
+        "Prüfe das eigene Problem vorsichtig, weil Software-Gründer ähnliche Bedürfnisse haben und das Feld abgegrast ist.",
+        "Baue die Nischen-Version einer großen SaaS: Nimm Salesforce, QuickBooks, Shopify oder WordPress und mache die Version für eine Branche (Beispiel Mindbody für Yoga-Studios).",
+        "Automatisiere manuelle Arbeit: Wenn Firmen dieselbe Aufgabe immer wieder an Freelancer geben, ist das ein Produkt (Beispiel Storemapper).",
+        "Docke an eine wachsende Plattform an und suche dort Funktionen, die viele Nutzer fordern, die die Plattform aber nicht bauen will (Beispiel Baremetrics auf Stripe).",
+        "Prüfe, ob das Produkt auch ohne die Plattform Wert hat, damit du nicht ausgesperrt wirst."
+      ],
+      "evidence": "Tringas’ Storemapper erreichte laut Buch „over $250,000 in annual recurring revenue“ und wurde nach fünf Jahren verkauft (Betrag nicht öffentlich). Das ist ein Einzelfall, keine Studie.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "the most important part of ending up with a good Micro-SaaS idea is throwing out a lot of them.",
+        "de": "… das Wichtigste, um zu einer guten Micro-SaaS-Idee zu kommen, ist, viele davon wegzuwerfen.",
+        "where": "Tringas, „Finding Micro-SaaS Business Ideas“ (2016)"
+      },
+      "sources": [
+        {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"},
+        {"title": "What is Micro-SaaS?", "url": "https://tylertringas.com/1-what-is-micro-saas/", "local": "sources/B_tringas_what_is_microsaas.md"},
+        {"title": "Selling my bootstrapped SaaS business", "url": "https://tylertringas.com/selling-my-bootstrapped-saas-business/", "local": "sources/B_tringas_sold.md"}
+      ]
+    },
+    {
+      "id": "B15",
+      "name": "Sales Safari: Marktforschung durch Beobachten",
+      "name_orig": "Sales Safari",
+      "who": "Amy Hoy und Alex Hillman",
+      "year": "",
+      "work": "30x500-Kurs, „How to Find New Product Opportunities with a Sales Safari“",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Sprachmodell kann Foren und Reddit durchsuchen, Schmerz-Zitate mit Quellen extrahieren, nach Häufigkeit gruppieren und in eine Datenbank schreiben.",
+      "summary": "Man untersucht zuerst einen Markt und nicht eine Idee. 30 bis 50 Stunden stilles Mitlesen in Foren liefert ehrliche Aussagen über Probleme.",
+      "steps": [
+        "Wähle einen Markt, nicht eine Idee: „Forget ideas, study a market.“.",
+        "Finde die Treffpunkte: Foren, Subreddits, Facebook-Gruppen, Mailinglisten, Verbände, Meetups; suche nach „[Markt] + forum“, „+ mailing list“, „+ association“.",
+        "Lies 30 bis 50 Stunden mit, ohne zu fragen, und notiere Jobs, Schmerzen, Überzeugungen, Fragen, Beschwerden, benutzte Produkte und Wünsche.",
+        "Achte auf Signalwörter wie „easier“, „faster“, „less“, „more“, „relief“, „finally“.",
+        "Schreibe die Aussagen wörtlich mit Zitat, Link und Datum mit, nicht als Zusammenfassung.",
+        "Suche erst danach ein Produkt, das genau zu diesen Aussagen passt."
+      ],
+      "evidence": "Hoy und Hillman argumentieren, dass Befragte sich falsch erinnern, lügen oder ihre Schmerzen falsch erklären; Beobachten liefere ehrlichere Daten. Eine Studie mit Stichprobe ist nicht bekannt.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Forget ideas, study a market.",
+        "de": "Vergiss Ideen, untersuche einen Markt.",
+        "where": "Amy Hoy, zitiert in der Sales-Safari-Anleitung"
+      },
+      "sources": [
+        {"title": "Sales Safari erklärt", "url": "https://solvingproduct.com/sales-safari/", "local": "sources/B_hoy_sales_safari_explained.md"},
+        {"title": "30x500 Academy", "url": "https://30x500.com/academy", "local": "sources/B_hoy_30x500.md"}
+      ]
+    },
+    {
+      "id": "B16",
+      "name": "Erst die Community, dann das Produkt",
+      "name_orig": "The Embedded Entrepreneur",
+      "who": "Arvid Kahl",
+      "year": "2021",
+      "work": "„The Embedded Entrepreneur“, davor „Zero to Sold“ (2020)",
+      "phase": "finden",
+      "kind": "gespraech",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Communitys finden, Themen und Fragen auswerten und Inhalte vorschlagen; Vertrauen und echte Teilnahme lassen sich nicht automatisieren.",
+      "summary": "Man wird Mitglied einer Community, hilft dort und entwickelt das Produkt mit den Menschen. Die Community ist der erste Vertriebskanal.",
+      "steps": [
+        "Wähle eine Community, in der du wirklich Mitglied sein kannst.",
+        "Beobachte und beteilige dich; lerne die Sprache und die wiederkehrenden Probleme.",
+        "Baue eine Zuhörerschaft auf, indem du hilfst, bevor du verkaufst.",
+        "Entwickle das Produkt mit der Community, nicht für sie.",
+        "Verkaufe zuerst an diese Gruppe."
+      ],
+      "evidence": "Kahl beschreibt es als Weg, das Raten zu beenden. Seine eigene Zuhörerschaft: über 65.000 Gründer auf Twitter (Buchseite). Das ist eine Selbstdarstellung, keine Studie.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Instead of building solutions looking for customers, Embedded Entrepreneurs find customers and build a solution with them.",
+        "de": "Statt Lösungen zu bauen, die Kunden suchen, finden Embedded Entrepreneurs die Kunden und bauen die Lösung mit ihnen.",
+        "where": "Kahl, „The Embedded Entrepreneur“ (2021)"
+      },
+      "sources": [
+        {"title": "The Embedded Entrepreneur", "url": "https://www.embeddedentrepreneur.com/", "local": "sources/B_kahl_embedded_entrepreneur.md"}
+      ]
+    },
+    {
+      "id": "B17",
+      "name": "Community, Problem, Wochenend-Bau",
+      "name_orig": "The Minimalist Entrepreneur",
+      "who": "Sahil Lavingia",
+      "year": "2021",
+      "work": "„The Minimalist Entrepreneur“",
+      "phase": "finden",
+      "kind": "gespraech",
+      "auto": "teilweise",
+      "auto_how": "Community-Auswahl und Verkauf brauchen einen Menschen; Bau und erste Version kann ein Agent stark beschleunigen.",
+      "summary": "Man beginnt mit einer Community, findet ein Problem, für dessen Lösung sie zahlen würde, und baut es an einem Wochenende. Erst danach kommen Wachstum und breiterer Markt.",
+      "steps": [
+        "Starte mit einer Community: Wähle eine Gruppe, die du kennst und die dich kennt.",
+        "Finde ein Problem, für dessen Lösung sie zahlen würden.",
+        "Baue es möglichst an einem Wochenende und halte den Umfang klein.",
+        "Verkaufe an 100 Kunden, bevor du an Wachstum denkst.",
+        "Vermarkte es an eine breitere Gruppe und wachse erst dann."
+      ],
+      "evidence": "Lavingia gründete Gumroad 2011 als Wochenendprojekt, stellte es auf Profitabilität um und machte laut Indie-Bites-Intro (2022) „millions in revenue“. Keine Studie, ein gut dokumentierter Einzelfall.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "But basically it's one, start with community ... Then two, find a problem that they have, that they would pay to have solved. Three, is build it, generally in a weekend.",
+        "de": "Im Grunde ist es erstens: fange mit einer Community an … Zweitens: finde ein Problem, das sie haben und für dessen Lösung sie zahlen würden. Drittens: baue es, normalerweise an einem Wochenende.",
+        "where": "Indie Bites, Folge 48, Transkript"
+      },
+      "sources": [
+        {"title": "Indie Bites 48, Transkript", "url": "https://indiebites.com/48/transcript", "local": "sources/B_lavingia_indiebites.md"}
+      ]
+    },
+    {
+      "id": "B18",
+      "name": "Portfolio kleiner Wetten",
+      "name_orig": "Building a Portfolio of Small Bets",
+      "who": "Daniel Vassallo",
+      "year": "2020",
+      "work": "„Building a Portfolio of Small Bets“, Essay „Imagination is Overrated“ (2023)",
+      "phase": "finden",
+      "kind": "rechnen",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann viele kleine Ideen erzeugen, vorprüfen, bauen und die Ergebnisse messen; die Auswahl der Wetten bleibt beim Gründer.",
+      "summary": "Man setzt nicht alles auf eine Idee, sondern baut mehrere kleine Produkte mit kleinem Einsatz und offenem Gewinn. Was zieht, wird verdoppelt.",
+      "steps": [
+        "Setze nicht alles auf eine Idee, sondern baue 3 bis 4 kleine Produkte, die jeweils wenig Zeit und Geld brauchen.",
+        "Achte auf asymmetrische Wetten: kleiner Einsatz, offener Gewinn.",
+        "Starte mit etwas, das du schon gut kannst (zum Beispiel ein Buch über AWS oder eine Zuhörerschaft auf Twitter).",
+        "Veröffentliche früh und lerne aus dem Markt, denn viele Dinge ausprobieren ist mehr wert als Ideen haben.",
+        "Behandle jedes Folgeprodukt als neue kleine Wette und verdopple, was zieht."
+      ],
+      "evidence": "Vassallo machte laut einem Interview über drei Jahre etwa 1 Mio. USD Umsatz mit mehreren kleinen Produkten; sein AWS-Buch brachte 45.000 USD in 14 Tagen, sein Twitter-Kurs 100.000 USD in den ersten zwei Monaten. Selbst berichtete Zahlen, keine geprüfte Bilanz.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "The Pauling Principle: The best way to have a good idea is to have a lot of ideas and throw away the bad ones.",
+        "de": "Das Pauling-Prinzip: Der beste Weg zu einer guten Idee ist, viele Ideen zu haben und die schlechten wegzuwerfen.",
+        "where": "Vassallo zitiert Linus Pauling"
+      },
+      "sources": [
+        {"title": "Daniel Vassallo: Portfolio of Small Bets", "url": "https://thehustlers.substack.com/p/daniel-vassallo-portfolio-of-small-bets", "local": "sources/B_vassallo_portfolio.md"},
+        {"title": "Imagination is Overrated", "url": "https://newsletter.smallbets.co/p/imagination-is-overrated", "local": "sources/B_vassallo_imagination.md"}
+      ]
+    },
+    {
+      "id": "B19",
+      "name": "Kopieren und anpassen (Proxy)",
+      "name_orig": "copy-and-localize / proxy",
+      "who": "Jared Friedman, Y Combinator",
+      "year": "2020",
+      "work": "YC Startup School, Rezept 5 (Beispiele Rappi, NuvoCargo)",
+      "phase": "finden",
+      "kind": "kombinieren",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann erfolgreiche Produkte in Land A finden und prüfen, ob sie in Land B fehlen, etwa nach Sprache, Währung und Regulierung.",
+      "summary": "Man sucht eine Firma, die in einem Markt funktioniert, und baut dasselbe für einen anderen Markt oder eine andere Sprache.",
+      "steps": [
+        "Finde ein Produkt, das in einem Markt nachweislich funktioniert.",
+        "Prüfe, ob es dieses Produkt in einem anderen Land oder einer anderen Sprache noch nicht gibt.",
+        "Untersuche die Hindernisse dort: Sprache, Währung, Regulierung, Bezahlwege.",
+        "Übernimm die bewährte Grundidee und passe sie an den neuen Markt an (Beispiel Rappi als DoorDash für Lateinamerika).",
+        "Prüfe, ob der neue Markt groß genug ist und ob der Unterschied zur Kopie einen echten Vorteil bringt."
+      ],
+      "evidence": "YC nennt als Beispiele Rappi (DoorDash für Lateinamerika) und NuvoCargo („Flexport für Lateinamerika“). Das sind Einzelfälle aus der Praxis, keine Studie.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "",
+        "de": "",
+        "where": ""
+      },
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    },
+    {
+      "id": "B20",
+      "name": "Anbau an eine große Plattform",
+      "name_orig": "platform bolt-on",
+      "who": "Tyler Tringas",
+      "year": "2016",
+      "work": "„The Micro-SaaS Ebook“, Kapitel 3",
+      "phase": "finden",
+      "kind": "kombinieren",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann App-Store-Rezensionen und Foren nach wiederkehrenden Funktionswünschen durchsuchen.",
+      "summary": "Man baut eine Funktion, die eine große Plattform nicht bauen will, und bedient damit deren Nutzer. Wichtig ist, dass das Produkt auch ohne die Plattform Wert hat.",
+      "steps": [
+        "Wähle eine wachsende Plattform mit vielen Nutzern und einem Marktplatz für Erweiterungen.",
+        "Suche in Foren, Rezensionen und auf Twitter nach Funktionen, die viele fordern und die Plattform nicht baut.",
+        "Prüfe, ob die Lücke dauerhaft ist und nicht im nächsten Update der Plattform verschwindet.",
+        "Baue die Funktion als eigenes, schmales Produkt (Beispiele Baremetrics auf Stripe, Storemapper für Shopify).",
+        "Prüfe, ob das Produkt auch ohne die Plattform Wert hat, damit du nicht ausgesperrt wirst."
+      ],
+      "evidence": "Tringas beschreibt die Beispiele Baremetrics auf Stripe, Mailparser über Zapier und Storemapper für Shopify. Das ist Erfahrungswissen, keine Studie.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "",
+        "de": "",
+        "where": ""
+      },
+      "sources": [
+        {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"}
+      ]
+    },
+    {
+      "id": "B21",
+      "name": "Von der Tabelle zum SaaS",
+      "name_orig": "spreadsheet-to-SaaS",
+      "who": "SaaSify, Paul Graham (Wunschliste 2008)",
+      "year": "2008",
+      "work": "Artikel „How to mine your spreadsheets“, YC-Wunschliste „A web-based Excel/database hybrid“",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Job-Anzeigen, Excel-Vorlagen und Foren nach Aussagen wie „I hate this spreadsheet“ durchsuchen; die Arbeitsabläufe dahinter muss ein Mensch verstehen.",
+      "summary": "Jede Tabelle, die täglich von Hand gepflegt wird, ist ein ungelöstes Problem. Daraus baut man ein schmales Werkzeug für eine Branche.",
+      "steps": [
+        "Suche Tabellen, die täglich oder wöchentlich von Hand aktualisiert werden.",
+        "Prüfe, wie oft sie aktualisiert wird, wie viele Personen darin tippen und was ein Fehler kostet.",
+        "Sprich mit den Menschen, die die Tabelle pflegen, und verstehe den Arbeitsablauf.",
+        "Baue daraus ein schmales Werkzeug für genau diese Branche.",
+        "Prüfe, ob die Menschen für die Lösung zahlen würden, weil der Fehler oder die Zeit teuer ist."
+      ],
+      "evidence": "Paul Graham hatte die Idee schon 2008 auf der YC-Wunschliste („A web-based Excel/database hybrid“). Eine Studie ist nicht bekannt.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "",
+        "de": "",
+        "where": ""
+      },
+      "sources": [
+        {"title": "How to mine your spreadsheets for undiscovered SaaS opportunities", "url": "https://saasify.sh/how-to-mine-your-spreadsheets-for-undiscovered-saas-opportunities", "local": "sources/B_spreadsheet_to_saas.md"},
+        {"title": "Startup Ideas We'd Like to Fund (2008)", "url": "https://web.archive.org/web/20080728153340/http:/ycombinator.com/ideas.html", "local": "sources/B_pg_rfs_2008.md"}
+      ]
+    },
+    {
+      "id": "B22",
+      "name": "Erste Nachfrage-Signale in Foren und sozialen Netzen",
+      "name_orig": "demand signals from forums and social media",
+      "who": "Tyler Tringas, Amy Hoy",
+      "year": "2016",
+      "work": "Micro-SaaS Ebook, Sales Safari",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Programm durchsucht Foren, Reddit und Twitter nach wiederkehrenden Beschwerden und Wünschen und zählt, wie oft sie auftauchen.",
+      "summary": "Man beobachtet Foren und Twitter-Erwähnungen wachsender Plattformen und liest dort die ersten Nachfrage-Signale ab. Sales Safari macht daraus eine feste Methode.",
+      "steps": [
+        "Wähle eine wachsende Plattform oder eine Branche mit aktiven Foren.",
+        "Durchsuche Foren, Reddit und Twitter nach wiederkehrenden Beschwerden und Funktionswünschen.",
+        "Sammle die Aussagen wörtlich mit Link und Datum.",
+        "Zähle, wie oft ein Problem auftaucht und in wie vielen Communitys es erscheint.",
+        "Prüfe, wer heute schon dafür zahlt, an Freelancer, an ein großes Werkzeug oder mit Zeit."
+      ],
+      "evidence": "Tringas empfiehlt ausdrücklich, Foren und Twitter-Erwähnungen wachsender Plattformen zu beobachten; Sales Safari baut daraus eine ganze Methode. Eine Studie ist nicht bekannt.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "",
+        "de": "",
+        "where": ""
+      },
+      "sources": [
+        {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"},
+        {"title": "Sales Safari erklärt", "url": "https://solvingproduct.com/sales-safari/", "local": "sources/B_hoy_sales_safari_explained.md"}
+      ]
+    },
+    {
+      "id": "B23",
+      "name": "Problem-Buch statt Ideen-Buch",
+      "name_orig": "problem book",
+      "who": "Michael Seibel, Y Combinator",
+      "year": "",
+      "work": "Vortrag „How to Get and Test Ideas“",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann das Problem-Buch als persönliche Datenbank mit Volltextsuche und Häufigkeitszählung führen.",
+      "summary": "Man notiert jeden Tag, worüber man sich selbst und andere ärgern, und gruppiert die Notizen nach einem Monat. Das führt zu mehr Erfolg als ein Buch voller Ideen.",
+      "steps": [
+        "Lege ein Buch oder eine Datenbank an, in der du täglich Probleme notierst.",
+        "Notiere, worüber du dich und andere an diesem Tag geärgert haben.",
+        "Halte fest, wer das Problem hat und was es ihn heute kostet.",
+        "Gruppiere die Notizen nach einem Monat nach Themen und zähle die Häufigkeit.",
+        "Prüfe bei den häufigsten Themen, ob jemand dafür zahlen würde."
+      ],
+      "evidence": "Seibel sagt, wer ein Problem-Buch führt, hat mehr Erfolg als jemand mit einem Ideen-Buch. Das ist Erfahrungswissen aus YC, eine Studie ist nicht bekannt.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "",
+        "de": "",
+        "where": ""
+      },
+      "sources": [
+        {"title": "How to Get and Test Startup Ideas, Transkript", "url": "https://www.usetranscribe.io/yt/vDXkpJw16os/startup-ideas-testing", "local": "sources/B_yc_seibel_transcript.md"}
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "B-P01",
+      "name": "Paul Graham",
+      "role": "Mitgründer von Y Combinator, Essayist",
+      "success": "Viaweb 1998 an Yahoo verkauft; ein geprüfter Preis steht in dieser Recherche nicht.",
+      "method": "Er sucht Probleme, die aus dem eigenen Leben und aus einer Technik kommen, die man selbst täglich nutzt. Statt Ideen zu erfinden, beobachtet er Lücken und prüft, ob wenige Menschen ein starkes Bedürfnis haben.",
+      "publications": [
+        {"title": "How to Get Startup Ideas", "year": "2012", "url": "https://paulgraham.com/startupideas.html"},
+        {"title": "Schlep Blindness", "year": "2012", "url": "https://paulgraham.com/schlep.html"},
+        {"title": "Organic Startup Ideas", "year": "2010", "url": "https://paulgraham.com/organic.html"},
+        {"title": "Frighteningly Ambitious Startup Ideas", "year": "2012", "url": "https://paulgraham.com/ambitious.html"},
+        {"title": "Startup Ideas We'd Like to Fund", "year": "2008", "url": "https://web.archive.org/web/20080728153340/http:/ycombinator.com/ideas.html"}
+      ],
+      "quote": {
+        "orig": "The best way to come up with startup ideas is to ask yourself the question: what do you wish someone would make for you?",
+        "de": "Der beste Weg, Startup-Ideen zu finden, ist die Frage an sich selbst: Was wünschst du dir, dass jemand für dich baut?",
+        "where": "Graham 2010, „Organic Startup Ideas“"
+      },
+      "sources": [
+        {"title": "How to Get Startup Ideas", "url": "https://paulgraham.com/startupideas.html", "local": "sources/B_pg_startupideas.md"},
+        {"title": "Organic Startup Ideas", "url": "https://paulgraham.com/organic.html", "local": "sources/B_pg_organic.md"}
+      ]
+    },
+    {
+      "id": "B-P02",
+      "name": "Jared Friedman",
+      "role": "Partner bei Y Combinator",
+      "success": "YC hat nach eigener Angabe „thousands of startups“ begleitet.",
+      "method": "Er prüft Ideen mit zehn Fragen, deren wichtigste der Founder-Market-Fit ist. Ideen findet er über sieben Rezepte, vom eigenen Fachwissen bis zum Gespräch mit Kunden in einer gewählten Nische.",
+      "publications": [
+        {"title": "How to Get Startup Ideas (YC Startup School)", "year": "2020", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/"}
+      ],
+      "quote": {
+        "orig": "It doesn't matter if something is a good startup idea for someone else. ... you may as well just look for ideas that you would actually be good at executing.",
+        "de": "Es ist egal, ob etwas für jemand anderen eine gute Startup-Idee ist. … Du kannst genauso gut nach Ideen suchen, die du wirklich gut umsetzen könntest.",
+        "where": "Friedman, YC Startup School 2020, Volltranskript"
+      },
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    },
+    {
+      "id": "B-P03",
+      "name": "Michael Seibel",
+      "role": "Partner bei Y Combinator, Mitgründer von Twitch",
+      "success": "Twitch an Amazon für „almost a billion dollars“ verkauft (seine Angabe im Vortrag).",
+      "method": "Er rät zum Problem-Buch: jeden Tag notieren, worüber man sich ärgert, und die Notizen später gruppieren. Ideen entstehen aus beobachteten Problemen, nicht aus Brainstorming.",
+      "publications": [
+        {"title": "How to Get and Test Ideas", "year": "", "url": "https://www.usetranscribe.io/yt/vDXkpJw16os/startup-ideas-testing"},
+        {"title": "The Scientific Method for Startups", "year": "2016", "url": ""}
+      ],
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "How to Get and Test Startup Ideas, Transkript", "url": "https://www.usetranscribe.io/yt/vDXkpJw16os/startup-ideas-testing", "local": "sources/B_yc_seibel_transcript.md"}
+      ]
+    },
+    {
+      "id": "B-P04",
+      "name": "Peter Thiel",
+      "role": "Mitgründer von PayPal, Investor, Autor",
+      "success": "PayPal-Exit und Facebook-Investment wurden in dieser Recherche nicht geprüft; das Buch ist der Beleg.",
+      "method": "Er sucht ein Geheimnis, also eine wichtige Wahrheit, der kaum jemand zustimmt. Jede Idee prüft er mit sieben Fragen von Engineering bis Durability.",
+      "publications": [
+        {"title": "Zero to One", "year": "2014", "url": "https://photogenicthoughts.com/2014/12/03/peter-thiel-seven-questions-that-every-business-must-answer/"},
+        {"title": "CS183, Class 1", "year": "2012", "url": "https://web.archive.org/web/20120408192030/http://blakemasters.tumblr.com/post/20400301508/cs183class1"}
+      ],
+      "quote": {
+        "orig": "The best entrepreneurs know this: every great business is built around a secret that's hidden from the outside. A great company is a conspiracy to change the world; when you share your secret, the recipient becomes a fellow conspirator.",
+        "de": "Die besten Unternehmer wissen das: Jedes große Geschäft ist um ein Geheimnis herum gebaut, das von außen verborgen ist. Eine große Firma ist eine Verschwörung, um die Welt zu verändern; wenn du dein Geheimnis teilst, wird der Empfänger ein Mitverschwörer.",
+        "where": "Zero to One, S. 83"
+      },
+      "sources": [
+        {"title": "Peter Thiel: Seven Questions That Every Business Must Answer", "url": "https://photogenicthoughts.com/2014/12/03/peter-thiel-seven-questions-that-every-business-must-answer/", "local": "sources/B_thiel_seven_questions.md"},
+        {"title": "Thiel Zitat zu Secrets", "url": "https://www.azquotes.com/quote/929109", "local": "sources/B_thiel_secret_quote.md"}
+      ]
+    },
+    {
+      "id": "B-P05",
+      "name": "Pieter Levels",
+      "role": "Solo-Gründer von Nomad List, Remote OK, Photo AI",
+      "success": "420.000 USD pro Monat Rekord im September 2024 (selbst berichtet); 2016 waren es 40.000 USD pro Monat.",
+      "method": "Er löst sein eigenes Problem und verändert dafür sein Leben, damit er ungewöhnliche Probleme sieht. Er baut klein, setzt früh einen Kaufknopf ein und wiederholt den Start viele Male.",
+      "publications": [
+        {"title": "MAKE", "year": "2016", "url": "https://levels.io/bootstrapping"},
+        {"title": "12 Startups in 12 Months", "year": "2014", "url": "https://levels.io/12-startups-12-months"},
+        {"title": "Bootstrapping side projects into profitable startups", "year": "2016", "url": "https://levels.io/bootstrapping"}
+      ],
+      "quote": {
+        "orig": "Solve your own problems. You're the expert on your own problems.",
+        "de": "Löse deine eigenen Probleme. Du bist der Experte für deine eigenen Probleme.",
+        "where": "Levels, „Bootstrapping side projects into profitable startups“ (2016)"
+      },
+      "sources": [
+        {"title": "12 Startups in 12 Months", "url": "https://levels.io/12-startups-12-months", "local": "sources/B_levels_12_startups.md"},
+        {"title": "New 420k per month revenue record", "url": "https://levels.io/new-420k-mo-revenue-record-lex-fridman", "local": "sources/B_levels_420k.md"}
+      ]
+    },
+    {
+      "id": "B-P06",
+      "name": "Rob Walling",
+      "role": "Gründer von MicroConf und TinySeed, Autor",
+      "success": "Keine geprüfte Zahl in dieser Recherche.",
+      "method": "Er steigt in Stufen auf: erst ein kleines Zusatzprodukt in einem bestehenden Ökosystem, dann Wiederholung, erst später ein Abo-Produkt. Die Nische ist vertikal und für große Firmen zu klein.",
+      "publications": [
+        {"title": "Start Small, Stay Small", "year": "2010", "url": "https://startsmall.com/s/StartSmall-Chapter1.pdf"},
+        {"title": "The Stair Step Method of Bootstrapping", "year": "2015", "url": "https://robwalling.com/essays/2015/03/26/the-stair-step-method-of-bootstrapping"},
+        {"title": "The SaaS Playbook", "year": "2023", "url": ""},
+        {"title": "Startups for the Rest of Us (Podcast)", "year": "2010", "url": "https://www.startupsfortherestofus.com/episodes/episode-5-how-to-find-niche"}
+      ],
+      "quote": {
+        "orig": "The strategy that seems to give people the best chance of success is creating a simple product, with a simple marketing plan — one that only requires a single traffic channel.",
+        "de": "Die Strategie, die Menschen die beste Chance zu geben scheint, ist ein einfaches Produkt mit einem einfachen Marketingplan, einer, der nur einen einzigen Traffic-Kanal braucht.",
+        "where": "Walling, „The Stair Step Method of Bootstrapping“ (2015)"
+      },
+      "sources": [
+        {"title": "The Stair Step Method of Bootstrapping", "url": "https://robwalling.com/essays/2015/03/26/the-stair-step-method-of-bootstrapping", "local": "sources/B_walling_stairstep.md"},
+        {"title": "Startups for the Rest of Us, Episode 5", "url": "https://www.startupsfortherestofus.com/episodes/episode-5-how-to-find-niche", "local": "sources/B_walling_find_niche.md"}
+      ]
+    },
+    {
+      "id": "B-P07",
+      "name": "Tyler Tringas",
+      "role": "Gründer von Storemapper, Calm Company Fund",
+      "success": "Storemapper erreichte „over $250,000“ wiederkehrenden Jahresumsatz (2016) und wurde nach fünf Jahren verkauft (Betrag nicht öffentlich).",
+      "method": "Er sortiert viele Ideen aus und behält die Nischen-Version eines großen Produkts. Er achtet auf manuelle Arbeit, die Firmen wiederholt an Freelancer geben, und auf Lücken wachsender Plattformen.",
+      "publications": [
+        {"title": "The Micro-SaaS Ebook, Kapitel 3: Finding Micro-SaaS Business Ideas", "year": "2016", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/"},
+        {"title": "What is Micro-SaaS?", "year": "", "url": "https://tylertringas.com/1-what-is-micro-saas/"}
+      ],
+      "quote": {
+        "orig": "the most important part of ending up with a good Micro-SaaS idea is throwing out a lot of them.",
+        "de": "… das Wichtigste, um zu einer guten Micro-SaaS-Idee zu kommen, ist, viele davon wegzuwerfen.",
+        "where": "Tringas, „Finding Micro-SaaS Business Ideas“ (2016)"
+      },
+      "sources": [
+        {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"},
+        {"title": "Selling my bootstrapped SaaS business", "url": "https://tylertringas.com/selling-my-bootstrapped-saas-business/", "local": "sources/B_tringas_sold.md"}
+      ]
+    },
+    {
+      "id": "B-P08",
+      "name": "Amy Hoy",
+      "role": "Gründerin von 30x500 und Freckle",
+      "success": "Keine geprüfte Zahl in dieser Recherche.",
+      "method": "Sie untersucht zuerst einen Markt und liest 30 bis 50 Stunden still in Foren mit. Aussagen werden wörtlich mit Quellen gesammelt, und erst danach wird ein Produkt gesucht.",
+      "publications": [
+        {"title": "Sales Safari", "year": "", "url": "https://solvingproduct.com/sales-safari/"},
+        {"title": "Just F*cking Ship", "year": "", "url": ""},
+        {"title": "30x500", "year": "", "url": "https://30x500.com/academy"}
+      ],
+      "quote": {
+        "orig": "Forget ideas, study a market.",
+        "de": "Vergiss Ideen, untersuche einen Markt.",
+        "where": "Amy Hoy, zitiert in der Sales-Safari-Anleitung"
+      },
+      "sources": [
+        {"title": "Sales Safari erklärt", "url": "https://solvingproduct.com/sales-safari/", "local": "sources/B_hoy_sales_safari_explained.md"},
+        {"title": "30x500 Academy", "url": "https://30x500.com/academy", "local": "sources/B_hoy_30x500.md"}
+      ]
+    },
+    {
+      "id": "B-P09",
+      "name": "Arvid Kahl",
+      "role": "Gründer von FeedbackPanda (verkauft), Autor",
+      "success": "65.000 Follower auf Twitter (eigene Angabe).",
+      "method": "Er wird Mitglied einer Community, hilft dort und lernt Sprache und Probleme. Das Produkt entsteht mit der Community, und diese ist der erste Vertriebskanal.",
+      "publications": [
+        {"title": "Zero to Sold", "year": "2020", "url": ""},
+        {"title": "The Embedded Entrepreneur", "year": "2021", "url": "https://www.embeddedentrepreneur.com/"}
+      ],
+      "quote": {
+        "orig": "Instead of building solutions looking for customers, Embedded Entrepreneurs find customers and build a solution with them.",
+        "de": "Statt Lösungen zu bauen, die Kunden suchen, finden Embedded Entrepreneurs die Kunden und bauen die Lösung mit ihnen.",
+        "where": "Kahl, „The Embedded Entrepreneur“ (2021)"
+      },
+      "sources": [
+        {"title": "The Embedded Entrepreneur", "url": "https://www.embeddedentrepreneur.com/", "local": "sources/B_kahl_embedded_entrepreneur.md"}
+      ]
+    },
+    {
+      "id": "B-P10",
+      "name": "Sahil Lavingia",
+      "role": "Gründer von Gumroad",
+      "success": "Gumroad machte laut Indie Bites (2022) „millions in revenue“.",
+      "method": "Er beginnt mit einer Community, die er kennt, sucht ein Problem, für dessen Lösung sie zahlen würde, und baut es an einem Wochenende. Erst nach 100 Kunden denkt er an Wachstum.",
+      "publications": [
+        {"title": "The Minimalist Entrepreneur", "year": "2021", "url": "https://indiebites.com/48/transcript"}
+      ],
+      "quote": {
+        "orig": "But basically it's one, start with community ... Then two, find a problem that they have, that they would pay to have solved. Three, is build it, generally in a weekend.",
+        "de": "Im Grunde ist es erstens: fange mit einer Community an … Zweitens: finde ein Problem, das sie haben und für dessen Lösung sie zahlen würden. Drittens: baue es, normalerweise an einem Wochenende.",
+        "where": "Indie Bites, Folge 48, Transkript"
+      },
+      "sources": [
+        {"title": "Indie Bites 48, Transkript", "url": "https://indiebites.com/48/transcript", "local": "sources/B_lavingia_indiebites.md"}
+      ]
+    },
+    {
+      "id": "B-P11",
+      "name": "Daniel Vassallo",
+      "role": "ehemaliger Amazon-Mitarbeiter, Gründer von Small Bets",
+      "success": "Etwa 1 Mio. USD in 3 Jahren (Interview, selbst berichtet); das AWS-Buch brachte 45.000 USD in 14 Tagen.",
+      "method": "Er baut mehrere kleine Produkte statt einer großen Wette und achtet auf asymmetrische Wetten mit kleinem Einsatz. Was zieht, wird verdoppelt.",
+      "publications": [
+        {"title": "Building a Portfolio of Small Bets", "year": "2020", "url": "https://thehustlers.substack.com/p/daniel-vassallo-portfolio-of-small-bets"},
+        {"title": "Imagination is Overrated", "year": "2023", "url": "https://newsletter.smallbets.co/p/imagination-is-overrated"}
+      ],
+      "quote": {
+        "orig": "The Pauling Principle: The best way to have a good idea is to have a lot of ideas and throw away the bad ones.",
+        "de": "Das Pauling-Prinzip: Der beste Weg zu einer guten Idee ist, viele Ideen zu haben und die schlechten wegzuwerfen.",
+        "where": "Vassallo zitiert Linus Pauling"
+      },
+      "sources": [
+        {"title": "Daniel Vassallo: Portfolio of Small Bets", "url": "https://thehustlers.substack.com/p/daniel-vassallo-portfolio-of-small-bets", "local": "sources/B_vassallo_portfolio.md"},
+        {"title": "Imagination is Overrated", "url": "https://newsletter.smallbets.co/p/imagination-is-overrated", "local": "sources/B_vassallo_imagination.md"}
+      ]
+    },
+    {
+      "id": "B-P12",
+      "name": "Courtland Allen",
+      "role": "Gründer von Indie Hackers",
+      "success": "Indie Hackers wurde 2017 von Stripe übernommen (TechCrunch).",
+      "method": "Er sammelt in vielen Gründer-Interviews, wie Ideen wirklich entstanden sind. Daraus entsteht eine Sammlung von Erfahrungen statt einer einzelnen Regel.",
+      "publications": [
+        {"title": "How did you come up with your idea? (Thread)", "year": "2022", "url": "https://www.indiehackers.com/post/how-did-you-come-up-with-your-idea-a724a956c9"}
+      ],
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "How did you come up with your idea?", "url": "https://www.indiehackers.com/post/how-did-you-come-up-with-your-idea-a724a956c9", "local": "sources/B_ih_how_did_you_come_up.md"},
+        {"title": "Stripe acquires Indie Hackers", "url": "https://techcrunch.com/2017/04/11/stripe-acquires-indie-hackers-a-knowledge-sharing-community-for-entrepreneurs", "local": "sources/B_techcrunch_stripe_ih.md"}
+      ]
+    },
+    {
+      "id": "B-P13",
+      "name": "Marc Lou",
+      "role": "Solo-Gründer, ShipFast",
+      "success": "1.246.070 USD in 12 Monaten; 43 Startups; 0 Angestellte, 0 Investoren (eigene Website, Dezember 2026).",
+      "method": "Er baut und startet öffentlich viele kleine Produkte und veröffentlicht die Zahlen. ShipFast zeigt aber, dass einzelne Produkte wieder schrumpfen können.",
+      "publications": [
+        {"title": "marclou.com", "year": "2026", "url": "https://marclou.com/"}
+      ],
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "marclou.com", "url": "https://marclou.com/", "local": "sources/B_marclou.md"}
+      ]
+    },
+    {
+      "id": "B-P14",
+      "name": "Tony Dinh",
+      "role": "Solo-Gründer von TypingMind und Xnapper",
+      "success": "1 Mio. USD Umsatz in 12 Monaten, 20 Monate bis dahin; 22.000 USD in den ersten 7 Tagen.",
+      "method": "Er veröffentlicht monatliche Updates mit Zahlen und baut kleine Werkzeuge, die er selbst braucht.",
+      "publications": [
+        {"title": "My first million", "year": "2024", "url": "https://news.tonydinh.com/p/nov-2024-my-first-million"}
+      ],
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "Nov 2024: my first million", "url": "https://news.tonydinh.com/p/nov-2024-my-first-million", "local": "sources/B_tonydinh_first_million.md"}
+      ]
+    },
+    {
+      "id": "B-P15",
+      "name": "Danny Postma",
+      "role": "Gründer von HeadshotPro",
+      "success": "10 Mio. USD und mehr Umsatz seit dem Start 2023; 200.000 und mehr Shootings, 17 Mio. Bilder (Firmenseite).",
+      "method": "Er baut KI-Produkte aus einer Tätigkeit, die Menschen schon verstehen, und nicht aus einer neuen Gewohnheit.",
+      "publications": [
+        {"title": "HeadshotPro, About", "year": "", "url": "https://www.headshotpro.com/about"}
+      ],
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "HeadshotPro, About", "url": "https://www.headshotpro.com/about", "local": "sources/B_postma_headshotpro_about.md"}
+      ]
+    }
+  ],
+  "studies": [
+    {
+      "topic": "Warum Start-ups scheitern",
+      "finding": "Der häufigste Grund ist ein fehlender Product-Market-Fit, also ein Produkt, das niemand wirklich braucht.",
+      "number": "43 % fehlender Product-Market-Fit, 29 % schlechtes Timing, 70 % ausgehendes Geld (Mehrfachnennungen)",
+      "who": "CB Insights 2023 bis 2026, eigene Auswertung",
+      "n": "431 geschlossene, VC-finanzierte Start-ups, bei 385 Gründen bestimmbar",
+      "source": {
+        "title": "The Top Reasons Startups Fail",
+        "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/",
+        "local": "sources/B_cbinsights_failure.md"
+      }
+    }
+  ],
+  "myths": [
+    {
+      "claim": "Ideen sind wertlos, nur die Ausführung zählt.",
+      "verdict": "stimmt, aber",
+      "text": "In dieser absoluten Form ist der Satz falsch. YC hat nach eigener Aussage statistische Muster gefunden: Manche Ideenarten und Idea Spaces haben deutlich höhere Trefferquoten. Ausführung ist wichtig, die Wahl des Problems aber auch; 43 % der untersuchten Fehlschläge lagen an fehlendem Product-Market-Fit.",
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"},
+        {"title": "The Top Reasons Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/B_cbinsights_failure.md"}
+      ]
+    },
+    {
+      "claim": "Löse einfach dein eigenes Problem, dann wird es schon eine Firma.",
+      "verdict": "umstritten",
+      "text": "Tringas warnt: Software-Gründer haben ähnliche Probleme, das Feld ist überfüllt. Levels ergänzt, dass man bei einem gewöhnlichen Leben nur gewöhnliche Probleme findet. Die Methode braucht ein ungewöhnliches Leben oder Zugang zu einer fremden Branche.",
+      "sources": [
+        {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"},
+        {"title": "Bootstrapping side projects into profitable startups", "url": "https://levels.io/bootstrapping", "local": "sources/B_levels_bootstrapping.md"}
+      ]
+    },
+    {
+      "claim": "Man muss Kunden befragen, um eine Idee zu validieren.",
+      "verdict": "umstritten",
+      "text": "Amy Hoy und Alex Hillman nennen die Lean-Validierung rückwärts gedacht: Wer Kunden fragt, bekommt freundliche, aber unzuverlässige Antworten. Beobachten in der natürlichen Umgebung sei besser als befragen.",
+      "sources": [
+        {"title": "Validation is backwards", "url": "https://stackingthebricks.com/validation-is-backwards", "local": "sources/B_hoy_validation_backwards.md"},
+        {"title": "Sales Safari erklärt", "url": "https://solvingproduct.com/sales-safari/", "local": "sources/B_hoy_sales_safari_explained.md"}
+      ]
+    },
+    {
+      "claim": "Eine Nische ohne Konkurrenz ist eine gute Nische.",
+      "verdict": "falsch",
+      "text": "Eric Sink, von Walling zitiert: Wenn es in einer Nische keine Konkurrenz gibt, ist die Nische zu klein. Friedman ergänzt, dass die meisten guten Ideen Konkurrenz haben; nur bei erdrückender Konkurrenz braucht man eine neue Einsicht.",
+      "sources": [
+        {"title": "The Stair Step Method of Bootstrapping", "url": "https://robwalling.com/essays/2015/03/26/the-stair-step-method-of-bootstrapping", "local": "sources/B_walling_stairstep.md"},
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    },
+    {
+      "claim": "Ein großer Markt ist immer besser als eine kleine Nische.",
+      "verdict": "stimmt, aber",
+      "text": "Für VC-Finanzierung ja, für einen Solo-Gründer oft nein. Walling rät ausdrücklich zu Nischen, die große Firmen ignorieren. Wer 5.000 EUR im Monat will, braucht keinen Milliardenmarkt, sondern 100 zahlende Kunden.",
+      "sources": [
+        {"title": "The Stair Step Method of Bootstrapping", "url": "https://robwalling.com/essays/2015/03/26/the-stair-step-method-of-bootstrapping", "local": "sources/B_walling_stairstep.md"},
+        {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"}
+      ]
+    },
+    {
+      "claim": "Folge deiner Leidenschaft, dann kommt die gute Idee.",
+      "verdict": "falsch",
+      "text": "Die Quellen sagen das Gegenteil: Folge einem Problem, das du gut kennst. Leidenschaft für die Lösung kommt oft erst mit dem Erfolg, so Friedman: „if you're actually running a successful business, you tend to become passionate about it over time“.",
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    },
+    {
+      "claim": "Die Erfolgsgeschichten der Indie-Hacker zeigen, was funktioniert.",
+      "verdict": "umstritten",
+      "text": "Alle genannten Personen sind erfolgreich, ihre Ratschläge sind nachträgliche Erklärungen von Gewinnern. Es fehlen die vielen, die dieselben Methoden benutzt und trotzdem verloren haben, und die selbst berichteten Umsätze sind nicht geprüft.",
+      "sources": [
+        {"title": "marclou.com", "url": "https://marclou.com/", "local": "sources/B_marclou.md"},
+        {"title": "Daniel Vassallo: Portfolio of Small Bets", "url": "https://thehustlers.substack.com/p/daniel-vassallo-portfolio-of-small-bets", "local": "sources/B_vassallo_portfolio.md"}
+      ]
+    },
+    {
+      "claim": "Ein erfolgreicher Start bringt dauerhaften Umsatz.",
+      "verdict": "falsch",
+      "text": "Produkte verfallen. Marc Lous ShipFast stand im Dezember 2026 bei 548 USD pro Monat, obwohl es zeitweise als Erfolgsgeschichte galt. Ein Start ist kein dauerhafter Umsatz.",
+      "sources": [
+        {"title": "marclou.com", "url": "https://marclou.com/", "local": "sources/B_marclou.md"}
+      ]
+    },
+    {
+      "claim": "Wer in der Zukunft lebt, findet überall gute Ideen.",
+      "verdict": "umstritten",
+      "text": "Live in the future ist schwer in Handlungen zu übersetzen. Für einen Solo-Gründer außerhalb eines Technikzentrums ist der Zugang zur Zukunft begrenzt; die Methode bevorzugt Menschen mit ungewöhnlichem Zugang über Branche, Sprache oder Community.",
+      "sources": [
+        {"title": "How to Get Startup Ideas", "url": "https://paulgraham.com/startupideas.html", "local": "sources/B_pg_startupideas.md"}
+      ]
+    },
+    {
+      "claim": "KI macht das Finden von Ideen zum gelösten Problem.",
+      "verdict": "stimmt, aber",
+      "text": "KI macht Ideen billig, nicht die Auswahl. Wenn ein Agent täglich hunderte Ideen produziert, sinkt der Wert der einzelnen Idee weiter. Wertvoll bleiben Zugang, Vertrauen, Distribution und die Fähigkeit, ein Problem wirklich zu verstehen.",
+      "sources": [
+        {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"}
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "question": "Braucht eine gute Idee einen großen Markt oder eine kleine Nische?",
+      "a": "YC und Thiel: ein großer Markt oder ein großer Anteil an einem kleinen, schnell wachsenden Markt",
+      "b": "Walling und Tringas: eine Nische mit 10.000 bis 20.000 USD im Monat, die große Firmen ignorieren",
+      "resolution": "Das ist kein Widerspruch, sondern eine andere Finanzierung: VC braucht exponentielles Wachstum, ein Solo-Gründer braucht 100 zahlende Kunden. Für das Ziel 5.000 EUR im Monat ist die Nischen-Logik näher."
+    },
+    {
+      "question": "Soll man Kunden befragen oder sie beobachten?",
+      "a": "Lean-Validierung: Kunden in Interviews fragen, was sie brauchen",
+      "b": "Amy Hoy und Alex Hillman: Sales Safari, stilles Beobachten in Foren ist ehrlicher",
+      "resolution": "Befragte erinnern sich falsch, lügen oder erklären ihre Schmerzen falsch. Beobachten liefert ehrlichere Daten, doch für die Frage, wer wirklich zahlt, bleibt ein Gespräch nötig."
+    },
+    {
+      "question": "Ist das eigene Problem ein guter Ausgangspunkt?",
+      "a": "Graham und Levels: ja, man ist der Experte für das eigene Problem",
+      "b": "Tringas: Software-Gründer haben ähnliche Probleme, das Feld ist überfüllt",
+      "resolution": "Nur mit einem ungewöhnlichen Leben oder Zugang zu einer fremden Branche ist das eigene Problem ein Vorteil. Sonst landet man bei Problemen, die tausende andere auch haben."
+    },
+    {
+      "question": "Wie viel Prüfung braucht eine Idee vor dem Start?",
+      "a": "Graham: Ignoranz kann ein Vorteil sein, wer die Hürden vorher kennt, fängt oft nicht an",
+      "b": "Thiel: jeder gute Geschäftsplan muss alle sieben Fragen beantworten",
+      "resolution": "Graham meint die Hürden der Ausführung, Thiel die Struktur des Geschäfts. Friedman löst den Streit praktisch: Der einzige sichere Test ist der Start."
+    },
+    {
+      "question": "Wie stark sagt eine gute Idee den Erfolg voraus?",
+      "a": "Verbreiteter Gründerspruch: Ideen sind wertlos, nur Ausführung zählt",
+      "b": "Friedman und CB Insights: Ideenart und Idea Space verändern die Trefferquote deutlich",
+      "resolution": "Beides gilt teilweise: Ohne Ausführung hilft keine Idee, aber die Wahl des Problems verschiebt die Chancen messbar. In absoluter Form ist der Spruch falsch."
+    }
+  ],
+  "unconventional": [
+    "Ideen, die abstoßen, sind oft unterbewertet. Paul Graham: Große Ideen wirken wie eine Drohung an die eigene Identität, wer sie trotzdem anfasst, hat weniger Konkurrenz.",
+    "Ignoranz kann ein Vorteil sein. Graham sagt, viele erfolgreiche Gründer hätten nie angefangen, wenn sie die Hürden vorher gekannt hätten, also nicht zu viel vorab planen.",
+    "Ein Problem-Buch statt eines Ideen-Buchs. Michael Seibel rät, täglich Probleme zu notieren statt Ideen; das ist eine simple, unterschätzte Datenbank.",
+    "Der Umweg über einen ungewöhnlichen Job. Pieter Levels rät, Jobs anzunehmen, die man normalerweise nicht nehmen würde, nur um Probleme zu sehen; das ist Feldforschung statt Brainstorming.",
+    "Tabuthemen früh besetzen. Levels nennt Polyamorie als Beispiel: heute Rand, morgen Mainstream, und wer dort früh ist, kennt Sprache und Bedürfnisse.",
+    "Zwölf Produkte in zwölf Monaten. Nicht weil alle gut sind, sondern weil die Suche parallel läuft und die Lernkurve steil ist; das ist ein Suchalgorithmus, kein Geschäftsplan.",
+    "Die Fivetran-Lektion. Erst ein Produkt bauen, das niemand will, dann ein zweites, das auch niemand will, und dabei den Markt so gut kennenlernen, dass die dritte Idee sitzt. Jared Friedman erzählt das als Beispiel für eine gute Idea Space.",
+    "AtoB: erst Experte werden, dann gründen. Die Gründer fuhren zu Truck-Stopps und befragten Fahrer, bis sie die Branche besser kannten als viele Insider.",
+    "Verkaufen, bevor es das Produkt gibt. Levels rät, einen Kaufknopf einzubauen, die Kreditkarte abzufragen, nicht abzubuchen und zu zählen; das ist eine Nachfrage-Messung, keine Täuschung, wenn man transparent ist und später liefert.",
+    "Der Proxy als Landkarte. Statt selbst zu erfinden, sucht man ein Produkt, das in einem anderen Land oder einer anderen Sprache schon funktioniert, und prüft, warum es hier fehlt.",
+    "Spreadsheet-to-SaaS als Suchmaschine. Jede geteilte Tabelle ist ein Beweis, dass jemand heute mit einem unpassenden Werkzeug arbeitet; das ist eine fertige Bedarfsbestätigung, keine Vermutung.",
+    "Sales Safari mit Sprachmodell. Die Methode ist alt, aber die Auswertung ist heute automatisierbar: Foren crawlen, Schmerz-Zitate mit Quellen speichern, gruppieren, Häufigkeit zählen. Der Engpass ist nicht mehr das Lesen, sondern das Urteil, welche Zitate echt und zahlungsrelevant sind."
+  ],
+  "books": [
+    {"title": "How to Get Startup Ideas", "author": "Paul Graham", "year": "2012", "why": "Der beste kurze Text über Problem statt Idee und die Brunnen-Form; kostenlos."},
+    {"title": "Zero to One", "author": "Peter Thiel", "year": "2014", "why": "Die sieben Fragen und das Denken in Geheimnissen; anspruchsvoll, aber gut als Gegenprobe."},
+    {"title": "Start Small, Stay Small", "author": "Rob Walling", "year": "2010", "why": "Die praktischste Anleitung für ein Ein-Personen-Software-Geschäft mit Nischenwahl."},
+    {"title": "The SaaS Playbook", "author": "Rob Walling", "year": "2023", "why": "Modernere Version für SaaS, mit Marketing und Finanzierung ohne VC."},
+    {"title": "The Micro-SaaS Ebook", "author": "Tyler Tringas", "year": "2016", "why": "Kapitel 3 ist eine Ideenmaschine und kostenlos auf seiner Seite."},
+    {"title": "Sales Safari", "author": "Amy Hoy und Alex Hillman", "year": "", "why": "Die Technik, Märkte zu beobachten statt zu befragen; Grundlage für eine automatisierte Schmerz-Suche."},
+    {"title": "The Embedded Entrepreneur", "author": "Arvid Kahl", "year": "2021", "why": "Zuhörerschaft zuerst statt Produkt zuerst; gut, wenn man eine Community aufbauen will."},
+    {"title": "The Minimalist Entrepreneur", "author": "Sahil Lavingia", "year": "2021", "why": "Der kleinste sinnvolle Startablauf: Community, Problem, Wochenende, 100 Kunden."},
+    {"title": "MAKE", "author": "Pieter Levels", "year": "2016", "why": "Direkt, praktisch, mit echten Zahlen; gut für Solo-Gründer, laufend aktualisiert."},
+    {"title": "How to Get Startup Ideas (YC Startup School)", "author": "Jared Friedman", "year": "2020", "why": "Das vollständigste Prüfraster, als Video oder Transkript."}
+  ],
+  "sources": [
+    {"title": "How to Get Startup Ideas", "url": "https://paulgraham.com/startupideas.html", "local": "sources/B_pg_startupideas.md"},
+    {"title": "Schlep Blindness", "url": "https://paulgraham.com/schlep.html", "local": "sources/B_pg_schlep.md"},
+    {"title": "Organic Startup Ideas", "url": "https://paulgraham.com/organic.html", "local": "sources/B_pg_organic.md"},
+    {"title": "Frighteningly Ambitious Startup Ideas", "url": "https://paulgraham.com/ambitious.html", "local": "sources/B_pg_ambitious.md"},
+    {"title": "Startup Ideas We'd Like to Fund (2008)", "url": "https://web.archive.org/web/20080728153340/http:/ycombinator.com/ideas.html", "local": "sources/B_pg_rfs_2008.md"},
+    {"title": "Requests for Startups", "url": "https://www.ycombinator.com/rfs", "local": "sources/B_yc_rfs.md"},
+    {"title": "Get and Evaluate Startup Ideas, Volltranskript", "url": "https://sozai.app/transcript/get-evaluate-startup-ideas-startup-school/", "local": "sources/B_yc_friedman_transcript.md"},
+    {"title": "How to Get and Test Startup Ideas, Transkript", "url": "https://www.usetranscribe.io/yt/vDXkpJw16os/startup-ideas-testing", "local": "sources/B_yc_seibel_transcript.md"},
+    {"title": "Peter Thiel: Seven Questions That Every Business Must Answer", "url": "https://photogenicthoughts.com/2014/12/03/peter-thiel-seven-questions-that-every-business-must-answer/", "local": "sources/B_thiel_seven_questions.md"},
+    {"title": "CS183 Class 1", "url": "https://web.archive.org/web/20120408192030/http://blakemasters.tumblr.com/post/20400301508/cs183class1", "local": "sources/B_thiel_cs183_class1.md"},
+    {"title": "12 Startups in 12 Months", "url": "https://levels.io/12-startups-12-months", "local": "sources/B_levels_12_startups.md"},
+    {"title": "Bootstrapping side projects into profitable startups", "url": "https://levels.io/bootstrapping", "local": "sources/B_levels_bootstrapping.md"},
+    {"title": "New 420k per month revenue record", "url": "https://levels.io/new-420k-mo-revenue-record-lex-fridman", "local": "sources/B_levels_420k.md"},
+    {"title": "The Stair Step Method of Bootstrapping", "url": "https://robwalling.com/essays/2015/03/26/the-stair-step-method-of-bootstrapping", "local": "sources/B_walling_stairstep.md"},
+    {"title": "Startups for the Rest of Us, Episode 5: How to Find a Niche", "url": "https://www.startupsfortherestofus.com/episodes/episode-5-how-to-find-niche", "local": "sources/B_walling_find_niche.md"},
+    {"title": "Start Small, Stay Small, Kapitel 1", "url": "https://startsmall.com/s/StartSmall-Chapter1.pdf", "local": "sources/B_walling_startsmall_ch1.pdf"},
+    {"title": "Finding Micro-SaaS Business Ideas", "url": "https://tylertringas.com/finding-micro-saas-business-ideas/", "local": "sources/B_tringas_finding_ideas.md"},
+    {"title": "What is Micro-SaaS?", "url": "https://tylertringas.com/1-what-is-micro-saas/", "local": "sources/B_tringas_what_is_microsaas.md"},
+    {"title": "Sales Safari erklärt", "url": "https://solvingproduct.com/sales-safari/", "local": "sources/B_hoy_sales_safari_explained.md"},
+    {"title": "Validation is backwards", "url": "https://stackingthebricks.com/validation-is-backwards", "local": "sources/B_hoy_validation_backwards.md"},
+    {"title": "30x500 Academy", "url": "https://30x500.com/academy", "local": "sources/B_hoy_30x500.md"},
+    {"title": "The Embedded Entrepreneur", "url": "https://www.embeddedentrepreneur.com/", "local": "sources/B_kahl_embedded_entrepreneur.md"},
+    {"title": "Indie Bites 48, Transkript", "url": "https://indiebites.com/48/transcript", "local": "sources/B_lavingia_indiebites.md"},
+    {"title": "Daniel Vassallo: Portfolio of Small Bets", "url": "https://thehustlers.substack.com/p/daniel-vassallo-portfolio-of-small-bets", "local": "sources/B_vassallo_portfolio.md"},
+    {"title": "Imagination is Overrated", "url": "https://newsletter.smallbets.co/p/imagination-is-overrated", "local": "sources/B_vassallo_imagination.md"},
+    {"title": "Nov 2024: my first million", "url": "https://news.tonydinh.com/p/nov-2024-my-first-million", "local": "sources/B_tonydinh_first_million.md"},
+    {"title": "marclou.com", "url": "https://marclou.com/", "local": "sources/B_marclou.md"},
+    {"title": "HeadshotPro, About", "url": "https://www.headshotpro.com/about", "local": "sources/B_postma_headshotpro_about.md"},
+    {"title": "The Top Reasons Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/B_cbinsights_failure.md"},
+    {"title": "How to mine your spreadsheets for undiscovered SaaS opportunities", "url": "https://saasify.sh/how-to-mine-your-spreadsheets-for-undiscovered-saas-opportunities", "local": "sources/B_spreadsheet_to_saas.md"},
+    {"title": "How did you come up with your idea?", "url": "https://www.indiehackers.com/post/how-did-you-come-up-with-your-idea-a724a956c9", "local": "sources/B_ih_how_did_you_come_up.md"},
+    {"title": "Stripe acquires Indie Hackers", "url": "https://techcrunch.com/2017/04/11/stripe-acquires-indie-hackers-a-knowledge-sharing-community-for-entrepreneurs", "local": "sources/B_techcrunch_stripe_ih.md"},
+    {"title": "Thiel Zitat zu Secrets", "url": "https://www.azquotes.com/quote/929109", "local": "sources/B_thiel_secret_quote.md"},
+    {"title": "Selling my bootstrapped SaaS business", "url": "https://tylertringas.com/selling-my-bootstrapped-saas-business/", "local": "sources/B_tringas_sold.md"}
+  ]
+}

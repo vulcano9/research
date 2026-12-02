@@ -1,0 +1,1172 @@
+{
+ "dossier": "A",
+ "methods": [
+  {
+   "id": "A01",
+   "name": "ABC-Liste",
+   "name_orig": "ABC-Methode, ABC-Brainwriting",
+   "who": "Vera F. Birkenbihl",
+   "year": "1983",
+   "work": "Stroh im Kopf? und Das innere Archiv (2. Auflage 2005)",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Ein Agent bekommt ein Thema und 26 Buchstaben-Felder, erzeugt pro Buchstabe 2 bis 5 Kandidaten, Code prüft den Anfangsbuchstaben, entfernt Doppel und speichert alles.",
+   "summary": "Man schreibt das Alphabet untereinander und sammelt zu einem Thema Begriffe, die mit den jeweiligen Buchstaben beginnen. So werden Vorwissen und Assoziationen über das ganze Alphabet aktiviert.",
+   "steps": [
+    "Thema oder Frage oben auf ein A4-Blatt schreiben, das Datum dazu.",
+    "Die 26 Buchstaben senkrecht am linken Rand notieren.",
+    "Mit den Augen über die leeren Zeilen wandern statt von A nach Z zu arbeiten.",
+    "Bei jedem Einfall den Begriff beim passenden Anfangsbuchstaben eintragen, mehrere Begriffe pro Buchstabe sind erlaubt.",
+    "Ein Zeitlimit von 90 Sekunden bis 3 Minuten setzen.",
+    "Am Ende die Begriffe markieren, die zur Frage passen."
+   ],
+   "evidence": "Eine kontrollierte Studie speziell zur ABC-Liste ist nicht bekannt. Verwandte Effekte wie Abrufübung und Generationseffekt sind gut belegt, aber nicht mit dieser Technik geprüft.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Denken ist nur möglich, wenn Wissens-Inhalte, als ‚Rohstoff‘ fungieren! Man muß etwas wissen, um eine Sache zu analysieren!",
+    "de": "",
+    "where": "Vera F. Birkenbihl, ABC-Listen-Seite, sources/A_abc_listen.md"
+   },
+   "sources": [
+    {
+     "title": "ABC-Listen erstellen (Vera F. Birkenbihl)",
+     "url": "https://www.birkenbihl.com/birkenbihl-denkt/abc-listen/abc-listen-erstellen",
+     "local": "sources/A_abc_listen.md"
+    },
+    {
+     "title": "ABC-Liste (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/ABC-Liste",
+     "local": "sources/A_abc_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A02",
+   "name": "Wissens-ABC (Inventur)",
+   "name_orig": "Wissens-ABC",
+   "who": "Vera F. Birkenbihl",
+   "year": "2004",
+   "work": "Gehirntraining mit Birkenbihl: Wissens-Netz, Wissens-ABC und KaWa, in: Gehirn & Geist, 27.08.2004; außerdem Das innere Archiv",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Ein nächtlicher Job führt pro Thema eine ABC-Liste, speichert jede Runde mit Datum, zählt Begriffe und zeigt nach 14 Tagen die gewachsenen Cluster.",
+   "summary": "Man legt über viele Tage immer wieder dieselbe leere ABC-Liste zu einem Wissensgebiet an und erkennt aus den Häufigkeiten die eigenen Kernthemen. Das ist eine Inventur des eigenen Wissens.",
+   "steps": [
+    "Ein Wissensgebiet wählen, zum Beispiel Bienen, statt eines Problems.",
+    "Eine leere ABC-Liste anlegen und in 90 Sekunden füllen.",
+    "Den Vorgang über Tage wiederholen, immer mit einer leeren Liste und nie die alte abschreiben.",
+    "Nach etwa 15 bis 25 Listen alle Begriffe auf eine große Liste übertragen und Mehrfachnennungen als Striche zählen.",
+    "Aus den häufigsten Begriffen die eigenen Kernthemen erkennen und diese gezielt ausbauen."
+   ],
+   "evidence": "Birkenbihl behauptet, nach 15 bis 25 Listen fielen deutlich mehr Begriffe ein, auch ohne neues Lesen. Das ist eine Erfahrungsbehauptung, keine kontrollierte Studie.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Die ABC-Liste hilft uns, eine schnelle Inventur zu einem Thema vorzunehmen, um unsere Gedanken zu ‚sammeln‘ (wie eine Linse) d.h. um uns zu FOKUSSIEREN und zu KONZENTRIEREN …",
+    "de": "",
+    "where": "sources/A_abc_listen.md"
+   },
+   "sources": [
+    {
+     "title": "ABC-Listen erstellen (Vera F. Birkenbihl)",
+     "url": "https://www.birkenbihl.com/birkenbihl-denkt/abc-listen/abc-listen-erstellen",
+     "local": "sources/A_abc_listen.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Vera_Felicitas_Birkenbihl",
+     "local": "sources/A_birkenbihl_wikipedia.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    }
+   ]
+  },
+  {
+   "id": "A03",
+   "name": "KaWa (Wort-Assoziation)",
+   "name_orig": "Kreative Analografie Wort-Assoziation",
+   "who": "Vera F. Birkenbihl",
+   "year": "",
+   "work": "Intelligente Wissens-Spiele und Birkenbihls Denkwerkzeuge",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Der Agent erzeugt die Assoziationen, Code setzt sie als SVG-Wortbild mit dem Schlüsselwort in der Mitte zusammen und kann die Grafik täglich neu variieren.",
+   "summary": "Ein Schlüsselwort wird quer in die Blattmitte geschrieben, und seine Buchstaben dienen als Anfangsbuchstaben für Assoziationen. Die Begriffe werden zu einem Wort-Bild verbunden.",
+   "steps": [
+    "Ein Schlüsselwort groß und quer in die Mitte eines Blattes schreiben.",
+    "Die Buchstaben des Wortes als Anfangsbuchstaben nehmen.",
+    "Zu jedem Buchstaben Wörter, kurze Sätze oder fremdsprachige Begriffe sammeln; kreatives Schummeln ist erlaubt.",
+    "Die Begriffe mit Linien, Farben und kleinen Bildern verbinden, bis ein Wort-Bild entsteht.",
+    "Das Bild als Gedächtnisstütze und Präsentationsvorlage nutzen."
+   ],
+   "evidence": "Eine Studie speziell zu KaWa ist nicht bekannt. Die Doppelkodierungs-Hypothese von Paivio macht die Wirkung plausibel; Birkenbihl selbst sagt, handgemalte KaWas wirkten stärker als PC-generierte.",
+   "strength": "keine",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Intelligente Wissens-Spiele (Birkenbihl.com)",
+     "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/intelligente-wissens-spiele/",
+     "local": "sources/A_wissens_spiele.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl (*1946, †2011), Birkenbihl Sammlung & Archiv",
+     "url": "http://birkenbihl.biz/vera-f-birkenbihl",
+     "local": "sources/A_birkenbihl_archiv.md"
+    },
+    {
+     "title": "Die 2 erfolgreichsten Denkwerkzeuge von Vera F. Birkenbihl (brain-friendly)",
+     "url": "https://blog.brain-friendly.de/2020/10/die-2-erfolgreichsten-denkwerkzeuge-von-vera-f-birkenbihl-abc-listen-und-analograffiti",
+     "local": "sources/A_analograffiti_de.md"
+    }
+   ]
+  },
+  {
+   "id": "A04",
+   "name": "KaGa (Bild-Assoziation)",
+   "name_orig": "Kreative Analografie Grafische Assoziation",
+   "who": "Vera F. Birkenbihl",
+   "year": "",
+   "work": "Das innere Archiv, Merkblatt 1",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein Bildgenerator kann Skizzen liefern, doch die Auswahl und Deutung der Bilder bleibt beim Menschen, weil Bedeutung und Kontext schwer prüfbar sind.",
+   "summary": "Statt in Worten denkt man in Bildern und Skizzen. Zu jedem Buchstaben des Begriffs entsteht ein Bild, und die Bilder werden zu einem Denk-Bild verbunden.",
+   "steps": [
+    "Den Begriff oder das Thema in die Mitte legen.",
+    "Nicht in Worten denken, sondern in Bildern, Symbolen und Skizzen.",
+    "Zu jedem Buchstaben des Begriffs ein Bild zeichnen, das einem dazu einfällt.",
+    "Die Bilder untereinander verbinden und erst danach beschriften.",
+    "Das Bild als Denk-Bild für einen Vortrag oder eine Wiederholung verwenden."
+   ],
+   "evidence": "Eine Studie speziell zu KaGa ist nicht bekannt. Die Bild- und Doppelkodierungsforschung stützt die Grundidee, nicht die Überlegenheit der Methode.",
+   "strength": "keine",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Vera_Felicitas_Birkenbihl",
+     "local": "sources/A_birkenbihl_wikipedia.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    },
+    {
+     "title": "Die 2 erfolgreichsten Denkwerkzeuge von Vera F. Birkenbihl (brain-friendly)",
+     "url": "https://blog.brain-friendly.de/2020/10/die-2-erfolgreichsten-denkwerkzeuge-von-vera-f-birkenbihl-abc-listen-und-analograffiti",
+     "local": "sources/A_analograffiti_de.md"
+    }
+   ]
+  },
+  {
+   "id": "A05",
+   "name": "Analograffiti",
+   "name_orig": "Analograffiti",
+   "who": "Vera F. Birkenbihl",
+   "year": "",
+   "work": "Das große Analograffiti-Buch, später Birkenbihls Denkwerkzeuge",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Textvarianten lassen sich erzeugen, die Wirkung von echter Handschrift nicht.",
+   "summary": "Analograffiti ist der Überbegriff für analoges Denken mit dem Stift in der Hand. Man denkt über Aehnlichkeiten und Bilder statt logisch-linear und nutzt Wörter (KaWa) oder Zeichnungen (KaGa).",
+   "steps": [
+    "Den Stift in die Hand nehmen statt zu tippen.",
+    "Analog denken, also über Aehnlichkeiten und Bilder statt logisch-linear.",
+    "Entweder Wörter (KaWa) oder Zeichnungen (KaGa) verwenden.",
+    "Beides kombinieren, also ein KaWa mit kleinen KaGa-Elementen."
+   ],
+   "evidence": "Keine Studie bekannt. Der Name ist ein Markenbegriff, keine wissenschaftliche Kategorie.",
+   "strength": "keine",
+   "quote": {
+    "orig": "ANALOGRAFFITI steht für ANALOGES (Gegensatz: logisches) DENKEN mit einem Stift in der Hand",
+    "de": "",
+    "where": "sources/A_wissens_spiele.md"
+   },
+   "sources": [
+    {
+     "title": "Intelligente Wissens-Spiele (Birkenbihl.com)",
+     "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/intelligente-wissens-spiele/",
+     "local": "sources/A_wissens_spiele.md"
+    },
+    {
+     "title": "Birkenbihls Denkwerkzeuge (Birkenbihl.com)",
+     "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/birkenbihls-denkwerkzeuge/",
+     "local": "sources/A_denkwerkzeuge_buch.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl (*1946, †2011), Birkenbihl Sammlung & Archiv",
+     "url": "http://birkenbihl.biz/vera-f-birkenbihl",
+     "local": "sources/A_birkenbihl_archiv.md"
+    }
+   ]
+  },
+  {
+   "id": "A06",
+   "name": "ABC-Kreativ (Bisoziation)",
+   "name_orig": "ABC-Kreativ",
+   "who": "Vera F. Birkenbihl",
+   "year": "2012",
+   "work": "ABC-Kreativ, 5. Auflage (die Idee der Bisoziation stammt von Arthur Koestler, The Act of Creation, 1964)",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Code zieht mit festem Startwert (Seed) einen Zufallsbegriff aus einer fernen Domäne, der Agent baut die Brücke und liefert fünf Lösungsvarianten, Code prüft den Bezug zum Problem.",
+   "summary": "Man nimmt einen Begriff aus einem Thema, das mit dem Problem nichts zu tun hat, und verbindet ihn gewaltsam mit der Frage. Diese erzwungene Bisoziation soll neue Lösungen erzeugen.",
+   "steps": [
+    "Eine ABC-Liste zu einem Thema anlegen, das mit dem Problem nichts zu tun hat, oder eine alte Liste nehmen.",
+    "Einen Begriff daraus auswählen; früher stach man eine Nadel in ein Buch und nahm das nächste Substantiv.",
+    "Frei assoziieren, was einem zu diesem Begriff einfällt.",
+    "Den Begriff gewaltsam mit dem Problem verbinden und fragen: Was hat das mit meiner Frage zu tun?",
+    "Die entstandene Verbindung als Lösungsidee notieren und prüfen."
+   ],
+   "evidence": "Eine Studie speziell zu ABC-Kreativ ist nicht bekannt. Koestlers Theorie ist ein Erklärungsmodell, keine experimentell geprüfte Technik.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Man bringe das Problem … mit einem Gedanken in Verbindung, der absolut nichts damit zu tun hat.",
+    "de": "",
+    "where": "Birkenbihl, ABC-Kreativ-Seite, sources/A_abc_kreativ_buch.md"
+   },
+   "sources": [
+    {
+     "title": "ABC-Kreativ (Birkenbihl.com)",
+     "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/abc-kreativ/",
+     "local": "sources/A_abc_kreativ_buch.md"
+    },
+    {
+     "title": "ABC-Liste (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/ABC-Liste",
+     "local": "sources/A_abc_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A07",
+   "name": "Couvert-Technik",
+   "name_orig": "ABC-Couvert, KaWa-Couvert",
+   "who": "Vera F. Birkenbihl",
+   "year": "2005",
+   "work": "Das innere Archiv, Modul 4",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Ein Cron-Job legt täglich eine Liste an, speichert sie mit Nummer und sperrt sie bis zum Ablauf; nach 21 Tagen konsolidiert er automatisch und zeigt die Differenz.",
+   "summary": "Man schreibt täglich eine ABC- oder KaWa-Liste und steckt sie sofort in einen Umschlag, ohne sie wieder anzusehen. Nach 15 bis 25 Listen werden alle Begriffe zusammengeführt.",
+   "steps": [
+    "Täglich eine ABC- oder KaWa-Liste zum selben Thema anlegen, 90 Sekunden bis 3 Minuten.",
+    "Die fertige Liste sofort falten und in einen Umschlag (Couvert) stecken.",
+    "Den Umschlag außen nummerieren, die Listen aber nicht wieder ansehen.",
+    "Nach 15 bis 25 Listen den Umschlag öffnen und alle Begriffe auf eine große Liste übertragen, Mehrfachnennungen zählen.",
+    "Die zusammengeführte Liste als Wissensstand speichern und den Zyklus neu starten."
+   ],
+   "evidence": "Der Spacing-Effekt (verteiltes Ueben) ist gut belegt, die Couvert-Technik selbst wurde nicht kontrolliert untersucht. Die Zahl 15 bis 25 ist Birkenbihls Erfahrungswert.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Wer regelmäßig ABC-Listen zu einem bestimmten Thema schreibt, produziert nach ca. 15 bis 25 Listen weit mehr Begriffe aktiv als am Anfang – auch wenn er in der Zwischenzeit absolut nichts zum Thema gelesen, gehört oder gelernt hat!",
+    "de": "",
+    "where": "Das innere Archiv, sources/A_inneres_archiv_leseprobe.pdf"
+   },
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    },
+    {
+     "title": "ABC-Liste (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/ABC-Liste",
+     "local": "sources/A_abc_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A08",
+   "name": "Lullsche Leitern und ROTAE",
+   "name_orig": "Lullsche Leitern, ROTAE",
+   "who": "Raimundus Lullus, übernommen von Vera F. Birkenbihl",
+   "year": "2005",
+   "work": "Das innere Archiv, Modul 15 (Lullus: 13. Jahrhundert)",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Code bildet das kartesische Produkt (bei 20 mal 20 sind es 400 Paare), ein Agent bewertet jedes Paar mit 1 bis 5 für Relevanz und Neuheit, Code sortiert und schneidet die besten 20 ab.",
+   "summary": "Zwei ABC-Listen, eine zum Zielthema und eine zu einem fernen Thema, werden Begriff für Begriff verbunden. Bei ROTAE werden die Listen zusätzlich rotiert, damit immer neue Paarungen entstehen.",
+   "steps": [
+    "Zwei ABC-Listen anlegen, eine zum Zielthema und eine zu einem fernen Thema.",
+    "Jeden Begriff der linken Liste mit jedem der rechten Liste gedanklich verbinden.",
+    "Zu jeder Paarung assoziieren, ob es eine Analogie, eine Übertragung oder eine Lösung gibt.",
+    "Die brauchbaren Paarungen markieren und ausarbeiten.",
+    "Bei ROTAE die Listen zusätzlich rotieren, damit immer neue Paarungen entstehen."
+   ],
+   "evidence": "Keine Studie bekannt. Die Zahl der Paare wächst quadratisch, deshalb ist Filterung Pflicht; bei 20 mal 20 sind es 400 Paare.",
+   "strength": "keine",
+   "quote": {
+    "orig": "… in einem Durchlauf von zwei Listen einzelne ‚[…] phänomenale Ideen […]‘ entstehen",
+    "de": "",
+    "where": "Wikipedia, sources/A_abc_wikipedia.md (dort Birkenbihl zitiert)"
+   },
+   "sources": [
+    {
+     "title": "ABC-Liste (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/ABC-Liste",
+     "local": "sources/A_abc_wikipedia.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    }
+   ]
+  },
+  {
+   "id": "A09",
+   "name": "Das innere Archiv (Wissensnetz)",
+   "name_orig": "Das innere Archiv, Wissens-Netz",
+   "who": "Vera F. Birkenbihl",
+   "year": "2005",
+   "work": "Das innere Archiv (2. Auflage), Fortsetzung von Stroh im Kopf?",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Eine Wissensdatenbank mit Embeddings (Zahlenvektoren für Bedeutung) und ABC-Index kann Verknüpfungen vorschlagen, das tatsächliche Behalten muss der Mensch prüfen.",
+   "summary": "Neue Information wird nicht isoliert gepaukt, sondern an vorhandenes Wissen angebunden. Ziel ist nicht das Sammeln von Ideen, sondern der Bau von Zugängen zum eigenen Wissen.",
+   "steps": [
+    "Neue Information an vorhandenes Wissen anbinden und fragen: Woran erinnert mich das?",
+    "Das vorhandene Wissen mit ABC-Listen, KaWas und KaGas sichtbar machen.",
+    "Abruf-Reize bauen: ein Bild, ein Ort, ein Geruch oder ein Wort, das den ganzen Strang öffnet.",
+    "Den äußeren Kontext beim Lernen mitgestalten (Tapeten-Effekt: am selben Ort mit derselben Umgebung lernen).",
+    "Regelmäßig abrufen statt nur lesen."
+   ],
+   "evidence": "Eine Evaluation des Gesamtsystems liegt laut Wikipedia nicht vor. Das Modell entspricht dem heutigen Verständnis von assoziativem Gedächtnis und Enkodier-Spezifität.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Was immer wir lernen, ist Teil unseres Wissens-Netzes und hilft, NEUES »einzuhaken«.",
+    "de": "",
+    "where": "Das innere Archiv, sources/A_inneres_archiv_leseprobe.pdf"
+   },
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    },
+    {
+     "title": "Vera F. Birkenbihl (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Vera_Felicitas_Birkenbihl",
+     "local": "sources/A_birkenbihl_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "name": "Insel-Effekt und Faden",
+   "name_orig": "Insel-Effekt",
+   "who": "Vera F. Birkenbihl",
+   "year": "2005",
+   "work": "Das innere Archiv, Modul 3",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Der Agent setzt die Insel als tägliche 10-Minuten-Session mit einem Thema und ohne Ablenkung ins Programm; die Wirkung muss der Nutzer selbst bemerken.",
+   "summary": "Ein Gedankenexperiment: Man stellt sich zwei Monate allein auf einer Insel vor und schreibt täglich ABC-Listen. So soll der Zugriff auf das eigene Wissen wachsen.",
+   "steps": [
+    "Sich vorstellen, man sitzt zwei Monate allein auf einer Insel, mit Schreibzeug und ohne Ablenkung.",
+    "Täglich einige Stunden ABC-Listen zu allem anlegen, was einem begegnet.",
+    "Die Listen im Kopf oder auf Papier führen und täglich wiederholen.",
+    "Nach der Rückkehr feststellen, dass der Zugriff auf das eigene Wissen größer ist.",
+    "Im Alltag genauso jede freie Minute (Warteschlange, Werbepause) für ein Mini-ABC nutzen."
+   ],
+   "evidence": "Keine Studie. Die Behauptung, man komme intelligenter und kreativer zurück, ist nicht gemessen.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Sie kommen um einiges intelligenter und kreativer zurück, als Sie losgefahren waren",
+    "de": "",
+    "where": "Das innere Archiv, sources/A_inneres_archiv_leseprobe.pdf"
+   },
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    }
+   ]
+  },
+  {
+   "id": "A11",
+   "name": "Gehirn-gerecht und NLLS",
+   "name_orig": "Gehirn-gerecht, Nicht-Lern-Lern-Strategien",
+   "who": "Vera F. Birkenbihl",
+   "year": "1983",
+   "work": "Begriff gehirn-gerecht von 1983; NLLS in Das innere Archiv und in Vorträgen",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein Agent kann Quizfragen, Metaphern und Geschichten erzeugen; ob es Spaß macht, zeigt erst der Test mit Menschen.",
+   "summary": "Statt zu pauken werden Inhalte mit Bedeutung, Bild und Vorwissen verbunden und spielerisch aufbereitet. Der Stoff soll Spaß machen, weil Aufmerksamkeit sonst fehlt.",
+   "steps": [
+    "Vom Pauken weggehen und neue Inhalte mit Bedeutung, Bild und Vorwissen verbinden.",
+    "Spielerische Formen wählen, etwa Quiz, Metapher, Geschichte oder Assoziationsspiel.",
+    "Sofortige Rückmeldung einbauen.",
+    "Neugier und Eigenaktivität vor passiven Konsum stellen.",
+    "Den Stoff so aufbereiten, dass er Spaß macht, als Aufmerksamkeitsanker und nicht als Dekoration."
+   ],
+   "evidence": "Für die NLLS als Ganzes gibt es keine unabhängige Evaluation. Der Begriff gehirn-gerecht ist wissenschaftlich unscharf und wird von Fachleuten als Marketing kritisiert.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Reißen Sie diese Seite aus meinem Buch heraus. Es ist jetzt alles ganz anders!",
+    "de": "",
+    "where": "Birkenbihl in einem Seminar, zitiert im Birkenbihl-Archiv, sources/A_birkenbihl_archiv.md"
+   },
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Vera_Felicitas_Birkenbihl",
+     "local": "sources/A_birkenbihl_wikipedia.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl (*1946, †2011), Birkenbihl Sammlung & Archiv",
+     "url": "http://birkenbihl.biz/vera-f-birkenbihl",
+     "local": "sources/A_birkenbihl_archiv.md"
+    }
+   ]
+  },
+  {
+   "id": "A12",
+   "name": "Viren des Geistes (Mem-Check)",
+   "name_orig": "Viren des Geistes",
+   "who": "Vera F. Birkenbihl",
+   "year": "2006",
+   "work": "DVD und Vortrag Viren des Geistes. Chancen und Risiken von Memes (Mem-Begriff nach Richard Dawkins)",
+   "phase": "bewerten",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein Agent sammelt Behauptungen, sucht Gegenquellen und markiert sie als Virus-Kandidat; die Entscheidung braucht Kontext und Menschen.",
+   "summary": "Man prüft eine Überzeugung darauf, ob sie beim Denken hilft oder wie ein Virus die Analyse blockiert. Dazu sucht man Gegenbelege und alternative Erklärungen.",
+   "steps": [
+    "Eine Überzeugung oder einen verbreiteten Satz aufschreiben.",
+    "Fragen: Ist das ein Denkwerkzeug oder ein Virus? Hilft es, klarer zu denken, oder blockiert es die Analyse?",
+    "Prüfen, mit welchen anderen Überzeugungen (Memplex) er zusammenwirkt.",
+    "Gegenbelege und alternative Erklärungen suchen.",
+    "Den Satz als Virus markieren, wenn er vor allem Argumente abwehrt."
+   ],
+   "evidence": "Memetik ist ein umstrittenes Erklärungsmodell, keine gesicherte Wissenschaft. Der praktische Nutzen ist plausibel, aber nicht empirisch belegt.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Wie echte Viren (oder jene im Computer) verhindern Sie notwendige Prozesse (z.b. analytisches Denken).",
+    "de": "",
+    "where": "Birkenbihl, sources/A_viren_des_geistes.md"
+   },
+   "sources": [
+    {
+     "title": "Viren des Geistes (Birkenbihl.com)",
+     "url": "https://www.birkenbihl.com/birkenbihl-schreibt/dvd/viren-des-geistes/",
+     "local": "sources/A_viren_des_geistes.md"
+    }
+   ]
+  },
+  {
+   "id": "A13",
+   "name": "Morphologischer Kasten",
+   "name_orig": "Zwicky-Box",
+   "who": "Fritz Zwicky",
+   "year": "1959",
+   "work": "Morphologische Forschung (1959), Entdecken, Erfinden, Forschen im morphologischen Weltbild (1966)",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Der Agent schlägt Merkmale und Ausprägungen als JSON vor, Code bildet alle Kombinationen, filtert mit harten Regeln (Budget, Physik, Recht) und bewertet den Rest.",
+   "summary": "Ein Problem wird in unabhängige Merkmale zerlegt, für jedes Merkmal werden alle sinnvollen Ausprägungen gesammelt. Jede Kombination von Ausprägungen ist eine Lösungsidee.",
+   "steps": [
+    "Das Problem verallgemeinern und die bestimmenden Merkmale festlegen, unabhängig und messbar.",
+    "Für jedes Merkmal alle sinnvollen Ausprägungen in eine Zeile schreiben, so entsteht eine Matrix.",
+    "Aus jeder Zeile eine Ausprägung wählen, systematisch oder intuitiv.",
+    "Die Kombination als Lösungsidee notieren und den Vorgang mehrfach wiederholen.",
+    "Unsinnige Kombinationen streichen und brauchbare ausarbeiten."
+   ],
+   "evidence": "Keine Studie bekannt. Der Lösungsraum ist durch die gewählten Merkmale begrenzt; radikale Innovationen entstehen eher durch ein ungewöhnliches Merkmal, etwa Anzahl der Tischbeine gleich 0.",
+   "strength": "keine",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Morphologischer Kasten (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Morphologischer_Kasten",
+     "local": "sources/A_morphologischer_kasten.md"
+    }
+   ]
+  },
+  {
+   "id": "A14",
+   "name": "Methode 6-3-5",
+   "name_orig": "Methode 635",
+   "who": "Bernd Rohrbach",
+   "year": "1969",
+   "work": "Kreativ nach Regeln – Methode 635, eine neue Technik zum Lösen von Problemen, Absatzwirtschaft 12, Heft 19 (entwickelt 1968)",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Sechs Agenten-Instanzen schreiben drei Ideen pro Runde, das Ganze läuft über fünf Runden, Code rotiert die Blätter und entfernt Doppel per Embedding.",
+   "summary": "Sechs Teilnehmer schreiben je drei Ideen auf ein Blatt und geben es nach wenigen Minuten weiter. Der Nächste baut auf den Ideen auf, bis alle Felder gefüllt sind.",
+   "steps": [
+    "Sechs Teilnehmer sitzen im Kreis, jeder hat ein Blatt mit 3 Spalten und 6 Zeilen, also 18 Felder.",
+    "Jeder schreibt in die erste Zeile drei Ideen zur Frage.",
+    "Nach 3 bis 5 Minuten wird das Blatt im Uhrzeigersinn weitergegeben.",
+    "Der Nächste liest die Ideen und entwickelt sie weiter, ergänzt oder schreibt drei neue.",
+    "Nach fünf Weitergaben sind alle 18 Felder gefüllt, die Blätter werden gesammelt und bewertet."
+   ],
+   "evidence": "Eine Studie speziell zu 6-3-5 ist nicht bekannt. Studien zu Brainstorming zeigen, dass nominale Gruppen mehr Ideen produzieren als interaktive (Diehl und Stroebe 1987); rechnerisch sind in 30 Minuten bis zu 108 Ideen möglich (6 mal 3 mal 6).",
+   "strength": "praxis",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Methode 635 (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Methode_635",
+     "local": "sources/A_635_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A15",
+   "name": "Walt-Disney-Methode",
+   "name_orig": "Walt-Disney-Methode, Träumer, Realist, Kritiker",
+   "who": "Robert B. Dilts",
+   "year": "1994",
+   "work": "Strategies of Genius, Vol. I; deutsche Ausgabe Know-how für Träumer (Junfermann 1994)",
+   "phase": "bewerten",
+   "kind": "gespräch",
+   "auto": "ja",
+   "auto_how": "Drei Agenten mit klaren Rollen-Anweisungen prüfen die Idee, ein vierter neutraler Agent fasst zusammen; Code erzwingt die Reihenfolge und verhindert, dass der Kritiker zu früh kommt.",
+   "summary": "Vier Positionen oder Stühle stehen für Träumer, Realist, Kritiker und Neutralen. Man durchläuft die Rollen nacheinander, damit Träumen und Bewerten nicht gleichzeitig stattfinden.",
+   "steps": [
+    "Vier Stühle oder Positionen markieren: Träumer, Realist, Kritiker, Neutraler.",
+    "Auf dem neutralen Stuhl das Problem analysieren.",
+    "Auf den Träumer-Stuhl wechseln und alles erlauben, ohne Bewertung.",
+    "Auf den Realisten-Stuhl wechseln und Plan, Schritte und Ressourcen klären.",
+    "Auf den Kritiker-Stuhl wechseln und Fehlerquellen, Risiken und Einwände sammeln.",
+    "Zurück auf den neutralen Stuhl gehen, entscheiden und den nächsten Schritt festlegen."
+   ],
+   "evidence": "Keine kontrollierte Studie bekannt. Die Methode ist eine strukturierte Technik zum Perspektivwechsel, verwandt mit de Bonos Denkhüten.",
+   "strength": "keine",
+   "quote": {
+    "orig": "… tatsächlich gab es drei Walts: den Träumer, den Realisten und den Spielverderber – …there were actually three different Walts: the dreamer, the realist, and the spoiler",
+    "de": "Es gab tatsächlich drei verschiedene Walts: den Träumer, den Realisten und den Spielverderber.",
+    "where": "Robert B. Dilts, zitiert nach Wikipedia, sources/A_disney_wikipedia.md"
+   },
+   "sources": [
+    {
+     "title": "Walt-Disney-Methode (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Walt-Disney-Methode",
+     "local": "sources/A_disney_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A16",
+   "name": "Sensitivitätsmodell (vernetztes Denken)",
+   "name_orig": "Sensitivitätsmodell, Papiercomputer",
+   "who": "Frederic Vester",
+   "year": "1999",
+   "work": "Die Kunst vernetzt zu denken (1999); Papiercomputer 1970; Sensitivitätsmodell 1979 in Davos vorgestellt",
+   "phase": "bewerten",
+   "kind": "rechnen",
+   "auto": "ja",
+   "auto_how": "Der Agent liefert Variablen und eine Matrix mit Werten von 0 bis 3 als JSON, Code berechnet Summen, Produkt und Quotient und die Rollen, Graphviz zeichnet das Netz.",
+   "summary": "Man sammelt die wichtigen veränderlichen Größen eines Systems und schätzt, wie stark jede jede andere beeinflusst. Aus der Matrix ergeben sich Hebel, kritische und reaktive Größen.",
+   "steps": [
+    "Das System beschreiben und 7 bis 20 (bis 100) relevante Variablen sammeln, also veränderliche Größen und keine Zustände.",
+    "In der Einflussmatrix eintragen, wie stark jede Variable jede andere beeinflusst (0 gleich kein Einfluss, 3 gleich starker Einfluss).",
+    "Aktivsumme (Zeile) und Passivsumme (Spalte) bilden und daraus Produkt P und Quotient Q berechnen.",
+    "Rollen bestimmen: aktiv (Hebel), kritisch (stark beeinflusst und beeinflussend), reaktiv (Messgröße), puffernd (stabilisierend).",
+    "Das Wirkungsgefüge zeichnen und Rückkopplungen suchen.",
+    "Wenn-Dann-Szenarien simulieren und Ansatzpunkte festlegen."
+   ],
+   "evidence": "Eine kontrollierte Evaluation der Überlegenheit ist nicht bekannt. Die Methode ist in Management und Planung seit Jahrzehnten verbreitet.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "Die dringende Notwendigkeit einer Umsetzung des Vernetzten Denkens in die planerische Praxis mit der Vorgabe, die zunehmende Komplexität nicht zu meiden, sondern sie zu nutzen, hat mich daher immer stärker beschäftigt.",
+    "de": "",
+    "where": "Frederic Vester, Vorwort zu Die Kunst vernetzt zu denken, sources/A_vester_sensmodell.md"
+   },
+   "sources": [
+    {
+     "title": "Papiercomputer (Vester) (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Papiercomputer_(Vester)",
+     "local": "sources/A_vester_papiercomputer.md"
+    },
+    {
+     "title": "Sensitivitätsmodell Prof. Vester (Website)",
+     "url": "https://www.frederic-vester.de/deu/sensitivit%C3%A4tsmodell/",
+     "local": "sources/A_vester_sensmodell.md"
+    },
+    {
+     "title": "Malik Sensitivitätsmodell Prof. Vester, Kurzinformation (PDF)",
+     "url": "https://www.frederic-vester.de/uploads/kurzinformation.pdf",
+     "local": "sources/A_vester_kurzinformation.pdf"
+    }
+   ]
+  },
+  {
+   "id": "A17",
+   "name": "Duecks Feind-Analyse",
+   "name_orig": "",
+   "who": "Gunter Dueck",
+   "year": "2013",
+   "work": "Das Neue und seine Feinde. Wie Ideen verhindert werden und wie sie sich trotzdem durchsetzen (Campus 2013)",
+   "phase": "bewerten",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein Agent kann Stakeholder, Einwände und Gegenargumente sammeln und clustern; die Machtverhältnisse muss der Gründer selbst kennen.",
+   "summary": "Man kartiert alle Gruppen, die eine Idee fördern oder blockieren, und ordnet ihre Einwände und Machthebel. Daraus entsteht ein Plan für den Durchbruch.",
+   "steps": [
+    "Die Idee und die neue Welt, die sie erschließt, in einem Satz beschreiben.",
+    "Alle Gruppen kartieren: Protagonisten, OpenMinds (warten auf reif), CloseMinds (blockieren passiv), Antagonisten (bekämpfen aktiv).",
+    "Für jede Gruppe den konkreten Einwand und den Machthebel notieren.",
+    "Prüfen, ob der Widerstand sachlich (Technik, Preis, Recht) oder ideologisch ist (unsicher, gefährlich, unmoralisch).",
+    "Einen Durchbruch-Plan bauen: Pilotkunde, Beweis, Bündnispartner, Zeitfenster."
+   ],
+   "evidence": "Das ist eine essayistische Management-Beobachtung, keine kontrollierte Studie. Das Kodak-Beispiel ist gut dokumentiert: Digitalkamera 1975 erfunden, 2012 Insolvenz.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "Der Durchbruch ist das Entscheidende, nicht die Idee an sich. Die hat buchstäblich jeder.",
+    "de": "",
+    "where": "Gunter Dueck, sources/A_dueck_das_neue.md"
+   },
+   "sources": [
+    {
+     "title": "Gunter Dueck: Das Neue und seine Feinde (Omnisophie)",
+     "url": "https://www.omnisophie.com/buecher/das-neue-und-seine-feinde-wie-ideen-verhindert-werden-und-wie-sie-sich-trotzdem-durchsetzen/",
+     "local": "sources/A_dueck_das_neue.md"
+    },
+    {
+     "title": "Gunter Dueck (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Gunter_Dueck",
+     "local": "sources/A_dueck_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A18",
+   "name": "Mindmap",
+   "name_orig": "Mindmap",
+   "who": "Tony Buzan",
+   "year": "1997",
+   "work": "The Mind Map Book (erste Ideen 1971)",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Ein Agent erzeugt die Baumstruktur als JSON, Code rendert daraus Mermaid, Markdown oder SVG; der Mensch kürzt und gewichtet.",
+   "summary": "Ein Thema steht in der Mitte, Hauptäste und Unteräste tragen Schlüsselbegriffe, Farben und Bilder. Die Struktur soll Assoziation und Visualisierung nutzen.",
+   "steps": [
+    "Das zentrale Thema in die Mitte eines unlinierten Blattes schreiben, möglichst als Bild.",
+    "Hauptäste in Großbuchstaben, organisch geschwungen, ein Schlüsselbegriff pro Ast.",
+    "Von den Hauptästen zu Unterästen mit Kleinbuchstaben gehen; die Linienlänge entspricht der Wortlänge.",
+    "Farben pro Ast sowie kleine Bilder und Symbole ergänzen.",
+    "Querverbindungen als Pfeile einzeichnen und am Ende prüfen, ob die Struktur die Frage beantwortet."
+   ],
+   "evidence": "Wikipedia hält fest, dass die positiven Effekte einleuchtend, aber nicht wissenschaftlich belegt sind. Mindmaps sind vor allem ein Werkzeug für den Autor, nicht selbsterklärend für Leser.",
+   "strength": "keine",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Mindmap (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Mindmap",
+     "local": "sources/A_mindmap_wikipedia.md"
+    }
+   ]
+  },
+  {
+   "id": "A19",
+   "name": "Zukunftswerkstatt",
+   "name_orig": "Zukunftswerkstatt",
+   "who": "Robert Jungk, Rüdiger Lutz, Norbert R. Müllert",
+   "year": "",
+   "work": "",
+   "phase": "finden",
+   "kind": "gespräch",
+   "auto": "teilweise",
+   "auto_how": "Ein Agent kann die Phasen moderieren, Karten clustern und Protokolle schreiben; die Gruppe und die Atmosphäre brauchen Menschen.",
+   "summary": "Eine Gruppe durchläuft nacheinander Kritik, Utopie und Verwirklichung. Die Trennung von Kritik und Utopie verhindert, dass Bedenken jede Fantasie ersticken.",
+   "steps": [
+    "Vorphase: Gruppe bilden, Vertrauen schaffen, Thema und Zeitplan klären.",
+    "Kritikphase: Beschwerden, Frust und negative Erfahrungen auf Karten sammeln und clustern, Dampf ablassen.",
+    "Utopiephase: ohne Einschränkung wünschen, fantasieren und zeichnen, kein Ja aber.",
+    "Verwirklichungsphase: Ideen auswählen, Machbarkeit prüfen, erste Schritte und Verantwortliche festlegen.",
+    "Nachbereitung: nach einem festen Zeitraum prüfen, was umgesetzt wurde, und gegebenenfalls eine neue Werkstatt starten."
+   ],
+   "evidence": "Keine kontrollierte Wirkungsstudie bekannt. Die Methode ist ein etabliertes Beteiligungsverfahren, kein Leistungsversprechen.",
+   "strength": "keine",
+   "quote": {
+    "orig": "Betroffene zu Beteiligten machen.",
+    "de": "",
+    "where": "Motto der Zukunftswerkstatt, Wikipedia, sources/A_zukunftswerkstatt.md"
+   },
+   "sources": [
+    {
+     "title": "Zukunftswerkstatt (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Zukunftswerkstatt",
+     "local": "sources/A_zukunftswerkstatt.md"
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "A-P01",
+   "name": "Vera F. Birkenbihl",
+   "role": "Deutschsprachige Trainerin für gehirn-gerechtes Lernen und Denken (1946 bis 2011), Gründerin eines Instituts für gehirn-gerechtes Arbeiten.",
+   "success": "Rund 100 Buch-Publikationen und etwa drei Millionen verkaufte Bücher, CDs, Kassetten und DVDs (Verlags- und Archivangabe, also Selbstdarstellung); Stroh im Kopf? von 1983 wurde rund 60 Mal aufgelegt und verkauft sich laut Archiv heute weit mehr als 1.000 Mal pro Monat; über 350.000 Live-Teilnehmer.",
+   "method": "Sie baut Ideen und Wissen über ABC-Listen auf, also Assoziationen zu allen 26 Buchstaben eines Themas. Aus den Listen macht sie Varianten wie Wissens-ABC, Couvert-Technik und die Kombination zweier Listen, und sie verbindet Neues bewusst mit vorhandenem Wissen. Bewertet wird bei ihr nicht die Idee selbst, sondern ihre Anschlussfähigkeit an das eigene Wissensnetz.",
+   "publications": [
+    {
+     "title": "Stroh im Kopf? Vom Gehirn-Besitzer zum Gehirn-Benutzer",
+     "year": "1983",
+     "url": ""
+    },
+    {
+     "title": "Das innere Archiv. 19 geniale Wege zu Ihrem persönlichen Wissens-Schatz",
+     "year": "2005",
+     "url": ""
+    },
+    {
+     "title": "ABC-Kreativ. Techniken zur kreativen Problemlösung",
+     "year": "2012",
+     "url": ""
+    },
+    {
+     "title": "Birkenbihls Denkwerkzeuge. Gehirn-gerecht zu mehr Intelligenz und Kreativität",
+     "year": "",
+     "url": ""
+    },
+    {
+     "title": "Kommunikationstraining",
+     "year": "1975",
+     "url": ""
+    },
+    {
+     "title": "Viren des Geistes. Chancen und Risiken von Memes",
+     "year": "2006",
+     "url": ""
+    }
+   ],
+   "quote": {
+    "orig": "Denken ist nur möglich, wenn Wissens-Inhalte, als ‚Rohstoff‘ fungieren! Man muß etwas wissen, um eine Sache zu analysieren!",
+    "de": "",
+    "where": "Vera F. Birkenbihl, ABC-Listen-Seite, sources/A_abc_listen.md"
+   },
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Vera_Felicitas_Birkenbihl",
+     "local": "sources/A_birkenbihl_wikipedia.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl (*1946, †2011), Birkenbihl Sammlung & Archiv",
+     "url": "http://birkenbihl.biz/vera-f-birkenbihl",
+     "local": "sources/A_birkenbihl_archiv.md"
+    },
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    }
+   ]
+  }
+ ],
+ "studies": [
+  {
+   "topic": "Linkshirnig oder rechtshirnig",
+   "finding": "Die Studie fand keinen Beleg dafür, dass ein Mensch ein durchgehend links- oder rechtshirniger Typ ist.",
+   "number": "1.011 untersuchte Personen, kein Hinweis auf einen Links- oder Rechts-Typ",
+   "who": "Nielsen et al. 2013, PLoS ONE",
+   "n": "1.011 Personen zwischen 7 und 29 Jahren",
+   "source": {
+    "title": "An Evaluation of the Left-Brain vs. Right-Brain Hypothesis, PLoS ONE 8(8): e71275",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0071275",
+    "local": "sources/A_nielsen_2013_lateralization.md"
+   }
+  },
+  {
+   "topic": "Brainstorming in Gruppen",
+   "finding": "Nominale Gruppen, in denen jeder allein Ideen sammelt, produzieren mehr Ideen als interaktive Gruppen.",
+   "number": "mehr Ideen in nominalen Gruppen (keine Zahl im Dossier genannt)",
+   "who": "Diehl und Stroebe 1987, Journal of Personality and Social Psychology 53(3), 497 bis 509",
+   "n": "",
+   "source": {
+    "title": "Diehl und Stroebe 1987, Journal of Personality and Social Psychology 53(3), 497 bis 509",
+    "url": "https://doi.org/10.1037/0022-3514.53.3.497",
+    "local": ""
+   }
+  }
+ ],
+ "myths": [
+  {
+   "claim": "Jeder Mensch ist links- oder rechtshirnig.",
+   "verdict": "falsch",
+   "text": "Birkenbihls Modell von Mr. Links und Mr. Rechts ist neurowissenschaftlich überholt. Die Studie von Nielsen et al. 2013 mit 1.011 Personen fand keinen Beleg für einen Links- oder Rechts-Typ. Selbst ihre Anhänger räumen ein, dass sie sich Ende der 90er Jahre von der Unterscheidung verabschiedet hat, sie aber in der 54. Auflage von Stroh im Kopf (2009) weiter als Denk-Modell benutzte.",
+   "sources": [
+    {
+     "title": "Nielsen et al. (2013): An Evaluation of the Left-Brain vs. Right-Brain Hypothesis, PLoS ONE 8(8): e71275",
+     "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0071275",
+     "local": "sources/A_nielsen_2013_lateralization.md"
+    },
+    {
+     "title": "Mythen (nachbirkenbihl.de)",
+     "url": "https://www.nachbirkenbihl.de/mythen/",
+     "local": "sources/A_birkenbihl_mythen.md"
+    }
+   ]
+  },
+  {
+   "claim": "Lerntypen bestimmen die beste Lernmethode.",
+   "verdict": "falsch",
+   "text": "Vesters vier Lerntypen sind populär, aber wissenschaftlich nicht haltbar. Die Zuordnung zu einem Lernstil verbessert die Ergebnisse nicht zuverlässig.",
+   "sources": [
+    {
+     "title": "Mythen (nachbirkenbihl.de)",
+     "url": "https://www.nachbirkenbihl.de/mythen/",
+     "local": "sources/A_birkenbihl_mythen.md"
+    }
+   ]
+  },
+  {
+   "claim": "Mehr Ideen sind automatisch besser.",
+   "verdict": "stimmt, aber",
+   "text": "Die ABC-Liste erzeugt Menge und Anschlussfähigkeit, aber keine geprüfte Nachfrage. Ohne Filter und Kundenkontakt entsteht daraus kein Geschäft, das ist die wichtigste Einschränkung für jeden Ideen-Agenten.",
+   "sources": [
+    {
+     "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+     "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+     "local": "sources/A_inneres_archiv_leseprobe.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Die Walt-Disney-Methode stammt von Walt Disney selbst.",
+   "verdict": "umstritten",
+   "text": "Die Zuschreibung an Walt Disney ist laut Wikipedia angeblich. Die Methode geht auf Robert B. Dilts zurück und ist eine NLP-Technik, keine historische Disney-Praxis.",
+   "sources": [
+    {
+     "title": "Walt-Disney-Methode (Wikipedia)",
+     "url": "https://de.wikipedia.org/wiki/Walt-Disney-Methode",
+     "local": "sources/A_disney_wikipedia.md"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "question": "Sind Birkenbihls Methoden wissenschaftlich belegt?",
+   "a": "Birkenbihl und ihr Umfeld berichten von Erfolgen mit Auflagenzahlen und Teilnehmerzahlen (drei Millionen Nutzer, 350.000 Live-Teilnehmer).",
+   "b": "Wikipedia und die Bildungspartner Oesterreich 2025 stellen fest, dass keine umfassende unabhängige empirische Evaluation vorliegt; der Begriff gehirn-gerecht täusche wissenschaftliche Legitimität vor, die Methodik beruhe vorrangig auf persönlichen Überzeugungen und anekdotischer Evidenz.",
+   "resolution": "Die Verbreitung ist gut belegt, die Wirkung nicht. Verwandte Effekte wie Abrufübung und verteiltes Lernen sind erforscht, die konkreten Techniken selbst nicht."
+  },
+  {
+   "question": "Sind Links- und Rechtshirn-Typen real?",
+   "a": "Birkenbihl nutzt das Modell von Mr. Links und Mr. Rechts und führt es noch 2009 in der 54. Auflage von Stroh im Kopf als Denk-Modell.",
+   "b": "Nielsen et al. 2013 finden bei 1.011 Personen keinen Beleg für einen links- oder rechtshirnigen Typ; auch Birkenbihls Anhänger räumen ein, dass sie sich davon verabschiedet hatte.",
+   "resolution": "Das Modell gilt als widerlegt, Birkenbihl behielt es als didaktische Metapher. Für die Methoden ist es nicht nötig."
+  },
+  {
+   "question": "Erzeugt der morphologische Kasten wirklich neue Lösungen?",
+   "a": "Zwicky verspricht systematische Vollständigkeit und macht blinde Flecken sichtbar.",
+   "b": "Kritiker sagen, der Lösungsraum sei durch die gewählten Merkmale von vornherein begrenzt, radikale Innovationen entstünden so nicht; bei vielen Merkmalen explodiere die Zahl der Kombinationen.",
+   "resolution": "Der Kasten ordnet und vervollständigt bekannte Lösungsräume. Für Sprunginnovationen braucht es ein ungewöhnliches Merkmal, etwa Anzahl der Tischbeine gleich 0."
+  },
+  {
+   "question": "Ist der feste Takt von 6-3-5 ein Vorteil?",
+   "a": "Der Takt verhindert, dass eine Person die Diskussion dominiert, und liefert in 30 Minuten bis zu 108 Ideen.",
+   "b": "Der starre Takt kann Kreativität stören, bei Unklarheit gibt es keine Rückfragen, im schlechtesten Fall entstehen nur drei Ideen.",
+   "resolution": "6-3-5 ist ein schneller Mengengenerator mit Protokoll. Es ersetzt weder Rückfragen noch die spätere Bewertung."
+  },
+  {
+   "question": "Sind Mindmaps ein wirksames Werkzeug?",
+   "a": "Die Methode nutzt Assoziation und Visualisierung und ist im deutschsprachigen Raum weit verbreitet.",
+   "b": "Wikipedia hält fest, dass die positiven Effekte einleuchtend, aber nicht wissenschaftlich belegt sind; Mindmaps seien oft nur für den Autor verständlich.",
+   "resolution": "Als persönliches Ordnungswerkzeug brauchbar, als Beleg für besseres Denken nicht. Für Leser ist eine klare lineare Gliederung meist besser."
+  }
+ ],
+ "unconventional": [
+  "Die Nadel im Buch: Vor dem ABC-Kreativ steckte man laut Birkenbihl eine Nadel in ein Buch und nahm das der Nadelspitze nächste Substantiv als Zufallsreiz. Das ist radikaler Zufall statt kreativem Denken und leicht als Programm nachzubauen.",
+  "Listen verstecken: Die Couvert-Technik verbietet das Ansehen der eigenen Listen. Das läuft gegen die Intuition, ich muss doch sehen, was ich schon habe, und macht erst den Effekt der verteilten Wiederholung möglich (Vera F. Birkenbihl).",
+  "Die eigene Seite herausreißen: Birkenbihl sagte in Seminaren, man solle die Seite aus ihrem Buch herausreißen, es sei jetzt alles ganz anders. Sie hat ihre Bücher laufend überarbeitet, ein Gegenmodell zum Dogma.",
+  "Nur Substantive mitschreiben: Bei ABC-Aktiv notiert man beim Zuhören nur die Hauptwörter. Das klingt absurd, trainiert aber Filterung und Rekonstruktion (Vera F. Birkenbihl).",
+  "Der schwebende Tisch: Zwickys Beispiel zeigt, wie ein ungewöhnliches Merkmal (Anzahl der Beine gleich 0) eine Lösung erzeugt, die innerhalb der normalen Merkmale nie auftaucht.",
+  "Kodak hatte die Digitalkamera 1975: Duecks Beispiel. Das Unternehmen erfand sie und legte sie in die Schublade, um das Filmgeschäft nicht zu stören; 2012 kam die Insolvenz. Die größte Gefahr für eine Idee ist oft das eigene Geschäftsmodell.",
+  "6-3-5 rechnet sich: 6 Personen mal 3 Ideen mal 6 Durchläufe ergibt 108 Ideen in 30 Minuten. Die Methode ist ein Algorithmus, den man fast unverändert als Code laufen lassen kann (Bernd Rohrbach)."
+ ],
+ "books": [
+  {
+   "title": "Stroh im Kopf?",
+   "author": "Vera F. Birkenbihl",
+   "year": "1983",
+   "why": "Der Klassiker zeigt das Wissensnetz und die ABC-Technik in ihrer ursprünglichen Form."
+  },
+  {
+   "title": "Das innere Archiv",
+   "author": "Vera F. Birkenbihl",
+   "year": "2005",
+   "why": "Die ausführlichste Sammlung mit 19 Modulen, Couvert-Technik, Lullschen Leitern und Insel-Effekt; das Buch für den Bau eines Ideen-Systems."
+  },
+  {
+   "title": "ABC-Kreativ",
+   "author": "Vera F. Birkenbihl",
+   "year": "2012",
+   "why": "Die Bisoziationstechnik mit Fallbeispielen zeigt, wie man Zufall systematisch nutzt."
+  },
+  {
+   "title": "Birkenbihls Denkwerkzeuge",
+   "author": "Vera F. Birkenbihl",
+   "year": "",
+   "why": "ABC, KaWa und KaGa in einem Band, gut zum Nachschlagen."
+  },
+  {
+   "title": "Entdecken, Erfinden, Forschen im morphologischen Weltbild",
+   "author": "Fritz Zwicky",
+   "year": "1966",
+   "why": "Die Primärqülle des morphologischen Kastens, trocken aber grundlegend."
+  },
+  {
+   "title": "Die Kunst vernetzt zu denken",
+   "author": "Frederic Vester",
+   "year": "1999",
+   "why": "Der neue Bericht an den Club of Rome erklärt Einflussmatrix, Rückkopplungen und Systemdenken."
+  },
+  {
+   "title": "Das Neue und seine Feinde",
+   "author": "Gunter Dueck",
+   "year": "2013",
+   "why": "Warum gute Ideen an Menschen und Strukturen scheitern; das Gegenbuch zur Ideenfindung."
+  },
+  {
+   "title": "Strategies of Genius, Vol. I",
+   "author": "Robert B. Dilts",
+   "year": "1994",
+   "why": "Die Quelle der Disney-Methode mit Träumer, Realist und Kritiker im Original."
+  },
+  {
+   "title": "Kreativ nach Regeln – Methode 635",
+   "author": "Bernd Rohrbach",
+   "year": "1969",
+   "why": "Der Originalaufsatz in der Absatzwirtschaft 12/1969, kurz und erstaunlich modern."
+  },
+  {
+   "title": "The Mind Map Book",
+   "author": "Tony Buzan",
+   "year": "",
+   "why": "Die Mindmap in der Originaldarstellung, nützlich als Kontrast zu den deutschsprachigen Varianten."
+  }
+ ],
+ "sources": [
+  {
+   "title": "ABC-Listen erstellen (Vera F. Birkenbihl)",
+   "url": "https://www.birkenbihl.com/birkenbihl-denkt/abc-listen/abc-listen-erstellen",
+   "local": "sources/A_abc_listen.md"
+  },
+  {
+   "title": "ABC-Liste (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/ABC-Liste",
+   "local": "sources/A_abc_wikipedia.md"
+  },
+  {
+   "title": "Die 2 erfolgreichsten Denkwerkzeuge von Vera F. Birkenbihl (brain-friendly)",
+   "url": "https://blog.brain-friendly.de/2020/10/die-2-erfolgreichsten-denkwerkzeuge-von-vera-f-birkenbihl-abc-listen-und-analograffiti",
+   "local": "sources/A_analograffiti_de.md"
+  },
+  {
+   "title": "Vera F. Birkenbihl (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Vera_Felicitas_Birkenbihl",
+   "local": "sources/A_birkenbihl_wikipedia.md"
+  },
+  {
+   "title": "Vera F. Birkenbihl (*1946, †2011), Birkenbihl Sammlung & Archiv",
+   "url": "http://birkenbihl.biz/vera-f-birkenbihl",
+   "local": "sources/A_birkenbihl_archiv.md"
+  },
+  {
+   "title": "Das Phänomen Birkenbihl (Bildungspartner Oesterreich, 2025)",
+   "url": "https://www.bildungspartner.eu/2025/08/24/das-ph%C3%A4nomen-birkenbihl/",
+   "local": "sources/A_birkenbihl_kritik_bp.md"
+  },
+  {
+   "title": "Mythen (nachbirkenbihl.de)",
+   "url": "https://www.nachbirkenbihl.de/mythen/",
+   "local": "sources/A_birkenbihl_mythen.md"
+  },
+  {
+   "title": "Nielsen et al. (2013): An Evaluation of the Left-Brain vs. Right-Brain Hypothesis, PLoS ONE 8(8): e71275",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0071275",
+   "local": "sources/A_nielsen_2013_lateralization.md"
+  },
+  {
+   "title": "Vera F. Birkenbihl: Das innere Archiv, Leseprobe (Klarsicht)",
+   "url": "https://www.birkenbihl.info/wp-content/uploads/2026/02/Vera-F-Birkenbihl-Das-innere-Archiv-Leseprobe.pdf",
+   "local": "sources/A_inneres_archiv_leseprobe.pdf"
+  },
+  {
+   "title": "Vera F. Birkenbihl: Stroh im Kopf?, Leseprobe (mvg)",
+   "url": "https://www.m-vg.de/mediafiles/Leseprobe/9783868824452.pdf",
+   "local": "sources/A_stroh_im_kopf_leseprobe.pdf"
+  },
+  {
+   "title": "Morphologischer Kasten (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Morphologischer_Kasten",
+   "local": "sources/A_morphologischer_kasten.md"
+  },
+  {
+   "title": "Methode 635 (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Methode_635",
+   "local": "sources/A_635_wikipedia.md"
+  },
+  {
+   "title": "Walt-Disney-Methode (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Walt-Disney-Methode",
+   "local": "sources/A_disney_wikipedia.md"
+  },
+  {
+   "title": "Papiercomputer (Vester) (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Papiercomputer_(Vester)",
+   "local": "sources/A_vester_papiercomputer.md"
+  },
+  {
+   "title": "Gunter Dueck: Das Neue und seine Feinde (Omnisophie)",
+   "url": "https://www.omnisophie.com/buecher/das-neue-und-seine-feinde-wie-ideen-verhindert-werden-und-wie-sie-sich-trotzdem-durchsetzen/",
+   "local": "sources/A_dueck_das_neue.md"
+  },
+  {
+   "title": "Vera F. Birkenbihl im Faktencheck (posys, 2025)",
+   "url": "https://posys.substack.com/p/vera-f-birkenbihl-im-faktencheck",
+   "local": "sources/A_birkenbihl_faktencheck.md"
+  },
+  {
+   "title": "ABC-Kreativ (Birkenbihl.com)",
+   "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/abc-kreativ/",
+   "local": "sources/A_abc_kreativ_buch.md"
+  },
+  {
+   "title": "Birkenbihls Denkwerkzeuge (Birkenbihl.com)",
+   "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/birkenbihls-denkwerkzeuge/",
+   "local": "sources/A_denkwerkzeuge_buch.md"
+  },
+  {
+   "title": "Intelligente Wissens-Spiele (Birkenbihl.com)",
+   "url": "https://www.birkenbihl.com/birkenbihl-schreibt/buecher/intelligente-wissens-spiele/",
+   "local": "sources/A_wissens_spiele.md"
+  },
+  {
+   "title": "Viren des Geistes (Birkenbihl.com)",
+   "url": "https://www.birkenbihl.com/birkenbihl-schreibt/dvd/viren-des-geistes/",
+   "local": "sources/A_viren_des_geistes.md"
+  },
+  {
+   "title": "Alle Bücher von Vera F. Birkenbihl (Übersicht)",
+   "url": "https://www.birkenbihl.info/alle-buecher-von-vera-f-birkenbihl/",
+   "local": "sources/A_birkenbihl_buecherliste.md"
+  },
+  {
+   "title": "Malik Sensitivitätsmodell Prof. Vester, Kurzinformation (PDF)",
+   "url": "https://www.frederic-vester.de/uploads/kurzinformation.pdf",
+   "local": "sources/A_vester_kurzinformation.pdf"
+  },
+  {
+   "title": "Sensitivitätsmodell Prof. Vester (Website)",
+   "url": "https://www.frederic-vester.de/deu/sensitivit%C3%A4tsmodell/",
+   "local": "sources/A_vester_sensmodell.md"
+  },
+  {
+   "title": "Gunter Dueck (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Gunter_Dueck",
+   "local": "sources/A_dueck_wikipedia.md"
+  },
+  {
+   "title": "Mindmap (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Mindmap",
+   "local": "sources/A_mindmap_wikipedia.md"
+  },
+  {
+   "title": "Zukunftswerkstatt (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Zukunftswerkstatt",
+   "local": "sources/A_zukunftswerkstatt.md"
+  },
+  {
+   "title": "Frederic Vester (Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Frederic_Vester",
+   "local": "sources/A_vester_wikipedia.md"
+  },
+  {
+   "title": "Vera F. Birkenbihl zum Thema Kreativität: Assoziatives versus Bisoziatives Denken",
+   "url": "https://www.youtube.com/watch?v=UPy2tINJsc8",
+   "local": ""
+  },
+  {
+   "title": "3 Kreativitäts-Techniken (Kurzvideo)",
+   "url": "https://www.youtube.com/watch?v=GkRNhGG64Ns",
+   "local": ""
+  },
+  {
+   "title": "Kreativität | Folge 9 | ALPHA, Sichtweisen für das dritte Jahrtausend",
+   "url": "https://www.youtube.com/watch?v=vtc1VKXvRQU",
+   "local": ""
+  },
+  {
+   "title": "Creativity and Business, Vera F. Birkenbihl",
+   "url": "https://www.youtube.com/watch?v=b0qxg1AghZs",
+   "local": ""
+  },
+  {
+   "title": "Birkenbihl, KREATIV, KAWA als ABC Liste, Erklärung",
+   "url": "https://www.youtube.com/watch?v=0WoUoaNxwns",
+   "local": ""
+  },
+  {
+   "title": "Anders Denken lernen, einfacher Probleme lösen, schnell Lösungen finden",
+   "url": "https://www.youtube.com/watch?v=FrOglNwFTcM",
+   "local": ""
+  },
+  {
+   "title": "Birkenbihl Inselkonzept",
+   "url": "https://www.youtube.com/watch?v=UD_APAWafXY",
+   "local": ""
+  },
+  {
+   "title": "Birkenbihl, Männer und Frauen, Viren des Geistes",
+   "url": "https://www.youtube.com/watch?v=Dlujd4yfmrU",
+   "local": ""
+  },
+  {
+   "title": "Offizieller Kanal Vera F. Birkenbihl TV (Kanalzahlen, socialcounts.org)",
+   "url": "https://socialcounts.org/youtube-live-subscriber-count/UCbqUh2RX9GyyRm_HaDc7kaQ",
+   "local": ""
+  },
+  {
+   "title": "Kanal Lernen der Zukunft Andreas K. Giermaier (Kanalzahlen, socialcounts.org)",
+   "url": "https://socialcounts.org/youtube-live-subscriber-count/UC8acT0EQCl_K4hzq9oSlFNw",
+   "local": ""
+  }
+ ]
+}

@@ -1,0 +1,2396 @@
+{
+ "dossier": "E",
+ "scout_priority": {
+  "1": [
+   "E01",
+   "E02",
+   "E03",
+   "E04",
+   "E05",
+   "E07",
+   "E08",
+   "E16",
+   "E27",
+   "E28",
+   "E29",
+   "E30",
+   "E31",
+   "E32",
+   "E40"
+  ],
+  "2": [
+   "E11",
+   "E13",
+   "E15",
+   "E23",
+   "E24",
+   "E26",
+   "E38",
+   "E39"
+  ],
+  "3": [
+   "E06",
+   "E20",
+   "E22",
+   "E33",
+   "E34",
+   "E35",
+   "E36",
+   "E41"
+  ]
+ },
+ "methods": [
+  {
+   "id": "E01",
+   "name": "1-Sterne-Review-Bergbau",
+   "name_orig": "Mine your competitor’s 1-star reviews",
+   "who": "Aytekin Tank, Gründer von Jotform",
+   "year": "2025",
+   "work": "Beitrag auf Indie Hackers, 21.08.2025",
+   "group": "A: Schmerz-Bergbau",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm liest Rezensionen von G2 oder Capterra, ein Sprachmodell (LLM) bündelt die Beschwerden und zählt die Nennungen. G2 und Capterra blocken Scraper oft, App-Store-Rezensionen sind leichter.",
+   "summary": "Man liest die schlechtesten Bewertungen der Wettbewerber und zählt, welche Beschwerde am häufigsten kommt. Aus dem häufigsten Schmerz wird das Produkt gebaut.",
+   "steps": [
+    "Wähle eine Kategorie, in der Firmen schon monatlich Geld ausgeben, etwa CRM, HR, Analytics oder Feedback.",
+    "Nimm die 3 bis 5 größten Produkte bei G2 oder Capterra und kopiere je 20 bis 50 Rezensionen.",
+    "Lass eine KI die häufigsten Schmerzpunkte zählen und fragen, wo „I wish it could …“ steht.",
+    "Suche Muster: kaputte Integrationen, zu komplizierte Reports, Preis-Leistung, fehlende Funktion.",
+    "Baue eine Landingpage mit dem Versprechen „schnell, billig, einfach“ und sammle 20 bis 30 E-Mails, bevor du programmierst.",
+    "Baue nur die 3 Funktionen, die die drei häufigsten Beschwerden lösen."
+   ],
+   "evidence": "Keine Studie. Tank beschreibt den eigenen Ursprung: Ein Medienhaus programmierte ständig neue Webformulare, daraus wurde Jotform. Das ist ein Erfahrungsbericht, keine Messung.",
+   "strength": "einzelfall",
+   "example": "Jotform entstand aus dem Formularchaos eines Medienhauses, in dem Tank arbeitete.",
+   "quote": {
+    "orig": "The market is already telling you what’s broken.",
+    "de": "Der Markt sagt dir bereits, was kaputt ist.",
+    "where": "Tank, 2025, Indie Hackers"
+   },
+   "sources": [
+    {
+     "title": "Indie Hackers: Want a SaaS idea that sells? Borrow it from 1-star reviews",
+     "url": "https://www.indiehackers.com/post/want-a-saas-idea-that-sells-borrow-it-from-1-star-reviews-e1144022b7",
+     "local": "sources/E_ih_onestar.md"
+    }
+   ]
+  },
+  {
+   "id": "E02",
+   "name": "Reddit-Wunschsätze",
+   "name_orig": "I wish there was an app for …",
+   "who": "Greg Isenberg, dazu eine Reddit-Analyse von r/AppIdeas",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, 10.06.2025, Punkt 4",
+   "group": "A: Schmerz-Bergbau",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm überwacht die Reddit-Suche nach festen Satzanfängen, extrahiert die Sätze und zählt Wiederholungen je Nische. Die Reddit-API ist kommerziell teuer und restriktiv.",
+   "summary": "Man sucht Reddit-Sätze wie „I wish there was an app for …“ und prüft, ob dieselbe Lücke mehrfach auftaucht. Erst die Wiederholung macht aus einem Wunsch einen Markt.",
+   "steps": [
+    "Suche mit Google: site:reddit.com „is there a tool that“ mit dem Nischenwort.",
+    "Filtere auf Posts der letzten 12 Monate und prüfe, ob jemand geantwortet hat; „gibt es nicht“ bedeutet Lücke.",
+    "Zähle, wie oft dieselbe Lücke in verschiedenen Threads auftaucht.",
+    "Antworte öffentlich oder per Direktnachricht: „Ich baue das; was muss es können?“",
+    "Baue ein Minimalprodukt und verlange Geld, nicht nur Feedback."
+   ],
+   "evidence": "Keine Studie. Die Reddit-Analyse von 9.300+ Posts ist ein Einzelpost, keine Erhebung. Isenbergs Regel ist eine Heuristik aus der Praxis.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Greg Isenberg: Find winning startup ideas from AI and data",
+     "url": "https://www.gregisenberg.com/blog/find-winning-startup-ideas-from-ai-and-data",
+     "local": "sources/E_isenberg_20ways.md"
+    },
+    {
+     "title": "Reddit r/AppIdeas: I analyzed 9,300 „I wish there was an app for this“ posts",
+     "url": "https://www.reddit.com/r/AppIdeas/comments/1q5mecg/i_analyzed_9300_i_wish_there_was_an_app_for_this/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E03",
+   "name": "Reddit-Audience-Mining mit GummySearch",
+   "name_orig": "Reddit audience mining with GummySearch",
+   "who": "Fed, Gründer von GummySearch",
+   "year": "2025",
+   "work": "Abschiedspost „final chapter“, 06.11.2025",
+   "group": "A: Schmerz-Bergbau",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm beobachtet feste Subreddits und bündelt Themen, aber nur mit eigener, regelkonformer Datenerhebung. Wer auf eine fremde Reddit-API baut, verliert sein Produkt von einem Tag auf den anderen.",
+   "summary": "Man beobachtet eine Zielgruppe über viele Subreddits und bündelt ihre Fragen, Beschwerden und Workarounds. Daraus entsteht eine Liste von Menschen, die das Problem schon heute lösen wollen.",
+   "steps": [
+    "Definiere eine Zielgruppe, zum Beispiel Hundetrainer.",
+    "Beobachte 10 bis 20 passende Subreddits über Wochen.",
+    "Bündle die Themen: Fragen, Beschwerden, Kaufabsichten, Workarounds.",
+    "Exportiere die Threads mit den stärksten Emotionen und den wiederkehrenden Fragen.",
+    "Baue eine Liste von 30 Menschen, die das Problem schon heute lösen wollen."
+   ],
+   "evidence": "GummySearch war ein kommerzielles Werkzeug für genau diese Arbeit und stellt den Betrieb ein, weil Reddit keine kommerzielle API-Lizenz gab: ab 30.11.2025 keine Neukunden mehr, ab 01.12.2026 komplett aus. Das ist der beste Beleg für die Methode und für ihr Plattformrisiko.",
+   "strength": "einzelfall",
+   "example": "GummySearch verkaufte Reddit-Analysen als Produkt und musste wegen fehlender Reddit-Lizenz schließen.",
+   "quote": {
+    "orig": "we were not able to reach an agreement that aligns with Reddit’s Data API Usage policies",
+    "de": "Wir konnten keine Einigung erzielen, die zu Reddits Regeln für die Daten-API passt.",
+    "where": "GummySearch, 2025, final chapter"
+   },
+   "sources": [
+    {
+     "title": "GummySearch: The final chapter",
+     "url": "https://gummysearch.com/final-chapter",
+     "local": "sources/E_gummysearch_shutdown.md"
+    }
+   ]
+  },
+  {
+   "id": "E04",
+   "name": "2-Sterne-Plugin-Reviews",
+   "name_orig": "low stars + high usage",
+   "who": "Greg Isenberg",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, Punkt 18",
+   "group": "A: Schmerz-Bergbau",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm liest Plugin-Verzeichnisse, verbindet Installationszahlen mit Bewertungen und filtert „viel genutzt plus schlecht bewertet“.",
+   "summary": "Man sucht Plugins mit vielen Installationen und schlechter Note. Viele Nutzer plus Unzufriedenheit bedeuten Wechselbereitschaft.",
+   "steps": [
+    "Suche bei WordPress, Shopify oder im Chrome Web Store nach Plugins mit vielen Installationen und 2 bis 3 Sternen.",
+    "Lies die letzten 50 Rezensionen und markiere wiederkehrende Fehler und fehlende Funktionen.",
+    "Prüfe, ob der Anbieter seit Monaten nicht antwortet.",
+    "Baue eine schlanke Alternative nur für den häufigsten Anwendungsfall.",
+    "Verkaufe sie an die genervten Nutzer, nicht an alle."
+   ],
+   "evidence": "Keine Studie. Die Logik: viele Installationen bedeuten Nachfrage, eine schlechte Note bedeutet Unzufriedenheit, beides zusammen bedeutet Wechselbereitschaft.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "",
+     "local": "sources/E_isenberg_20ways.md"
+    }
+   ]
+  },
+  {
+   "id": "E05",
+   "name": "Hacker-News-Selbstauskunft",
+   "name_orig": "Ask HN: What are you working on?",
+   "who": "Hacker News, wiederkehrende „Ask HN“-Threads",
+   "year": "",
+   "work": "Threads auf Hacker News, Suche über Algolia",
+   "group": "A: Schmerz-Bergbau",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Die offizielle Algolia-API von Hacker News liefert die Threads; ein Programm filtert nach manuellen Workarounds wie „I built a script to …“.",
+   "summary": "Man liest, was technisch versierte Menschen selbst bauen oder noch von Hand machen. Eigene Bastellösungen zeigen eine Lücke.",
+   "steps": [
+    "Suche auf hn.algolia.com nach „Ask HN: What are you working on?“ und „Ask HN: What problem do you have?“.",
+    "Lies die Kommentare der letzten Jahre und achte auf „I built a script to …“ und „we still do this manually“.",
+    "Markiere Aufgaben, die Leute mit eigenen Bastellösungen lösen.",
+    "Frage nach, ob sie dafür zahlen würden.",
+    "Suche nach demselben Problem in Jobbörsen."
+   ],
+   "evidence": "Keine Studie und kein belegtes Firmenbeispiel. Hacker News ist eine Selbstauskunft von technisch versierten Menschen, kein repräsentativer Markt.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Hacker News Suche über Algolia",
+     "url": "https://hn.algolia.com/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E06",
+   "name": "Support-Tickets und Kündigungsgespräche",
+   "name_orig": "Support tickets and churn interviews",
+   "who": "Customer-Development-Praxis, kein einzelner Urheber",
+   "year": "",
+   "work": "",
+   "group": "A: Schmerz-Bergbau",
+   "phase": "finden",
+   "kind": "gespraech",
+   "auto": "teilweise",
+   "auto_how": "Tickets kann ein Programm mit Zustimmung des Kunden auswerten und Sätze zählen. Kündigungsgespräche brauchen Menschen.",
+   "summary": "Man liest alte Support-Tickets und Kündigungsgespräche und sucht Sätze, die manuelle Arbeit verraten. Die häufigste manuelle Aufgabe ist der Produktkern.",
+   "steps": [
+    "Sammle 100 Support-Tickets oder Kündigungs-Interviews.",
+    "Markiere Sätze wie „ich muss immer noch …“, „ich exportiere nach Excel“ oder „ich mache das manuell“.",
+    "Zähle, welche Aufgabe am häufigsten vorkommt.",
+    "Frage die Betroffenen, was sie heute dafür zahlen, in Zeit oder Geld.",
+    "Baue zuerst den langweiligsten Teilschritt."
+   ],
+   "evidence": "Keine belastbare Studie in diesem Dossier. Die Methode ist Standard in Customer Development, hängt aber stark von der Qualität der Stichprobe ab.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": []
+  },
+  {
+   "id": "E07",
+   "name": "Upwork- und Fiverr-Daueraufträge produktisieren",
+   "name_orig": "Productize repeat freelance gigs",
+   "who": "Greg Isenberg; Fall Vikash Kumar Prajapati, „Bulk Mockup“",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, Punkte 10 und 20; Fallstudie auf Indie Hackers",
+   "group": "B: Arbeit und Marktplätze",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann Aufträge und Anbieterzahlen sammeln, das verstößt aber gegen die Nutzungsbedingungen. Besser ist eine manuelle Stichprobe plus ein offizieller API-Partner.",
+   "summary": "Man sucht Aufträge, die auf Upwork oder Fiverr wörtlich gleich lauten, und baut ein Werkzeug für genau diesen Engpass. Verkauft wird das Ergebnis als Flatrate, nicht die Stunde.",
+   "steps": [
+    "Suche auf Upwork und Fiverr nach Aufträgen, die wörtlich gleich lauten, etwa „I will convert 100 product images“.",
+    "Zähle, wie viele Anbieter denselben Service verkaufen.",
+    "Kaufe einen Auftrag selbst und miss die Zeit.",
+    "Baue ein Werkzeug, das genau diesen Engpass in Minuten erledigt.",
+    "Verkaufe das Ergebnis als Flatrate, nicht die Stunden."
+   ],
+   "evidence": "Bulk Mockup macht laut Indie Hackers etwa 150.000 USD ARR. Der Gründer bekam einen Auftrag für 1.800 Mockups; sein Skript erledigte ihn in 30 Minuten statt 2 bis 3 Tagen. Er verlangte 300 USD statt 100 USD.",
+   "strength": "einzelfall",
+   "example": "Bulk Mockup erreichte etwa 150.000 USD Jahresumsatz mit einem Skript für Produkt-Mockups.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Indie Hackers: Turning a freelance gig into a 150K/yr product",
+     "url": "https://www.indiehackers.com/post/tech/turning-a-freelance-gig-into-a-150k-yr-product-tDdZGZyiyNTztPfI2wkY",
+     "local": "sources/E_ih_freelance_product.md"
+    }
+   ]
+  },
+  {
+   "id": "E08",
+   "name": "Stellenanzeigen als Kaufsignal",
+   "name_orig": "Job postings as buying signal",
+   "who": "Greg Isenberg",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, Punkte 16 und 17",
+   "group": "B: Arbeit und Marktplätze",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm liest Job-APIs und Scraper, bündelt wiederkehrende Aufgabenphrasen und zählt sie. Wer einstellt, hat Budget und ein Problem.",
+   "summary": "Neue oder stark wachsende Jobtitel zeigen, wo Firmen Budget haben. Die wiederkehrende Aufgabe in vielen Anzeigen ist die Produktidee.",
+   "steps": [
+    "Suche auf LinkedIn und Indeed nach neuen Jobtiteln, etwa „AI Operations Lead“ oder „RevOps Manager“.",
+    "Lies die Aufgaben und prüfe, welche sich in vielen Anzeigen wiederholen.",
+    "Frage: Was würde diese Person 10-mal schneller machen?",
+    "Prüfe, ob die Firma dafür schon Software kauft.",
+    "Baue ein Werkzeug oder einen Service für genau diese wiederkehrende Aufgabe."
+   ],
+   "evidence": "Keine Studie. Die Logik ist ein Nachfrage-Signal: Wer einstellt, hat Budget und ein Problem.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "",
+     "local": "sources/E_isenberg_20ways.md"
+    }
+   ]
+  },
+  {
+   "id": "E09",
+   "name": "Agentur-Leistung als Produkt",
+   "name_orig": "productized service",
+   "who": "Greg Isenberg; Fall Bulk Mockup",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, Punkt 13",
+   "group": "B: Arbeit und Marktplätze",
+   "phase": "finden",
+   "kind": "gespraech",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann den immer gleichen Teil automatisieren. Verkauf und Qualitätskontrolle bleiben menschlich.",
+   "summary": "Man fragt kleine Agenturen nach Leistungen, die jedes Mal gleich ablaufen. Daraus wird ein standardisiertes Paket mit festem Preis und festem Ergebnis.",
+   "steps": [
+    "Frage kleine Agenturen: Was bitten Kunden immer wieder, obwohl es sich nicht lohnt?",
+    "Suche die Leistung, die jedes Mal gleich abläuft.",
+    "Standardisiere Input, Output und Preis.",
+    "Automatisiere den Teil, der immer gleich ist.",
+    "Verkaufe ein Ergebnis wie „1000 Mockups in 24 h“, kein Werkzeug."
+   ],
+   "evidence": "Bulk Mockup ist der belegte Fall, die Verallgemeinerung ist Erfahrungswissen.",
+   "strength": "einzelfall",
+   "example": "Bulk Mockup verkaufte standardisierte Produkt-Mockups als festes Ergebnis statt als Stundenarbeit.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "",
+     "local": "sources/E_isenberg_20ways.md"
+    },
+    {
+     "title": "Indie Hackers: Turning a freelance gig into a 150K/yr product",
+     "url": "https://www.indiehackers.com/post/tech/turning-a-freelance-gig-into-a-150k-yr-product-tDdZGZyiyNTztPfI2wkY",
+     "local": "sources/E_ih_freelance_product.md"
+    }
+   ]
+  },
+  {
+   "id": "E10",
+   "name": "Freelancer-Wiederholung als Micro-SaaS",
+   "name_orig": "Freelance repetition to micro-SaaS",
+   "who": "Greg Isenberg, Praktiker-Muster",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, Punkt 20",
+   "group": "B: Arbeit und Marktplätze",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Ein Programm kann regelbasierte Aufgaben übernehmen. Bei Gestaltung und Verhandlung geht das nicht.",
+   "summary": "Man führt Buch über die eigenen wiederholten Freelancer-Aufgaben. Was nach denselben Regeln läuft, wird erst Skript, dann Formular, dann Produkt.",
+   "steps": [
+    "Führe 4 Wochen lang Buch über jede Aufgabe, die du als Freelancer wiederholst.",
+    "Markiere Aufgaben, die nach denselben Regeln laufen.",
+    "Baue zuerst ein internes Skript, dann ein Formular, dann ein Produkt.",
+    "Verkaufe an andere Freelancer mit demselben Auftragstyp.",
+    "Erhöhe den Preis, wenn Kunden den Output weiterverkaufen."
+   ],
+   "evidence": "Keine Studie. Bulk Mockup ist ein Beispiel für genau diesen Weg.",
+   "strength": "einzelfall",
+   "example": "Bulk Mockup entstand aus einer wiederkehrenden Freelancer-Aufgabe und wurde zum Produkt.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Indie Hackers: Turning a freelance gig into a 150K/yr product",
+     "url": "https://www.indiehackers.com/post/tech/turning-a-freelance-gig-into-a-150k-yr-product-tDdZGZyiyNTztPfI2wkY",
+     "local": "sources/E_ih_freelance_product.md"
+    }
+   ]
+  },
+  {
+   "id": "E11",
+   "name": "Craigslist-Unbundling",
+   "name_orig": "The Spawn of craigslist",
+   "who": "Andrew Parker, Spark Capital",
+   "year": "2010",
+   "work": "„The Spawn of craigslist“, 21.01.2010",
+   "group": "C: Unbundling",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann Kategorien und Anzeigenvolumen beobachten. Den Vertrauensaufbau kann es nicht leisten.",
+   "summary": "Man nimmt eine Craigslist-Kategorie und baut eine eigene Plattform nur dafür. Der Gewinn liegt beim Vertrauen, das Craigslist absichtlich nicht anbietet.",
+   "steps": [
+    "Nimm die Kategorien von Craigslist: Wohnen, Jobs, Tickets, Services, Haustiere.",
+    "Suche eine Kategorie, in der Craigslist dominiert, aber keine Bewertungen, Zahlung oder Versicherung hat.",
+    "Baue eine vertikale Plattform nur für diese eine Kategorie.",
+    "Löse das Problem, das Craigslist ignoriert: Identität, Streit, Garantie.",
+    "Starte in einer Stadt und expandiere dann."
+   ],
+   "evidence": "Keine Studie. Parker zeigt in einer Grafik Dutzende Firmen, die aus Craigslist-Kategorien entstanden sind, darunter Airbnb für Unterkünfte und StubHub für Tickets. Das ist eine Beobachtung, keine Kausalität.",
+   "strength": "praxis",
+   "example": "Airbnb und StubHub entstanden aus einzelnen Craigslist-Kategorien, Unterkünfte und Tickets.",
+   "quote": {
+    "orig": "craigslist is case-and-point that ‘more features’ is not a competitive advantage",
+    "de": "Craigslist ist der Beweis, dass „mehr Funktionen“ kein Wettbewerbsvorteil ist.",
+    "where": "Parker, 2010, The Spawn of craigslist"
+   },
+   "sources": [
+    {
+     "title": "The Spawn of craigslist (Archiv)",
+     "url": "https://thegongshow.tumblr.com/post/345941486/the-spawn-of-craigslist-like-most-vcs-that-focus",
+     "local": "sources/E_parker_craigslist_unbundling.md"
+    }
+   ]
+  },
+  {
+   "id": "E12",
+   "name": "Excel und Spreadsheet als Konkurrent",
+   "name_orig": "Every Spreadsheet Shared is Another SaaS App",
+   "who": "David Cummings",
+   "year": "2015",
+   "work": "„Every Spreadsheet Shared is Another SaaS App“, 18.10.2015",
+   "group": "C: Unbundling",
+   "phase": "finden",
+   "kind": "gespraech",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann Stellenanzeigen nach „Excel“, „Spreadsheet“ und „manuell“ durchsuchen. Das Gespräch im Betrieb braucht Menschen.",
+   "summary": "Jede Tabelle, die mehrere Personen täglich pflegen, ist ein ungebautes Produkt. Man baut eine kleine App für genau diesen Ablauf und importiert die alte Tabelle.",
+   "steps": [
+    "Frage in einem Betrieb: Welche Tabelle wird täglich von mehr als einer Person gepflegt?",
+    "Prüfe, ob die Tabelle Regeln, Versionen und Berechtigungen braucht.",
+    "Baue eine kleine App für genau diesen Workflow.",
+    "Importiere die bestehende Tabelle, damit niemand Daten verliert.",
+    "Verkaufe pro Team, nicht pro Funktion."
+   ],
+   "evidence": "Keine Studie. Die Aussage ist ein Erfahrungssatz aus der SaaS-Praxis.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "David Cummings: Every Spreadsheet Shared is Another SaaS App",
+     "url": "https://davidcummings.org/2015/10/18/every-spreadsheet-shared-is-another-saas-app/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E13",
+   "name": "Subreddit-Unbundling",
+   "name_orig": "The Ultimate Guide to Unbundling Reddit",
+   "who": "Greg Isenberg",
+   "year": "2020",
+   "work": "„The Ultimate Guide to Unbundling Reddit“, 21.12.2020",
+   "group": "C: Unbundling",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm kann Subreddit-Statistiken, Wachstum und wiederkehrende Fragen auswerten. Vertrauen in der Community muss ein Mensch aufbauen.",
+   "summary": "Man sucht ein schnell wachsendes Subreddit und baut ein eigenes Produkt für genau diese Community. Die Nische ist zu klein für Reddit und groß genug für ein Geschäft.",
+   "steps": [
+    "Finde ein Subreddit mit über 50.000 Mitgliedern und etwa 40 Prozent Wachstum in 6 Monaten, über redditlist.com oder frontpagemetrics.com.",
+    "Lies 1 bis 2 Stunden täglich mit und lerne Sprache und wiederkehrende Fragen.",
+    "Suche die unerfüllte Aufgabe, die Reddit nicht lösen kann: Marktplatz, Tools, Kurse, Treffen.",
+    "Baue ein eigenes Produkt für genau diese Community.",
+    "Bleibe mit der Community im Gespräch und verrate sie nicht an Werbung."
+   ],
+   "evidence": "Keine Studie. Isenbergs Beispiel r/fire hatte etwa 70.000 Mitglieder und verdoppelte sich in 7 Monaten.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "One size fits all, but it doesn’t fit anyone particularly well.",
+    "de": "Ein Einheitsmaß passt für alle, aber für niemanden richtig gut.",
+    "where": "Isenberg, 2020, Unbundling Reddit"
+   },
+   "sources": [
+    {
+     "title": "Late Checkout: The Ultimate Guide to Unbundling Reddit",
+     "url": "https://latecheckout.substack.com/p/the-ultimate-guide-to-unbundling",
+     "local": "sources/E_isenberg_unbundling.md"
+    }
+   ]
+  },
+  {
+   "id": "E14",
+   "name": "Facebook-Gruppen und Discord-Unbundling",
+   "name_orig": "Facebook and Discord group unbundling",
+   "who": "Greg Isenberg",
+   "year": "2025",
+   "work": "„20 ways to spot what others miss“, Punkte 7 und 19",
+   "group": "C: Unbundling",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "Facebook-Gruppen sind für Programme fast geschlossen, Discord nur mit Bot und Erlaubnis lesbar. Ohne Zustimmung der Moderatoren geht es nicht.",
+   "summary": "Man liest Nischengruppen und sucht Sätze wie „does anyone have a tool for …“. Der gepostete Workaround zeigt, was als Werkzeug fehlt.",
+   "steps": [
+    "Tritt 5 bis 10 Nischengruppen bei, auf Facebook, Discord oder Slack.",
+    "Suche „does anyone have a tool for …“, „how do you automate …“ und „I do this manually“.",
+    "Notiere Workarounds, die in Kommentaren gepostet werden.",
+    "Baue das eine Werkzeug, das den Workaround ersetzt.",
+    "Frage die Moderatoren um Erlaubnis, bevor du verkaufst."
+   ],
+   "evidence": "Keine Studie und keine belegte Firma in diesem Dossier.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "",
+     "local": "sources/E_isenberg_20ways.md"
+    }
+   ]
+  },
+  {
+   "id": "E15",
+   "name": "Copycat und geografische Arbitrage",
+   "name_orig": "Copycat and geographic arbitrage",
+   "who": "Samwer-Brüder, Rocket Internet",
+   "year": "2007",
+   "work": "Gründung Rocket Internet 2007; Wharton-Artikel „Can Cloning Businesses Work?“",
+   "group": "D: Geografie und Recht",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann App-Store-Rankings und Suchtrends länderweise vergleichen. Die lokale Umsetzung bleibt menschliche Arbeit.",
+   "summary": "Man nimmt ein Modell, das in den USA oder China läuft, und setzt es im eigenen Markt um. Kopiert wird der Mechanismus, nicht das Produkt.",
+   "steps": [
+    "Suche ein Modell, das in den USA oder China nachweislich läuft.",
+    "Prüfe, ob der lokale Markt es noch nicht hat, wegen Sprache, Zahlung, Logistik oder Recht.",
+    "Übernimm nicht das Produkt, sondern den Mechanismus, etwa tägliche Deals, Abo-Box oder Marktplatz.",
+    "Lokalisiere radikal: Preise, Lieferung, Kundenservice, Zahlarten.",
+    "Starte schnell und mit viel Betrieb, nicht mit perfekter Technik."
+   ],
+   "evidence": "Alando, ein eBay-Klon, wurde 1999 nach 100 Tagen für 53 Mio. USD an eBay verkauft. MyCityDeal wurde 2010 an Groupon verkauft, für 14 Prozent von Groupons Aktien im Wert von 170 Mio. USD. 2014 waren laut Wharton 25 Prozent der europäischen Unicorns Rocket-Firmen; Rocket ging mit 8,2 Mrd. USD Bewertung an die Börse.",
+   "strength": "praxis",
+   "example": "Rocket Internet verkaufte Alando für 53 Mio. USD an eBay und MyCityDeal an Groupon.",
+   "quote": {
+    "orig": "We are builders of companies, we are not innovators. Someone else is the architect and we are the builders.",
+    "de": "Wir bauen Firmen, wir sind keine Erfinder. Jemand anders ist der Architekt, wir sind die Bauarbeiter.",
+    "where": "Oliver Samwer, in Wharton"
+   },
+   "sources": [
+    {
+     "title": "Wharton: Can Cloning Businesses Work? Ask Rocket Internet",
+     "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/",
+     "local": "sources/E_rocket_wharton.md"
+    }
+   ]
+  },
+  {
+   "id": "E16",
+   "name": "Gesetze und Fristen als Nachfrage-Auslöser",
+   "name_orig": "Regulation and deadlines as demand trigger",
+   "who": "Praxis der Regulierungs-Arbitrage, kein einzelner Erfinder",
+   "year": "",
+   "work": "Belegte Fälle: OneTrust 2016, BFSG 2025, E-Rechnung 2025",
+   "group": "D: Geografie und Recht",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Gesetzes-Feeds, Newsletter und EUR-Lex lassen sich täglich auslesen. Das Produkt und die Prüfung brauchen Fachleute.",
+   "summary": "Eine neue Pflicht mit Stichtag erzeugt Nachfrage ohne Überzeugungsarbeit. Verkauft wird die Konformität als Ergebnis, nicht die Software.",
+   "steps": [
+    "Verfolge neue Gesetze und Fristen über EUR-Lex, Bundesanzeiger, BMF und IHK.",
+    "Suche die Gruppe, die zur Frist etwas tun muss, nicht nur tun könnte.",
+    "Übersetze den Paragrafen in eine Checkliste oder ein Garantie-Versprechen.",
+    "Verkaufe das Ergebnis: „Wir machen Sie bis zum Stichtag konform“, nicht die Software.",
+    "Baue wiederkehrende Prüfungen ein, etwa Monitoring und Updates."
+   ],
+   "evidence": "OneTrust wurde 2016 gegründet, ausdrücklich für die Einhaltung von GDPR und CCPA. Seit 28.06.2025 müssen viele verbraucherbezogene digitale Dienste barrierefrei sein, Bußgelder bis 100.000 EUR sind möglich; Kleinstunternehmen unter 10 Beschäftigten und höchstens 2 Mio. EUR Umsatz sind bei Dienstleistungen ausgenommen. Ab 01.01.2025 ist bei inländischen B2B-Umsätzen regelmäßig eine strukturierte E-Rechnung nötig.",
+   "strength": "praxis",
+   "example": "OneTrust wurde 2016 als Produkt für die Einhaltung von GDPR und CCPA gegründet.",
+   "quote": {
+    "orig": "Seit dem 28. Juni 2025 gilt das Barrierefreiheitsstärkungsgesetz (BFSG).",
+    "de": "Gleich wie im Original, der Satz ist deutsch.",
+    "where": "IHK Dresden"
+   },
+   "sources": [
+    {
+     "title": "IHK Dresden: BFSG, Pflichten für Unternehmen",
+     "url": "https://www.ihk.de/dresden/hauptnavigation/recht-steuern/barrierefreiheitsstaerkungsgesetz/bfsg-pflichten-fuer-unternehmen-6397872",
+     "local": "sources/E_bfsg_ihk.md"
+    },
+    {
+     "title": "BMF: FAQ E-Rechnung",
+     "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+     "local": "sources/E_erechnung_bmf.md"
+    },
+    {
+     "title": "Wikipedia: OneTrust",
+     "url": "https://en.wikipedia.org/wiki/OneTrust",
+     "local": "sources/E_onetrust_wiki.md"
+    }
+   ]
+  },
+  {
+   "id": "E17",
+   "name": "Auslaufende Patente und Normen",
+   "name_orig": "Patent cliff",
+   "who": "Kein einzelner Urheber, Prinzip „Patent Cliff“",
+   "year": "",
+   "work": "",
+   "group": "D: Geografie und Recht",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "Patentdatenbanken von DPMA, EPA und USPTO sind durchsuchbar. Die Bewertung des Marktes braucht Fachwissen.",
+   "summary": "Wenn ein Schutz endet, wird ein teures Angebot angreifbar. Wer früh ein günstigeres Produkt baut, gewinnt die Kunden des Platzhirschs.",
+   "steps": [
+    "Verfolge Patente, deren Schutz in deinem Land in 1 bis 3 Jahren endet.",
+    "Prüfe, ob der Markt heute von einem Anbieter mit hohen Preisen bedient wird.",
+    "Baue ein günstigeres Produkt oder einen Service rund um das auslaufende Verfahren.",
+    "Prüfe Zulassungen und Normen, bevor du investierst.",
+    "Verkaufe an die Kunden, die beim Platzhirsch zu viel zahlen."
+   ],
+   "evidence": "Keine Studie in diesem Dossier. Der Mechanismus ist in der Pharmaindustrie als Patent Cliff bekannt, etwa Lipitor mit US-Patent bis 2011. Unsicher: Für dieses Dossier wurde keine Primärquelle geprüft, die Methode steht als Suchrichtung.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": []
+  },
+  {
+   "id": "E18",
+   "name": "Förderprogramme als Nachfrage-Kalender",
+   "name_orig": "Funding programs as demand calendar",
+   "who": "Praxis, kein einzelner Urheber",
+   "year": "",
+   "work": "",
+   "group": "D: Geografie und Recht",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Förderdatenbanken lassen sich täglich überwachen. Die Antragsberatung braucht Menschen.",
+   "summary": "Förderprogramme zahlen eine bestimmte Anschaffung. Wer die geförderte Leistung anbietet und den Antrag erklärt, verkauft Sicherheit statt Technik.",
+   "steps": [
+    "Liste Förderprogramme, die eine bestimmte Anschaffung bezahlen, etwa Energie, Digitalisierung oder Barrierefreiheit.",
+    "Prüfe die Bedingungen: Wer muss was bis wann tun?",
+    "Baue ein Angebot, das genau die geförderte Leistung erbringt und den Antrag erklärt.",
+    "Verkaufe „Förderung sichern“ als Ergebnis.",
+    "Beobachte, wann Töpfe schließen, dann steigt die Dringlichkeit."
+   ],
+   "evidence": "Keine Studie in diesem Dossier und keine belegte Firma. Unsicher: Förderbedingungen ändern sich jährlich, vor jedem Produkt prüfen.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": []
+  },
+  {
+   "id": "E19",
+   "name": "Das Wochenend-Signal",
+   "name_orig": "What the smartest people do on the weekend",
+   "who": "Chris Dixon",
+   "year": "2013",
+   "work": "Essay, 02.03.2013",
+   "group": "E: Zeitgeist und Technik",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "GitHub-Trending, Kickstarter und Foren lassen sich beobachten. Ob etwas klug ist, muss ein Mensch beurteilen.",
+   "summary": "Was technisch versierte Menschen freiwillig in der Freizeit tun, wird später Mainstream. Wer die fehlende Firmenschicht baut, verkauft an Hobbyisten und dann an Firmen.",
+   "steps": [
+    "Beobachte, womit technisch versierte Menschen freiwillig ihre Freizeit verbringen, auf GitHub, Discord, Subreddits oder Kickstarter.",
+    "Suche Werkzeuge, die oft gebaut, aber schlecht betrieben werden.",
+    "Frage: Was fehlt, damit Hobby-Nutzer zu Firmen-Nutzern werden? Etwa Hosting, Support, Sicherheit, Abrechnung.",
+    "Baue genau diese fehlende Schicht.",
+    "Verkaufe an die Hobbyisten zuerst, dann an Firmen."
+   ],
+   "evidence": "Keine Studie. Dixon nennt PC, Web, Blogs und Open Source als Beispiele und 2013 Bitcoin, NoSQL, IoT, 3D-Druck und Kickstarter-Hardware. Bitcoin und 3D-Druck sind unterschiedlich gut gealtert, das zeigt die Trefferunsicherheit.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "What the smartest people do on the weekends is what everyone else will do during the week in ten years.",
+    "de": "Was die klügsten Leute am Wochenende tun, werden alle anderen in zehn Jahren während der Woche tun.",
+    "where": "Dixon, 2013"
+   },
+   "sources": [
+    {
+     "title": "Chris Dixon: What the smartest people do on the weekend",
+     "url": "https://cdixon.org/2013/03/02/what-the-smartest-people-do-on-the-weekend-is-what-everyone-else-will-do-during-the-week-in-ten-years",
+     "local": "sources/E_cdixon_weekend.md"
+    }
+   ]
+  },
+  {
+   "id": "E20",
+   "name": "First Principles und die 10-mal-billiger-Frage",
+   "name_orig": "First Principles Thinking",
+   "who": "Elon Musk",
+   "year": "2012",
+   "work": "Interview mit Kevin Rose, 2012",
+   "group": "E: Zeitgeist und Technik",
+   "phase": "bewerten",
+   "kind": "rechnen",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann Rohstoffpreise und Lieferanten vergleichen. Den Einfall, welche Annahme nur Gewohnheit ist, liefert es nicht.",
+   "summary": "Man zerlegt ein Produkt in Material und Marktpreis und vergleicht das mit dem Verkaufspreis. Der Abstand zeigt, wo eine 10-mal billigere Lösung möglich ist.",
+   "steps": [
+    "Zerlege dein Produkt in die materiellen Bestandteile und ihre Marktpreise.",
+    "Vergleiche Materialpreis mit dem heutigen Verkaufspreis.",
+    "Frage: Warum kostet die Verarbeitung so viel? Welche Annahme ist nur Gewohnheit?",
+    "Suche einen Weg, der 10-mal billiger ist, nicht 10 Prozent besser.",
+    "Prüfe, ob der billigere Weg eine neue Zielgruppe öffnet."
+   ],
+   "evidence": "Musk sagte 2012, Batteriepacks kosteten 600 USD/kWh, die Materialien an der London Metal Exchange nur 80 USD/kWh. 2023 lag der Preis für EV-Batteriepacks bei 128 USD/kWh. Ein starker Beleg für die Richtung, aber nicht für jede Branche.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "First principles is a kind of physics way of looking at the world. And what that really means is you boil things down to the most fundamental truths and then reason up from there.",
+    "de": "Erstprinzipien sind eine physikalische Sicht auf die Welt: Man kocht die Dinge auf die grundlegendsten Wahrheiten herunter und denkt von dort nach oben.",
+    "where": "Musk, 2012, Interview mit Kevin Rose"
+   },
+   "sources": [
+    {
+     "title": "Startup Archive: Elon Musk explains first principles thinking",
+     "url": "https://www.startuparchive.org/p/elon-musk-explains-first-principles-thinking-and-uses-it-to-predict-80-decline-in-battery-prices",
+     "local": "sources/E_musk_firstprinciples.md"
+    }
+   ]
+  },
+  {
+   "id": "E21",
+   "name": "Zweite Ordnung: Was wird plötzlich möglich?",
+   "name_orig": "second-order effects",
+   "who": "Alex Rampell, a16z",
+   "year": "2024",
+   "work": "„AI’s Second Order Effects“, 13.05.2024; „Input Coffee, Output Code“, 22.08.2024",
+   "group": "E: Zeitgeist und Technik",
+   "phase": "finden",
+   "kind": "rechnen",
+   "auto": "teilweise",
+   "auto_how": "Kostenmodelle kann ein Programm rechnen. Ob die Marktlücke wirklich da ist, muss man testen.",
+   "summary": "Wenn eine neue Technik bestimmte Kosten stark senkt, wird eine vorher tote Preiszone lebendig. Man baut das Produkt, das jetzt bei 500 USD im Jahr funktioniert.",
+   "steps": [
+    "Nimm eine neue Technik, etwa KI-Agenten oder billige Sprachmodelle.",
+    "Frage: Welche Kosten fallen stark? Etwa Support, Vertrieb, Übersetzung, Programmierung.",
+    "Suche Produkte, die vorher an diesen Kosten gescheitert sind: zu teuer für Self-Service, zu billig für Vertrieb.",
+    "Baue das Produkt, das jetzt bei einem Preis von 500 USD im Jahr funktioniert.",
+    "Verkaufe das Ergebnis, nicht das Modell."
+   ],
+   "evidence": "Rampells Rechnung: Ein Verkäufer kostet 100.000 USD im Jahr und verkauft 50 Stück; ein 500-USD-Produkt kann keinen Vertrieb tragen. Wenn KI Vertrieb und Support fast kostenlos macht, wird diese Preiszone lebendig. Das ist ein Argument, keine Messung.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "Software becomes labor.",
+    "de": "Software wird zur Arbeitskraft.",
+    "where": "Rampell, 2024, a16z"
+   },
+   "sources": [
+    {
+     "title": "a16z: AI’s Second Order Effects",
+     "url": "https://a16z.com/ai-second-order-effects/",
+     "local": "sources/E_a16z_second_order.md"
+    },
+    {
+     "title": "a16z: AI turns capital to labor",
+     "url": "https://a16z.com/ai-turns-capital-to-labor/",
+     "local": "sources/E_a16z_capital_labor.md"
+    }
+   ]
+  },
+  {
+   "id": "E22",
+   "name": "Die „unendlich viel Geld“-Frage",
+   "name_orig": "Infinite money question",
+   "who": "Urheber unbekannt, verbreitetes Denkexperiment",
+   "year": "",
+   "work": "",
+   "group": "E: Zeitgeist und Technik",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "nein",
+   "auto_how": "Das ist ein Denkwerkzeug ohne Datenquelle. Ein Programm kann die Frage stellen, aber den Wunsch nicht beantworten.",
+   "summary": "Man schreibt auf, was man mit unbegrenztem Geld bauen würde, und streicht allen teuren Zierrat. Übrig bleibt der Kern, den man billig testen kann.",
+   "steps": [
+    "Schreibe auf: „Wenn Geld keine Rolle spielte, würde ich … bauen.“",
+    "Streiche alles, was nur teuer ist, aber keinen Nutzen stiftet.",
+    "Frage: Welcher Teil davon lässt sich heute schon billig testen?",
+    "Baue die kleinste Version, die den Kern des Wunsches erfüllt.",
+    "Suche jemanden, der für genau diesen Kern zahlt."
+   ],
+   "evidence": "Keine Studie, ein reines Denkwerkzeug. Unsicher: Die Zuschreibung an einzelne Investoren, etwa Keith Rabois, ist nicht belegt.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": []
+  },
+  {
+   "id": "E23",
+   "name": "Langweilige Firmen kaufen",
+   "name_orig": "boring businesses",
+   "who": "Codie Sanchez",
+   "year": "2024",
+   "work": "„Main Street Millionaire“ (2024), Contrarian Thinking",
+   "group": "F: Langweilige Geschäfte",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "Marktplätze und Insolvenzbekanntmachungen lassen sich überwachen. Prüfung und Verhandlung bleiben menschlich.",
+   "summary": "Man kauft einen laufenden, langweiligen Betrieb statt ein Startup zu gründen. Der Cashflow ist sofort da, das Risiko ist eine andere Klasse.",
+   "steps": [
+    "Wähle ein langweiliges, wiederkehrendes Geschäft: Waschsalon, Reinigung, HVAC, Lager, Autowäsche.",
+    "Suche Eigentümer nahe der Rente und prüfe Umsatz, Miete, Personal und Ausstattung.",
+    "Verhandle Verkäuferfinanzierung, damit du nicht alles selbst zahlen musst.",
+    "Behalte die Mitarbeiter und ändere zuerst Marketing und Buchhaltung.",
+    "Verkaufe nicht die Firma, sondern Cashflow."
+   ],
+   "evidence": "Sanchez kaufte ihren ersten Betrieb, einen Waschsalon, mit unter 100.000 USD Eigenkapital; er machte im ersten Jahr 60.000 USD Gewinn. CNBC zitiert eine Auswertung des Exit Planning Institute von 2023: 58 Prozent der Boomer-Unternehmer wollten innerhalb von fünf Jahren verkaufen.",
+   "strength": "einzelfall",
+   "example": "Codie Sanchez kaufte einen Waschsalon für unter 100.000 USD und machte im ersten Jahr 60.000 USD Gewinn.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "CNBC: How to buy a business, Codie Sanchez",
+     "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez/",
+     "local": "sources/E_codie_cnbc.md"
+    }
+   ]
+  },
+  {
+   "id": "E24",
+   "name": "Die Nachfolge-Lücke im Mittelstand",
+   "name_orig": "Succession gap in German SMEs",
+   "who": "KfW Research",
+   "year": "2026",
+   "work": "Nachfolge-Monitoring Mittelstand 2025, Stand Januar 2026",
+   "group": "F: Langweilige Geschäfte",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "teilweise",
+   "auto_how": "Inserate, Insolvenzen und IHK-Börsen lassen sich täglich durchsuchen. Vertrauen und Übergabe brauchen Menschen.",
+   "summary": "Viele Inhaber finden keinen Nachfolger. Wer einen fairen, schnellen Übergang anbietet, übernimmt einen laufenden Betrieb mit Team und Kunden.",
+   "steps": [
+    "Wähle eine Region und eine Branche mit vielen alten Inhabern.",
+    "Suche Firmen ohne Nachfolger über IHK-Nachfolgebörsen, Unternehmermarkt und lokale Zeitungen.",
+    "Biete einen schnellen, fairen Übergang, nicht den billigsten Preis.",
+    "Prüfe Zahlen und Abhängigkeiten: Kunden, Lieferanten, Personal.",
+    "Führe mit dem vorhandenen Team weiter und ändere wenig."
+   ],
+   "evidence": "Bis Ende 2029 planen jährlich rund 109.000 Inhaber kleiner und mittlerer Firmen den Rückzug mit Nachfolge. Weitere rund 114.000 pro Jahr erwägen eine Stilllegung. 57 Prozent der mittelständischen Unternehmer sind 55 Jahre oder älter, 69 Prozent nennen die Suche nach Nachfolgern als größte Hürde. Der durchschnittliche angestrebte Verkaufspreis liegt bei rund 499.000 EUR.",
+   "strength": "studie",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "KfW Research: Nachfolge im deutschen Mittelstand",
+     "url": "https://www.kfw.de/Über-die-KfW/KfW-Research/Nachfolge-im-deutschen-Mittelstand.html",
+     "local": "sources/E_kfw_nachfolge.md"
+    }
+   ]
+  },
+  {
+   "id": "E25",
+   "name": "Search Fund",
+   "name_orig": "Search Fund",
+   "who": "Peter Kelly und Sara Heston, Stanford GSB",
+   "year": "2024",
+   "work": "„2024 Search Fund Study“, 28.06.2024",
+   "group": "F: Langweilige Geschäfte",
+   "phase": "finden",
+   "kind": "gespraech",
+   "auto": "teilweise",
+   "auto_how": "Die Suche nach Kandidaten lässt sich systematisieren. Investorenbeziehung und Due Diligence brauchen Menschen.",
+   "summary": "Man sammelt Investorengeld für eine Suchphase und kauft dann eine einzelne, profitable Firma. Danach führt man sie als CEO mehrere Jahre.",
+   "steps": [
+    "Sammle eine kleine Gruppe Investoren für eine Suchphase von 1 bis 2 Jahren.",
+    "Suche systematisch nach einem einzelnen, profitablen Unternehmen.",
+    "Kaufe es mit Fremd- und Eigenkapital und werde CEO.",
+    "Führe es 5 bis 10 Jahre und steigere Umsatz und Marge.",
+    "Verkaufe oder behalte es."
+   ],
+   "evidence": "Die Studie umfasst 681 Search Funds seit 1984. Der IRR lag bei 35,1 Prozent, der ROI bei 4,5-fach. 57 Prozent der Suchenden kauften eine Firma. Der mediane Kaufpreis lag bei 14,4 Mio. USD, das 7,0-fache des EBITDA.",
+   "strength": "studie",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Stanford GSB: 2024 Search Fund Study",
+     "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study",
+     "local": "sources/E_stanford_searchfund_2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "E26",
+   "name": "Firmenmarktplätze als Ideenspiegel",
+   "name_orig": "Business marketplaces as idea mirror",
+   "who": "Acquire.com, Flippa, TrustMRR",
+   "year": "",
+   "work": "TrustMRR-Statistikseite",
+   "group": "F: Langweilige Geschäfte",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Programm kann Listings sammeln, Kategorien und Preise vergleichen und Ausreißer finden.",
+   "summary": "Auf Marktplätzen für Firmen sieht man, welche Nischen viele kleine Anbieter tragen. Man baut eine bessere Version oder kauft eine kleine Firma als Startpunkt.",
+   "steps": [
+    "Öffne die Marktplätze und sortiere nach Kategorie und Umsatz.",
+    "Suche Nischen, in denen viele kleine Firmen mit ähnlichem Modell verkauft werden.",
+    "Lies die Verkaufsargumente: Was verspricht der Verkäufer? Was ist austauschbar?",
+    "Baue entweder eine bessere Version oder kaufe eine kleine Firma als Startpunkt.",
+    "Prüfe die Zahlen unabhängig: Umsatz, Churn (Kundenabgang), Abhängigkeit von einem Kanal."
+   ],
+   "evidence": "TrustMRR zeigt nach eigener Angabe 2.000.230.174 USD verifizierten Umsatz aus 70 Mio. Transaktionen; 68,5 Prozent der gelisteten Firmen machen unter 1.000 USD Umsatz. Die meisten Micro-SaaS bleiben klein.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "TrustMRR Statistiken",
+     "url": "https://trustmrr.com/stats",
+     "local": "sources/E_trustmrr_stats.md"
+    },
+    {
+     "title": "Acquire.com",
+     "url": "https://acquire.com/",
+     "local": ""
+    },
+    {
+     "title": "Flippa",
+     "url": "https://flippa.com/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E27",
+   "name": "Trend-Daten: Google Trends und Exploding Topics",
+   "name_orig": "Trend research",
+   "who": "Brian Dean und Josh Howarth, Exploding Topics",
+   "year": "2024",
+   "work": "Exploding Topics, 2024 von Semrush übernommen",
+   "group": "G: Daten, Werbung, Vertrieb",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Google-Trends-API, Exploding-Topics-Export und TikTok Creative Center liefern die Daten. Ein Programm vergleicht Kurven über 12 Monate.",
+   "summary": "Man sucht Themen mit steigender Suchkurve, nicht mit hohem, aber flachem Volumen. Verkauft wird ein Produkt zum Thema, nicht das Thema.",
+   "steps": [
+    "Suche ein Thema mit steigender Suchkurve, nicht mit hohem, aber flachem Volumen.",
+    "Prüfe 12 oder mehr Monate, nicht 7 Tage, wegen der Saisonalität.",
+    "Vergleiche mit Google Trends und einem zweiten Markt, etwa TikTok oder Amazon.",
+    "Suche nach Produkten, die zu diesem Thema passen, nicht nach dem Thema selbst.",
+    "Validiere mit Anzeigen oder Vorverkauf, bevor du baust."
+   ],
+   "evidence": "Exploding Topics wirbt damit, Trends Monate oder Jahre vor dem Mainstream zu finden. Das Unternehmen wurde 2024 von Semrush gekauft, ein Beleg für den Wert der Daten, aber keine unabhängige Trefferquote.",
+   "strength": "einzelfall",
+   "example": "Semrush kaufte 2024 den Trend-Dienst Exploding Topics.",
+   "quote": {
+    "orig": "Discover Trends 12+ Months Before Everyone Else",
+    "de": "Entdecke Trends 12+ Monate vor allen anderen.",
+    "where": "Exploding Topics, Marketing"
+   },
+   "sources": [
+    {
+     "title": "Exploding Topics: How to spot trends",
+     "url": "https://explodingtopics.com/blog/how-to-spot-trends",
+     "local": "sources/E_exploding_topics_how.md"
+    },
+    {
+     "title": "Exploding Topics: About",
+     "url": "https://explodingtopics.com/about",
+     "local": "sources/E_exploding_about.md"
+    }
+   ]
+  },
+  {
+   "id": "E28",
+   "name": "Crowdfunding als Vorverkauf und Nachfragebeweis",
+   "name_orig": "Crowdfunding as proof of demand",
+   "who": "Kickstarter, Indiegogo; Beispiel Oculus Rift",
+   "year": "2012",
+   "work": "Kickstarter-Kampagne Oculus Rift",
+   "group": "G: Daten, Werbung, Vertrieb",
+   "phase": "testen",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Kickstarter-Seite und API liefern Kategorien, Summen und Unterstützerzahlen. Ein Programm findet Kampagnen weit über dem Ziel.",
+   "summary": "Eine Kampagne weit über dem Ziel beweist Nachfrage. Man prüft, ob die Belohnungen echte Preise sind, und nutzt den Vorverkauf als Test.",
+   "steps": [
+    "Suche Kampagnen, die weit über ihr Ziel gehen, als Proof of Demand (Nachfragebeweis).",
+    "Prüfe, ob die Belohnungen echte Preise sind oder nur Spenden.",
+    "Frage: Welche Kampagne hat viele Unterstützer, aber ein schlechtes Produkt?",
+    "Baue eine bessere Version oder einen Service rund um die Kategorie.",
+    "Nutze Vorverkauf als Test, nicht als Geschäftsmodell."
+   ],
+   "evidence": "Oculus Rift sammelte 2.437.429 USD von 9.522 Unterstützern, das sind 947 Prozent des Ziels von 250.000 USD. Ein starker Nachfragebeweis, aber kein Beweis für dauerhafte Rentabilität.",
+   "strength": "einzelfall",
+   "example": "Oculus Rift sammelte 2012 auf Kickstarter 2,44 Mio. USD von 9.522 Unterstützern.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Road to VR: Oculus Rift Kickstarter ends at 2.4 million",
+     "url": "https://roadtovr.com/oculus-rift-news-bits-kickstarter-ends-at-2-4-million-two-new-games-pledge-support-for-rift-and-more/",
+     "local": "sources/E_oculus_roadtovr.md"
+    }
+   ]
+  },
+  {
+   "id": "E29",
+   "name": "Meta Ad Library: lange laufende Anzeigen",
+   "name_orig": "Meta Ad Library long-running ads",
+   "who": "Meta Ad Library, kritisch geprüft von Adrise Lab",
+   "year": "2026",
+   "work": "Adrise Lab, 2026",
+   "group": "G: Daten, Werbung, Vertrieb",
+   "phase": "bewerten",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Die Meta Ad Library API liefert Anzeigen mit Startdatum, Text und Landingpage. Ein Programm findet Anzeigen, die seit Monaten laufen.",
+   "summary": "Eine seit Monaten laufende Anzeige zeigt eine Botschaft, die der Werber im Markt halten will. Sie ist ein Hinweis zum Testen, kein Gewinnbeweis.",
+   "steps": [
+    "Suche einen Wettbewerber in der Ad Library.",
+    "Filtere aktive Anzeigen und notiere Startdatum, Hook, Angebot und Landingpage.",
+    "Behandle eine seit Monaten laufende Anzeige als Hinweis auf eine Botschaft, nicht als Gewinnbeweis.",
+    "Teste die Idee mit eigenem kleinen Budget.",
+    "Prüfe die Landingpage und den Checkout, nicht nur die Anzeige."
+   ],
+   "evidence": "Die Quelle widerruft ausdrücklich die beliebte Regel „lange Laufzeit bedeutet profitabel“. Lange Laufzeit kann auch bedeuten: niemand schaut hin, kleiner Retargeting-Etat, Evergreen-Marke oder Creator-Vertrag.",
+   "strength": "praxis",
+   "example": "",
+   "quote": {
+    "orig": "Treat long-running ads as leads to test, not proof.",
+    "de": "Behandle lange laufende Anzeigen als Hinweise zum Testen, nicht als Beweis.",
+    "where": "Adrise Lab, 2026"
+   },
+   "sources": [
+    {
+     "title": "Adrise Lab: Meta Ad Library competitor analysis",
+     "url": "https://adriselab.com/blog/meta-ad-library-competitor-analysis",
+     "local": "sources/E_meta_days_active.md"
+    }
+   ]
+  },
+  {
+   "id": "E30",
+   "name": "Programmatic SEO: eine Seite pro Suchabsicht",
+   "name_orig": "Programmatic SEO",
+   "who": "Zapier, Nomad List, Tripadvisor",
+   "year": "",
+   "work": "Zapier-Blog zum programmatischen SEO",
+   "group": "G: Daten, Werbung, Vertrieb",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Datenbank, Vorlage und Sitemap erzeugen die Seiten automatisch. Das Suchvolumen prüft man vorher, sonst entstehen leere Seiten.",
+   "summary": "Aus einem Datensatz mit vielen Kombinationen entsteht pro Kombination eine nützliche Seite. Wichtig sind echte Suchanfragen und Qualität statt Masse.",
+   "steps": [
+    "Finde einen Datensatz mit vielen Kombinationen: App A plus App B, Stadt plus Beruf, Ort plus Küche.",
+    "Prüfe, ob Menschen diese Kombinationen wirklich suchen, über Suchvolumen und Autocomplete.",
+    "Baue eine Vorlage, die pro Kombination eine echte, nützliche Seite erzeugt.",
+    "Verlinke die Seiten intern, damit Suchmaschinen sie finden.",
+    "Entferne Seiten ohne Nachfrage; Qualität vor Masse."
+   ],
+   "evidence": "Zapier hat nach eigener Darstellung Tausende und Abertausende programmatische Seiten, für jede App und jede App-Kombination. Ein Beleg für die Mechanik, keine Garantie für Rankings.",
+   "strength": "einzelfall",
+   "example": "Zapier erzeugt für jede unterstützte App und jede App-Kombination eine eigene SEO-Seite.",
+   "quote": {
+    "orig": "This is replicated across every tool that Zapier supports, which equates to thousands upon thousands of programmatic pages.",
+    "de": "Das wird für jedes Tool wiederholt, das Zapier unterstützt, Tausende und Abertausende programmatische Seiten.",
+    "where": "Zapier, Blog zum programmatischen SEO"
+   },
+   "sources": [
+    {
+     "title": "Zapier: Programmatic SEO",
+     "url": "https://zapier.com/blog/programmatic-seo/",
+     "local": "sources/E_zapier_pseo.md"
+    }
+   ]
+  },
+  {
+   "id": "E31",
+   "name": "Amazon Movers & Shakers und Etsy-Bestseller",
+   "name_orig": "Amazon Movers & Shakers, Etsy bestsellers",
+   "who": "Amazon, Etsy; Recherche-Tools wie EverBee",
+   "year": "",
+   "work": "",
+   "group": "G: Daten, Werbung, Vertrieb",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Rangdaten und Verkaufszahlen liefert ein Programm über Tools oder Scraper. Amazon blockt aggressiv.",
+   "summary": "Man beobachtet Rang-Sprünge bei Amazon und Etsy und sucht Produkte mit vielen Verkäufen, aber wenigen guten Anbietern. Zubehör und Ersatzteile sind oft die Lücke.",
+   "steps": [
+    "Beobachte Rang-Sprünge, nicht nur Ranglisten, bei Amazon und Etsy.",
+    "Suche Produkte mit vielen Verkäufen, aber wenigen guten Anbietern.",
+    "Prüfe, ob das Produkt ein Problem löst oder nur ein Trend ist.",
+    "Suche nach Zubehör, Ersatzteilen oder Nischenvarianten.",
+    "Verkaufe über bestehende Marktplätze, bevor du einen eigenen Shop baust."
+   ],
+   "evidence": "Keine Studie in diesem Dossier. Bulk Mockup zeigt, dass Etsy-Verkäufer für Zeitersparnis zahlen, ein indirekter Beleg für den Markt.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Amazon Movers & Shakers",
+     "url": "https://www.amazon.de/gp/movers-and-shakers",
+     "local": ""
+    },
+    {
+     "title": "EverBee",
+     "url": "https://www.everbee.io/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E32",
+   "name": "GitHub, Hugging Face, arXiv und Product Hunt als Produkt-Lücken",
+   "name_orig": "Open source to SaaS",
+   "who": "Muster Open Source zu SaaS; Beispiel Plausible Analytics",
+   "year": "",
+   "work": "",
+   "group": "G: Daten, Werbung, Vertrieb",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "GitHub-API, Hugging-Face-Trending und arXiv-API sind lesbar. Ein Programm sucht in Issues nach „hosted“, „cloud“ und „deploy“.",
+   "summary": "Viele Open-Source-Projekte haben Stars, aber keinen Betrieb. Wer Hosting, Backup und Support als Dienst anbietet, verkauft Bequemlichkeit an Firmen.",
+   "steps": [
+    "Suche Repositories mit vielen Stars, aber ohne gehostete Version.",
+    "Prüfe Issues auf „How do I deploy this?“ und „Is there a cloud version?“.",
+    "Baue Hosting, Backup, Updates und Support als Dienst.",
+    "Verkaufe an Firmen, die das Tool nutzen, aber nicht betreiben wollen.",
+    "Preise nach Bequemlichkeit, nicht nach Rechenleistung."
+   ],
+   "evidence": "Plausible ist quelloffen und bietet eine gehostete Version; das Unternehmen erreichte 1 Mio. USD ARR. Es brauchte 324 Tage bis 400 USD MRR, dann 9 Monate bis 10.000 USD MRR, 10 Monate bis 500.000 USD ARR und 8 weitere Monate bis 1 Mio. USD ARR.",
+   "strength": "einzelfall",
+   "example": "Plausible Analytics verkauft Hosting für ein quelloffenes Analyse-Tool und erreichte 1 Mio. USD ARR.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Plausible: Open source SaaS",
+     "url": "https://plausible.io/blog/open-source-saas",
+     "local": "sources/E_plausible_oss.md"
+    },
+    {
+     "title": "GitHub Trending",
+     "url": "https://github.com/trending",
+     "local": ""
+    },
+    {
+     "title": "Hugging Face Models",
+     "url": "https://huggingface.co/models",
+     "local": ""
+    },
+    {
+     "title": "arXiv",
+     "url": "https://arxiv.org/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E33",
+   "name": "Hypnagogie: Ideen an der Schlafgrenze",
+   "name_orig": "Hypnagogia, targeted dream incubation",
+   "who": "Thomas Edison und Salvador Dalí (anekdotisch); Studie von MIT und Harvard",
+   "year": "2023",
+   "work": "Esfahany et al., „Targeted dream incubation at sleep onset increases post-sleep creative performance“, Scientific Reports",
+   "group": "H: Kopf und Zufall",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "nein",
+   "auto_how": "Der Zustand zwischen Wachen und Schlafen lässt sich nicht automatisieren. Ein Programm kann nur die Notizen danach sammeln.",
+   "summary": "Man schläft mit einem klaren Problem ein und lässt sich beim Wegdösen wecken. Die Bilder aus diesem Zustand werden notiert und am nächsten Tag geprüft.",
+   "steps": [
+    "Nimm dir ein klar formuliertes Problem.",
+    "Setze dich entspannt hin und halte einen Gegenstand, der beim Einschlafen herunterfällt.",
+    "Wenn du ihn fallen hörst, wach auf und notiere sofort, was du gesehen hast.",
+    "Wiederhole es 3 bis 5 Mal.",
+    "Prüfe die Notizen am nächsten Tag mit kühlem Kopf."
+   ],
+   "evidence": "49 Teilnehmer in vier Gruppen. Wer beim Einschlafen gezielt vom Thema träumen sollte, war danach 43 Prozent kreativer als Menschen, die ohne Thema nickerten, und 78 Prozent kreativer als Menschen, die wach blieben. Das ist eine kleine Laborstudie, kein Beweis für Geschäftsideen.",
+   "strength": "studie",
+   "example": "",
+   "quote": {
+    "orig": "If you access this brain state, you can be more creative in your waking life.",
+    "de": "Wenn du diesen Gehirnzustand erreichst, kannst du in deinem Wachleben kreativer sein.",
+    "where": "Adam Haar Horowitz, MIT, 2023"
+   },
+   "sources": [
+    {
+     "title": "MIT News: Sleep sweet spot for dreams and creativity",
+     "url": "https://news.mit.edu/2023/sleep-sweet-spot-dreams-creativity-0515",
+     "local": "sources/E_mit_hypnagogia.md"
+    }
+   ]
+  },
+  {
+   "id": "E34",
+   "name": "Zufallswort",
+   "name_orig": "Random Word",
+   "who": "Edward de Bono",
+   "year": "",
+   "work": "„How to Have Creative Ideas“, 62 Übungen mit Zufallswörtern",
+   "group": "H: Kopf und Zufall",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Ein Generator zieht das Wort, ein LLM erklärt die Verbindungen zum Problem. Die Auswahl bleibt menschlich.",
+   "summary": "Ein zufälliges Wort zwingt das Gehirn auf eine neue Spur. Man listet die Eigenschaften des Wortes und überträgt sie auf das Problem.",
+   "steps": [
+    "Schreibe das Problem auf.",
+    "Ziehe ein zufälliges Wort, zum Beispiel „Mantel“.",
+    "Liste die Eigenschaften des Wortes: Schutz, Kapuze, verbergen, warm, lang.",
+    "Erzwinge Verbindungen zum Problem: Was wäre „verbergen“ für dein Produkt? Was „Kapuze“?",
+    "Wähle die zwei brauchbarsten Verbindungen und baue sie zu Ideen aus."
+   ],
+   "evidence": "Keine Studie. De Bono beschreibt die Übung, nicht ihre Trefferquote. Das Beispiel im Buch: Restaurant plus „cloak“ ergibt ein venezianisches Thema mit maskierten Kellnern.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "de Bono: How to Have Creative Ideas",
+     "url": "https://www.debono.com/Books/how-to-have-creative-ideas",
+     "local": "sources/E_debono_random.md"
+    }
+   ]
+  },
+  {
+   "id": "E35",
+   "name": "Oblique Strategies",
+   "name_orig": "Oblique Strategies",
+   "who": "Brian Eno und Peter Schmidt",
+   "year": "1975",
+   "work": "Kartenset, erste Auflage Januar 1975, 500 Stück",
+   "group": "H: Kopf und Zufall",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein digitales Kartenset kann ein Programm bereitstellen. Die Deutung der Karte gegen die eigene Intuition bleibt menschlich.",
+   "summary": "Eine gezogene Karte unterbricht den direkten Weg. Man liest sie gegen die erste Intuition und sucht Folgen, die man noch nicht bedacht hat.",
+   "steps": [
+    "Formuliere die blockierte Entscheidung.",
+    "Ziehe eine Karte, zum Beispiel „Honour thy error as a hidden intention“.",
+    "Interpretiere die Karte gegen deine erste Intuition.",
+    "Schreibe drei Konsequenzen auf, die du noch nicht bedacht hast.",
+    "Triff die Entscheidung; die Karte ist ein Denkanstoß, kein Orakel."
+   ],
+   "evidence": "Keine Studie. Eno beschreibt den Zweck selbst: Die Karten erinnern daran, dass es andere Wege gibt, wenn Panik zum direkten Weg drängt.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "Honour thy error as a hidden intention.",
+    "de": "Ehre deinen Fehler als versteckte Absicht.",
+    "where": "erste Oblique Strategy, Eno und Schmidt, 1975"
+   },
+   "sources": [
+    {
+     "title": "Oblique Strategies FAQ",
+     "url": "http://music.hyperreal.org/artists/brian_eno/osfaq2.html",
+     "local": "sources/E_oblique.md"
+    }
+   ]
+  },
+  {
+   "id": "E36",
+   "name": "Inversion",
+   "name_orig": "Invert, always invert",
+   "who": "Carl Gustav Jacob Jacobi, populär durch Charlie Munger",
+   "year": "",
+   "work": "Farnam Street",
+   "group": "H: Kopf und Zufall",
+   "phase": "bewerten",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein LLM kann eine Liste möglicher Fehler erzeugen. Die Priorisierung bleibt menschlich.",
+   "summary": "Statt den Erfolg zu planen, fragt man, was ihn garantiert verhindert. Wer die größten dieser Fehler entfernt, kommt dem Ziel näher.",
+   "steps": [
+    "Schreibe das Ziel auf, zum Beispiel „Ich will 5.000 EUR im Monat“.",
+    "Frage: Was würde garantiert dazu führen, dass ich es nicht erreiche?",
+    "Liste alles: unklarer Kunde, kein Verkauf, zu viele Features, kein Preis.",
+    "Entferne zuerst die größten dieser Fehler.",
+    "Wiederhole die Umkehrung nach jedem Schritt."
+   ],
+   "evidence": "Keine Studie, ein Denkmodell. Mungers Satz ist die bekannteste Formulierung.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "All I want to know is where I’m going to die, so I’ll never go there.",
+    "de": "Ich will nur wissen, wo ich sterben werde, damit ich nie dorthin gehe.",
+    "where": "Munger, zitiert bei Farnam Street"
+   },
+   "sources": [
+    {
+     "title": "Farnam Street: Inversion",
+     "url": "https://fs.blog/inversion/",
+     "local": "sources/E_inversion_munger.md"
+    }
+   ]
+  },
+  {
+   "id": "E37",
+   "name": "KI als Ideenmaschine und ihre Grenzen",
+   "name_orig": "AI idea engine",
+   "who": "Greg Isenberg (Ideabrowser.com); Aytekin Tank",
+   "year": "2025",
+   "work": "Ideabrowser.com; Prompt-Vorlage von Tank",
+   "group": "I: KI und physische Welt",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Ein Sprachmodell liest den Korpus und bündelt Probleme mit Zähler. Es produziert Ähnlichkeiten, keine Wahrheit; wer dieselbe Quelle füttert, bekommt dieselben Ideen.",
+   "summary": "Man gibt einer KI einen Korpus aus Reviews, Threads und Jobanzeigen und lässt sie Probleme zählen und nach Nischen bündeln. Geprüft wird jede Nische von Hand.",
+   "steps": [
+    "Sammle einen Korpus: Reviews, Reddit-Threads, Jobanzeigen, Support-Tickets.",
+    "Prompt: Nenne die 10 häufigsten Probleme; zähle, wie oft sie vorkommen; zitiere die stärksten Sätze.",
+    "Lass die KI nach Nischen bündeln, nicht nach „besten Ideen“.",
+    "Prüfe jede Nische von Hand: Gibt es Zahlungsbereitschaft? Wer ist der Käufer?",
+    "Baue einen Test, keinen Businessplan."
+   ],
+   "evidence": "Ideabrowser wirbt damit, Facebook-Gruppen, Subreddits und Google Trends zu scannen. Das ist eine Produktbeschreibung, keine unabhängige Validierung. Tank zeigt denselben Ansatz mit G2-Rezensionen.",
+   "strength": "keine",
+   "example": "Ideabrowser.com scannt Facebook-Gruppen, Subreddits und Google Trends und verkauft daraus abgeleitete Ideen.",
+   "quote": {
+    "orig": "Give me 10 tedious workflows a [job title] does that AI could automate.",
+    "de": "Nenne mir 10 langweilige Arbeitsabläufe, die [Beruf] macht und die KI automatisieren könnte.",
+    "where": "Isenberg, 2025"
+   },
+   "sources": [
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "",
+     "local": "sources/E_isenberg_20ways.md"
+    },
+    {
+     "title": "Ideabrowser",
+     "url": "https://www.ideabrowser.com/",
+     "local": ""
+    },
+    {
+     "title": "Indie Hackers: Borrow it from 1-star reviews",
+     "url": "https://www.indiehackers.com/post/want-a-saas-idea-that-sells-borrow-it-from-1-star-reviews-e1144022b7",
+     "local": "sources/E_ih_onestar.md"
+    }
+   ]
+  },
+  {
+   "id": "E38",
+   "name": "3D-Druck-Ersatzteile",
+   "name_orig": "3D printed spare parts",
+   "who": "Spare Parts 3D (Frankreich)",
+   "year": "",
+   "work": "Fallstudie Petrochemie",
+   "group": "I: KI und physische Welt",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "teilweise",
+   "auto_how": "Teilelisten lassen sich durchsuchen. Scannen, Konstruieren und Zertifizieren brauchen Fachleute.",
+   "summary": "Seltene Ersatzteile sind teuer und haben lange Lieferzeiten. Ein Nachbau per 3D-Druck liefert das Teil schneller und billiger.",
+   "steps": [
+    "Suche Ersatzteile mit langer Lieferzeit, hohem Preis oder drohender Obsoleszenz (Auslaufen des Teils).",
+    "Prüfe, ob das Teil scannbar und in Kunststoff oder Metall druckbar ist.",
+    "Scanne das Altteil, baue ein CAD-Modell, drucke oder gieße es.",
+    "Lass das Teil prüfen: Material, Toleranz, Sicherheit.",
+    "Verkaufe „Teil in 3 Wochen statt 4 Monaten“."
+   ],
+   "evidence": "Ein Pumpenlaufrad kostete beim Hersteller 23.000 USD und brauchte 4 Monate. Der 3D-Nachbau kostete 5.000 USD und war in 3 Wochen fertig, 78 Prozent billiger und 20 Prozent schneller. Ein Blade hatte eine Mindestbestellmenge von 10 Stück bei einem Jahresverbrauch von 1 Stück.",
+   "strength": "einzelfall",
+   "example": "Spare Parts 3D ersetzte ein Pumpenlaufrad für 5.000 USD statt 23.000 USD in 3 Wochen statt 4 Monaten.",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Spare Parts 3D: Case Study Petrochemical",
+     "url": "https://spare-parts-3d.com/wp-content/uploads/2023/01/CASE-STUDY-3D-in-Petrochemical-signature-a-modifier-1-1.pdf",
+     "local": "sources/E_3d_spare_parts.md"
+    }
+   ]
+  },
+  {
+   "id": "E39",
+   "name": "Google-Maps-Lücken und lokale Dienstleistungen",
+   "name_orig": "Local market gap analysis",
+   "who": "Praxis der lokalen Marktlücken-Analyse, kein einzelner Urheber",
+   "year": "",
+   "work": "",
+   "group": "I: KI und physische Welt",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "Die Google-Places-API erfasst Anbieterzahl, Bewertung und Öffnungszeiten pro Postleitzahl.",
+   "summary": "Man sucht Orte mit vielen Einwohnern, wenigen Anbietern und schlechten Bewertungen. Dort startet ein lokaler Service mit festem Termin und Garantie.",
+   "steps": [
+    "Wähle eine Stadt und eine Dienstleistung, zum Beispiel Dachreinigung oder Seniorenbetreuung.",
+    "Zähle die Anbieter in Google Maps und lies die Bewertungen.",
+    "Suche Orte mit vielen Einwohnern, wenigen Anbietern und schlechten Bewertungen.",
+    "Prüfe die Nachfrage über Suchanfragen, Anrufe und Wartelisten.",
+    "Starte einen lokalen Service mit festem Termin und Garantie."
+   ],
+   "evidence": "Keine Studie in diesem Dossier und keine belegte Firma. Die Methode ist eine Suchheuristik.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Google Maps",
+     "url": "https://www.google.com/maps",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E40",
+   "name": "Öffentliche Ausschreibungen als Nachfrage-Signal",
+   "name_orig": "Public tenders as demand signal",
+   "who": "TED (EU Supplement), service.bund.de",
+   "year": "",
+   "work": "",
+   "group": "I: KI und physische Welt",
+   "phase": "finden",
+   "kind": "daten",
+   "auto": "ja",
+   "auto_how": "TED hat eine API; ein Programm filtert nach CPV-Codes und wiederkehrenden Texten.",
+   "summary": "Eine Behörde, die eine Leistung seit Jahren gleich einkauft, hat Budget und Bedarf. Wer daraus ein Standardprodukt macht, spart das Marketing.",
+   "steps": [
+    "Durchsuche TED und service.bund.de nach wiederkehrenden Leistungen in deiner Nische.",
+    "Achte auf Ausschreibungen, die seit Jahren denselben Text haben.",
+    "Prüfe, ob kleine Anbieter fehlen, wegen hoher Anforderungen oder kurzer Fristen.",
+    "Biete die Leistung als Standardprodukt an, nicht als Einzelprojekt.",
+    "Starte mit einer kleinen Kommune als Referenz."
+   ],
+   "evidence": "Keine Studie. TED ist die offizielle EU-Plattform für Ausschreibungen. Kein belegtes Firmenbeispiel in diesem Dossier.",
+   "strength": "keine",
+   "example": "",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "TED, EU-Ausschreibungen",
+     "url": "https://ted.europa.eu/en/",
+     "local": "sources/E_ted_tenders.md"
+    },
+    {
+     "title": "service.bund.de",
+     "url": "https://www.service.bund.de/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "id": "E41",
+   "name": "Do things that don’t scale",
+   "name_orig": "Do things that don’t scale",
+   "who": "Paul Graham",
+   "year": "2013",
+   "work": "Essay, Juli 2013",
+   "group": "J: Eine Regel zum Schluss",
+   "phase": "finden",
+   "kind": "gespraech",
+   "auto": "nein",
+   "auto_how": "Das ist der Punkt der Methode: persönliche Arbeit lässt sich nicht automatisieren. Automatisierung kommt erst später.",
+   "summary": "Die ersten Nutzer holt man persönlich, nicht über Anzeigen. Erst wenn der manuelle Weg funktioniert, wird automatisiert.",
+   "steps": [
+    "Suche die ersten 10 bis 100 Nutzer persönlich, nicht über Anzeigen.",
+    "Setze sie selbst ein: Laptop nehmen und sofort einrichten („Collison installation“).",
+    "Frage jeden Nutzer, was gefehlt hat, und baue es noch am selben Tag.",
+    "Gehe dorthin, wo die Nutzer sind: Stadt, Messe, Community.",
+    "Automatisiere erst, wenn der manuelle Weg nachweislich funktioniert."
+   ],
+   "evidence": "Graham beschreibt Airbnb: Die Gründer gingen in New York von Tür zu Tür, halfen beim Fotografieren der Wohnungen und rekrutierten Vermieter. Etwa 30 Tage persönliche Arbeit hätten über Erfolg oder Misserfolg entschieden. Stripe richtete frühe Nutzer sofort am Laptop ein.",
+   "strength": "einzelfall",
+   "example": "Airbnb-Gründer gingen in New York von Tür zu Tür und fotografierten Wohnungen selbst.",
+   "quote": {
+    "orig": "You can’t wait for users to come to you. You have to go out and get them.",
+    "de": "Du kannst nicht warten, dass die Nutzer zu dir kommen. Du musst rausgehen und sie holen.",
+    "where": "Graham, 2013"
+   },
+   "sources": [
+    {
+     "title": "Paul Graham: Do Things That Don’t Scale",
+     "url": "https://www.paulgraham.com/ds.html",
+     "local": "sources/E_pg_dont_scale.md"
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "E-P01",
+   "name": "Aytekin Tank",
+   "role": "Gründer von Jotform",
+   "success": "Beschreibt den Ursprung als Medienfirma, die in Formularen ertrank; keine Umsatzzahl im Dossier.",
+   "method": "Er liest die schlechtesten Bewertungen der Wettbewerber und zählt die häufigsten Beschwerden. Aus dem häufigsten Schmerz baut er das Produkt und sammelt vorher E-Mails.",
+   "publications": [
+    {
+     "title": "Want a SaaS idea that sells? Borrow it from 1-star reviews",
+     "year": "2025",
+     "url": "https://www.indiehackers.com/post/want-a-saas-idea-that-sells-borrow-it-from-1-star-reviews-e1144022b7"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Indie Hackers: Borrow it from 1-star reviews",
+     "url": "https://www.indiehackers.com/post/want-a-saas-idea-that-sells-borrow-it-from-1-star-reviews-e1144022b7",
+     "local": "sources/E_ih_onestar.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P02",
+   "name": "Greg Isenberg",
+   "role": "Gründer von Late Checkout, betreibt Ideabrowser.com",
+   "success": "Keine Umsatzzahl im Dossier. Er betreibt Ideabrowser.com, einen Dienst für Ideenfindung.",
+   "method": "Er sammelt Such-Hacks: Reddit-Wunschsätze, Subreddit-Unbundling, Plugin-Reviews, Jobanzeigen und Freelancer-Wiederholungen. Aus einer Community oder einem Dauerauftrag wird ein Produkt für genau diese Nische.",
+   "publications": [
+    {
+     "title": "The Ultimate Guide to Unbundling Reddit",
+     "year": "2020",
+     "url": "https://latecheckout.substack.com/p/the-ultimate-guide-to-unbundling"
+    },
+    {
+     "title": "20 ways to spot what others miss",
+     "year": "2025",
+     "url": "https://www.gregisenberg.com/blog/find-winning-startup-ideas-from-ai-and-data"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Late Checkout: Unbundling Reddit",
+     "url": "https://latecheckout.substack.com/p/the-ultimate-guide-to-unbundling",
+     "local": "sources/E_isenberg_unbundling.md"
+    },
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "https://www.gregisenberg.com/blog/find-winning-startup-ideas-from-ai-and-data",
+     "local": "sources/E_isenberg_20ways.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P03",
+   "name": "Andrew Parker",
+   "role": "Partner bei Spark Capital",
+   "success": "Veröffentlichte 2010 die Craigslist-Unbundling-Grafik mit Dutzenden Firmen, darunter Airbnb und StubHub. Keine eigene Umsatzzahl.",
+   "method": "Er nimmt eine Craigslist-Kategorie und sucht das fehlende Vertrauen: Bewertungen, Zahlung, Garantie. Daraus entsteht eine vertikale Plattform für eine Kategorie und eine Stadt.",
+   "publications": [
+    {
+     "title": "The Spawn of craigslist",
+     "year": "2010",
+     "url": "https://thegongshow.tumblr.com/post/345941486/the-spawn-of-craigslist-like-most-vcs-that-focus"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "The Spawn of craigslist",
+     "url": "https://thegongshow.tumblr.com/post/345941486/the-spawn-of-craigslist-like-most-vcs-that-focus",
+     "local": "sources/E_parker_craigslist_unbundling.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P04",
+   "name": "Chris Dixon",
+   "role": "Partner bei a16z",
+   "success": "Kein Erfolgsbeleg mit Zahl im Dossier. Sein Essay gilt als Frühsignal-Regel für Hobbyisten als ersten Markt.",
+   "method": "Er beobachtet, womit technisch versierte Menschen freiwillig ihre Freizeit verbringen. Wer die fehlende Firmenschicht baut, verkauft zuerst an Hobbyisten und dann an Firmen.",
+   "publications": [
+    {
+     "title": "What the smartest people do on the weekend is what everyone else will do during the week in ten years",
+     "year": "2013",
+     "url": "https://cdixon.org/2013/03/02/what-the-smartest-people-do-on-the-weekend-is-what-everyone-else-will-do-during-the-week-in-ten-years"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Chris Dixon: What the smartest people do on the weekend",
+     "url": "https://cdixon.org/2013/03/02/what-the-smartest-people-do-on-the-weekend-is-what-everyone-else-will-do-during-the-week-in-ten-years",
+     "local": "sources/E_cdixon_weekend.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P05",
+   "name": "Alex Rampell",
+   "role": "General Partner bei a16z",
+   "success": "Kein Erfolgsbeleg mit Zahl im Dossier. Seine Rechnung: Ein Verkäufer kostet 100.000 USD im Jahr und verkauft 50 Stück.",
+   "method": "Er fragt, welche Kosten eine neue Technik stark senkt, und sucht Produkte, die vorher an diesen Kosten gescheitert sind. Die tote Zone um 500 USD im Jahr wird dann lebendig.",
+   "publications": [
+    {
+     "title": "AI’s Second Order Effects",
+     "year": "2024",
+     "url": "https://a16z.com/ai-second-order-effects/"
+    },
+    {
+     "title": "Input Coffee, Output Code",
+     "year": "2024",
+     "url": "https://a16z.com/ai-turns-capital-to-labor/"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "a16z: AI’s Second Order Effects",
+     "url": "https://a16z.com/ai-second-order-effects/",
+     "local": "sources/E_a16z_second_order.md"
+    },
+    {
+     "title": "a16z: AI turns capital to labor",
+     "url": "https://a16z.com/ai-turns-capital-to-labor/",
+     "local": "sources/E_a16z_capital_labor.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P06",
+   "name": "Codie Sanchez",
+   "role": "Unternehmerin, Autorin von „Main Street Millionaire“, Contrarian Thinking",
+   "success": "Kaufte einen Waschsalon für unter 100.000 USD Eigenkapital; er machte im ersten Jahr 60.000 USD Gewinn (selbst berichtet, über CNBC).",
+   "method": "Sie kauft langweilige, wiederkehrende Betriebe von Inhabern nahe der Rente. Sie verhandelt Verkäuferfinanzierung, behält das Team und ändert zuerst Marketing und Buchhaltung.",
+   "publications": [
+    {
+     "title": "Main Street Millionaire",
+     "year": "2024",
+     "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez/"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "CNBC: How to buy a business, Codie Sanchez",
+     "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez/",
+     "local": "sources/E_codie_cnbc.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P07",
+   "name": "Oliver, Marc, Alexander Samwer",
+   "role": "Gründer von Rocket Internet, gegründet 2007",
+   "success": "Alando 1999 nach 100 Tagen für 53 Mio. USD an eBay; MyCityDeal 2010 an Groupon für 14 Prozent von Groupons Aktien im Wert von 170 Mio. USD; Rocket 2014 mit 8,2 Mrd. USD bewertet. 2014 waren 25 Prozent der europäischen Unicorns Rocket-Firmen.",
+   "method": "Sie suchen ein Modell, das in den USA oder China nachweislich läuft, und prüfen die Lücke im lokalen Markt. Sie kopieren den Mechanismus, lokalisieren radikal und starten mit viel Betrieb statt perfekter Technik.",
+   "publications": [
+    {
+     "title": "Can Cloning Businesses Work? Ask Rocket Internet (Wharton)",
+     "year": "2014",
+     "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Wharton: Can Cloning Businesses Work? Ask Rocket Internet",
+     "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/",
+     "local": "sources/E_rocket_wharton.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P08",
+   "name": "Brian Dean und Josh Howarth",
+   "role": "Gründer von Exploding Topics, Trend-Recherche",
+   "success": "Exploding Topics wurde 2024 von Semrush übernommen. Keine Trefferquote veröffentlicht.",
+   "method": "Sie suchen Themen mit steigender Suchkurve über 12 oder mehr Monate. Sie vergleichen mehrere Märkte und prüfen das Thema mit Anzeigen oder Vorverkauf.",
+   "publications": [
+    {
+     "title": "How to spot trends (Exploding Topics Blog)",
+     "year": "",
+     "url": "https://explodingtopics.com/blog/how-to-spot-trends"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Exploding Topics: How to spot trends",
+     "url": "https://explodingtopics.com/blog/how-to-spot-trends",
+     "local": "sources/E_exploding_topics_how.md"
+    },
+    {
+     "title": "Exploding Topics: About",
+     "url": "https://explodingtopics.com/about",
+     "local": "sources/E_exploding_about.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P09",
+   "name": "Peter Kelly und Sara Heston",
+   "role": "Forscher an der Stanford Graduate School of Business",
+   "success": "Studie über 681 Search Funds seit 1984: IRR 35,1 Prozent, ROI 4,5-fach, 57 Prozent kauften eine Firma.",
+   "method": "Sie untersuchen den Weg, mit Investorengeld eine Suchphase zu finanzieren und dann eine einzelne profitable Firma zu kaufen. Der Käufer wird CEO und führt die Firma 5 bis 10 Jahre.",
+   "publications": [
+    {
+     "title": "2024 Search Fund Study",
+     "year": "2024",
+     "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Stanford GSB: 2024 Search Fund Study",
+     "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study",
+     "local": "sources/E_stanford_searchfund_2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "E-P10",
+   "name": "Kathleen Esfahany, Adam Haar Horowitz et al.",
+   "role": "Forscher an MIT und Harvard",
+   "success": "Studie mit 49 Teilnehmern: gezieltes Träumen machte 43 Prozent kreativer als Nicken ohne Thema und 78 Prozent kreativer als Wachbleiben.",
+   "method": "Sie lassen Menschen mit einem klaren Thema einschlafen und beim Wegdösen wecken. Die Traumbilder werden notiert und danach in Kreativitätsaufgaben gemessen.",
+   "publications": [
+    {
+     "title": "Targeted dream incubation at sleep onset increases post-sleep creative performance",
+     "year": "2023",
+     "url": "https://news.mit.edu/2023/sleep-sweet-spot-dreams-creativity-0515"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "MIT News: Sleep sweet spot for dreams and creativity",
+     "url": "https://news.mit.edu/2023/sleep-sweet-spot-dreams-creativity-0515",
+     "local": "sources/E_mit_hypnagogia.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P11",
+   "name": "Charlie Munger",
+   "role": "Berkshire Hathaway, popularisierte die Inversion",
+   "success": "Kein Erfolgsbeleg mit Zahl im Dossier. Sein Satz über Inversion ist vielfach dokumentiert.",
+   "method": "Er dreht das Ziel um und fragt, was garantiert zum Scheitern führt. Dann entfernt er zuerst die größten dieser Fehler.",
+   "publications": [],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Farnam Street: Inversion",
+     "url": "https://fs.blog/inversion/",
+     "local": "sources/E_inversion_munger.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P12",
+   "name": "Edward de Bono",
+   "role": "Autor von „How to Have Creative Ideas“",
+   "success": "Kein Erfolgsbeleg mit Zahl im Dossier. Das Buch enthält 62 Zufallswort-Übungen, deutsche Ausgabe „Wie man kreative Ideen hat“.",
+   "method": "Er zwingt ein zufälliges Wort auf das Problem. Man listet die Eigenschaften des Wortes und überträgt sie auf das Produkt.",
+   "publications": [
+    {
+     "title": "How to Have Creative Ideas",
+     "year": "",
+     "url": "https://www.debono.com/Books/how-to-have-creative-ideas"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "de Bono: How to Have Creative Ideas",
+     "url": "https://www.debono.com/Books/how-to-have-creative-ideas",
+     "local": "sources/E_debono_random.md"
+    }
+   ]
+  },
+  {
+   "id": "E-P13",
+   "name": "Brian Eno und Peter Schmidt",
+   "role": "Musiker und Künstler, Erfinder der Oblique Strategies",
+   "success": "Erste Auflage Januar 1975 mit 500 Exemplaren. Kein Erfolgsbeleg mit Zahl im Dossier.",
+   "method": "Sie geben blockierten Entscheidern eine Karte als Denkanstoß. Die Karte wird gegen die erste Intuition gelesen, nicht als Orakel.",
+   "publications": [
+    {
+     "title": "Oblique Strategies (Kartenset)",
+     "year": "1975",
+     "url": "http://music.hyperreal.org/artists/brian_eno/osfaq2.html"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Oblique Strategies FAQ",
+     "url": "http://music.hyperreal.org/artists/brian_eno/osfaq2.html",
+     "local": "sources/E_oblique.md"
+    }
+   ]
+  }
+ ],
+ "studies": [
+  {
+   "topic": "Gezieltes Träumen vor dem Einschlafen und Kreativität",
+   "finding": "Wer beim Einschlafen gezielt vom Thema träumt, ist danach kreativer als Menschen, die ohne Thema nicken oder wach bleiben.",
+   "number": "43 Prozent kreativer als Nicken ohne Thema, 78 Prozent kreativer als Wachbleiben",
+   "who": "Esfahany, Haar Horowitz et al. 2023, Scientific Reports",
+   "n": "49 Teilnehmer in vier Gruppen",
+   "source": {
+    "title": "MIT News: Sleep sweet spot for dreams and creativity",
+    "url": "https://news.mit.edu/2023/sleep-sweet-spot-dreams-creativity-0515",
+    "local": "sources/E_mit_hypnagogia.md"
+   }
+  },
+  {
+   "topic": "Search Funds als Weg zum Unternehmenskauf",
+   "finding": "Die meisten Suchphasen enden mit einem Firmenkauf, und die Renditen liegen deutlich über dem Markt.",
+   "number": "IRR 35,1 Prozent, ROI 4,5-fach, 57 Prozent kauften, medianer Kaufpreis 14,4 Mio. USD, 7,0-faches EBITDA",
+   "who": "Kelly und Heston 2024, Stanford GSB",
+   "n": "681 Search Funds seit 1984",
+   "source": {
+    "title": "Stanford GSB: 2024 Search Fund Study",
+    "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study",
+    "local": "sources/E_stanford_searchfund_2024.pdf"
+   }
+  },
+  {
+   "topic": "Nachfolge im deutschen Mittelstand",
+   "finding": "Jedes Jahr suchen rund 109.000 Inhaber eine Nachfolge, fast ebenso viele erwägen die Stilllegung.",
+   "number": "109.000 Übergaben pro Jahr, 114.000 Stilllegungen pro Jahr, 57 Prozent der Inhaber 55 Jahre oder älter, 69 Prozent nennen die Nachfolgersuche als größte Hürde, durchschnittlicher Wunschpreis rund 499.000 EUR",
+   "who": "KfW Research, Nachfolge-Monitoring Mittelstand 2025 (Stand Januar 2026)",
+   "n": "",
+   "source": {
+    "title": "KfW Research: Nachfolge im deutschen Mittelstand",
+    "url": "https://www.kfw.de/Über-die-KfW/KfW-Research/Nachfolge-im-deutschen-Mittelstand.html",
+    "local": "sources/E_kfw_nachfolge.md"
+   }
+  },
+  {
+   "topic": "Verkaufsabsicht von Boomer-Unternehmern",
+   "finding": "Mehr als die Hälfte der Boomer-Unternehmer will die Firma innerhalb von fünf Jahren verkaufen.",
+   "number": "58 Prozent",
+   "who": "Exit Planning Institute 2023, zitiert von CNBC",
+   "n": "",
+   "source": {
+    "title": "CNBC: How to buy a business, Codie Sanchez",
+    "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez/",
+    "local": "sources/E_codie_cnbc.md"
+   }
+  },
+  {
+   "topic": "Rocket Internet und das Kopieren von Geschäftsmodellen",
+   "finding": "Ein Viertel der europäischen Unicorns von 2014 waren Firmen von Rocket Internet.",
+   "number": "25 Prozent der europäischen Unicorns",
+   "who": "Wharton, 2014",
+   "n": "",
+   "source": {
+    "title": "Wharton: Can Cloning Businesses Work? Ask Rocket Internet",
+    "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/",
+    "local": "sources/E_rocket_wharton.md"
+   }
+  }
+ ],
+ "myths": [
+  {
+   "claim": "Die beste Idee gewinnt.",
+   "verdict": "falsch",
+   "text": "Ausführung und Vertrieb gewinnen, nicht die Idee. Rocket Internet und Bulk Mockup zeigen, dass Kopieren und Umsetzen reichen können.",
+   "sources": [
+    {
+     "title": "Wharton: Can Cloning Businesses Work? Ask Rocket Internet",
+     "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/",
+     "local": "sources/E_rocket_wharton.md"
+    },
+    {
+     "title": "Indie Hackers: Turning a freelance gig into a 150K/yr product",
+     "url": "https://www.indiehackers.com/post/tech/turning-a-freelance-gig-into-a-150k-yr-product-tDdZGZyiyNTztPfI2wkY",
+     "local": "sources/E_ih_freelance_product.md"
+    }
+   ]
+  },
+  {
+   "claim": "Man braucht eine einzigartige Idee.",
+   "verdict": "falsch",
+   "text": "Copycat und Unbundling funktionieren. Ein bekannter Mechanismus in einem neuen Markt oder eine einzelne Kategorie reicht als Start.",
+   "sources": [
+    {
+     "title": "Wharton: Can Cloning Businesses Work? Ask Rocket Internet",
+     "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/",
+     "local": "sources/E_rocket_wharton.md"
+    },
+    {
+     "title": "The Spawn of craigslist",
+     "url": "https://thegongshow.tumblr.com/post/345941486/the-spawn-of-craigslist-like-most-vcs-that-focus",
+     "local": "sources/E_parker_craigslist_unbundling.md"
+    }
+   ]
+  },
+  {
+   "claim": "KI findet die Idee.",
+   "verdict": "falsch",
+   "text": "KI findet Muster in vorhandenen Daten. Wer dieselbe Quelle füttert, bekommt dieselben Ideen. Auswahl und Verkauf bleiben menschlich.",
+   "sources": [
+    {
+     "title": "Greg Isenberg: 20 ways to spot what others miss",
+     "url": "",
+     "local": "sources/E_isenberg_20ways.md"
+    },
+    {
+     "title": "Indie Hackers: Borrow it from 1-star reviews",
+     "url": "https://www.indiehackers.com/post/want-a-saas-idea-that-sells-borrow-it-from-1-star-reviews-e1144022b7",
+     "local": "sources/E_ih_onestar.md"
+    }
+   ]
+  },
+  {
+   "claim": "Spreadsheets sind tot.",
+   "verdict": "falsch",
+   "text": "Die Tabelle ist oft der stärkste Konkurrent. Jede geteilte Tabelle, die mehrere Personen täglich pflegen, ist ein ungebautes Produkt.",
+   "sources": [
+    {
+     "title": "David Cummings: Every Spreadsheet Shared is Another SaaS App",
+     "url": "https://davidcummings.org/2015/10/18/every-spreadsheet-shared-is-another-saas-app/",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "claim": "Eine lange laufende Anzeige ist ein Gewinnbeweis.",
+   "verdict": "falsch",
+   "text": "Lange Laufzeit kann auch bedeuten: niemand schaut hin, kleiner Retargeting-Etat, Evergreen-Marke oder Creator-Vertrag. Die Anzeige ist ein Hinweis zum Testen.",
+   "sources": [
+    {
+     "title": "Adrise Lab: Meta Ad Library competitor analysis",
+     "url": "https://adriselab.com/blog/meta-ad-library-competitor-analysis",
+     "local": "sources/E_meta_days_active.md"
+    }
+   ]
+  },
+  {
+   "claim": "Was reiche Leute heute haben, haben morgen alle (zugeschrieben an Keith Rabois).",
+   "verdict": "umstritten",
+   "text": "Als Denkrichtung brauchbar, weil Luxus billiger und Technik breiter wird. Eine Primärquelle für das wörtliche Zitat wurde nicht gefunden, es taugt nicht als Zitat.",
+   "sources": []
+  }
+ ],
+ "conflicts": [
+  {
+   "question": "Beweist eine lange laufende Meta-Anzeige, dass das Angebot profitabel ist?",
+   "a": "Verbreitete Praxis: Nach Laufzeit sortieren, die alten Anzeigen sind die Gewinner.",
+   "b": "Adrise Lab 2026: Lange Laufzeit kann viele harmlose Gründe haben und ist kein Gewinnbeweis.",
+   "resolution": "Die Anzeige als Hinweis auf eine Botschaft nehmen und die Idee mit eigenem kleinen Budget testen. Landingpage und Checkout prüfen, nicht nur die Anzeige."
+  },
+  {
+   "question": "Ist Reddit eine tragfähige Ideenquelle?",
+   "a": "Isenberg und GummySearch: Reddit zeigt Sprache, Fragen und Kaufabsichten einer Nische.",
+   "b": "GummySearch musste schließen, weil Reddit keine kommerzielle API-Lizenz gab.",
+   "resolution": "Die Methode bleibt gut, das Geschäftsmodell „Reddit-Daten verkaufen“ ist tot. Daten nur intern nutzen und mit API-Preisen und Lizenzbedingungen rechnen."
+  },
+  {
+   "question": "Sind die Search-Fund-Renditen ein Durchschnittsversprechen?",
+   "a": "Stanford-Studie: 35,1 Prozent IRR und 4,5-fach ROI über 681 Fonds.",
+   "b": "Kritik im Dossier: Gescheiterte Suchen und kleine Fonds können unterrepräsentiert sein, 43 Prozent kauften keine Firma.",
+   "resolution": "Die Zahlen sind aggregierte Ergebnisse seit 1984, keine Garantie. Wer sucht, kann scheitern, und der Kauf ist nur der Anfang."
+  },
+  {
+   "question": "Findet die 1-Sterne-Methode wirklich den Markt?",
+   "a": "Tank: Die schlechtesten Bewertungen zeigen, was kaputt ist und wofür Kunden zahlen würden.",
+   "b": "Kritik im Dossier: Man sieht nur die gebliebenen, lauten Kunden (Survival Bias), die stillen Abgänger fehlen.",
+   "resolution": "Die Methode findet Schmerz, nicht Zahlungsbereitschaft. Deshalb mit Landingpage und E-Mails prüfen, bevor gebaut wird."
+  },
+  {
+   "question": "Ist Copycat ein sicherer Weg?",
+   "a": "Rocket Internet: Kopieren und schnell lokalisieren hat Milliardenbewertungen erzeugt.",
+   "b": "Wharton warnt: Modelle sind kulturell und rechtlich unterschiedlich empfindlich, etwa Mietrecht, Datenschutz, Zahlungsgewohnheiten.",
+   "resolution": "Rocket hatte Erfolg, weil es exekutierte, nicht weil Kopieren allein reicht. Vor dem Start Recht und Zahlungsgewohnheiten im Zielmarkt prüfen."
+  },
+  {
+   "question": "Sind langweilige Firmen wirklich einfache Renditen?",
+   "a": "Sanchez: Ein Waschsalon brachte 60.000 USD Gewinn im ersten Jahr bei unter 100.000 USD Einsatz.",
+   "b": "Kritik im Dossier: Das ist ein Einzelfall, kein Median. Der Betrieb braucht Personal, Reparaturen und Standortarbeit.",
+   "resolution": "Boring Business ist nicht passiv. Wer keine Betreibererfahrung hat, unterschätzt Personal, Reparaturen und Standort."
+  },
+  {
+   "question": "Kann Hypnagogie brauchbare Geschäftsideen liefern?",
+   "a": "MIT-Studie: Gezieltes Träumen macht messbar kreativer, 43 und 78 Prozent mehr als die Vergleichsgruppen.",
+   "b": "Kritik im Dossier: 49 Teilnehmer, drei Kreativitätsaufgaben, ein Tag. Gemessen werden Geschichten, nicht Markterfolg.",
+   "resolution": "Ein interessanter Effekt für Richtungen, kein Beweis für Geschäftsideen. Die Notizen am nächsten Tag mit kühlem Kopf prüfen."
+  }
+ ],
+ "unconventional": [
+  "Der „Tote-Zone-Preis“ von Rampell: Ein Produkt für 500 USD im Jahr kann keinen Verkäufer bezahlen, diese Zone war jahrelang verboten. Wenn KI Support und Vertrieb fast kostenlos macht, entstehen dort neue Firmen, und das lässt sich mit einer einfachen Rechnung prüfen.",
+  "GummySearch ist tot, die Methode lebt: Der Gründer musste aufhören, weil Reddit keine kommerzielle API-Lizenz gab. Wer Reddit-Daten als Produkt verkauft, baut auf Sand; wer sie nur intern nutzt, ist weniger betroffen.",
+  "Craigslist als Landkarte: Andrew Parkers Grafik von 2010 ist eine Liste von Firmen, die aus einer einzigen Kategorie entstanden. Der Trick ist nicht „besser als Craigslist“, sondern Vertrauen dort, wo Craigslist keins hat.",
+  "Der Waschsalon als Beweis: Codie Sanchez kaufte keinen Startup-Traum, sondern eine Maschine, die Münzen zählt. 60.000 USD Gewinn bei unter 100.000 USD Einsatz ist eine andere Risikoklasse als ein SaaS.",
+  "Die Nachfolge-Lücke ist größer als die Gründerszene: 109.000 Übergaben pro Jahr, 114.000 Stilllegungen und 69 Prozent der Betriebe ohne Nachfolger. Das ist ein struktureller Markt, kein Trend.",
+  "Oculus als Nachfragebeweis: 9.522 Menschen zahlten 2012 für ein Produkt, das es noch nicht gab. Crowdfunding ist kein Geschäftsmodell, aber ein brutaler Test.",
+  "Der Schlaf als Ideenwerkzeug: Die MIT-Studie ist klein, zeigt aber einen messbaren Kreativitätseffekt. Edison und Dalí machten das mit einem Metallball, eine physische Technik, die kein Agent ersetzt.",
+  "Zufallswort als Zwang: De Bono zwingt das Gehirn, „Mantel“ und „Restaurant“ zu verbinden. Das Ergebnis ist oft Unsinn, manchmal aber eine Richtung, die kein Marktbericht liefert.",
+  "3D-Druck gewinnt nicht bei Masse, sondern bei seltenen Teilen: Ein Laufrad für 23.000 USD und 4 Monate Lieferzeit wird für 5.000 USD in 3 Wochen nachgebaut. Das ist kein Hype, sondern ein Rechenbeispiel.",
+  "Ausschreibungen sind Ideen mit Budget: Wer eine Leistung findet, die eine Behörde seit Jahren gleich einkauft, hat einen Kunden mit Budget und Bedarf, nur ohne Marketing."
+ ],
+ "books": [
+  {
+   "title": "Do Things That Don’t Scale",
+   "author": "Paul Graham",
+   "year": "2013",
+   "why": "Die beste kurze Erklärung, warum frühe Nutzerarbeit wichtiger ist als Skalierung."
+  },
+  {
+   "title": "What the smartest people do on the weekend is what everyone else will do during the week in ten years",
+   "author": "Chris Dixon",
+   "year": "2013",
+   "why": "Ein Satz, der eine ganze Suchstrategie erklärt."
+  },
+  {
+   "title": "The Spawn of craigslist",
+   "author": "Andrew Parker",
+   "year": "2010",
+   "why": "Die Landkarte des Unbundling, auch 16 Jahre später nützlich."
+  },
+  {
+   "title": "The Ultimate Guide to Unbundling Reddit",
+   "author": "Greg Isenberg",
+   "year": "2020",
+   "why": "Die konkreteste Anleitung zum Community-Unbundling mit Zahlen."
+  },
+  {
+   "title": "20 ways to spot what others miss",
+   "author": "Greg Isenberg",
+   "year": "2025",
+   "why": "Die dichteste Liste praktischer Such-Hacks."
+  },
+  {
+   "title": "Borrow it from 1-star reviews",
+   "author": "Aytekin Tank",
+   "year": "2025",
+   "why": "Die beste Schritt-für-Schritt-Anleitung für Review-Mining."
+  },
+  {
+   "title": "Main Street Millionaire",
+   "author": "Codie Sanchez",
+   "year": "2024",
+   "why": "Warum langweilige Firmen die besseren Renditen liefern können."
+  },
+  {
+   "title": "2024 Search Fund Study",
+   "author": "Stanford GSB",
+   "year": "2024",
+   "why": "Die Zahlen zum Unternehmenskauf mit Investorengeld."
+  },
+  {
+   "title": "AI’s Second Order Effects",
+   "author": "Alex Rampell",
+   "year": "2024",
+   "why": "Die tote Zone als Denkmodell für KI-Produkte."
+  },
+  {
+   "title": "Nachfolge im deutschen Mittelstand",
+   "author": "KfW Research",
+   "year": "2025",
+   "why": "Der deutsche Markt für Firmenübernahmen in Zahlen."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Indie Hackers: Want a SaaS idea that sells? Borrow it from 1-star reviews",
+   "url": "https://www.indiehackers.com/post/want-a-saas-idea-that-sells-borrow-it-from-1-star-reviews-e1144022b7",
+   "local": "sources/E_ih_onestar.md"
+  },
+  {
+   "title": "Greg Isenberg: Find winning startup ideas from AI and data",
+   "url": "https://www.gregisenberg.com/blog/find-winning-startup-ideas-from-ai-and-data",
+   "local": "sources/E_isenberg_20ways.md"
+  },
+  {
+   "title": "Reddit r/AppIdeas: I analyzed 9,300 „I wish there was an app for this“ posts",
+   "url": "https://www.reddit.com/r/AppIdeas/comments/1q5mecg/i_analyzed_9300_i_wish_there_was_an_app_for_this/",
+   "local": ""
+  },
+  {
+   "title": "GummySearch: The final chapter",
+   "url": "https://gummysearch.com/final-chapter",
+   "local": "sources/E_gummysearch_shutdown.md"
+  },
+  {
+   "title": "Hacker News Suche über Algolia",
+   "url": "https://hn.algolia.com/",
+   "local": ""
+  },
+  {
+   "title": "Indie Hackers: Turning a freelance gig into a 150K/yr product",
+   "url": "https://www.indiehackers.com/post/tech/turning-a-freelance-gig-into-a-150k-yr-product-tDdZGZyiyNTztPfI2wkY",
+   "local": "sources/E_ih_freelance_product.md"
+  },
+  {
+   "title": "The Spawn of craigslist",
+   "url": "https://thegongshow.tumblr.com/post/345941486/the-spawn-of-craigslist-like-most-vcs-that-focus",
+   "local": "sources/E_parker_craigslist_unbundling.md"
+  },
+  {
+   "title": "David Cummings: Every Spreadsheet Shared is Another SaaS App",
+   "url": "https://davidcummings.org/2015/10/18/every-spreadsheet-shared-is-another-saas-app/",
+   "local": ""
+  },
+  {
+   "title": "Late Checkout: The Ultimate Guide to Unbundling Reddit",
+   "url": "https://latecheckout.substack.com/p/the-ultimate-guide-to-unbundling",
+   "local": "sources/E_isenberg_unbundling.md"
+  },
+  {
+   "title": "Wharton: Can Cloning Businesses Work? Ask Rocket Internet",
+   "url": "https://knowledge.wharton.upenn.edu/article/can-cloning-businesses-work-ask-rocket-internet/",
+   "local": "sources/E_rocket_wharton.md"
+  },
+  {
+   "title": "IHK Dresden: BFSG, Pflichten für Unternehmen",
+   "url": "https://www.ihk.de/dresden/hauptnavigation/recht-steuern/barrierefreiheitsstaerkungsgesetz/bfsg-pflichten-fuer-unternehmen-6397872",
+   "local": "sources/E_bfsg_ihk.md"
+  },
+  {
+   "title": "BMF: FAQ E-Rechnung",
+   "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+   "local": "sources/E_erechnung_bmf.md"
+  },
+  {
+   "title": "Wikipedia: OneTrust",
+   "url": "https://en.wikipedia.org/wiki/OneTrust",
+   "local": "sources/E_onetrust_wiki.md"
+  },
+  {
+   "title": "Chris Dixon: What the smartest people do on the weekend",
+   "url": "https://cdixon.org/2013/03/02/what-the-smartest-people-do-on-the-weekend-is-what-everyone-else-will-do-during-the-week-in-ten-years",
+   "local": "sources/E_cdixon_weekend.md"
+  },
+  {
+   "title": "Startup Archive: Elon Musk explains first principles thinking",
+   "url": "https://www.startuparchive.org/p/elon-musk-explains-first-principles-thinking-and-uses-it-to-predict-80-decline-in-battery-prices",
+   "local": "sources/E_musk_firstprinciples.md"
+  },
+  {
+   "title": "a16z: AI’s Second Order Effects",
+   "url": "https://a16z.com/ai-second-order-effects/",
+   "local": "sources/E_a16z_second_order.md"
+  },
+  {
+   "title": "a16z: AI turns capital to labor",
+   "url": "https://a16z.com/ai-turns-capital-to-labor/",
+   "local": "sources/E_a16z_capital_labor.md"
+  },
+  {
+   "title": "CNBC: How to buy a business, Codie Sanchez",
+   "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez/",
+   "local": "sources/E_codie_cnbc.md"
+  },
+  {
+   "title": "KfW Research: Nachfolge im deutschen Mittelstand",
+   "url": "https://www.kfw.de/Über-die-KfW/KfW-Research/Nachfolge-im-deutschen-Mittelstand.html",
+   "local": "sources/E_kfw_nachfolge.md"
+  },
+  {
+   "title": "Stanford GSB: 2024 Search Fund Study",
+   "url": "https://www.gsb.stanford.edu/faculty-research/case-studies/2024-search-fund-study",
+   "local": "sources/E_stanford_searchfund_2024.pdf"
+  },
+  {
+   "title": "TrustMRR Statistiken",
+   "url": "https://trustmrr.com/stats",
+   "local": "sources/E_trustmrr_stats.md"
+  },
+  {
+   "title": "Exploding Topics: How to spot trends",
+   "url": "https://explodingtopics.com/blog/how-to-spot-trends",
+   "local": "sources/E_exploding_topics_how.md"
+  },
+  {
+   "title": "Exploding Topics: About",
+   "url": "https://explodingtopics.com/about",
+   "local": "sources/E_exploding_about.md"
+  },
+  {
+   "title": "Road to VR: Oculus Rift Kickstarter ends at 2.4 million",
+   "url": "https://roadtovr.com/oculus-rift-news-bits-kickstarter-ends-at-2-4-million-two-new-games-pledge-support-for-rift-and-more/",
+   "local": "sources/E_oculus_roadtovr.md"
+  },
+  {
+   "title": "Adrise Lab: Meta Ad Library competitor analysis",
+   "url": "https://adriselab.com/blog/meta-ad-library-competitor-analysis",
+   "local": "sources/E_meta_days_active.md"
+  },
+  {
+   "title": "Zapier: Programmatic SEO",
+   "url": "https://zapier.com/blog/programmatic-seo/",
+   "local": "sources/E_zapier_pseo.md"
+  },
+  {
+   "title": "Plausible: Open source SaaS",
+   "url": "https://plausible.io/blog/open-source-saas",
+   "local": "sources/E_plausible_oss.md"
+  },
+  {
+   "title": "MIT News: Sleep sweet spot for dreams and creativity",
+   "url": "https://news.mit.edu/2023/sleep-sweet-spot-dreams-creativity-0515",
+   "local": "sources/E_mit_hypnagogia.md"
+  },
+  {
+   "title": "de Bono: How to Have Creative Ideas",
+   "url": "https://www.debono.com/Books/how-to-have-creative-ideas",
+   "local": "sources/E_debono_random.md"
+  },
+  {
+   "title": "Oblique Strategies FAQ",
+   "url": "http://music.hyperreal.org/artists/brian_eno/osfaq2.html",
+   "local": "sources/E_oblique.md"
+  },
+  {
+   "title": "Farnam Street: Inversion",
+   "url": "https://fs.blog/inversion/",
+   "local": "sources/E_inversion_munger.md"
+  },
+  {
+   "title": "Spare Parts 3D: Case Study Petrochemical",
+   "url": "https://spare-parts-3d.com/wp-content/uploads/2023/01/CASE-STUDY-3D-in-Petrochemical-signature-a-modifier-1-1.pdf",
+   "local": "sources/E_3d_spare_parts.md"
+  },
+  {
+   "title": "Paul Graham: Do Things That Don’t Scale",
+   "url": "https://www.paulgraham.com/ds.html",
+   "local": "sources/E_pg_dont_scale.md"
+  },
+  {
+   "title": "TED, EU-Ausschreibungen",
+   "url": "https://ted.europa.eu/en/",
+   "local": "sources/E_ted_tenders.md"
+  },
+  {
+   "title": "Ideabrowser",
+   "url": "https://www.ideabrowser.com/",
+   "local": ""
+  },
+  {
+   "title": "Google Maps",
+   "url": "https://www.google.com/maps",
+   "local": ""
+  },
+  {
+   "title": "Amazon Movers & Shakers",
+   "url": "https://www.amazon.de/gp/movers-and-shakers",
+   "local": ""
+  },
+  {
+   "title": "GitHub Trending",
+   "url": "https://github.com/trending",
+   "local": ""
+  },
+  {
+   "title": "Hugging Face Models",
+   "url": "https://huggingface.co/models",
+   "local": ""
+  },
+  {
+   "title": "arXiv",
+   "url": "https://arxiv.org/",
+   "local": ""
+  }
+ ]
+}

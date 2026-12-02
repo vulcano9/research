@@ -1,0 +1,1955 @@
+{
+ "dossier": "C",
+ "methods": [
+  {
+   "id": "C01",
+   "name": "Fünf Schritte zur Idee",
+   "name_orig": "A Technique for Producing Ideas",
+   "who": "James Webb Young",
+   "year": "1940",
+   "work": "A Technique for Producing Ideas (Vorträge ab 1939, Buch 1940, Zusätze 1960)",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein Programm kann Rohmaterial sammeln und per Sprachmodell kombinieren; Pausen und Schlaf lassen sich für den Agenten nicht erzwingen, die Prüfung geht als Checkliste.",
+   "summary": "Young beschreibt Ideenfindung als Handwerk in fünf Schritten: Material sammeln, im Kopf durcharbeiten, loslassen, den Einfall abwarten, ausarbeiten und prüfen.",
+   "steps": [
+    "Rohmaterial sammeln, spezifisch zum Produkt und allgemein durch lebenslanges Lesen und Notieren auf Karteikarten.",
+    "Die Teile im Kopf hin und her drehen, zusammenbringen und Teilideen sofort aufschreiben.",
+    "Das Problem ganz weglegen, Musik hören, ins Kino gehen oder spazieren, damit das Unbewusste arbeitet.",
+    "Den Einfall abwarten, der oft beim Rasieren, Baden oder halbwach am Morgen kommt.",
+    "Die Idee am kalten grauen Morgen danach ausarbeiten, an die Wirklichkeit anpassen und anderen zeigen."
+   ],
+   "evidence": "Kein Experiment im Buch; Young beruft sich auf Erfahrung und auf Pareto. Die Stufen drei und vier sind heute durch den Inkubationseffekt gestützt (Meta-Analyse Sio und Ormerod 2009, d = 0,29).",
+   "strength": "praxis",
+   "quote": {
+    "orig": "An idea is nothing more nor less than a new combination of old elements.",
+    "de": "Eine Idee ist nichts mehr und nichts weniger als eine neue Kombination alter Elemente.",
+    "where": "Kap. 5 „Combining Old Elements“, S. 19 der zitierten Ausgabe"
+   },
+   "sources": [
+    {
+     "title": "Young 1940, A Technique for Producing Ideas (PDF, gemeinfrei)",
+     "url": "https://assets.ctfassets.net/lwoaet07hh7w/125v7jpAX4C1Q1Gq41p5Md/2d8867d5528ac9adab5373aed36fb73f/WMR_Producing_Ideas_EBook_v1.pdf",
+     "local": "sources/C_young_1940.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "name": "Vier Phasen des Denkens",
+   "name_orig": "The Art of Thought",
+   "who": "Graham Wallas",
+   "year": "1926",
+   "work": "The Art of Thought",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Vorbereitung und Prüfung kann ein Agent übernehmen; die Inkubation ist per Definition Nichtarbeit am Problem, er kann sie nur einplanen.",
+   "summary": "Wallas teilt eine Denkleistung in vier Stufen: Vorbereitung, Inkubation, Erleuchtung und Überprüfung. Das Modell ist der meistzitierte Rahmen der Kreativitätsforschung.",
+   "steps": [
+    "Preparation: das Problemfeld bewusst durcharbeiten, Wissen anhäufen und eine Problemhaltung einnehmen.",
+    "Incubation: nicht bewusst an das Problem denken, eine andere Tätigkeit ausüben und sich erholen.",
+    "Illumination: den glücklichen Einfall abwarten, der oft plötzlich und mit Begleitgefühl kommt.",
+    "Verification: prüfen, ob der Einfall standhält."
+   ],
+   "evidence": "Wallas übernimmt die Stufen von Helmholtz und Poincaré. Dass die zweite Phase messbar hilft, zeigt die Meta-Analyse von Sio und Ormerod (2009): 117 Experimente, gewichtete Effektstärke d = 0,29 (95 %-KI 0,21 bis 0,39).",
+   "strength": "studie",
+   "quote": {
+    "orig": "If we examine a single achievement of thought we can distinguish four stages: Preparation, Incubation, Illumination (and its accompaniments), and Verification.",
+    "de": "Wenn wir eine einzelne Denkleistung betrachten, lassen sich vier Stufen unterscheiden: Vorbereitung, Inkubation, Erleuchtung (mit ihren Begleiterscheinungen) und Überprüfung.",
+    "where": "The Art of Thought, S. 79"
+   },
+   "sources": [
+    {
+     "title": "Wallas 1926, The Art of Thought (Auszug)",
+     "url": "https://archive.org/details/theartofthought",
+     "local": "sources/C_wallas_1926_excerpt.md"
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "name": "Bisoziation",
+   "name_orig": "Bisociation",
+   "who": "Arthur Koestler",
+   "year": "1964",
+   "work": "The Act of Creation",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Zwei Wissensdomänen in ein Sprachmodell geben und gezielt nach Objekten fragen, die in beiden Sinn ergeben.",
+   "summary": "Zwei getrennte Bezugsrahmen werden zum Kollidieren gebracht. Aus dem Schnittpunkt entsteht eine neue Bedeutung in Witz, Kunst oder Theorie.",
+   "steps": [
+    "Zwei selbstkonsistente, aber normalerweise unvereinbare Bezugsrahmen wählen, zum Beispiel Biologie und Maschinenbau.",
+    "Ein Objekt oder Ereignis suchen, das in beiden Rahmen Sinn ergibt, also den Schnittpunkt.",
+    "Die Spannung aushalten: das Objekt schwingt gleichzeitig auf zwei Wellenlängen.",
+    "Prüfen, ob daraus eine tragfähige neue Bedeutung entsteht."
+   ],
+   "evidence": "Theorie, keine kontrollierte Studie. Verwandte Befunde stützen sie: ferne Analogien erzeugen neuartigere Ideen (Franke, Pötz und Schreier 2014), psychologische Distanz erhöht Kreativität (Jia, Hirt und Karpen 2009).",
+   "strength": "keine",
+   "quote": {
+    "orig": "I have coined the term ‘bisociation’ in order to make a distinction between the routine skills of thinking on a single ‘plane’, as it were, and the creative act, which, as I shall try to show, always operates on more than one plane.",
+    "de": "Ich habe den Begriff ‚Bisoziation‘ geprägt, um zwischen den Routinetechniken des Denkens auf einer einzigen ‚Ebene‘ und dem schöpferischen Akt zu unterscheiden, der, wie ich zeigen will, immer auf mehr als einer Ebene arbeitet.",
+    "where": "The Act of Creation, Kap. „The Logic of Laughter“"
+   },
+   "sources": [
+    {
+     "title": "Koestler 1964, The Act of Creation (Auszug Bisoziation)",
+     "url": "https://archive.org/stream/pdfy-rDIHDXbS3uvtgXcr/The+Act+of+Creation,+Arthur+Koestler_djvu.txt",
+     "local": "sources/C_koestler_1964_excerpt.md"
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "name": "Brainstorming",
+   "name_orig": "Brainstorming",
+   "who": "Alex F. Osborn",
+   "year": "1953",
+   "work": "Applied Imagination (Vorläufer 1942 How to Think Up)",
+   "phase": "finden",
+   "kind": "gespraech",
+   "auto": "ja",
+   "auto_how": "Viele unabhängige Modellläufe ohne gemeinsamen Kontext erzeugen genau die nominale Gruppe, die in den Studien gewinnt; nur das gemeinsame Meeting schadet.",
+   "summary": "Vier Regeln für das Sammeln von Ideen in der Gruppe: Menge, keine Kritik, wilde Ideen, kombinieren. Der Mengenteil stimmt, der Gruppenteil ist widerlegt.",
+   "steps": [
+    "Die Menge als Ziel setzen, nicht die Qualität.",
+    "Während des Sammelns nicht kritisieren und das Urteilen aufschieben.",
+    "Wilde Ideen ausdrücklich zulassen.",
+    "Ideen anderer kombinieren und verbessern.",
+    "In einer Gruppe von etwa 5 bis 12 Personen arbeiten, so Osborns Vorgabe."
+   ],
+   "evidence": "Der Mengenteil stimmt. Der Gruppenteil ist widerlegt: Diehl und Stroebe (1987, vier Experimente) zeigten, dass echte Gruppen weniger und schlechtere Ideen liefern als nominale Gruppen. Die Meta-Analyse von Mullen, Johnson und Salas (1991, 20 Studien) bestätigt das mit einem Mengen-Effekt von r = 0,572.",
+   "strength": "studie",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Osborn/Brainstorming-Geschichte (Regent Univ.)",
+     "url": "https://www.regent.edu/journal/journal-of-transformative-innovation/the-history-of-brainstorming-alex-osborn/",
+     "local": "sources/C_osborn_brainstorming_history.md"
+    },
+    {
+     "title": "Mullen, Johnson & Salas 1991, Meta-Analyse (PDF)",
+     "url": "https://dynamic.decorrespondent.nl/downloads/michiel-de-hoog/Mullen-1991-Productivity-Loss-in-Brainstorming-Groups.pdf",
+     "local": "sources/C_mullen_1991_meta.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "name": "SCAMPER-Checkliste",
+   "name_orig": "SCAMPER",
+   "who": "Bob Eberle",
+   "year": "1971",
+   "work": "SCAMPER: Games for Imagination Development (Ideen gehen auf Osborn zurück)",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Sieben Prompts pro Idee, die das Modell nacheinander abarbeitet und so aus einer Idee sieben Varianten macht.",
+   "summary": "Jede Idee oder jedes Produkt wird mit sieben Fragen umgebaut: ersetzen, kombinieren, anpassen, verändern, anders verwenden, weglassen, umdrehen.",
+   "steps": [
+    "Substitute: Material, Teil oder Person ersetzen.",
+    "Combine und Adapt: mit einem anderen Produkt kombinieren oder für einen anderen Zweck anpassen.",
+    "Modify und Put to other use: Größe, Farbe oder Form ändern und anders verwenden.",
+    "Eliminate: einen Teil weglassen.",
+    "Reverse und Rearrange: umdrehen oder umsortieren."
+   ],
+   "evidence": "Keine kontrollierte Studie zur Technik als Ganzes bekannt. Sie ist eine strukturierte Variante der neuen Kombination nach Young und erzwingt Suchrichtungen, die man sonst überspringt.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "SCAMPER (Penn State)",
+     "url": "https://creativity.psu.edu/project/scamper/",
+     "local": "sources/C_scamper_psu.md"
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "name": "Laterales Denken mit Zufallseinstieg",
+   "name_orig": "Lateral Thinking, Random Entry",
+   "who": "Edward de Bono",
+   "year": "1970",
+   "work": "Lateral Thinking; The Use of Lateral Thinking (1967); Provokation und PO ab den 1970er Jahren",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Ein Zufalls-Seed pro Lauf ist der billigste Trick gegen die Eintönigkeit von Modellideen.",
+   "summary": "Ein zufälliges Wort, Bild oder Objekt wird neben das Problem gestellt und ohne Rechtfertigung mit ihm verbunden. Bei der Provokation PO dienen absichtlich falsche Aussagen als Sprungbrett.",
+   "steps": [
+    "Das Problem klar formulieren.",
+    "Ein zufälliges Wort, Bild oder Objekt ziehen, früher aus einer Liste, heute per Zufallsgenerator.",
+    "Das Zufallselement ohne Rechtfertigung neben das Problem stellen.",
+    "Verbindungen suchen, auch absurde.",
+    "Brauchbare Ansätze ernten und normal weiterentwickeln.",
+    "Bei PO absichtlich falsche oder unmögliche Aussagen setzen und danach nicht bewerten, sondern bewegen."
+   ],
+   "evidence": "Keine belastbare kontrollierte Studie bekannt. Verwandt belegt: Zufall und Abwechslung im Input erhöhen die Ideenvielfalt, erzwungene ferne Verbindungen erzeugen neuartigere Ideen (Franke et al. 2014).",
+   "strength": "praxis",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "de Bono, Lateral Thinking (debonogroup)",
+     "url": "https://www.debonogroup.com/services/core-programs/lateral-thinking/",
+     "local": "sources/C_debono_lateral_thinking.md"
+    }
+   ]
+  },
+  {
+   "id": "C07",
+   "name": "Sechs Denkhüte",
+   "name_orig": "Six Thinking Hats",
+   "who": "Edward de Bono",
+   "year": "1985",
+   "work": "Six Thinking Hats",
+   "phase": "bewerten",
+   "kind": "gespraech",
+   "auto": "teilweise",
+   "auto_how": "Als Rollen-Pipeline machbar: grün generieren, schwarz prüfen, gelb Chancen sammeln. Sechs Rollen im selben Modelllauf erzeugen aber nur Scheinvielfalt.",
+   "summary": "Alle Beteiligten denken gleichzeitig in derselben Rolle und wechseln dann die Rolle. Das entkoppelt Erzeugen und Bewerten.",
+   "steps": [
+    "Eine Rolle für alle festlegen und gleichzeitig darin denken.",
+    "Weiß für Fakten und Zahlen, Rot für Gefühle, Schwarz für Risiken und Kritik.",
+    "Gelb für Chancen und Nutzen, Grün für neue Ideen, Blau für Prozess und Zusammenfassung.",
+    "Nach jeder Runde die Rolle wechseln.",
+    "Am Ende die Ergebnisse aus allen Rollen zusammenführen."
+   ],
+   "evidence": "Keine kontrollierte Studie bekannt. Der plausible Mechanismus ist die Entkopplung von Erzeugen und Bewerten, die gut belegt ist. Die Methode bekämpft Gruppenprobleme und ist für einen Solo-Agenten nur als Rollenfolge sinnvoll.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "de Bono, Six Thinking Hats (debonogroup)",
+     "url": "https://www.debonogroup.com/services/core-programs/six-thinking-hats/",
+     "local": "sources/C_debono_six_hats.md"
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "name": "TRIZ Widerspruchsmatrix",
+   "name_orig": "TRIZ (Theorie des erfinderischen Problemlösens)",
+   "who": "Genrich Altshuller",
+   "year": "ab 1946",
+   "work": "40 Prinzipien der Erfindung, Widerspruchsmatrix 39 mal 39",
+   "phase": "finden",
+   "kind": "rechnen",
+   "auto": "ja",
+   "auto_how": "Die Matrix ist eine Tabelle, also Code und kein Modell: Der Agent klassifiziert den Widerspruch und schlägt die Prinzipien nach.",
+   "summary": "Ein technisches Problem wird als Widerspruch formuliert. Die Matrix nennt dann die vier häufigsten der 40 Erfindungsprinzipien für genau dieses Feld.",
+   "steps": [
+    "Das Problem als technischen Widerspruch formulieren: wenn X besser wird, verschlechtert sich Y.",
+    "Den Widerspruch in die Matrix eintragen, Zeile für das Bessere, Spalte für das Schlechtere.",
+    "Die vier häufigsten der 40 Prinzipien für dieses Feld nachschlagen.",
+    "Die Prinzipien auf die eigene Aufgabe übertragen, etwa Segmentierung oder umgekehrt machen.",
+    "Die Lösung am idealen Endresultat prüfen: Was wäre die Lösung, wenn es das Problem gar nicht gäbe?"
+   ],
+   "evidence": "Beruht auf Patentstatistik, nicht auf kontrollierten Experimenten. Es ist keine belastbare randomisierte Studie bekannt, die TRIZ gegen eine Placebo-Methode testet. Das ist eine Lücke.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "TRIZ-Einführung (Nakagawa)",
+     "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eIntroduction980517.html",
+     "local": "sources/C_triz_introduction_nakagawa.md"
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "name": "Hamming: wichtige Probleme",
+   "name_orig": "You and Your Research",
+   "who": "Richard Hamming",
+   "year": "1986",
+   "work": "Vortrag „You and Your Research“, Bell Communications Research, 7. März 1986",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Ein Agent kann eine Problemliste pflegen und jede neue Meldung gegen 10 bis 20 gespeicherte Probleme prüfen. Was wichtig ist, entscheidet der Mensch.",
+   "summary": "Arbeite an wichtigen Problemen, die einen Angriffspunkt haben. Halte 10 bis 20 davon gleichzeitig im Kopf und reserviere Zeit für große Fragen.",
+   "steps": [
+    "Regelmäßig fragen: Was sind die wichtigen Probleme meines Feldes, und woran arbeite ich tatsächlich?",
+    "Wichtig heißt, es gibt einen Angriffspunkt, nicht, es wäre folgenreich.",
+    "10 bis 20 wichtige Probleme gleichzeitig im Kopf halten und neue Ergebnisse dagegen prüfen.",
+    "Freitagnachmittage nur für große Fragen reservieren, rund 10 Prozent der Zeit.",
+    "Die Tür offen lassen: kurzfristig störanfällig, langfristig weiß man, was wichtig ist.",
+    "Probleme als Klasse behandeln, nicht als Einzelfall, damit andere darauf aufbauen können."
+   ],
+   "evidence": "Erfahrungsbericht eines Turing-Preisträgers von 1968, keine Studie. Der Kern deckt sich mit der Ideenforschung: Auswahl ist der Engpass, nicht die Menge.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "If you do not work on an important problem, it's unlikely you'll do important work.",
+    "de": "Wenn Sie nicht an einem wichtigen Problem arbeiten, ist es unwahrscheinlich, dass Sie wichtige Arbeit leisten.",
+    "where": "Transkript, Abschnitt über wichtige Probleme"
+   },
+   "sources": [
+    {
+     "title": "Hamming 1986, You and Your Research (Transkript)",
+     "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+     "local": "sources/C_hamming_you_and_your_research.md"
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "name": "Zwölf Lieblingsprobleme",
+   "name_orig": "Feynman Method",
+   "who": "Richard Feynman, überliefert durch Gian-Carlo Rota",
+   "year": "1997",
+   "work": "Rota, „Ten Lessons I Wish I Had Been Taught“, Notices of the AMS 44(1), 1997 (Vortrag 1996)",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Zwölf gespeicherte Suchaufträge, jede neue Meldung wird per Embedding gegen sie geprüft. Das ist die stärkste Automatisierungsidee des Themas.",
+   "summary": "Ein Dutzend Probleme, die einen wirklich interessieren, ständig im Kopf behalten. Jeden neuen Trick und jedes neue Ergebnis gegen alle zwölf prüfen.",
+   "steps": [
+    "Ein Dutzend Probleme notieren, die einen wirklich interessieren; sie dürfen ruhen.",
+    "Bei jedem neuen Trick, Ergebnis oder Werkzeug gegen alle zwölf prüfen.",
+    "Wenn eines passt, sofort verfolgen.",
+    "Die Liste langfristig pflegen und nicht jede Woche neu erfinden."
+   ],
+   "evidence": "Anekdote, keine kontrollierte Studie. Mechanismus: ständige Bereitschaft senkt die Schwelle, eine zufällige Beobachtung als Lösung zu erkennen. Pasteur, von Hamming zitiert: das Glück begünstigt den vorbereiteten Geist.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "You have to keep a dozen of your favorite problems constantly present in your mind, although by and large they will lay in a dormant state. Every time you hear or read a new trick or a new result, test it against each of your twelve problems to see whether it helps.",
+    "de": "Man muss ein Dutzend seiner Lieblingsprobleme ständig im Kopf behalten, auch wenn sie überwiegend ruhen. Jedes Mal, wenn man einen neuen Trick oder ein neues Ergebnis hört oder liest, prüft man es an seinen zwölf Problemen, ob es hilft.",
+    "where": "Rota 1997, Abschnitt „Use the Feynman Method“"
+   },
+   "sources": [
+    {
+     "title": "Rota 1997, Ten Lessons (PDF, AMS Notices)",
+     "url": "https://www.ams.org/notices/199701/comm-rota.pdf",
+     "local": "sources/C_rota_ten_lessons.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "name": "Menge erzeugt Qualität",
+   "name_orig": "Equal-Odds Rule, Serial Order Effect",
+   "who": "Dean Keith Simonton; Christensen, Guilford und Wilson; Beaty und Silvia",
+   "year": "1997",
+   "work": "Equal-Odds Rule (Simonton 1997); Serial Order Effect (Christensen et al. 1957, neu untersucht von Beaty und Silvia 2012)",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Ein Agent hat keine Ermüdung und produziert 800 Ideen pro Stunde. Wichtig ist, nicht nach 10 Ideen zu stoppen, sondern nach 200.",
+   "summary": "Die Trefferquote bleibt ungefähr gleich, also steigt die Zahl der Treffer mit der Zahl der Versuche. Die späteren Ideen einer Sitzung sind im Schnitt origineller.",
+   "steps": [
+    "Viel produzieren, ohne sofort zu sieben.",
+    "Nicht nach den ersten zehn Ideen aufhören, denn die späteren Ideen sind im Schnitt origineller.",
+    "Bei einer Blockade weitermachen statt aufhören, denn Menschen überschätzen, wie schnell die Quelle versiegt."
+   ],
+   "evidence": "Simontons Regel: Die Beziehung zwischen Treffern und produzierten Werken ist positiv, linear, stochastisch und stabil. Bei Jung et al. 2015 korrelieren an 246 Personen Ideenmenge und Kreativität mit r = 0,73 (p < 0,001). Beaty und Silvia 2012 (n = 133, 10 Minuten) fanden steigende Kreativität über die Zeit, während die Menge pro Minute steil fiel.",
+   "strength": "studie",
+   "quote": {
+    "orig": "the relationship between the number of hits and the total number of works produced in a given time period is positive, linear, stochastic, and stable",
+    "de": "Die Beziehung zwischen der Zahl der Treffer und der Gesamtzahl der in einem Zeitraum produzierten Werke ist positiv, linear, stochastisch und stabil.",
+    "where": "Simonton 1997, zitiert in Jung et al. 2015"
+   },
+   "sources": [
+    {
+     "title": "Jung et al. 2015, Equal-Odds (PDF)",
+     "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00864/pdf",
+     "local": "sources/C_jung_equal_odds_2015.pdf"
+    },
+    {
+     "title": "Beaty & Silvia 2012 (PDF)",
+     "url": "https://beatylab.la.psu.edu/files/2020/08/2012_Beaty_PACA.pdf",
+     "local": "sources/C_beaty_silvia_2012.pdf"
+    },
+    {
+     "title": "Lucas & Nordgren 2015 (PDF)",
+     "url": "https://brianjlucas.com/uploads/1/8/5/6/18565392/lucas___nordgren_2015.pdf",
+     "local": "sources/C_lucas_nordgren_2015.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "name": "Inkubation mit Pause, Gehen und N1-Schlaf",
+   "name_orig": "Incubation",
+   "who": "Sio und Ormerod; Oppezzo und Schwartz; Wagner et al.; Lacaux et al.",
+   "year": "2004 bis 2021",
+   "work": "Meta-Analyse, Geh-Experimente, Schlafstudie, Einschlafstudie",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "teilweise",
+   "auto_how": "Für den Agenten wertlos, weil er kein Unbewusstes hat. Als Terminplanung für den Menschen nützlich: Ideen in einen Reifekorb legen und nach 24 Stunden erneut vorlegen.",
+   "summary": "Erst wirklich arbeiten, bis man feststeckt, dann eine Pause mit geringer geistiger Last machen. Ein kurzer Spaziergang oder 15 bis 20 Minuten leichter Schlaf helfen messbar.",
+   "steps": [
+    "Erst wirklich arbeiten, bis man feststeckt, nicht sofort pausieren.",
+    "Eine Pause mit geringer geistiger Last machen: spazieren, zeichnen oder lesen, nicht E-Mails bearbeiten.",
+    "Vor dem Ideensammeln kurz spazieren gehen, auch auf dem Laufband drinnen.",
+    "15 bis 20 Minuten dösen, mit einem Gegenstand in der Hand, der beim Wegdösen herunterfällt; nicht in den Tiefschlaf fallen.",
+    "Danach sofort notieren, was auftaucht."
+   ],
+   "evidence": "Sio und Ormerod 2009: 117 Experimente, d = 0,29; Pausen mit geringer Last wirken stärker (d etwa 0,35) als mit hoher (d etwa 0,24). Oppezzo und Schwartz 2014: Beim Gehen stieg die kreative Leistung bei 81 Prozent der Teilnehmer, die Ideenmenge um rund 60 Prozent. Wagner et al. 2004: 59,1 Prozent fanden die Regel nach Schlaf, 22,7 Prozent nach Wachbleiben. Lacaux et al. 2021: 15 Sekunden N1 verdreifachen die Chance.",
+   "strength": "studie",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Sio & Ormerod 2009, Meta-Analyse (PDF)",
+     "url": "https://gwern.net/doc/psychology/writing/2009-sio.pdf",
+     "local": "sources/C_sio_ormerod_2009.pdf"
+    },
+    {
+     "title": "Oppezzo & Schwartz 2014 (PDF)",
+     "url": "https://aaalab.stanford.edu/assets/papers/2014/Give_your_ideas_some_legs.pdf",
+     "local": "sources/C_oppezzo_schwartz_2014.pdf"
+    },
+    {
+     "title": "Wagner et al. 2004, Nature (PDF)",
+     "url": "https://cogsci.ucsd.edu/~chiba/SleepInsightWagnerNature04.pdf",
+     "local": "sources/C_wagner_2004.pdf"
+    },
+    {
+     "title": "Lacaux et al. 2021, Science Advances (Pressemitteilung Inserm)",
+     "url": "https://presse.inserm.fr/en/does-falling-asleep-boost-creativity/60452",
+     "local": "sources/C_lacaux_2021_inserm.md"
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "name": "Ideen bewerten als eigener Schritt",
+   "name_orig": "Selection of creative ideas",
+   "who": "Rietzschel, Nijstad und Stroebe; Mueller, Melwani und Goncalo; Berg",
+   "year": "2006 bis 2016",
+   "work": "Studien zur Auswahl kreativer Ideen",
+   "phase": "bewerten",
+   "kind": "rechnen",
+   "auto": "teilweise",
+   "auto_how": "Ein Sprachmodell kann vorfiltern und grobe Ranglisten bauen, ist als alleiniger Richter aber nicht belegt. Besser sind mehrere Modelle, explizite Kriterien und gelegentlich ein Mensch.",
+   "summary": "Die Auswahl ist der fehleranfälligste Schritt der ganzen Kette. Menschen wählen ihre besten Ideen kaum besser als der Zufall, Manager unterschätzen Neues, Experten widersprechen sich.",
+   "steps": [
+    "Erst alles sammeln und dann bewerten, aber die Auswahl als eigenen, fehleranfälligen Schritt behandeln.",
+    "Mehrere unabhängige Bewerter und explizite Kriterien nutzen, Neuheit und Machbarkeit getrennt.",
+    "Die Reihenfolge randomisieren und die Ideen anonym zeigen.",
+    "Das Manager-Urteil nie allein lassen; Ersteller erkennen fremde neuartige Ideen besser.",
+    "Nach der Auswahl ein Premortem und echte Markttests statt Bauchgefühl."
+   ],
+   "evidence": "Rietzschel et al. 2006 und 2010: Die Auswahl aus den eigenen Ideen war nicht besser als der Zufall. Mueller et al. 2012 (N = 73 und N = 140): Unter Unsicherheit wird Kreativität negativ bewertet. Berg 2016: 339 Profis und 13 248 Zuschauer, Manager unterschätzten neuartige Ideen systematisch. Hirota et al. 2026: 300 Ideen, etwa 3 000 Bewertungen, starke Uneinigkeit der Experten.",
+   "strength": "studie",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Rietzschel, Nijstad & Stroebe 2010 (PDF)",
+     "url": "https://pure.rug.nl/ws/portalfiles/portal/156017323/The_selection_of_creative_ideas_after_individual_idea_generation_Choosing_between.pdf",
+     "local": "sources/C_rietzschel_2010.pdf"
+    },
+    {
+     "title": "Mueller, Melwani & Goncalo 2012 (PDF)",
+     "url": "https://harrt.ucla.edu/wp-content/uploads/2015/12/Bias-against-Creativity.pdf",
+     "local": "sources/C_mueller_2012.pdf"
+    },
+    {
+     "title": "Berg 2016 (PDF)",
+     "url": "https://justinmberg.com/wp-content/uploads/Berg_2016_ASQ.pdf",
+     "local": "sources/C_berg_2016.pdf"
+    },
+    {
+     "title": "Hirota et al. 2026, ACL Industry (PDF)",
+     "url": "https://aclanthology.org/2026.acl-industry.61.pdf",
+     "local": "sources/C_expert_disagreement_judges_2026.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "name": "Premortem",
+   "name_orig": "Project Premortem",
+   "who": "Gary Klein, auf Grundlage von Mitchell, Russo und Pennington",
+   "year": "2007",
+   "work": "Performing a Project Premortem, Harvard Business Review, September 2007",
+   "phase": "bewerten",
+   "kind": "gespraech",
+   "auto": "ja",
+   "auto_how": "Der Agent erzeugt pro Idee ein Premortem mit der Frage, warum das Geschäft in 12 Monaten tot ist. Das strukturiert das Urteil, statt es zu ersetzen.",
+   "summary": "Vor dem Start wird das Projekt als gescheitert vorgestellt. Die Teilnehmer nennen still Gründe und sammeln sie dann.",
+   "steps": [
+    "Vor dem Start fragen: Das Projekt ist gescheitert, es ist ein Jahr später, warum?",
+    "Jeder schreibt 5 bis 10 Gründe still auf, in 5 bis 10 Minuten.",
+    "Reihum vorlesen und die Gründe an einer Tafel sammeln.",
+    "Die wahrscheinlichsten Risiken mit Gegenmaßnahme und Frühwarnzeichen in den Plan aufnehmen.",
+    "Wiederholen, wenn der Plan gereift ist."
+   ],
+   "evidence": "Mitchell, Russo und Pennington (1989) fanden, dass prospektive Rückschau die Fähigkeit, richtige Gründe für künftige Ergebnisse zu nennen, um 30 Prozent erhöht, so von Klein zitiert. Der Effekt der Urteilsforschung ist robust und oft repliziert.",
+   "strength": "studie",
+   "quote": {
+    "orig": "A premortem is the hypothetical opposite of a postmortem.",
+    "de": "Ein Premortem ist der hypothetische Gegenpol zum Postmortem.",
+    "where": "Klein 2007, HBR"
+   },
+   "sources": [
+    {
+     "title": "Klein 2007, Premortem (PDF)",
+     "url": "http://userhome.brooklyn.cuny.edu/irudowsky/PM/articles/ProjectPreMortem.pdf",
+     "local": "sources/C_klein_premortem_2007.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "name": "Grenzen als Treibstoff",
+   "name_orig": "Constraints, psychological distance, analogous markets",
+   "who": "Acar, Tarakci und van Knippenberg; Jia, Hirt und Karpen; Maddux und Galinsky; Franke, Pötz und Schreier",
+   "year": "2009 bis 2019",
+   "work": "Review und Studien zu Einschränkungen, Distanz und Analogmärkten",
+   "phase": "finden",
+   "kind": "kopf",
+   "auto": "ja",
+   "auto_how": "Der Agent durchsucht fremde Branchen systematisch nach demselben Problem und überträgt die gefundenen Lösungen.",
+   "summary": "Bewusste Einschränkungen, räumliche und kulturelle Distanz sowie fremde Analogmärkte machen Ideen neuartiger. Die Dosis muss mittig sein, zu viel lähmt.",
+   "steps": [
+    "Bewusst einschränken: Budget, Zeit, Material, Zielgruppe oder Format festlegen.",
+    "Die Einschränkung mittig dosieren, zu wenig langweilt, zu viel lähmt.",
+    "Distanz erzeugen und die Aufgabe so framen, als käme sie aus einem fernen Land, einer anderen Firma oder der Zukunft.",
+    "Analogmärkte absuchen: Wer hat dasselbe Problem in einem ganz anderen Feld?",
+    "Auslandserfahrung als dauerhafte Übung nutzen, denn wer länger im Ausland lebt, denkt flexibler."
+   ],
+   "evidence": "Acar et al. 2019: Review von 145 empirischen Studien, Einschränkungen wirken zusammengenommen umgekehrt U-förmig. Jia et al. 2009: Aufgaben aus Griechenland statt Indiana brachten mehr und originellere Antworten. Franke et al. 2014: 213 Teilnehmer, Ideen aus Analogmärkten waren deutlich neuartiger und der Effekt erklärt fast zwei Drittel des Lead-User-Effekts.",
+   "strength": "studie",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Acar, Tarakci & van Knippenberg 2019 (PDF)",
+     "url": "https://openaccess.city.ac.uk/id/eprint/20459/1/Acar%2C%20Tarakci%20and%20van%20Knippenberg%20%28in%20press%29_Creativity%20and%20Innovation%20under%20Constraints.pdf",
+     "local": "sources/C_acar_2019.pdf"
+    },
+    {
+     "title": "Jia, Hirt & Karpen 2009 (Scientific American)",
+     "url": "https://www.scientificamerican.com/article/an-easy-way-to-increase-c/",
+     "local": "sources/C_jia_hirt_karpen_2009_sciam.md"
+    },
+    {
+     "title": "Franke, Pötz & Schreier 2014 (PDF)",
+     "url": "https://research.wu.ac.at/ws/portalfiles/portal/19821929/Franke_Poetz_Schreier_2013_Integrating-problem-solvers-from-analogous-markets.pdf",
+     "local": "sources/C_franke_2014.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "name": "Sieben Muster guter Ideen",
+   "name_orig": "Where Good Ideas Come From",
+   "who": "Steven Johnson",
+   "year": "2010",
+   "work": "Where Good Ideas Come From",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "teilweise",
+   "auto_how": "Ein Agent mit durchsuchbarem Notizbuch in einem Vektor-Store ist die technische Form des Commonplace Book und vergisst nichts.",
+   "summary": "Johnson beschreibt sieben Muster, die in fruchtbaren Umgebungen immer wieder auftreten: angrenzende Möglichkeiten, flüssige Netze, langsame Ahnungen, Zufall, Fehler, Exaptation und Plattformen.",
+   "steps": [
+    "Adjacent Possible: aus dem bauen, was direkt daneben schon existiert.",
+    "Liquid Networks: Ideen in dichten, halboffenen Netzen zirkulieren lassen, etwa in Foren und Chats.",
+    "Slow Hunch: gute Ideen über Jahre reifen lassen und in einem Notizbuch festhalten.",
+    "Serendipity und Error: zufällige Begegnungen ermöglichen und Fehler als Rohmaterial behandeln.",
+    "Exaptation: etwas für einen ganz anderen Zweck wiederverwenden.",
+    "Platforms: auf vorhandenen Plattformen aufbauen statt alles neu zu machen."
+   ],
+   "evidence": "Historisch erzählend, keine kontrollierte Studie. Die Einzelteile sind gut gestützt: Slow Hunch entspricht der Inkubation, Adjacent Possible den Constraints, Exaptation der Bisoziation.",
+   "strength": "keine",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Johnson, sieben Muster (AEI-Rezension)",
+     "url": "https://aei.org/commentary/whats-the-big-idea",
+     "local": "sources/C_johnson_seven_patterns.md"
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "name": "Oblique Strategies",
+   "name_orig": "Oblique Strategies",
+   "who": "Brian Eno und Peter Schmidt",
+   "year": "1975",
+   "work": "Kartendeck Oblique Strategies",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "100 Karten als Liste, eine pro Lauf ziehen. Das ist der billigste Vielfalts-Hebel überhaupt.",
+   "summary": "Bei einer Blockade wird eine Karte gezogen und ihre Anweisung befolgt, auch wenn sie unpassend erscheint. Die Abweichung wird als Material behandelt.",
+   "steps": [
+    "Bei einer Blockade eine Karte aus dem gemischten Stapel ziehen.",
+    "Die Anweisung befolgen, auch wenn ihre Passung unklar ist.",
+    "Die entstandene Abweichung als Material behandeln, nicht als Ergebnis.",
+    "Mehrere Karten gleichzeitig als Satz lesen."
+   ],
+   "evidence": "Keine Studie bekannt. Verwandt: Zufallseingaben und Constraints erhöhen die Vielfalt, die Karte ist im Kern ein Zufalls-Constraint.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "They can be used as a pack … or by drawing a single card from the shuffled pack when a dilemma occurs in a working situation. In this case, the card is trusted even if its appropriateness is quite unclear.",
+    "de": "Man kann sie als Stapel nutzen … oder eine einzelne Karte aus dem gemischten Stapel ziehen, wenn in einer Arbeitssituation ein Dilemma auftritt. In diesem Fall vertraut man der Karte, auch wenn ihre Passung ganz unklar ist.",
+    "where": "Begleitkarte der Erstausgabe"
+   },
+   "sources": [
+    {
+     "title": "Eno & Schmidt, Oblique Strategies (Liste und Begleittext)",
+     "url": "https://mattrickard.com/list-of-all-oblique-strategies",
+     "local": "sources/C_eno_oblique_strategies.md"
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "name": "KI als Ideenmaschine",
+   "name_orig": "LLM idea generation",
+   "who": "Girotra, Meincke, Terwiesch und Ulrich; Si, Yang und Hashimoto; Doshi und Hauser; Meincke, Mollick und Terwiesch; Boussioux et al.; Deng, Brucks und Toubia; Terwiesch et al.",
+   "year": "2023 bis 2026",
+   "work": "Arbeitspapiere und Zeitschriftenartikel zu Ideen von Sprachmodellen",
+   "phase": "finden",
+   "kind": "kombinieren",
+   "auto": "ja",
+   "auto_how": "Viel generieren mit einfachem Prompt, dann Vielfalt erzwingen über Chain-of-Thought, Personas, Constraints und mehrere Modelle parallel.",
+   "summary": "Sprachmodelle erzeugen sehr viele Ideen sehr billig und im Durchschnitt gut. Sie sind aber auf Ideenebene weniger neuartig und auf Set-Ebene weniger vielfältig.",
+   "steps": [
+    "Viel generieren mit einfachem Prompt, etwa 10 Ideen pro Aufruf bei Temperatur um 0,7.",
+    "Vielfalt erzwingen mit Chain-of-Thought, heterogenen Personas, Constraints und mehreren Modellen parallel.",
+    "Nicht auf den ersten 200 Ideen sitzenbleiben, denn der Ideenraum erschöpft sich schnell.",
+    "Menschen für Neuheit und KI für Machbarkeit und Wert mischen, je nach Ziel.",
+    "Die Bewertung getrennt und mehrstufig machen."
+   ],
+   "evidence": "Girotra et al. 2023: 800 Ideen pro Stunde zu 0,63 USD pro Idee, Kaufabsicht 46,8 Prozent gegen 40,4 Prozent beim Menschen, 35 der Top 40 Ideen von ChatGPT, aber weniger neuartig. Si et al. 2024: 5,64 gegen 4,84 von 10 für Neuheit, nur 5 Prozent der 4 000 Ideen nicht redundant. Doshi und Hauser 2024: plus 8,1 Prozent Neuheit, plus 9,0 Prozent Nützlichkeit, aber plus 10,7 Prozent Ähnlichkeit. Terwiesch et al. 2026: 7-mal wahrscheinlicher in den Top 10 Prozent.",
+   "strength": "studie",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Girotra, Meincke, Terwiesch & Ulrich 2023 (PDF)",
+     "url": "https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf",
+     "local": "sources/C_girotra_2023.pdf"
+    },
+    {
+     "title": "Si, Yang & Hashimoto 2024 (PDF)",
+     "url": "https://arxiv.org/pdf/2409.04109",
+     "local": "sources/C_si_2024.pdf"
+    },
+    {
+     "title": "Doshi & Hauser 2024 (PDF)",
+     "url": "https://discovery.ucl.ac.uk/id/eprint/10195027/1/Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content.pdf",
+     "local": "sources/C_doshi_hauser_2024.pdf"
+    },
+    {
+     "title": "Meincke, Mollick & Terwiesch 2024 (PDF)",
+     "url": "https://arxiv.org/pdf/2402.01727",
+     "local": "sources/C_meincke_2024_prompting.pdf"
+    },
+    {
+     "title": "Boussioux et al. 2024, Organization Science (Abstract)",
+     "url": "https://econpapers.repec.org/RePEc:inm:ororsc:v:35:y:2024:i:5:p:1589-1607",
+     "local": "sources/C_boussioux_2024.md"
+    },
+    {
+     "title": "Deng, Brucks & Toubia 2026 (PDF)",
+     "url": "https://arxiv.org/pdf/2602.20408",
+     "local": "sources/C_llm_convergence_2026.pdf"
+    },
+    {
+     "title": "Terwiesch et al. 2026 (PDF)",
+     "url": "https://arxiv.org/pdf/2607.27553",
+     "local": "sources/C_terwiesch_2026_ai_diversity.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "name": "Außensicht und Referenzklasse",
+   "name_orig": "Outside view, reference class forecasting",
+   "who": "Daniel Kahneman und Dan Lovallo; Bent Flyvbjerg; Philip Tetlock",
+   "year": "1993 bis 2015",
+   "work": "Timid Choices and Bold Forecasts (1993); Referenzklassen-Prognose; Superforecasting (2015)",
+   "phase": "bewerten",
+   "kind": "rechnen",
+   "auto": "ja",
+   "auto_how": "Der Agent sucht für jede Idee eine Referenzklasse und stellt die Basisrate gegen die eigene Schätzung. Das ist reine Datenarbeit.",
+   "summary": "Nicht den eigenen Plan durchrechnen, sondern fragen, wie es allen ähnlichen Fällen erging. Die Basisrate der Referenzklasse ist der Ausgangspunkt.",
+   "steps": [
+    "Die Innensicht stoppen und fragen, wie es allen ähnlichen Fällen erging.",
+    "Eine Referenzklasse definieren, etwa Indie-SaaS mit unter 1 000 USD MRR im ersten Jahr.",
+    "Die Basisrate ermitteln, also den Anteil, der das Ziel erreicht.",
+    "Erst danach die eigenen Besonderheiten als Anpassung der Basisrate zulassen.",
+    "Schätzungen als Wahrscheinlichkeiten und Bereiche fassen, nicht als Ja oder Nein.",
+    "Bei vielen ähnlichen Fragen viele unabhängige Schätzer mitteln."
+   ],
+   "evidence": "Die Außensicht ist einer der robustesten Befunde der Urteilsforschung (Kahneman und Lovallo, Flyvbjerg). Tetlock zeigte in Turnieren, dass sorgfältiges, zahlibasiertes Schätzen langfristig besser ist als Experten-Intuition. Eine Einzelzahl fehlt, weil keine Primärquelle gespeichert wurde.",
+   "strength": "praxis",
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Kahneman & Lovallo 1993 / Tetlock 2015 (Außensicht)",
+     "url": "https://doi.org/10.1287/mnsc.39.1.17",
+     "local": ""
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "C-P01",
+   "name": "James Webb Young",
+   "role": "Werbetexter bei J. Walter Thompson, später Berater, geboren 1886, gestorben 1973",
+   "success": "Sein Büchlein von 1940 ist bis heute lieferbar und gilt als Ursprungstext der Ideentechnik.",
+   "method": "Er sammelt Rohmaterial spezifisch und allgemein, arbeitet es im Kopf durch, legt das Problem weg und wartet auf den Einfall. Danach arbeitet er die Idee aus und prüft sie an der Wirklichkeit.",
+   "publications": [
+    {
+     "title": "A Technique for Producing Ideas",
+     "year": "1940",
+     "url": "https://assets.ctfassets.net/lwoaet07hh7w/125v7jpAX4C1Q1Gq41p5Md/2d8867d5528ac9adab5373aed36fb73f/WMR_Producing_Ideas_EBook_v1.pdf"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Young 1940, A Technique for Producing Ideas (PDF, gemeinfrei)",
+     "url": "https://assets.ctfassets.net/lwoaet07hh7w/125v7jpAX4C1Q1Gq41p5Md/2d8867d5528ac9adab5373aed36fb73f/WMR_Producing_Ideas_EBook_v1.pdf",
+     "local": "sources/C_young_1940.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C-P02",
+   "name": "Graham Wallas",
+   "role": "Britischer Sozialpsychologe, Mitbegründer der London School of Economics (1895), geboren 1858, gestorben 1932",
+   "success": "Sein Vier-Phasen-Modell ist der meistzitierte Rahmen der Kreativitätsforschung.",
+   "method": "Er teilt das Denken in Vorbereitung, Inkubation, Erleuchtung und Überprüfung. Die Stufen übernimmt er von Helmholtz und Poincaré.",
+   "publications": [
+    {
+     "title": "The Art of Thought",
+     "year": "1926",
+     "url": "https://archive.org/details/theartofthought"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Wallas 1926, The Art of Thought (Auszug)",
+     "url": "https://archive.org/details/theartofthought",
+     "local": "sources/C_wallas_1926_excerpt.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P03",
+   "name": "Alex F. Osborn",
+   "role": "Mitgründer von BBDO, geboren 1888, gestorben 1966",
+   "success": "BBDO überschritt 1951 als zweite US-Werbeagentur 100 Mio. USD Jahresumsatz. Firmeneigene Zählung: 401 Brainstorming-Sitzungen ergaben 34 000 Ideen, davon 2 000 als überdurchschnittlich bewertet, eine Trefferquote von etwa 6 Prozent (keine Studie).",
+   "method": "Er setzt auf Menge statt sofortiger Qualität, verbietet Kritik während des Sammelns, erlaubt wilde Ideen und das Kombinieren fremder Ideen. Die Gruppe soll etwa 5 bis 12 Personen umfassen.",
+   "publications": [
+    {
+     "title": "How to Think Up",
+     "year": "1942",
+     "url": ""
+    },
+    {
+     "title": "Applied Imagination",
+     "year": "1953",
+     "url": ""
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Osborn/Brainstorming-Geschichte (Regent Univ.)",
+     "url": "https://www.regent.edu/journal/journal-of-transformative-innovation/the-history-of-brainstorming-alex-osborn/",
+     "local": "sources/C_osborn_brainstorming_history.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P04",
+   "name": "Edward de Bono",
+   "role": "Arzt und Psychologe, Erfinder von Lateral Thinking und Six Thinking Hats, Berater von Regierungen und Konzernen, geboren 1933, gestorben 2021",
+   "success": "Seine Bücher und Kurse zu lateralem Denken sind weltweit verbreitet. Ein Erfolgsbeleg mit Zahl steht im Dossier nicht.",
+   "method": "Er trennt Denkrollen und arbeitet mit Zufallseinstiegen. Ein zufälliges Element wird ohne Rechtfertigung neben das Problem gestellt, bei PO dienen falsche Aussagen als Sprungbrett.",
+   "publications": [
+    {
+     "title": "The Use of Lateral Thinking",
+     "year": "1967",
+     "url": "https://www.debonogroup.com/services/core-programs/lateral-thinking/"
+    },
+    {
+     "title": "Lateral Thinking",
+     "year": "1970",
+     "url": "https://www.debonogroup.com/services/core-programs/lateral-thinking/"
+    },
+    {
+     "title": "Six Thinking Hats",
+     "year": "1985",
+     "url": "https://www.debonogroup.com/services/core-programs/six-thinking-hats/"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "de Bono, Lateral Thinking (debonogroup)",
+     "url": "https://www.debonogroup.com/services/core-programs/lateral-thinking/",
+     "local": "sources/C_debono_lateral_thinking.md"
+    },
+    {
+     "title": "de Bono, Six Thinking Hats (debonogroup)",
+     "url": "https://www.debonogroup.com/services/core-programs/six-thinking-hats/",
+     "local": "sources/C_debono_six_hats.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P05",
+   "name": "Genrich Altshuller",
+   "role": "Sowjetischer Ingenieur und Science-Fiction-Autor, geboren 1928, gestorben 1998",
+   "success": "Er begann 1946 als Patentprüfer mit der Auswertung von Patenten, daraus entstand TRIZ mit 40 Prinzipien und einer Matrix aus 39 mal 39 Feldern. Ein Erfolgsbeleg mit Zahl steht im Dossier nicht.",
+   "method": "Er formuliert Probleme als technische Widersprüche und schlägt die häufigsten Erfindungsprinzipien aus der Patentstatistik nach.",
+   "publications": [
+    {
+     "title": "TRIZ-Einführung (Nakagawa)",
+     "year": "",
+     "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eIntroduction980517.html"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "TRIZ-Einführung (Nakagawa)",
+     "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eIntroduction980517.html",
+     "local": "sources/C_triz_introduction_nakagawa.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P06",
+   "name": "Arthur Koestler",
+   "role": "Schriftsteller (Sonnenfinsternis, 1940), geboren 1905, gestorben 1983",
+   "success": "The Act of Creation von 1964 ist seine Kreativitätstheorie über Humor, Kunst und Wissenschaft. Ein Erfolgsbeleg mit Zahl steht im Dossier nicht.",
+   "method": "Er erklärt Kreativität als Bisoziation: zwei getrennte Bezugsrahmen werden zum Kollidieren gebracht, aus dem Schnittpunkt entsteht etwas Neues.",
+   "publications": [
+    {
+     "title": "The Act of Creation",
+     "year": "1964",
+     "url": "https://archive.org/stream/pdfy-rDIHDXbS3uvtgXcr/The+Act+of+Creation,+Arthur+Koestler_djvu.txt"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Koestler 1964, The Act of Creation (Auszug Bisoziation)",
+     "url": "https://archive.org/stream/pdfy-rDIHDXbS3uvtgXcr/The+Act+of+Creation,+Arthur+Koestler_djvu.txt",
+     "local": "sources/C_koestler_1964_excerpt.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P07",
+   "name": "Richard Hamming",
+   "role": "Mathematiker bei Bell Labs, Turing Award 1968, geboren 1915, gestorben 1998",
+   "success": "Turing Award 1968. Sein Vortrag „You and Your Research“ von 1986 ist als Transkript frei verfügbar.",
+   "method": "Er fragt regelmäßig nach den wichtigen Problemen des Feldes und hält 10 bis 20 davon gleichzeitig im Kopf. Freitagnachmittage reserviert er für große Fragen, rund 10 Prozent der Zeit.",
+   "publications": [
+    {
+     "title": "You and Your Research (Vortrag)",
+     "year": "1986",
+     "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Hamming 1986, You and Your Research (Transkript)",
+     "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+     "local": "sources/C_hamming_you_and_your_research.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P08",
+   "name": "Richard Feynman",
+   "role": "Physiker, Nobelpreis 1965, geboren 1918, gestorben 1988",
+   "success": "Nobelpreis 1965. Die zwölf Probleme sind nur durch Rota überliefert und nicht von Feynman selbst publiziert.",
+   "method": "Er hält ein Dutzend Lieblingsprobleme ständig im Kopf und prüft jedes neue Ergebnis gegen alle zwölf.",
+   "publications": [
+    {
+     "title": "Ten Lessons I Wish I Had Been Taught (Rota)",
+     "year": "1997",
+     "url": "https://www.ams.org/notices/199701/comm-rota.pdf"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Rota 1997, Ten Lessons (PDF, AMS Notices)",
+     "url": "https://www.ams.org/notices/199701/comm-rota.pdf",
+     "local": "sources/C_rota_ten_lessons.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C-P09",
+   "name": "Gian-Carlo Rota",
+   "role": "Mathematiker am MIT, geboren 1932, gestorben 1999",
+   "success": "Sein Vortrag „Ten Lessons I Wish I Had Been Taught“ erschien 1997 in den Notices of the AMS, Band 44, Heft 1.",
+   "method": "Er überliefert Feynmans Gewohnheit, ein Dutzend Lieblingsprobleme bereitzuhalten und neue Ergebnisse dagegen zu prüfen.",
+   "publications": [
+    {
+     "title": "Ten Lessons I Wish I Had Been Taught",
+     "year": "1997",
+     "url": "https://www.ams.org/notices/199701/comm-rota.pdf"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Rota 1997, Ten Lessons (PDF, AMS Notices)",
+     "url": "https://www.ams.org/notices/199701/comm-rota.pdf",
+     "local": "sources/C_rota_ten_lessons.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C-P10",
+   "name": "Steven Johnson",
+   "role": "US-Sachbuchautor, geboren 1968",
+   "success": "Where Good Ideas Come From erschien 2010, dazu ein TED-Vortrag bei TEDGlobal 2010. Ein Erfolgsbeleg mit Zahl steht im Dossier nicht.",
+   "method": "Er beschreibt sieben Muster fruchtbarer Umgebungen, darunter angrenzende Möglichkeiten, langsame Ahnungen und Exaptation. Als Praxis-Trick empfiehlt er ein fortlaufendes Notizbuch.",
+   "publications": [
+    {
+     "title": "Everything Bad Is Good for You",
+     "year": "2005",
+     "url": ""
+    },
+    {
+     "title": "Where Good Ideas Come From",
+     "year": "2010",
+     "url": "https://aei.org/commentary/whats-the-big-idea"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Johnson, sieben Muster (AEI-Rezension)",
+     "url": "https://aei.org/commentary/whats-the-big-idea",
+     "local": "sources/C_johnson_seven_patterns.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P11",
+   "name": "Brian Eno",
+   "role": "Musiker und Produzent (Roxy Music, U2, Coldplay), geboren 1948",
+   "success": "Oblique Strategies von 1975, mit Peter Schmidt, ist bis heute als Kartendeck erhältlich.",
+   "method": "Bei einer Blockade zieht er eine Karte und befolgt die Anweisung, auch wenn die Passung unklar ist. Die Abweichung wird als Material behandelt.",
+   "publications": [
+    {
+     "title": "Oblique Strategies (mit Peter Schmidt)",
+     "year": "1975",
+     "url": "https://mattrickard.com/list-of-all-oblique-strategies"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Eno & Schmidt, Oblique Strategies (Liste und Begleittext)",
+     "url": "https://mattrickard.com/list-of-all-oblique-strategies",
+     "local": "sources/C_eno_oblique_strategies.md"
+    }
+   ]
+  },
+  {
+   "id": "C-P12",
+   "name": "Karan Girotra, Christian Terwiesch, Lennart Meincke, Karl Ulrich",
+   "role": "Forschungsgruppe an Wharton und Cornell, die stärkste Gruppe zu Ideen von Sprachmodellen",
+   "success": "Kernzahlen: 800 Ideen pro Stunde, 0,63 USD pro Idee, 87,5 Prozent der Top-Ideen von ChatGPT (Girotra et al. 2023); 7-mal höhere Chance auf die Top 10 Prozent (Terwiesch et al. 2026).",
+   "method": "Sie lassen Sprachmodelle viele Ideen erzeugen und vergleichen sie mit Menschen. Für Vielfalt empfehlen sie Modelle poolen, Personas und Constraints nutzen und schlicht mehr Ideen erzeugen.",
+   "publications": [
+    {
+     "title": "Ideas are Dimes a Dozen: Large Language Models for Idea Generation in Innovation",
+     "year": "2023",
+     "url": "https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf"
+    },
+    {
+     "title": "Terwiesch et al. 2026, AI Diversity",
+     "year": "2026",
+     "url": "https://arxiv.org/pdf/2607.27553"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Girotra, Meincke, Terwiesch & Ulrich 2023 (PDF)",
+     "url": "https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf",
+     "local": "sources/C_girotra_2023.pdf"
+    },
+    {
+     "title": "Terwiesch et al. 2026 (PDF)",
+     "url": "https://arxiv.org/pdf/2607.27553",
+     "local": "sources/C_terwiesch_2026_ai_diversity.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C-P13",
+   "name": "Anil Doshi und Oliver Hauser",
+   "role": "Forscher an UCL und Exeter",
+   "success": "Science Advances 2024: plus 8,1 Prozent Neuheit und plus 9,0 Prozent Nützlichkeit mit KI-Ideen, aber plus 10,7 Prozent Ähnlichkeit der Geschichten.",
+   "method": "Sie vergleichen Schreibende mit und ohne KI-Ideen und messen Neuheit, Nützlichkeit und Vielfalt getrennt.",
+   "publications": [
+    {
+     "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+     "year": "2024",
+     "url": "https://discovery.ucl.ac.uk/id/eprint/10195027/1/Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content.pdf"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Doshi & Hauser 2024 (PDF)",
+     "url": "https://discovery.ucl.ac.uk/id/eprint/10195027/1/Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content.pdf",
+     "local": "sources/C_doshi_hauser_2024.pdf"
+    }
+   ]
+  },
+  {
+   "id": "C-P14",
+   "name": "Chenglei Si, Diyi Yang, Tatsunori Hashimoto",
+   "role": "Forscher an der Stanford University",
+   "success": "Studie 2024 mit über 100 Forschern aus dem Bereich Sprachverarbeitung: Sprachmodell-Ideen galten als neuartiger, 5,64 gegen 4,84 von 10.",
+   "method": "49 Experten schrieben Ideen, 79 bewerteten blind. Von 4 000 generierten Ideen waren nur 200, also 5 Prozent, nicht redundant.",
+   "publications": [
+    {
+     "title": "Can LLMs Generate Novel Research Ideas?",
+     "year": "2024",
+     "url": "https://arxiv.org/pdf/2409.04109"
+    }
+   ],
+   "quote": {
+    "orig": "",
+    "de": "",
+    "where": ""
+   },
+   "sources": [
+    {
+     "title": "Si, Yang & Hashimoto 2024 (PDF)",
+     "url": "https://arxiv.org/pdf/2409.04109",
+     "local": "sources/C_si_2024.pdf"
+    }
+   ]
+  }
+ ],
+ "studies": [
+  {
+   "topic": "Inkubation, also Pausen vom Problem",
+   "finding": "Pausen helfen beim Lösen, aber der Effekt ist klein bis mittel. Pausen mit geringer geistiger Last helfen mehr als solche mit hoher Last.",
+   "number": "117 Experimente, d = 0,29 (95 %-KI 0,21 bis 0,39); geringe Last d ≈ 0,35, hohe Last d ≈ 0,24",
+   "who": "Sio und Ormerod 2009, Psychological Bulletin 135(1), 94 bis 120",
+   "n": "117 Experimente",
+   "source": {
+    "title": "Sio & Ormerod 2009, Meta-Analyse (PDF)",
+    "url": "https://gwern.net/doc/psychology/writing/2009-sio.pdf",
+    "local": "sources/C_sio_ormerod_2009.pdf"
+   }
+  },
+  {
+   "topic": "Brainstorming in Gruppen gegen Einzelarbeit",
+   "finding": "Echte Gruppen liefern weniger und schlechtere Ideen als gleich viele Einzelpersonen, deren Ideen man nachher zusammenlegt. Ursache ist unter anderem die Produktionsblockade: Wer zuhört, kann nicht gleichzeitig denken.",
+   "number": "4 Experimente",
+   "who": "Diehl und Stroebe 1987, Journal of Personality and Social Psychology 53(3), 497 bis 509",
+   "n": "",
+   "source": {
+    "title": "Mullen, Johnson & Salas 1991, Meta-Analyse (PDF)",
+    "url": "https://dynamic.decorrespondent.nl/downloads/michiel-de-hoog/Mullen-1991-Productivity-Loss-in-Brainstorming-Groups.pdf",
+    "local": "sources/C_mullen_1991_meta.pdf"
+   }
+  },
+  {
+   "topic": "Produktionsverlust im Brainstorming",
+   "finding": "Gruppen verlieren umso mehr Ideen, je größer sie sind. Der Verlust betrifft Menge und Qualität.",
+   "number": "20 Studien, Mengen-Effekt r = 0,572 (34 Tests, 2 577 Personen in 844 Gruppen), Qualitäts-Effekt r = 0,558 (9 Tests, 638 Personen), Gruppengröße r = 0,606",
+   "who": "Mullen, Johnson und Salas 1991, Meta-Analyse",
+   "n": "20 Studien",
+   "source": {
+    "title": "Mullen, Johnson & Salas 1991, Meta-Analyse (PDF)",
+    "url": "https://dynamic.decorrespondent.nl/downloads/michiel-de-hoog/Mullen-1991-Productivity-Loss-in-Brainstorming-Groups.pdf",
+    "local": "sources/C_mullen_1991_meta.pdf"
+   }
+  },
+  {
+   "topic": "Zahl der Ideen und Kreativität",
+   "finding": "Wer mehr Ideen produziert, ist auch kreativer. Menge und Qualität hängen stark zusammen.",
+   "number": "r = 0,73 (p < 0,001), 246 Personen",
+   "who": "Jung et al. 2015, Frontiers in Psychology 6:864",
+   "n": "246 Personen",
+   "source": {
+    "title": "Jung et al. 2015, Equal-Odds (PDF)",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00864/pdf",
+    "local": "sources/C_jung_equal_odds_2015.pdf"
+   }
+  },
+  {
+   "topic": "Spätere Ideen sind besser",
+   "finding": "In einer 10-Minuten-Aufgabe stieg die Kreativität der Antworten mit der Zeit deutlich an und flachte erst gegen Ende ab. Die Menge pro Minute fiel dagegen steil.",
+   "number": "n = 133, 10 Minuten, jede Antwort zeitgestempelt",
+   "who": "Beaty und Silvia 2012, Psychology of Aesthetics, Creativity, and the Arts 6(4), 309 bis 319",
+   "n": "133",
+   "source": {
+    "title": "Beaty & Silvia 2012 (PDF)",
+    "url": "https://beatylab.la.psu.edu/files/2020/08/2012_Beaty_PACA.pdf",
+    "local": "sources/C_beaty_silvia_2012.pdf"
+   }
+  },
+  {
+   "topic": "Menschen hören bei Ideen zu früh auf",
+   "finding": "Probanden sagten systematisch zu wenige gute Ideen für die zweite Hälfte einer Aufgabe voraus und hörten deshalb zu früh auf. Das ist eine Fehleinschätzung, kein echtes Versiegen.",
+   "number": "7 Studien",
+   "who": "Lucas und Nordgren 2015, Journal of Personality and Social Psychology 109(2), 232 bis 243",
+   "n": "7 Studien",
+   "source": {
+    "title": "Lucas & Nordgren 2015 (PDF)",
+    "url": "https://brianjlucas.com/uploads/1/8/5/6/18565392/lucas___nordgren_2015.pdf",
+    "local": "sources/C_lucas_nordgren_2015.pdf"
+   }
+  },
+  {
+   "topic": "Gehen und kreatives Denken",
+   "finding": "Beim Gehen stieg die kreative Leistung bei den meisten Teilnehmern und die Ideenmenge um rund 60 Prozent. Der Effekt hielt kurz nach dem Gehen an. Konvergentes Denken, also eine richtige Antwort, profitierte kaum.",
+   "number": "4 Experimente, 81 Prozent der Teilnehmer besser, Ideenmenge plus rund 60 Prozent, konvergentes Denken nur bei 23 Prozent besser",
+   "who": "Oppezzo und Schwartz 2014, Journal of Experimental Psychology: Learning, Memory, and Cognition 40(4), 1142 bis 1152",
+   "n": "4 Experimente",
+   "source": {
+    "title": "Oppezzo & Schwartz 2014 (PDF)",
+    "url": "https://aaalab.stanford.edu/assets/papers/2014/Give_your_ideas_some_legs.pdf",
+    "local": "sources/C_oppezzo_schwartz_2014.pdf"
+   }
+  },
+  {
+   "topic": "Schlaf und das Finden einer versteckten Regel",
+   "finding": "Nach einer Nacht Schlaf fanden deutlich mehr Teilnehmer die versteckte Regel als nach Wachbleiben.",
+   "number": "59,1 Prozent mit Schlaf gegen 22,7 Prozent ohne, 3 Gruppen zu je 22 Personen",
+   "who": "Wagner et al. 2004, Nature 427, 352 bis 355",
+   "n": "66 Personen in 3 Gruppen",
+   "source": {
+    "title": "Wagner et al. 2004, Nature (PDF)",
+    "url": "https://cogsci.ucsd.edu/~chiba/SleepInsightWagnerNature04.pdf",
+    "local": "sources/C_wagner_2004.pdf"
+   }
+  },
+  {
+   "topic": "Einschlafphase N1 und Kreativität",
+   "finding": "Wer beim Einschlafen mindestens 15 Sekunden in der ersten Schlafphase war, hatte eine dreifach so hohe Chance, die versteckte Regel zu finden. Wer tiefer schlief, verlor den Vorteil.",
+   "number": "103 Personen, mindestens 15 Sekunden in der Einschlafphase N1 verdreifachen die Chance auf die Lösung",
+   "who": "Lacaux et al. 2021, Science Advances 7(50), eabj5866",
+   "n": "103",
+   "source": {
+    "title": "Lacaux et al. 2021, Science Advances (Pressemitteilung Inserm)",
+    "url": "https://presse.inserm.fr/en/does-falling-asleep-boost-creativity/60452",
+    "local": "sources/C_lacaux_2021_inserm.md"
+   }
+  },
+  {
+   "topic": "Auswahl der eigenen besten Ideen",
+   "finding": "Menschen wählen aus ihren eigenen Ideen nicht besser als der Zufall. Unter dem Ziel Wirkung wählen sie bewusst machbare statt originelle Ideen.",
+   "number": "Auswahl nicht besser als Zufall",
+   "who": "Rietzschel, Nijstad und Stroebe 2010, British Journal of Psychology 101(1), 47 bis 68 (Vorstudie 2006)",
+   "n": "",
+   "source": {
+    "title": "Rietzschel, Nijstad & Stroebe 2010 (PDF)",
+    "url": "https://pure.rug.nl/ws/portalfiles/portal/156017323/The_selection_of_creative_ideas_after_individual_idea_generation_Choosing_between.pdf",
+    "local": "sources/C_rietzschel_2010.pdf"
+   }
+  },
+  {
+   "topic": "Abneigung gegen Kreativität unter Unsicherheit",
+   "finding": "Unter Unsicherheit bewerten Menschen Kreativität negativ, sowohl implizit als auch explizit. Sie wollen Kreativität, wählen aber das Praktische.",
+   "number": "Experiment 1 mit N = 73, Experiment 2 mit N = 140",
+   "who": "Mueller, Melwani und Goncalo 2012, Psychological Science 23(1), 13 bis 17",
+   "n": "213",
+   "source": {
+    "title": "Mueller, Melwani & Goncalo 2012 (PDF)",
+    "url": "https://harrt.ucla.edu/wp-content/uploads/2015/12/Bias-against-Creativity.pdf",
+    "local": "sources/C_mueller_2012.pdf"
+   }
+  },
+  {
+   "topic": "Wer neuartige Ideen beurteilen kann",
+   "finding": "Ersteller sagten den Erfolg fremder neuartiger Ideen besser voraus als Manager, aber nicht bei den eigenen Ideen. Manager unterschätzten neuartige Ideen systematisch.",
+   "number": "339 Profis und 13 248 Zuschauer",
+   "who": "Berg 2016, Administrative Science Quarterly 61(3), 433 bis 468",
+   "n": "339 Profis, 13 248 Zuschauer",
+   "source": {
+    "title": "Berg 2016 (PDF)",
+    "url": "https://justinmberg.com/wp-content/uploads/Berg_2016_ASQ.pdf",
+    "local": "sources/C_berg_2016.pdf"
+   }
+  },
+  {
+   "topic": "Einigkeit von Experten bei Ideenbewertungen",
+   "finding": "Bei feinen Bewertungen widersprechen sich Fachleute stark. Einigkeit entsteht erst bei grober Auswahl. Ein durchschnittlicher Bewerter ist daher ein fragiles Ziel, personalisierte Bewerter treffen ihn besser.",
+   "number": "300 Ideen, etwa 3 000 Einzelbewertungen, 6 Dimensionen",
+   "who": "Hirota et al. 2026, ACL Industry",
+   "n": "300 Ideen, etwa 3 000 Bewertungen",
+   "source": {
+    "title": "Hirota et al. 2026, ACL Industry (PDF)",
+    "url": "https://aclanthology.org/2026.acl-industry.61.pdf",
+    "local": "sources/C_expert_disagreement_judges_2026.pdf"
+   }
+  },
+  {
+   "topic": "Prospektive Rückschau stärkt das Urteil",
+   "finding": "Sich ein Ereignis als bereits eingetreten vorzustellen erhöht die Fähigkeit, richtige Gründe für künftige Ergebnisse zu nennen. Darauf beruht das Premortem.",
+   "number": "plus 30 Prozent",
+   "who": "Mitchell, Russo und Pennington 1989, so von Klein 2007 zitiert",
+   "n": "",
+   "source": {
+    "title": "Klein 2007, Premortem (PDF)",
+    "url": "http://userhome.brooklyn.cuny.edu/irudowsky/PM/articles/ProjectPreMortem.pdf",
+    "local": "sources/C_klein_premortem_2007.pdf"
+   }
+  },
+  {
+   "topic": "Einschränkungen und Kreativität",
+   "finding": "Einschränkungen wirken über Motivation, Kognition und sozialen Kontext. Zusammengenommen ergibt sich ein umgekehrt U: moderate Einschränkungen fördern, extreme hemmen.",
+   "number": "145 empirische Studien, umgekehrt U-förmig",
+   "who": "Acar, Tarakci und van Knippenberg 2019, Journal of Management 45(1), 96 bis 121",
+   "n": "145 Studien",
+   "source": {
+    "title": "Acar, Tarakci & van Knippenberg 2019 (PDF)",
+    "url": "https://openaccess.city.ac.uk/id/eprint/20459/1/Acar%2C%20Tarakci%20and%20van%20Knippenberg%20%28in%20press%29_Creativity%20and%20Innovation%20under%20Constraints.pdf",
+    "local": "sources/C_acar_2019.pdf"
+   }
+  },
+  {
+   "topic": "Räumliche Distanz und Kreativität",
+   "finding": "Wurde dieselbe Aufgabe als von Studierenden in Griechenland statt in Indiana ausgegeben, nannten Teilnehmer mehr und originellere Fortbewegungsmittel. Bei Einsichtsaufgaben lösten sie mehr, wenn die Aufgabe 2 000 Meilen entfernt statt 2 Meilen verortet war.",
+   "number": "2 Studien, 2 000 Meilen gegen 2 Meilen",
+   "who": "Jia, Hirt und Karpen 2009, Journal of Experimental Social Psychology 45(5), 1127 bis 1131",
+   "n": "2 Studien",
+   "source": {
+    "title": "Jia, Hirt & Karpen 2009 (Scientific American)",
+    "url": "https://www.scientificamerican.com/article/an-easy-way-to-increase-c/",
+    "local": "sources/C_jia_hirt_karpen_2009_sciam.md"
+   }
+  },
+  {
+   "topic": "Leben im Ausland und kreative Leistung",
+   "finding": "Leben im Ausland hängt mit kreativer Leistung zusammen, etwa bei Verhandlungsaufgaben. Anpassung an die fremde Kultur verstärkt den Effekt.",
+   "number": "",
+   "who": "Maddux und Galinsky 2009, Journal of Personality and Social Psychology 96(5), 1047 bis 1061",
+   "n": "",
+   "source": {
+    "title": "Acar, Tarakci & van Knippenberg 2019 (PDF)",
+    "url": "https://openaccess.city.ac.uk/id/eprint/20459/1/Acar%2C%20Tarakci%20and%20van%20Knippenberg%20%28in%20press%29_Creativity%20and%20Innovation%20under%20Constraints.pdf",
+    "local": "sources/C_acar_2019.pdf"
+   }
+  },
+  {
+   "topic": "Ideen aus Analogmärkten",
+   "finding": "Ideen aus Analogmärkten waren deutlich neuartiger, aber weniger sofort brauchbar. Der Effekt wird stärker, je ferner der Analogmarkt ist, und erklärt fast zwei Drittel des bekannten Lead-User-Effekts.",
+   "number": "213 Teilnehmer, 3 Analogmärkte, fast zwei Drittel des Lead-User-Effekts",
+   "who": "Franke, Pötz und Schreier 2014, Management Science 60(4), 1063 bis 1081",
+   "n": "213",
+   "source": {
+    "title": "Franke, Pötz & Schreier 2014 (PDF)",
+    "url": "https://research.wu.ac.at/ws/portalfiles/portal/19821929/Franke_Poetz_Schreier_2013_Integrating-problem-solvers-from-analogous-markets.pdf",
+    "local": "sources/C_franke_2014.pdf"
+   }
+  },
+  {
+   "topic": "Sprachmodelle als Ideenmaschine",
+   "finding": "GPT-4 erzeugte sehr viele Ideen sehr billig, und die Kaufabsicht lag im Schnitt über der von Menschen. Die Ideen waren aber weniger neuartig.",
+   "number": "800 Ideen pro Stunde, 0,63 USD pro Idee (7,50 USD pro Dutzend), Kaufabsicht 46,8 Prozent (Mensch 40,4 Prozent, GPT-4 mit Beispielen 49,3 Prozent), 35 der Top 40 Ideen (87,5 Prozent) von ChatGPT, Neuheit p < 0,001 schlechter",
+   "who": "Girotra, Meincke, Terwiesch und Ulrich 2023, Wharton Working Paper",
+   "n": "",
+   "source": {
+    "title": "Girotra, Meincke, Terwiesch & Ulrich 2023 (PDF)",
+    "url": "https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf",
+    "local": "sources/C_girotra_2023.pdf"
+   }
+  },
+  {
+   "topic": "Sprachmodell-Ideen gegen Expertenideen",
+   "finding": "Sprachmodell-Ideen galten als neuartiger, waren aber etwas schwächer in der Machbarkeit. Von 4 000 generierten Ideen waren nur 5 Prozent nicht redundant.",
+   "number": "49 Experten, 79 blinde Bewerter, Neuheit 5,64 gegen 4,84 von 10 (p < 0,01), 200 von 4 000 Ideen (5 Prozent) nicht redundant",
+   "who": "Si, Yang und Hashimoto 2024, arXiv 2409.04109",
+   "n": "49 Experten, 79 Bewerter",
+   "source": {
+    "title": "Si, Yang & Hashimoto 2024 (PDF)",
+    "url": "https://arxiv.org/pdf/2409.04109",
+    "local": "sources/C_si_2024.pdf"
+   }
+  },
+  {
+   "topic": "KI-Ideen und die Vielfalt der Ergebnisse",
+   "finding": "Mit KI-Ideen wurden einzelne Geschichten neuartiger und nützlicher, aber die Geschichten glichen einander stärker. Individuell besser, kollektiv gleichförmiger.",
+   "number": "293 Schreibende, 600 Bewertende, plus 8,1 Prozent Neuheit, plus 9,0 Prozent Nützlichkeit, plus 10,7 Prozent Ähnlichkeit",
+   "who": "Doshi und Hauser 2024, Science Advances 10, eadn5290",
+   "n": "293 Schreibende, 600 Bewertende",
+   "source": {
+    "title": "Doshi & Hauser 2024 (PDF)",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10195027/1/Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content.pdf",
+    "local": "sources/C_doshi_hauser_2024.pdf"
+   }
+  },
+  {
+   "topic": "Prompts und Vielfalt von Sprachmodell-Ideen",
+   "finding": "Menschliche Gruppen hatten ähnlichere Ideen als GPT-4 nur bei manchen Prompts. Chain-of-Thought erzeugte die größte Vielfalt und hob die Zahl eindeutig unterscheidbarer Ideen.",
+   "number": "35 Prompts, Kosinus-Ähnlichkeit 0,243 bei Menschen, 0,255 bis 0,432 bei GPT-4, unterscheidbare Ideen von etwa 3 700 auf 4 700",
+   "who": "Meincke, Mollick und Terwiesch 2024, arXiv 2402.01727",
+   "n": "35 Prompts",
+   "source": {
+    "title": "Meincke, Mollick & Terwiesch 2024 (PDF)",
+    "url": "https://arxiv.org/pdf/2402.01727",
+    "local": "sources/C_meincke_2024_prompting.pdf"
+   }
+  },
+  {
+   "topic": "Mensch und KI zusammen bei Lösungen",
+   "finding": "Die menschliche Crowd lieferte neuartigere Lösungen. Mensch plus KI lieferte höhere strategische Umsetzbarkeit sowie höheren finanziellen und ökologischen Wert.",
+   "number": "125 Löser, 234 Lösungen, 300 externe Bewerter, 3 900 Bewertungspaare",
+   "who": "Boussioux et al. 2024, Organization Science 35(5), 1589 bis 1607",
+   "n": "125 Löser, 234 Lösungen, 300 Bewerter",
+   "source": {
+    "title": "Boussioux et al. 2024, Organization Science (Abstract)",
+    "url": "https://econpapers.repec.org/RePEc:inm:ororsc:v:35:y:2024:i:5:p:1589-1607",
+    "local": "sources/C_boussioux_2024.md"
+   }
+  },
+  {
+   "topic": "Gleichförmigkeit von Sprachmodell-Ideen",
+   "finding": "Sprachmodelle mitteln das Wissen der Welt statt es auf Personen zu verteilen, und sie fixieren sich wie Menschen. Persona-Prompts helfen gegen das Mitteln, verstärken aber die Fixierung. Chain-of-Thought entkräftet die Fixierung, beides zusammen schlägt Menschen in der Vielfalt.",
+   "number": "",
+   "who": "Deng, Brucks und Toubia 2026, arXiv 2602.20408",
+   "n": "",
+   "source": {
+    "title": "Deng, Brucks & Toubia 2026 (PDF)",
+    "url": "https://arxiv.org/pdf/2602.20408",
+    "local": "sources/C_llm_convergence_2026.pdf"
+   }
+  },
+  {
+   "topic": "Qualität und Vielfalt von Sprachmodell-Ideen im Überblick",
+   "finding": "Sprachmodell-Ideen sind im Schnitt besser und häufiger in der Spitze, aber auf Ideenebene weniger neuartig und auf Set-Ebene weniger vielfältig. Das gilt über alle nachuntersuchten Kreativitätsstudien hinweg.",
+   "number": "7-mal wahrscheinlicher in den Top 10 Prozent",
+   "who": "Terwiesch et al. 2026, arXiv 2607.27553, Production and Operations Management",
+   "n": "",
+   "source": {
+    "title": "Terwiesch et al. 2026 (PDF)",
+    "url": "https://arxiv.org/pdf/2607.27553",
+    "local": "sources/C_terwiesch_2026_ai_diversity.pdf"
+   }
+  },
+  {
+   "topic": "Kreativitätstraining wirkt",
+   "finding": "Kreativität ist trainierbar. Über viele Trainingsstudien hinweg zeigt sich ein mittlerer bis großer Effekt.",
+   "number": "70 Trainingsstudien, d = 0,68",
+   "who": "Scott, Leritz und Mumford 2004, Creativity Research Journal 16(4), 361 bis 388, Zahlen über Birdi 2016",
+   "n": "70 Studien",
+   "source": {
+    "title": "Scott, Leritz & Mumford 2004 (Zahlen via Birdi 2016, PDF)",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/97334/1/Birdi%20%282016%29%20Creativity%20Training%20Book%20Chapter.pdf",
+    "local": "sources/C_creativity_training_birdi_2016.pdf"
+   }
+  },
+  {
+   "topic": "Mythos linke und rechte Gehirnhälfte",
+   "finding": "Es gibt keine Personengruppe mit durchgehend linkslastigerem oder rechtslastigerem Netzwerk. Der Mythos von der kreativen rechten Gehirnhälfte ist damit widerlegt.",
+   "number": "1 011 Ruhe-MRTs, Alter 7 bis 29",
+   "who": "Nielsen et al. 2013, PLoS ONE 8(8), e71275",
+   "n": "1 011",
+   "source": {
+    "title": "Nielsen et al. 2013, Links/Rechts-Mythos (PDF)",
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0071275&type=printable",
+    "local": "sources/C_nielsen_2013.pdf"
+   }
+  },
+  {
+   "topic": "Trefferquote im Brainstorming bei BBDO",
+   "finding": "Osborns eigene Firma zählte ihre Sitzungen und bewertete einen kleinen Teil der Ideen als überdurchschnittlich. Die Trefferquote passt gut zur Equal-Odds-Regel. Es ist eine firmeneigene Zählung, keine Studie.",
+   "number": "401 Sitzungen, 34 000 Ideen, 2 000 als überdurchschnittlich bewertet, Trefferquote etwa 6 Prozent",
+   "who": "BBDO, firmeneigene Zählung, zitiert nach Regent University",
+   "n": "401 Sitzungen",
+   "source": {
+    "title": "Osborn/Brainstorming-Geschichte (Regent Univ.)",
+    "url": "https://www.regent.edu/journal/journal-of-transformative-innovation/the-history-of-brainstorming-alex-osborn/",
+    "local": "sources/C_osborn_brainstorming_history.md"
+   }
+  },
+  {
+   "topic": "Erste Studie gegen Grupp Brainstorming",
+   "finding": "Die Yale-Studie von 1958 zeigte zuerst, dass Einzelarbeit besser ist als die Gruppe. Sie hatte methodische Schwächen, der Effekt ist aber über 20 Studien robust.",
+   "number": "Gruppengröße 4 statt der von Osborn empfohlenen 5 bis 12",
+   "who": "Yale-Studie 1958, zitiert nach dem Dossier",
+   "n": "",
+   "source": {
+    "title": "Mullen, Johnson & Salas 1991, Meta-Analyse (PDF)",
+    "url": "https://dynamic.decorrespondent.nl/downloads/michiel-de-hoog/Mullen-1991-Productivity-Loss-in-Brainstorming-Groups.pdf",
+    "local": "sources/C_mullen_1991_meta.pdf"
+   }
+  }
+ ],
+ "myths": [
+  {
+   "claim": "Die linke Gehirnhälfte ist für Logik zuständig, die rechte für Kreativität.",
+   "verdict": "falsch",
+   "text": "Bei 1 011 Ruhe-MRTs von Personen im Alter von 7 bis 29 fand sich keine Gruppe mit durchgehend links- oder rechtslastigerem Netzwerk. Kreativität lässt sich nicht einer Hälfte zuordnen.",
+   "sources": [
+    {
+     "title": "Nielsen et al. 2013, Links/Rechts-Mythos (PDF)",
+     "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0071275&type=printable",
+     "local": "sources/C_nielsen_2013.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Kreativität ist angeboren und lässt sich nicht verändern.",
+   "verdict": "falsch",
+   "text": "Kreativitätstraining wirkt. Über 70 Trainingsstudien ergab sich eine durchschnittliche Effektstärke von d = 0,68. Das Argument, man könne es oder könne es nicht, ist damit widerlegt.",
+   "sources": [
+    {
+     "title": "Scott, Leritz & Mumford 2004 (Zahlen via Birdi 2016, PDF)",
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/97334/1/Birdi%20%282016%29%20Creativity%20Training%20Book%20Chapter.pdf",
+     "local": "sources/C_creativity_training_birdi_2016.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Kekulé fand die Ringstruktur des Benzols im Traum von einer Schlange, die sich in den Schwanz beißt.",
+   "verdict": "umstritten",
+   "text": "Kekulé erzählte den Traum 1890, 25 Jahre nach der Entdeckung. Wotiz und Rudofsky halten ihn für erfunden, andere Historiker sehen keinen Grund daran zu zweifeln. Als Beleg für Ideen im Traum ist die Geschichte unbrauchbar.",
+   "sources": [
+    {
+     "title": "Kekulé-Traum, Einordnung (Linda Hall Library)",
+     "url": "https://lindahall.org/about/news/scientist-of-the-day/august-kekule",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "claim": "Edison sagte: Genie ist 1 Prozent Inspiration und 99 Prozent Transpiration.",
+   "verdict": "stimmt, aber",
+   "text": "Das Zitat ist echt und vielfach belegt. Es ist aber eine Aussage über Arbeit, nicht über Ideenfindung, und wird heute meist falsch als Ideen sind egal gelesen.",
+   "sources": [
+    {
+     "title": "Edison-Zitat (thomasedison.org)",
+     "url": "https://thomasedison.org/edison-quotes",
+     "local": ""
+    }
+   ]
+  },
+  {
+   "claim": "Ideen sind wertlos, nur die Ausführung zählt.",
+   "verdict": "stimmt, aber",
+   "text": "Die Studien sagen das Gegenteil in einem präzisen Sinn: Ideen sind billig geworden, aber die Auswahl ist teuer und fehleranfällig. Nicht die Idee ist wertlos, sondern die Idee ohne Prüfung.",
+   "sources": [
+    {
+     "title": "Girotra, Meincke, Terwiesch & Ulrich 2023 (PDF)",
+     "url": "https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf",
+     "local": "sources/C_girotra_2023.pdf"
+    },
+    {
+     "title": "Rietzschel, Nijstad & Stroebe 2010 (PDF)",
+     "url": "https://pure.rug.nl/ws/portalfiles/portal/156017323/The_selection_of_creative_ideas_after_individual_idea_generation_Choosing_between.pdf",
+     "local": "sources/C_rietzschel_2010.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Mehr Freiheit bringt mehr Kreativität, und mehr Druck bringt auch mehr.",
+   "verdict": "falsch",
+   "text": "Über 145 Studien zeigt sich ein umgekehrt U. Moderate Einschränkungen fördern die Kreativität, zu wenig langweilt und zu enge Vorgaben töten die Suche. Nur die Mitte stimmt.",
+   "sources": [
+    {
+     "title": "Acar, Tarakci & van Knippenberg 2019 (PDF)",
+     "url": "https://openaccess.city.ac.uk/id/eprint/20459/1/Acar%2C%20Tarakci%20and%20van%20Knippenberg%20%28in%20press%29_Creativity%20and%20Innovation%20under%20Constraints.pdf",
+     "local": "sources/C_acar_2019.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Hör auf, wenn keine Ideen mehr kommen, dann ist die Quelle versiegt.",
+   "verdict": "falsch",
+   "text": "Menschen fühlen eine Erschöpfung, die statistisch nicht eintritt. Die späteren Ideen einer Sitzung sind im Schnitt origineller, und wer auf sein Gefühl hört, bricht zu früh ab (Lucas und Nordgren 2015).",
+   "sources": [
+    {
+     "title": "Lucas & Nordgren 2015 (PDF)",
+     "url": "https://brianjlucas.com/uploads/1/8/5/6/18565392/lucas___nordgren_2015.pdf",
+     "local": "sources/C_lucas_nordgren_2015.pdf"
+    },
+    {
+     "title": "Beaty & Silvia 2012 (PDF)",
+     "url": "https://beatylab.la.psu.edu/files/2020/08/2012_Beaty_PACA.pdf",
+     "local": "sources/C_beaty_silvia_2012.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Eine Brainstorming-Gruppe produziert doppelt so viele Ideen wie eine Einzelperson.",
+   "verdict": "falsch",
+   "text": "Osborn behauptete das, die Forschung zeigt das Gegenteil. Gleich viele Einzelpersonen, deren Ideen man nachher zusammenlegt, produzieren mehr und bessere Ideen als eine echte Gruppe (Diehl und Stroebe 1987; Mullen et al. 1991).",
+   "sources": [
+    {
+     "title": "Mullen, Johnson & Salas 1991, Meta-Analyse (PDF)",
+     "url": "https://dynamic.decorrespondent.nl/downloads/michiel-de-hoog/Mullen-1991-Productivity-Loss-in-Brainstorming-Groups.pdf",
+     "local": "sources/C_mullen_1991_meta.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Schlaf mal drüber, dann kommt die Idee.",
+   "verdict": "stimmt, aber",
+   "text": "Der Inkubationseffekt ist real, aber klein bis mittel (d = 0,29) und wird schwächer, wenn die Pause mit anstrengender Arbeit gefüllt ist. Wirklich groß wird der Effekt nur in der Einschlafphase N1.",
+   "sources": [
+    {
+     "title": "Sio & Ormerod 2009, Meta-Analyse (PDF)",
+     "url": "https://gwern.net/doc/psychology/writing/2009-sio.pdf",
+     "local": "sources/C_sio_ormerod_2009.pdf"
+    },
+    {
+     "title": "Lacaux et al. 2021, Science Advances (Pressemitteilung Inserm)",
+     "url": "https://presse.inserm.fr/en/does-falling-asleep-boost-creativity/60452",
+     "local": "sources/C_lacaux_2021_inserm.md"
+    }
+   ]
+  },
+  {
+   "claim": "Lass die Ideen einfach von der Crowd bewerten.",
+   "verdict": "umstritten",
+   "text": "Mitteln begünstigt das Vertraute, und unter Unsicherheit sinkt die Neigung, Neues zu wählen (Mueller et al. 2012). Ersteller erkennen fremde neuartige Ideen besser als Manager, Experten widersprechen sich bei feinen Bewertungen stark.",
+   "sources": [
+    {
+     "title": "Mueller, Melwani & Goncalo 2012 (PDF)",
+     "url": "https://harrt.ucla.edu/wp-content/uploads/2015/12/Bias-against-Creativity.pdf",
+     "local": "sources/C_mueller_2012.pdf"
+    },
+    {
+     "title": "Berg 2016 (PDF)",
+     "url": "https://justinmberg.com/wp-content/uploads/Berg_2016_ASQ.pdf",
+     "local": "sources/C_berg_2016.pdf"
+    },
+    {
+     "title": "Hirota et al. 2026, ACL Industry (PDF)",
+     "url": "https://aclanthology.org/2026.acl-industry.61.pdf",
+     "local": "sources/C_expert_disagreement_judges_2026.pdf"
+    }
+   ]
+  }
+ ],
+ "conflicts": [
+  {
+   "question": "Produziert eine Gruppe mehr Ideen als Einzelpersonen?",
+   "a": "Osborn und die Klassiker: die Gruppe produziert deutlich mehr, in der Literatur meist als doppelt so viele zitiert.",
+   "b": "Diehl und Stroebe 1987 sowie Mullen et al. 1991: nominale Gruppen aus Einzelpersonen produzieren mehr und bessere Ideen, r etwa 0,57.",
+   "resolution": "Die Daten gewinnen. Die erste Yale-Studie von 1958 hatte methodische Schwächen, doch der Effekt ist über 20 Studien robust. Der Gruppenvorteil ist ein Mythos."
+  },
+  {
+   "question": "Soll man viele Ideen sammeln oder früh die besten auswählen?",
+   "a": "Equal-Odds und Serial Order Effect: viel produzieren, spätere Ideen sind besser.",
+   "b": "Der verbreitete Rat, aufzuhören, wenn nichts mehr kommt.",
+   "resolution": "Kein echter Widerspruch, sondern ein Missverständnis. Mehr Versuche bringen mehr Treffer, und die gefühlte Erschöpfung ist eine Illusion. Wer auf sein Gefühl hört, bricht zu früh ab."
+  },
+  {
+   "question": "Wie stark hilft Inkubation wirklich?",
+   "a": "Die populäre Version: schlaf mal drüber, dann kommt die Lösung.",
+   "b": "Die Forschung: d = 0,29 ist ein kleiner bis mittlerer Effekt, und mit anstrengender Pause sinkt er auf etwa 0,24.",
+   "resolution": "Der Effekt ist real, aber schwach. Die N1-Variante mit 15 Sekunden Einschlafphase ist der einzige Punkt, an dem er wirklich groß wird."
+  },
+  {
+   "question": "Bringen Einschränkungen mehr Kreativität?",
+   "a": "Die Startup-Weisheit: Constraints breed creativity, also Einschränkungen erzeugen Kreativität.",
+   "b": "Acar et al. 2019: über 145 Studien ein umgekehrtes U, zu enge Vorgaben töten die Suche.",
+   "resolution": "Beide Extrempositionen sind falsch. Nur moderate Einschränkungen fördern, zu wenig langweilt und zu viel lähmt."
+  },
+  {
+   "question": "Sind KI-Ideen besser oder schlechter als menschliche?",
+   "a": "Girotra und Terwiesch: höhere Durchschnittsqualität und 7-mal häufiger in den Top 10 Prozent.",
+   "b": "Si et al. und Terwiesch et al.: auf Ideenebene weniger neuartig. Doshi und Hauser: individuell kreativer, kollektiv gleichförmiger.",
+   "resolution": "Alle Befunde sind vereinbar, weil sie Verschiedenes messen: Durchschnitt, Spitze und Vielfalt. Wer nur eine Zahl zitiert, lügt."
+  },
+  {
+   "question": "Ersetzt KI den Ideengeber oder homogenisiert sie das Denken?",
+   "a": "Boussioux et al.: Mensch plus KI liefert die umsetzbareren Lösungen.",
+   "b": "Deng et al. 2026: die Gleichförmigkeit ist ein Prompt-Problem, Personas und Chain-of-Thought schlagen Menschen in der Vielfalt.",
+   "resolution": "Die Debatte ist offen, nicht entschieden. Die Crowd allein liefert die neuartigeren Ideen, die Kombination die umsetzbareren."
+  },
+  {
+   "question": "Kann man Ideen gut bewerten?",
+   "a": "Der verbreitete Rat: lass die Crowd oder den Manager entscheiden.",
+   "b": "Rietzschel, Mueller und Berg: Auswahl nicht besser als Zufall, Abneigung gegen Kreativität unter Unsicherheit, Manager unterschätzen Neuartiges. Hirota 2026: Experten widersprechen sich stark.",
+   "resolution": "Bewertung ist der am besten belegte Misserfolg der Kette. Mehrere unabhängige Bewerter, explizite Kriterien, Anonymität und gelegentlich ein Mensch sind nötig."
+  }
+ ],
+ "unconventional": [
+  "Der Edison-Nickerchen-Trick ist messbar: 15 Sekunden N1-Schlaf verdreifachen die Chance auf die Lösung (Lacaux et al. 2021). Ein Agent kann das nicht, aber er kann den Menschen daran erinnern und die Idee sofort aufnehmen.",
+  "Osborns eigene Firma hat gezählt: 34 000 Ideen aus 401 Sitzungen, 2 000 für gut befunden, eine Trefferquote von etwa 6 Prozent. Das ist die realistischste Zahl im Klassiker-Kanon und passt zur Equal-Odds-Regel.",
+  "Der Feind ist die Gruppe, nicht die Ideenlosigkeit. Alle Klassiker loben das gemeinsame Brainstorming, die Daten sagen: gleich viele Menschen allein sind besser. Für einen Agenten heißt das, parallel und ohne gemeinsamen Kontext zu generieren.",
+  "Die besten Ideen kommen später, und Menschen hören zu früh auf, weil sich die zweite Hälfte zäh anfühlt (Lucas und Nordgren 2015). Das ist eine Illusion, kein Signal, und ein Agent hat sie nicht.",
+  "Fremde Branchen sind ein Ideengenerator. Ideen aus Analogmärkten sind neuartiger, umso mehr, je ferner der Markt (Franke et al. 2014). Der naheliegende Wettbewerber ist der schlechteste Ideenlieferant.",
+  "Kreativität ist trainierbar: Über 70 Trainingsstudien ergab sich d = 0,68 (Scott, Leritz und Mumford 2004). Das Argument, das kann man oder nicht, ist damit widerlegt.",
+  "Die Karte ziehen, obwohl sie nicht passt. Enos Regel, der Karte zu vertrauen, auch wenn die Passung unklar ist, ist das Gegenteil von erst prüfen, dann machen, und genau deshalb nützlich.",
+  "Hamming reservierte 10 Prozent seiner Zeit für große Gedanken und stellte fest, dass er die übrigen 90 Prozent oft in die falsche Richtung lief."
+ ],
+ "books": [
+  {
+   "title": "A Technique for Producing Ideas",
+   "author": "James Webb Young",
+   "year": "1940",
+   "why": "40 Seiten, der klarste Ablauf, den es gibt, und heute gemeinfrei."
+  },
+  {
+   "title": "The Art of Thought",
+   "author": "Graham Wallas",
+   "year": "1926",
+   "why": "Die Quelle der vier Phasen; die Kapitel über Inkubation sind erstaunlich modern."
+  },
+  {
+   "title": "The Act of Creation",
+   "author": "Arthur Koestler",
+   "year": "1964",
+   "why": "Dick, aber die Bisoziation erklärt, warum ferne Analogien funktionieren."
+  },
+  {
+   "title": "Does incubation enhance problem solving?",
+   "author": "Sio und Ormerod",
+   "year": "2009",
+   "why": "Die eine Meta-Analyse, die man zum Thema Pausen kennen muss."
+  },
+  {
+   "title": "The selection of creative ideas",
+   "author": "Rietzschel, Nijstad und Stroebe",
+   "year": "2010",
+   "why": "Die Demütigung: Auswahl ist Zufall."
+  },
+  {
+   "title": "Balancing on the Creative Highwire",
+   "author": "Berg",
+   "year": "2016",
+   "why": "Die beste Feldstudie zur Frage, wer Ideen beurteilen kann."
+  },
+  {
+   "title": "Creativity and Innovation under Constraints",
+   "author": "Acar, Tarakci und van Knippenberg",
+   "year": "2019",
+   "why": "Constraints-Review über 145 Studien mit umgekehrtem U."
+  },
+  {
+   "title": "Ideas are Dimes a Dozen",
+   "author": "Girotra, Meincke, Terwiesch und Ulrich",
+   "year": "2023",
+   "why": "Die Zahlen, mit denen man Sprachmodell-Ideen einordnet."
+  },
+  {
+   "title": "A Cognitive Framework for Idea Diversity in LLMs",
+   "author": "Deng, Brucks und Toubia",
+   "year": "2026",
+   "why": "Das beste aktuelle Stück darüber, wie man die Vielfalt von Sprachmodellen erzwingt."
+  },
+  {
+   "title": "You and Your Research",
+   "author": "Richard Hamming",
+   "year": "1986",
+   "why": "40 Minuten Lesen, die die Frage welches Problem überhaupt nach vorne ziehen."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Young 1940, A Technique for Producing Ideas (PDF, gemeinfrei)",
+   "url": "https://assets.ctfassets.net/lwoaet07hh7w/125v7jpAX4C1Q1Gq41p5Md/2d8867d5528ac9adab5373aed36fb73f/WMR_Producing_Ideas_EBook_v1.pdf",
+   "local": "sources/C_young_1940.pdf"
+  },
+  {
+   "title": "Wallas 1926, The Art of Thought (Auszug)",
+   "url": "https://archive.org/details/theartofthought",
+   "local": "sources/C_wallas_1926_excerpt.md"
+  },
+  {
+   "title": "Koestler 1964, The Act of Creation (Auszug Bisoziation)",
+   "url": "https://archive.org/stream/pdfy-rDIHDXbS3uvtgXcr/The+Act+of+Creation,+Arthur+Koestler_djvu.txt",
+   "local": "sources/C_koestler_1964_excerpt.md"
+  },
+  {
+   "title": "Osborn/Brainstorming-Geschichte (Regent Univ.)",
+   "url": "https://www.regent.edu/journal/journal-of-transformative-innovation/the-history-of-brainstorming-alex-osborn/",
+   "local": "sources/C_osborn_brainstorming_history.md"
+  },
+  {
+   "title": "Mullen, Johnson & Salas 1991, Meta-Analyse (PDF)",
+   "url": "https://dynamic.decorrespondent.nl/downloads/michiel-de-hoog/Mullen-1991-Productivity-Loss-in-Brainstorming-Groups.pdf",
+   "local": "sources/C_mullen_1991_meta.pdf"
+  },
+  {
+   "title": "SCAMPER (Penn State)",
+   "url": "https://creativity.psu.edu/project/scamper/",
+   "local": "sources/C_scamper_psu.md"
+  },
+  {
+   "title": "de Bono, Lateral Thinking (debonogroup)",
+   "url": "https://www.debonogroup.com/services/core-programs/lateral-thinking/",
+   "local": "sources/C_debono_lateral_thinking.md"
+  },
+  {
+   "title": "de Bono, Six Thinking Hats (debonogroup)",
+   "url": "https://www.debonogroup.com/services/core-programs/six-thinking-hats/",
+   "local": "sources/C_debono_six_hats.md"
+  },
+  {
+   "title": "TRIZ-Einführung (Nakagawa)",
+   "url": "https://www.osaka-gu.ac.jp/php/nakagawa/TRIZ/eTRIZ/eIntroduction980517.html",
+   "local": "sources/C_triz_introduction_nakagawa.md"
+  },
+  {
+   "title": "Hamming 1986, You and Your Research (Transkript)",
+   "url": "https://www.cs.virginia.edu/~robins/YouAndYourResearch.html",
+   "local": "sources/C_hamming_you_and_your_research.md"
+  },
+  {
+   "title": "Rota 1997, Ten Lessons (PDF, AMS Notices)",
+   "url": "https://www.ams.org/notices/199701/comm-rota.pdf",
+   "local": "sources/C_rota_ten_lessons.pdf"
+  },
+  {
+   "title": "Johnson, sieben Muster (AEI-Rezension)",
+   "url": "https://aei.org/commentary/whats-the-big-idea",
+   "local": "sources/C_johnson_seven_patterns.md"
+  },
+  {
+   "title": "Eno & Schmidt, Oblique Strategies (Liste und Begleittext)",
+   "url": "https://mattrickard.com/list-of-all-oblique-strategies",
+   "local": "sources/C_eno_oblique_strategies.md"
+  },
+  {
+   "title": "Sio & Ormerod 2009, Meta-Analyse (PDF)",
+   "url": "https://gwern.net/doc/psychology/writing/2009-sio.pdf",
+   "local": "sources/C_sio_ormerod_2009.pdf"
+  },
+  {
+   "title": "Oppezzo & Schwartz 2014 (PDF)",
+   "url": "https://aaalab.stanford.edu/assets/papers/2014/Give_your_ideas_some_legs.pdf",
+   "local": "sources/C_oppezzo_schwartz_2014.pdf"
+  },
+  {
+   "title": "Wagner et al. 2004, Nature (PDF)",
+   "url": "https://cogsci.ucsd.edu/~chiba/SleepInsightWagnerNature04.pdf",
+   "local": "sources/C_wagner_2004.pdf"
+  },
+  {
+   "title": "Lacaux et al. 2021, Science Advances (Pressemitteilung Inserm)",
+   "url": "https://presse.inserm.fr/en/does-falling-asleep-boost-creativity/60452",
+   "local": "sources/C_lacaux_2021_inserm.md"
+  },
+  {
+   "title": "Beaty & Silvia 2012 (PDF)",
+   "url": "https://beatylab.la.psu.edu/files/2020/08/2012_Beaty_PACA.pdf",
+   "local": "sources/C_beaty_silvia_2012.pdf"
+  },
+  {
+   "title": "Lucas & Nordgren 2015 (PDF)",
+   "url": "https://brianjlucas.com/uploads/1/8/5/6/18565392/lucas___nordgren_2015.pdf",
+   "local": "sources/C_lucas_nordgren_2015.pdf"
+  },
+  {
+   "title": "Simonton, Vorlesungsfolien zu wissenschaftlicher Kreativität (Hintergrund)",
+   "url": "https://simonton.faculty.ucdavis.edu/wp-content/uploads/sites/243/2015/08/ScientificCreativity.pdf",
+   "local": "sources/C_simonton_scientific_creativity.pdf"
+  },
+  {
+   "title": "Jung et al. 2015, Equal-Odds (PDF)",
+   "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00864/pdf",
+   "local": "sources/C_jung_equal_odds_2015.pdf"
+  },
+  {
+   "title": "Rietzschel, Nijstad & Stroebe 2010 (PDF)",
+   "url": "https://pure.rug.nl/ws/portalfiles/portal/156017323/The_selection_of_creative_ideas_after_individual_idea_generation_Choosing_between.pdf",
+   "local": "sources/C_rietzschel_2010.pdf"
+  },
+  {
+   "title": "Mueller, Melwani & Goncalo 2012 (PDF)",
+   "url": "https://harrt.ucla.edu/wp-content/uploads/2015/12/Bias-against-Creativity.pdf",
+   "local": "sources/C_mueller_2012.pdf"
+  },
+  {
+   "title": "Berg 2016 (PDF)",
+   "url": "https://justinmberg.com/wp-content/uploads/Berg_2016_ASQ.pdf",
+   "local": "sources/C_berg_2016.pdf"
+  },
+  {
+   "title": "Klein 2007, Premortem (PDF)",
+   "url": "http://userhome.brooklyn.cuny.edu/irudowsky/PM/articles/ProjectPreMortem.pdf",
+   "local": "sources/C_klein_premortem_2007.pdf"
+  },
+  {
+   "title": "Acar, Tarakci & van Knippenberg 2019 (PDF)",
+   "url": "https://openaccess.city.ac.uk/id/eprint/20459/1/Acar%2C%20Tarakci%20and%20van%20Knippenberg%20%28in%20press%29_Creativity%20and%20Innovation%20under%20Constraints.pdf",
+   "local": "sources/C_acar_2019.pdf"
+  },
+  {
+   "title": "Jia, Hirt & Karpen 2009 (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/an-easy-way-to-increase-c/",
+   "local": "sources/C_jia_hirt_karpen_2009_sciam.md"
+  },
+  {
+   "title": "Franke, Pötz & Schreier 2014 (PDF)",
+   "url": "https://research.wu.ac.at/ws/portalfiles/portal/19821929/Franke_Poetz_Schreier_2013_Integrating-problem-solvers-from-analogous-markets.pdf",
+   "local": "sources/C_franke_2014.pdf"
+  },
+  {
+   "title": "Scott, Leritz & Mumford 2004 (Zahlen via Birdi 2016, PDF)",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/97334/1/Birdi%20%282016%29%20Creativity%20Training%20Book%20Chapter.pdf",
+   "local": "sources/C_creativity_training_birdi_2016.pdf"
+  },
+  {
+   "title": "Nielsen et al. 2013, Links/Rechts-Mythos (PDF)",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0071275&type=printable",
+   "local": "sources/C_nielsen_2013.pdf"
+  },
+  {
+   "title": "Girotra, Meincke, Terwiesch & Ulrich 2023 (PDF)",
+   "url": "https://mackinstitute.wharton.upenn.edu/wp-content/uploads/2023/08/LLM-Ideas-Working-Paper.pdf",
+   "local": "sources/C_girotra_2023.pdf"
+  },
+  {
+   "title": "Si, Yang & Hashimoto 2024 (PDF)",
+   "url": "https://arxiv.org/pdf/2409.04109",
+   "local": "sources/C_si_2024.pdf"
+  },
+  {
+   "title": "Doshi & Hauser 2024 (PDF)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10195027/1/Generative%20AI%20enhances%20individual%20creativity%20but%20reduces%20the%20collective%20diversity%20of%20novel%20content.pdf",
+   "local": "sources/C_doshi_hauser_2024.pdf"
+  },
+  {
+   "title": "Meincke, Mollick & Terwiesch 2024 (PDF)",
+   "url": "https://arxiv.org/pdf/2402.01727",
+   "local": "sources/C_meincke_2024_prompting.pdf"
+  },
+  {
+   "title": "Boussioux et al. 2024, Organization Science (Abstract)",
+   "url": "https://econpapers.repec.org/RePEc:inm:ororsc:v:35:y:2024:i:5:p:1589-1607",
+   "local": "sources/C_boussioux_2024.md"
+  },
+  {
+   "title": "Deng, Brucks & Toubia 2026 (PDF)",
+   "url": "https://arxiv.org/pdf/2602.20408",
+   "local": "sources/C_llm_convergence_2026.pdf"
+  },
+  {
+   "title": "Terwiesch et al. 2026 (PDF)",
+   "url": "https://arxiv.org/pdf/2607.27553",
+   "local": "sources/C_terwiesch_2026_ai_diversity.pdf"
+  },
+  {
+   "title": "Hirota et al. 2026, ACL Industry (PDF)",
+   "url": "https://aclanthology.org/2026.acl-industry.61.pdf",
+   "local": "sources/C_expert_disagreement_judges_2026.pdf"
+  },
+  {
+   "title": "Kekulé-Traum, Einordnung (Linda Hall Library)",
+   "url": "https://lindahall.org/about/news/scientist-of-the-day/august-kekule",
+   "local": ""
+  },
+  {
+   "title": "Edison-Zitat (thomasedison.org)",
+   "url": "https://thomasedison.org/edison-quotes",
+   "local": ""
+  },
+  {
+   "title": "Kahneman & Lovallo 1993 / Tetlock 2015 (Außensicht)",
+   "url": "https://doi.org/10.1287/mnsc.39.1.17",
+   "local": ""
+  }
+ ]
+}

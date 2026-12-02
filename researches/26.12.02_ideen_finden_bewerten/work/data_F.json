@@ -1,0 +1,1525 @@
+{
+  "dossier": "F",
+  "methods": [
+    {
+      "id": "F01",
+      "name": "Problem zuerst: Nachfrage vor Idee",
+      "name_orig": "Demand Mining",
+      "who": "Sam Parr, Sara Blakely, Jason Fried",
+      "year": "2019 bis 2024",
+      "work": "My First Million, Episode 479; Stanford-Interview mit Sara Blakely; Rework",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Programm sammelt Beschwerden und Wünsche aus Reddit, X, Hacker News und App-Bewertungen, zählt gleiche Probleme und verknüpft sie mit den Schwächen der Marktführer.",
+      "summary": "Man beginnt nicht mit einer Produktidee, sondern mit einem konkreten Problem. Danach wird geprüft, wie viele Menschen es haben, ob sie zahlen können und wie man sie direkt erreicht.",
+      "steps": [
+        "Sammle konkrete Probleme, keine Produktideen, zum Beispiel Rückenschmerzen beim Sitzen oder die Steuererklärung für Athleten.",
+        "Zähle, wie viele Menschen dasselbe Problem haben, über Communities, Suchvolumen und Rezensionen.",
+        "Suche die Marktführer und lies ihre Jahresberichte: Wo wachsen sie, wo sind sie schwach?",
+        "Lies die 1- und 2-Sterne-Bewertungen der Marktführer; jede Beschwerde ist eine Lücke.",
+        "Prüfe, ob die Zielgruppe zahlen kann und ob du sie direkt erreichen kannst.",
+        "Baue die kleinste Version, die genau dieses Problem löst."
+      ],
+      "evidence": "Keine kontrollierte Studie zur Methode. CB Insights untersuchte 431 gescheiterte VC-Start-ups: 43 % scheiterten an fehlender Produkt-Markt-Passung, 29 % am Timing.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "The first thing is demand. So I'm constantly seeking out what problems people have.",
+        "de": "Das Erste ist die Nachfrage. Ich suche also ständig nach den Problemen, die Menschen haben.",
+        "where": "My First Million, Ep. 479 (sources/F_mfm_6step_ideas.md)"
+      },
+      "sources": [
+        {"title": "My First Million, 6-Step Process", "url": "https://podscripts.co/podcasts/my-first-million/my-6-step-process-to-find-1000000-business-ideas", "local": "sources/F_mfm_6step_ideas.md"},
+        {"title": "Sara Blakely, Stanford GSB", "url": "https://www.gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast", "local": "sources/F_blakely_stanford.md"},
+        {"title": "Jason Fried/DHH, Rework Quotes", "url": "https://blog.cliffano.com/2010/07/22/quotes-from-37signals-rework", "local": "sources/F_fried_rework_quotes.md"},
+        {"title": "CB Insights: Why Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/F_cbinsights_fail.md"}
+      ]
+    },
+    {
+      "id": "F02",
+      "name": "Der Alt-Neu-Raster mit vier Feldern",
+      "name_orig": "Idea Flux",
+      "who": "Shaan Puri mit Sam Parr, nach Sam Altman",
+      "year": "2020",
+      "work": "My First Million, Ep. 80: The Guide on Generating Startup Ideas",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Programm erkennt neue Begriffe, Trends und Patente in sozialen Medien; die Einordnung, ob es echter Wandel oder nur Hype ist, braucht Mensch und Marktdaten.",
+      "summary": "Ein Raster aus altem und neuem Problem mal alter und neuer Lösung zeigt, wo ein Wandel gerade neue Nachfrage erzeugt. Gesucht wird der Wandel, nicht die Idee.",
+      "steps": [
+        "Zeichne ein Raster mit zwei Achsen: altes Problem und neues Problem, alte Lösung und neue Lösung.",
+        "Suche tektonische Verschiebungen, also Technologie oder Verhalten, das sich gerade ändert, etwa KI, Remote-Arbeit oder Alterung.",
+        "Frage: Welches alte Problem kann jetzt zum ersten Mal gelöst werden?",
+        "Frage: Welches neue Problem entsteht durch diesen Wandel?",
+        "Prüfe, ob die neue Lösung 10-mal besser ist und nicht nur 10 % besser.",
+        "Reserviere jede Woche eine Stunde für Gespräche mit Menschen, die direkt an der Technikfront arbeiten."
+      ],
+      "evidence": "Keine Studie bekannt. Das Muster erklärt aber, warum die Frage Warum jetzt? in fast jedem Pitch die erste Frage ist.",
+      "strength": "praxis",
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "Shaan Puri, Guide to Generating Startup Ideas", "url": "https://www.myfirstmillion.org/episodes/80-the-guide-on-generating-startup-ideas", "local": "sources/F_shaan_idea_guide.md"}
+      ]
+    },
+    {
+      "id": "F03",
+      "name": "Nischen-Mining: vom großen Markt in die Lücke",
+      "name_orig": "",
+      "who": "Greg Isenberg, Alex Hormozi, Dan Koe",
+      "year": "2023 bis 2025",
+      "work": "Newsletter, Blog und Podcasts der drei",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Programm clustert Nischen aus Subreddits, Etsy-Suchen und YouTube-Kommentaren und gleicht sie mit den großen Anbietern ab.",
+      "summary": "Man sucht einen großen, bewiesenen Markt und darin eine Gruppe, die der Große nicht bedient. Für genau diese Gruppe baut man ein passendes Angebot.",
+      "steps": [
+        "Finde ein Geschäft mit 10 Mio. $ oder mehr Umsatz pro Jahr.",
+        "Suche darin eine Untergruppe, die der Große nicht bedient, weil sie zu klein, zu speziell oder zu unbequem ist.",
+        "Prüfe die Untergruppe in Reddit, YouTube, TikTok, Etsy und mit GummySearch.",
+        "Baue für genau diese Gruppe ein Angebot, das ihre Sprache spricht.",
+        "Bleibe klein genug für eine monopolartige Stellung und groß genug für 5.000 € pro Monat.",
+        "Erweitere erst, wenn die Nische gewonnen ist."
+      ],
+      "evidence": "Keine Studie bekannt.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "In 2024, execution is worthless. Ideas are everything.",
+        "de": "2024 ist Ausführung wertlos. Ideen sind alles.",
+        "where": "sources/F_isenberg_ideas.md (bewusst zugespitzt)"
+      },
+      "sources": [
+        {"title": "Greg Isenberg, Why Ideas Matter", "url": "https://www.gregisenberg.com/blog/why-ideas-matter-more-than-ever", "local": "sources/F_isenberg_ideas.md"},
+        {"title": "Hormozi, $100M Offers Summary", "url": "https://thepowermoves.com/100-million-offers-summary-review", "local": "sources/F_hormozi_offers.md"},
+        {"title": "Dan Koe, One-Person Business", "url": "https://letters.thedankoe.com/p/how-id-build-a-one-person-business", "local": "sources/F_koe_one_person.md"}
+      ]
+    },
+    {
+      "id": "F04",
+      "name": "Kopieren, lokalisieren, verbessern",
+      "name_orig": "",
+      "who": "Sam Walton, Ray Kroc, Samwer-Brüder, Andrew Wilkinson",
+      "year": "1955 bis 2024",
+      "work": "Made in America; McDonald's-Geschichte; Rocket-Internet-Analysen; Tiny",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "ja",
+      "auto_how": "Ein Programm erkennt erfolgreiche Geschäftsmodelle aus anderen Ländern über App-Rankings, Filialzahlen und Finanzdaten und vergleicht sie mit dem eigenen Markt.",
+      "summary": "Man nimmt ein Geschäft, das nachweislich Geld verdient, bringt es in einen neuen Markt und verbessert genau eine Sache. Das Risiko kein Markt ist damit schon widerlegt.",
+      "steps": [
+        "Suche ein Geschäft, das nachweislich Geld verdient, erkennbar an Umsatz, Filialen oder Investoren.",
+        "Prüfe, warum es in deinem Markt noch nicht funktioniert, etwa wegen Sprache, Logistik, Regulierung oder Kultur.",
+        "Kopiere das Modell, nicht die Marke.",
+        "Verbessere genau eine Sache: Preis, Service, Lieferzeit oder Sortiment.",
+        "Teste in einer Stadt oder einem Segment.",
+        "Skaliere erst nach dem ersten profitablen Standort."
+      ],
+      "evidence": "Kroc kaufte 1961 die Rechte für 2,7 Mio. $ und machte daraus 1983 8 Mrd. $ Systemumsatz. Gegenbeleg: Rocket scheiterte mit dem Airbnb-Klon, weil Marke und Community fehlten.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Most everything I've done I've copied from someone else.",
+        "de": "Fast alles, was ich getan habe, habe ich von jemand anderem kopiert.",
+        "where": "Sam Walton, Made in America (1992), via Business Insider (sources/F_walton_copy2.md)"
+      },
+      "sources": [
+        {"title": "Sam Walton Copying (Business Insider)", "url": "https://www.businessinsider.com/wal-mart-strategy-of-copying-rivals-2015-6", "local": "sources/F_walton_copy2.md"},
+        {"title": "Ray Kroc (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ray_Kroc", "local": "sources/F_kroc_wiki.md"},
+        {"title": "Rocket Internet (The Hustle)", "url": "https://thehustle.co/rocket-internet-like-work-startup-clone-factory", "local": "sources/F_samwer_rocket.md"},
+        {"title": "Andrew Wilkinson, What is Tiny", "url": "https://www.neverenough.com/what-is-tiny", "local": "sources/F_wilkinson_tiny.md"}
+      ]
+    },
+    {
+      "id": "F05",
+      "name": "Kombinatorische Erfindung mit Zufallswörtern",
+      "name_orig": "",
+      "who": "Masayoshi Son",
+      "year": "um 1979 bis 1981",
+      "work": "HBR-Interview 1992; Biografie Aiming High",
+      "phase": "finden",
+      "kind": "kombinieren",
+      "auto": "ja",
+      "auto_how": "Ein Programm zieht zufällige Wörter, Branchen und Technologien und bewertet jede Kombination sofort nach festen Kriterien.",
+      "summary": "Zufällige Nomen werden zu neuen Produktideen kombiniert. Eine harte Bewertung danach trennt brauchbare Ideen von Unsinn.",
+      "steps": [
+        "Schreibe 300 konkrete Nomen auf Karten, zum Beispiel Mandarine, Nagel oder Speicher.",
+        "Ziehe drei Karten zufällig.",
+        "Erzwinge eine Verbindung: Welches Produkt entsteht aus diesen drei Dingen?",
+        "Bewerte jede Kombination: neu, groß, passt zu mir, wächst der Markt?",
+        "Reduziere auf die besten 40 Ideen.",
+        "Prüfe die besten 40 gegen 25 Kriterien, etwa Leidenschaft, Einzigartigkeit, Nummer 1 in 10 Jahren und wachsende Branche."
+      ],
+      "evidence": "Belegt sind laut HBR-Interview 40 Geschäftsideen und 25 Erfolgskriterien; die Biografie nennt 300 Karten und ein Bewertungsraster mit 40 Elementen. Die oft genannte Zahl 250 Erfindungen ist schwach belegt.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "For me, thinking of new businesses is like inventing new products.",
+        "de": "Für mich ist das Denken über neue Geschäfte wie das Erfinden neuer Produkte.",
+        "where": "HBR-Interview mit Alan M. Webber, Jan./Feb. 1992 (sources/F_son_250_inventions.md)"
+      },
+      "sources": [
+        {"title": "Masayoshi Son, HBR 1992", "url": "https://attachments.are.na/3622766/09e8951a25cd29515bd6d6029817aa9b.pdf", "local": "sources/F_son_250_inventions.md"},
+        {"title": "Masayoshi Son, Aiming High Notes", "url": "http://manassaloi.com/booksummaries/2025/07/25/aiming-high-atsuo.html", "local": "sources/F_son_aiming_high.md"}
+      ]
+    },
+    {
+      "id": "F06",
+      "name": "First Principles: bis zu den Grundwahrheiten",
+      "name_orig": "First Principles",
+      "who": "Elon Musk, populär gemacht; Idee von Aristoteles",
+      "year": "2012 und 2013",
+      "work": "Interviews und TED-Talk 2013",
+      "phase": "finden",
+      "kind": "rechnen",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Kostenstrukturen und Materialpreise vergleichen; die physikalische Urteilsfähigkeit bleibt beim Menschen.",
+      "summary": "Ein Problem wird in physikalische oder ökonomische Grundgrößen zerlegt und von dort neu aufgebaut. Bestehende Preise gelten nicht als Wahrheit.",
+      "steps": [
+        "Zerlege das Problem in Grundgrößen: Material, Energie, Zeit und Arbeit.",
+        "Frage bei jedem Preis: Woraus besteht das Ding wirklich?",
+        "Suche den Marktpreis der Einzelteile.",
+        "Baue von dort neu auf, statt so zu kalkulieren wie alle anderen.",
+        "Prüfe jede Annahme gegen Messdaten.",
+        "Erst dann plane das Produkt."
+      ],
+      "evidence": "Keine kontrollierte Studie, Einzelfall. Musks Batterie-Beispiel: Statt den Marktpreis zu akzeptieren, zerlegte er ihn in Kobalt, Nickel, Aluminium, Kohlenstoff und Polymer und fragte nach dem Börsenwert.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "Boil things down to their fundamental truths and reason up from there, as opposed to reasoning by analogy.",
+        "de": "Koche die Dinge auf ihre Grundwahrheiten herunter und schließe von dort nach oben, statt per Analogie zu denken.",
+        "where": "TED 2013, zitiert nach CNBC (sources/F_musk_first_principles.md)"
+      },
+      "sources": [
+        {"title": "Musk, First Principles (CNBC)", "url": "https://www.cnbc.com/make-it/2020/02/28/billionaire-elon-musk-this-is-a-powerful-way-of-thinking-but-hard-to-do-how-it-works.html", "local": "sources/F_musk_first_principles.md"}
+      ]
+    },
+    {
+      "id": "F07",
+      "name": "Working Backwards: PR/FAQ und Regret Minimization",
+      "name_orig": "Working Backwards",
+      "who": "Jeff Bezos und Amazon",
+      "year": "2004 bis 2018",
+      "work": "Aktionärsbrief 2016; Working Backwards (Bryar/Carr 2021)",
+      "phase": "bewerten",
+      "kind": "kopf",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann aus einer Problem-Hypothese eine Pressemitteilung und eine FAQ erzeugen und TAM, Wettbewerber sowie Zahlungsbereitschaft dazuliefern.",
+      "summary": "Vor dem Bau wird eine fiktive Pressemitteilung mit FAQ geschrieben. Das Dokument ist ein Filter: Es zwingt zu Konkretion, bevor Geld verbrannt wird.",
+      "steps": [
+        "Schreibe eine fiktive Pressemitteilung: Was ist das Produkt, für wen, welches Problem, warum jetzt?",
+        "Schreibe eine FAQ zu Preis, Größe, Risiken und Alternativen.",
+        "Verteile das Dokument vor dem Bau; es muss ohne dich verständlich sein.",
+        "Streiche jede Idee, die keine klare, große Kundengruppe und einen echten Vorteil zeigt.",
+        "Baue erst, wenn die Fragen beantwortet sind.",
+        "Bei Lebensentscheidungen frage: Werde ich es mit 80 bereuen, es nicht versucht zu haben?"
+      ],
+      "evidence": "Keine Studie, Amazon-Praxis. Bezos sagte, Ideen seien billig und er habe zehn davon unter der Dusche.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Stop pitching me on ideas. Ideas are cheap. I had ten of them in the shower this morning!",
+        "de": "Hör auf, mir Ideen zu verkaufen. Ideen sind billig. Ich hatte heute Morgen zehn davon unter der Dusche.",
+        "where": "Bill Carr, Working Backwards (sources/F_bezos_ideas_cheap.md)"
+      },
+      "sources": [
+        {"title": "Bezos: Ideas are cheap (Working Backwards)", "url": "https://workingbackwards.com/blog/how-the-pr-faq-process-filters-the-best-product-ideas", "local": "sources/F_bezos_ideas_cheap.md"},
+        {"title": "Bezos, 2016 Letter to Shareholders", "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders", "local": "sources/F_bezos_day1_2016.md"},
+        {"title": "Sahil Bloom, Framework Handbook", "url": "https://sahilbloom.substack.com/p/the-framework-handbook", "local": "sources/F_bloom_frameworks.md"}
+      ]
+    },
+    {
+      "id": "F08",
+      "name": "Connecting the Dots: Erfahrungen verbinden",
+      "name_orig": "Connecting the Dots",
+      "who": "Steve Jobs",
+      "year": "1996 und 2005",
+      "work": "Wired-Interview 1996; Stanford-Rede 2005",
+      "phase": "finden",
+      "kind": "kombinieren",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Konzepte aus verschiedenen Branchen kombinieren und Analogien vorschlagen; echte Erfahrung fehlt ihm.",
+      "summary": "Kreativität entsteht aus dem Verbinden unterschiedlicher Erfahrungen. Man sammelt breit und sucht den Zusammenhang, den andere übersehen.",
+      "steps": [
+        "Sammle bewusst unterschiedliche Erfahrungen in Handwerk, Kunst, Technik und Vertrieb.",
+        "Frage bei jedem neuen Produkt: Welche zwei alten Dinge lassen sich verbinden?",
+        "Suche nach dem offensichtlichen Zusammenhang, den andere übersehen.",
+        "Vertraue zunächst dem Bauch und prüfe später mit Nutzern.",
+        "Halte die Verbindung so einfach, dass ein Satz sie erklärt."
+      ],
+      "evidence": "Einzelfall, keine Studie. Jobs' Kalligrafie-Kurs wurde später zur Typografie des Mac.",
+      "strength": "einzelfall",
+      "quote": {
+        "orig": "Creativity is just connecting things.",
+        "de": "Kreativität ist einfach das Verbinden von Dingen.",
+        "where": "Wired, 1. Feb. 1996 (sources/F_jobs_wired_1996.md)"
+      },
+      "sources": [
+        {"title": "Jobs, Wired 1996", "url": "https://www.wired.com/1996/02/jobs-2/", "local": "sources/F_jobs_wired_1996.md"},
+        {"title": "Jobs, Stanford Commencement 2005", "url": "https://news.stanford.edu/2005/06/14/jobs-061505/", "local": "sources/F_jobs_stanford_rev.md"}
+      ]
+    },
+    {
+      "id": "F09",
+      "name": "Inversion, Denkgitter und Kreis der Kompetenz",
+      "name_orig": "Inversion, Latticework, Circle of Competence",
+      "who": "Charlie Munger, Warren Buffett",
+      "year": "1994 bis 2005",
+      "work": "A Lesson on Elementary Worldly Wisdom; Berkshire-Jahresversammlungen",
+      "phase": "bewerten",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Checklisten und Gegenargumente liefern; die ehrliche Selbsteinschätzung, ob man etwas wirklich versteht, bleibt menschlich.",
+      "summary": "Statt nach dem Erfolg fragt man nach dem sicheren Scheitern. Ideen werden gegen viele Denkmodelle geprüft und nur innerhalb des eigenen Könnens akzeptiert.",
+      "steps": [
+        "Frage nicht, wie das ein Erfolg wird, sondern wie es sicher scheitern würde.",
+        "Sammle Denkmodelle aus vielen Fächern: Physik, Biologie, Psychologie und Ökonomie.",
+        "Prüfe eine Idee gegen mehrere Modelle und nicht gegen eines.",
+        "Bestimme deinen Kreis der Kompetenz: Was verstehst du wirklich?",
+        "Lehne alles außerhalb dieses Kreises ab, auch wenn es verlockend ist.",
+        "Suche den Fehler, den du am wenigsten sehen willst."
+      ],
+      "evidence": "Keine Studie; die langfristige Rendite von Berkshire dient als Einzelfall.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "If the facts don't hang together on a latticework of theory, you don't have them in a usable form.",
+        "de": "Wenn die Fakten nicht an einem Gitterwerk von Theorie hängen, hast du sie nicht in brauchbarer Form.",
+        "where": "A Lesson on Elementary Worldly Wisdom, USC 1994 (sources/F_munger_worldly_wisdom.md)"
+      },
+      "sources": [
+        {"title": "Munger, A Lesson on Elementary Worldly Wisdom", "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/", "local": "sources/F_munger_worldly_wisdom.md"},
+        {"title": "Buffett, Circle of Competence (CNBC)", "url": "https://www.cnbc.com/2019/02/25/warren-buffett-this-is-the-most-important-thing-when-investing.html", "local": "sources/F_buffett_circle.md"},
+        {"title": "Munger, Inversion", "url": "https://fs.blog/2018/06/inversion/", "local": "sources/F_munger_inversion.md"}
+      ]
+    },
+    {
+      "id": "F10",
+      "name": "Ideen-Meritokratie nach Glaubwürdigkeit",
+      "name_orig": "Believability-Weighted Idea Meritocracy",
+      "who": "Ray Dalio",
+      "year": "2017",
+      "work": "Principles",
+      "phase": "entscheiden",
+      "kind": "kopf",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann Quellen, Trefferquoten und Argumente gewichten; die Glaubwürdigkeit selbst kann dabei falsch gemessen werden.",
+      "summary": "Meinungen werden nicht nach Rang oder Mehrheit gewichtet, sondern nach der Trefferquote der Person in diesem Feld. Die Entscheidung wird begründet und später geprüft.",
+      "steps": [
+        "Sammle unabhängige Meinungen, nicht nur Zustimmung.",
+        "Bewerte jede Person nach ihrer Trefferquote in diesem Feld.",
+        "Lass die Glaubwürdigen ihre Argumente austauschen, nicht ihre Titel.",
+        "Entscheide gewichtet, nicht per Mehrheit und nicht per Chef.",
+        "Schreibe die Entscheidung und die Gründe auf.",
+        "Prüfe später, ob die Prognose stimmte."
+      ],
+      "evidence": "Keine unabhängige Studie; Bridgewater dient als Einzelfall. Dalio nennt es das beste Entscheidungssystem, das er kennt.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "A believability-weighted idea meritocracy is the best system for making effective decisions.",
+        "de": "Eine glaubwürdigkeitsgewichtete Ideen-Meritokratie ist das beste System für wirksame Entscheidungen.",
+        "where": "Principles (sources/F_dalio_believability.md)"
+      },
+      "sources": [
+        {"title": "Dalio, Believability-Weighted Idea Meritocracy", "url": "https://www.principles.com/principles/63fd198e-0b49-4fa9-9571-86b096a7c846", "local": "sources/F_dalio_believability.md"}
+      ]
+    },
+    {
+      "id": "F11",
+      "name": "Monopol und Geheimnis",
+      "name_orig": "",
+      "who": "Peter Thiel",
+      "year": "2014",
+      "work": "Zero to One; Competition Is for Losers (WSJ)",
+      "phase": "bewerten",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Programm kann Wettbewerbsdichte und Differenzierung messen; ein echtes Geheimnis findet kein Crawler.",
+      "summary": "Dauerhafter Gewinn entsteht nur dort, wo ein Unternehmen etwas kann, das andere nicht können. Man sucht eine kleine Wahrheit und einen kleinen Markt, den man dominiert.",
+      "steps": [
+        "Frage: Welche wichtige Wahrheit glauben nur wenige Menschen?",
+        "Suche einen kleinen Markt, den du dominieren kannst.",
+        "Prüfe, ob dein Produkt 10-mal besser ist und nicht nur 10 % besser.",
+        "Baue einen Burggraben: Netzwerkeffekt, Skaleneffekt, Marke oder Technologie.",
+        "Starte klein, monopolisiere und expandiere dann.",
+        "Meide Märkte mit vollkommenem Wettbewerb."
+      ],
+      "evidence": "Ökonomische Theorie; Google als Beispiel mit 68 % Suchmarktanteil 2014.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Every business is successful exactly to the extent that it does something others cannot.",
+        "de": "Jedes Geschäft ist genau in dem Maß erfolgreich, in dem es etwas tut, das andere nicht können.",
+        "where": "Competition Is for Losers, WSJ 2014 (sources/F_thiel_competition.md)"
+      },
+      "sources": [
+        {"title": "Thiel, Competition Is for Losers", "url": "https://www.wsj.com/articles/peter-thiel-competition-is-for-losers-1410535536", "local": "sources/F_thiel_competition.md"}
+      ]
+    },
+    {
+      "id": "F12",
+      "name": "1.000 wahre Fans",
+      "name_orig": "1,000 True Fans",
+      "who": "Kevin Kelly",
+      "year": "2008",
+      "work": "Essay 1,000 True Fans",
+      "phase": "bewerten",
+      "kind": "rechnen",
+      "auto": "teilweise",
+      "auto_how": "Ein Programm kann Nischen-Communities finden; Beziehungen aufbauen muss der Mensch.",
+      "summary": "Statt einer Million Follower reichen 1.000 Menschen, die fast alles kaufen. Bei 100 $ Gewinn pro Fan und Jahr ergibt das 100.000 $ pro Jahr.",
+      "steps": [
+        "Definiere wahren Fan: kauft fast alles, zahlt direkt, kommt wieder.",
+        "Sorge für direkten Kontakt über E-Mail, Community oder eigene Seite, ohne Plattform dazwischen.",
+        "Verdiene im Schnitt 100 $ pro Fan und Jahr.",
+        "Rechne: 1.000 mal 100 $ ergibt 100.000 $ pro Jahr.",
+        "Gewinne pro Tag einen Fan; in wenigen Jahren bist du am Ziel.",
+        "Behandle bestehende Fans besser, als neuen hinterherzujagen."
+      ],
+      "evidence": "Modellrechnung, keine Studie. Godin sagt dasselbe mit otaku: eine kleine, besessene Gruppe reicht.",
+      "strength": "praxis",
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "Kevin Kelly, 1,000 True Fans", "url": "https://kk.org/thetechnium/1000-true-fans/", "local": "sources/F_kelly_1000_true_fans.md"}
+      ]
+    },
+    {
+      "id": "F13",
+      "name": "Value Equation und unwiderstehliches Angebot",
+      "name_orig": "Grand Slam Offer",
+      "who": "Alex Hormozi",
+      "year": "2021",
+      "work": "$100M Offers",
+      "phase": "bewerten",
+      "kind": "rechnen",
+      "auto": "ja",
+      "auto_how": "Ein Agent kann Angebote nach der Formel bewerten und Varianten erzeugen; echte Garantien und Lieferung bleiben menschlich.",
+      "summary": "Der Wert eines Angebots steigt mit dem Traumergebnis und der gefühlten Erfolgswahrscheinlichkeit. Er sinkt mit der Zeit bis zum Ergebnis und dem Aufwand für den Kunden.",
+      "steps": [
+        "Wähle einen Markt mit großem Schmerz, Kaufkraft, guter Erreichbarkeit und Wachstum.",
+        "Formuliere das Traumergebnis in der Sprache des Kunden.",
+        "Erhöhe die gefühlte Erfolgswahrscheinlichkeit durch Garantie, Beweise und Referenzen.",
+        "Verkürze die Zeit bis zum Ergebnis.",
+        "Senke den Aufwand für den Kunden.",
+        "Paketiere alles zu einem Angebot, das abzulehnen dumm wäre."
+      ],
+      "evidence": "Keine Studie; Hormozis Portfolio mit 250 Mio. $ und mehr Jahresumsatz und ein Exit von 46,2 Mio. $ dienen als Einzelfall.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Starving Crowd (market) > Offer Strength > Persuasion Skills.",
+        "de": "Hungrige Menge (Markt) > Stärke des Angebots > Überzeugungskraft.",
+        "where": "$100M Offers (2021) (sources/F_hormozi_offers.md)"
+      },
+      "sources": [
+        {"title": "Hormozi, $100M Offers Summary", "url": "https://thepowermoves.com/100-million-offers-summary-review", "local": "sources/F_hormozi_offers.md"},
+        {"title": "Hormozi, CAA Speaker Bio", "url": "https://www.caa.com/caaspeakers/alex-hormozi/", "local": "sources/F_hormozi_caa.md"}
+      ]
+    },
+    {
+      "id": "F14",
+      "name": "Oversubscribed: Nachfrage vor Kapazität",
+      "name_orig": "Oversubscribed",
+      "who": "Daniel Priestley",
+      "year": "2015",
+      "work": "Oversubscribed",
+      "phase": "bewerten",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Wartelisten, Kampagnen und Kapazität verwalten; die Knappheit muss echt bleiben.",
+      "summary": "Erst wird die eigene Kapazität festgelegt, dann eine Kampagne mit Frist gestartet. Veröffentlicht wird erst, wenn mehr Nachfrage da ist als Plätze.",
+      "steps": [
+        "Bestimme deine Kapazität: Wie viele Kunden kannst du wirklich bedienen?",
+        "Wähle die vier Treiber: Innovation, Beziehung, Bequemlichkeit oder Preis.",
+        "Baue eine Kampagne mit Startdatum und klarer Frist.",
+        "Veröffentliche erst, wenn die Nachfrage die Plätze übersteigt.",
+        "Liefere außergewöhnlich gut.",
+        "Feiere, lerne, erhöhe den Preis und wiederhole."
+      ],
+      "evidence": "Keine Studie. Belegt ist nur die Praktiker-Regel: Knappheit erzeugt Dringlichkeit, Übernachfrage gilt als Qualitätsbeweis.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Demand and Supply Set the Price",
+        "de": "Nachfrage und Angebot bestimmen den Preis.",
+        "where": "Oversubscribed (sources/F_priestley_summary.md)"
+      },
+      "sources": [
+        {"title": "Daniel Priestley, Oversubscribed Summary", "url": "https://www.charellegriffith.com/oversubscribed-daniel-priestley-book-summary-review", "local": "sources/F_priestley_summary.md"},
+        {"title": "Daniel Priestley, Oversubscribed Book", "url": "https://danielpriestley.com/oversubscribed-book", "local": "sources/F_priestley_oversubscribed.md"}
+      ]
+    },
+    {
+      "id": "F15",
+      "name": "Kaufen statt gründen",
+      "name_orig": "",
+      "who": "Codie Sanchez, Andrew Wilkinson, Warren Buffett",
+      "year": "2006 bis 2024",
+      "work": "Main Street Millionaire; Tiny; Berkshire-Briefe",
+      "phase": "finden",
+      "kind": "daten",
+      "auto": "teilweise",
+      "auto_how": "Ein Programm kann Insolvenzen, Nachfolgebörsen und Firmendaten durchsuchen; Verhandlung und Menschenführung nicht.",
+      "summary": "Man kauft eine langweilige, profitable Firma mit vorhandenem Cashflow. Markt, Kunde und Team existieren schon, das Risiko ist kleiner als bei einer Neugründung.",
+      "steps": [
+        "Suche langweilige, profitable Firmen in Sanitär, Reinigung, Elektrik oder Bau.",
+        "Finde motivierte Verkäufer, etwa wegen Alter, Krankheit, Nachfolge oder Finanznot.",
+        "Baue zuerst eine Beziehung, dann ein Angebot.",
+        "Prüfe Zahlen, Kundenkonzentration, Verträge und Personal.",
+        "Finanziere möglichst aus dem Cashflow, über Verkäuferdarlehen oder Earn-out.",
+        "Behalte das Team und tausche nur, was wirklich kaputt ist."
+      ],
+      "evidence": "Sanchez' Firma ist neunstellig und hält 30 und mehr Beteiligungen. Wilkinson: Tiny kauft Firmen mit mindestens 1 Mio. $ Jahresgewinn und hält sie dauerhaft.",
+      "strength": "praxis",
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "Codie Sanchez, Main Street Millionaire Summary", "url": "https://www.shortform.com/summary/main-street-millionaire-summary-codie-sanchez", "local": "sources/F_sanchez_summary.md"},
+        {"title": "Andrew Wilkinson, What is Tiny", "url": "https://www.neverenough.com/what-is-tiny", "local": "sources/F_wilkinson_tiny.md"},
+        {"title": "Codie Sanchez, Books", "url": "https://codiesanchez.com/book", "local": "sources/F_sanchez_book.md"}
+      ]
+    },
+    {
+      "id": "F16",
+      "name": "Ein-Personen-Business und sich selbst zum Produkt machen",
+      "name_orig": "productize yourself",
+      "who": "Naval Ravikant, Dan Koe, Justin Welsh, Sahil Bloom",
+      "year": "2018 bis 2026",
+      "work": "How to Get Rich; The Koe Letter; Essays von Welsh; Framework Handbook",
+      "phase": "finden",
+      "kind": "kopf",
+      "auto": "ja",
+      "auto_how": "Probleme finden, Inhalte erzeugen und Produkte bauen lassen sich automatisieren; die Glaubwürdigkeit der Person bleibt der Engpass.",
+      "summary": "Man verpackt eigenes Spezialwissen in kleine Produkte und verkauft sie an die eigene Community. Code und Medien skalieren ohne Mitarbeiter.",
+      "steps": [
+        "Finde spezifisches Wissen, das nur du so hast, aus Erfahrung und Leidenschaft.",
+        "Dokumentiere, wie du ein Problem für dich gelöst hast.",
+        "Baue eine öffentliche Lerngeschichte über Newsletter, Video oder Posts.",
+        "Verpacke die Lösung in ein kleines Produkt: Kurs, Vorlage oder Beratung.",
+        "Nutze Code und Medien als Hebel, weil sie ohne Mitarbeiter skalieren.",
+        "Verkaufe an die eigene Community und nicht über kalte Werbung."
+      ],
+      "evidence": "Einzelfälle, keine Stichprobe: Welsh 10 Mio. $ Gesamtumsatz, Koe 5 Mio. $ Umsatz 2024 bei 98 % Marge, Bloom 800.000 und mehr Abonnenten.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "Wealth is assets that earn while you sleep.",
+        "de": "Vermögen sind Werte, die verdienen, während du schläfst.",
+        "where": "How to Get Rich (sources/F_naval_how_to_get_rich.md)"
+      },
+      "sources": [
+        {"title": "Naval, How to Get Rich", "url": "https://nav.al/rich", "local": "sources/F_naval_how_to_get_rich.md"},
+        {"title": "Dan Koe, One-Person Business", "url": "https://letters.thedankoe.com/p/how-id-build-a-one-person-business", "local": "sources/F_koe_one_person.md"},
+        {"title": "Justin Welsh, 2 Favorite Ways", "url": "https://www.justinwelsh.me/essays/my-2-favorite-ways-to-start-a-side-business", "local": "sources/F_welsh_side_business.md"},
+        {"title": "Sahil Bloom, About", "url": "https://sahilbloom.com/about", "local": "sources/F_bloom_about.md"}
+      ]
+    },
+    {
+      "id": "F17",
+      "name": "Fear-Setting: die Angst zu Ende denken",
+      "name_orig": "Fear-Setting",
+      "who": "Tim Ferriss",
+      "year": "2017 populär, Buch 2007",
+      "work": "The 4-Hour Workweek; CNBC-Beitrag 2019",
+      "phase": "entscheiden",
+      "kind": "kopf",
+      "auto": "teilweise",
+      "auto_how": "Ein Agent kann Szenarien und Reparaturpläne strukturieren; die emotionale Bewertung bleibt menschlich.",
+      "summary": "Man schreibt die schlimmsten Folgen einer Entscheidung auf, dazu Vorbeugung und Reparatur. Danach vergleicht man den erwarteten Schaden mit dem Gewinn.",
+      "steps": [
+        "Schreibe auf: Was wäre, wenn ich das tue?",
+        "Lege drei Spalten an: definieren, verhindern, reparieren.",
+        "Definiere die schlimmsten Folgen so konkret wie möglich und frage dann: na und?",
+        "Schreibe Maßnahmen auf, die die Wahrscheinlichkeit senken.",
+        "Schreibe auf, wie du den Schaden reparierst, wenn es schiefgeht.",
+        "Vergleiche den erwarteten Schaden mit dem erwarteten Gewinn."
+      ],
+      "evidence": "Keine Studie; Ferriss' eigener Fall dient als Beleg.",
+      "strength": "praxis",
+      "quote": {
+        "orig": "This will generally take at least a half hour and it will be the best time perhaps you've ever spent.",
+        "de": "Das dauert mindestens eine halbe Stunde und ist vielleicht die beste Zeit, die du je investiert hast.",
+        "where": "CNBC, 14. Feb. 2019 (sources/F_ferriss_fear.md)"
+      },
+      "sources": [
+        {"title": "Tim Ferriss, Fear-Setting (CNBC)", "url": "https://www.cnbc.com/2019/02/14/tim-ferriss-says-this-3-step-exercise-can-help-you-overcome-your-fears.html", "local": "sources/F_ferriss_fear.md"}
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": "F-P01",
+      "name": "Sam Parr",
+      "role": "Mitgründer von The Hustle, Co-Host von My First Million",
+      "success": "The Hustle wurde 2021 von HubSpot übernommen; Axios nannte eine Bewertung von rund 27 Mio. $, der Newsletter hatte 1,5 Mio. Abonnenten.",
+      "method": "Er sammelt Probleme über sechs Schritte: Nachfrage, Zahl der Betroffenen, Marktführer, deren Schwächen, funktionierende Geschäftsmodelle und ungelöste Probleme. Er liest Jahresberichte und sucht die eine Zeile über einen wachsenden Trend, dann prüft er Traffic und harte Zahlen.",
+      "publications": [
+        {"title": "My First Million (Podcast)", "year": "seit 2019", "url": ""},
+        {"title": "My 6-Step Process to Find $1,000,000 Business Ideas (Ep. 479)", "year": "", "url": ""},
+        {"title": "Ideation Bootcamp (Kurs)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "I'm constantly seeking out what problems people have.",
+        "de": "Ich suche ständig nach den Problemen, die Menschen haben.",
+        "where": "Ep. 479 (sources/F_mfm_6step_ideas.md)"
+      },
+      "sources": [
+        {"title": "My First Million, 6-Step Process", "url": "https://podscripts.co/podcasts/my-first-million/my-6-step-process-to-find-1000000-business-ideas", "local": "sources/F_mfm_6step_ideas.md"},
+        {"title": "The Hustle/HubSpot Deal (TechCrunch)", "url": "https://techcrunch.com/2021/02/04/hubspot-acquires-media-startup-the-hustle", "local": "sources/F_parr_hustle.md"}
+      ]
+    },
+    {
+      "id": "F-P02",
+      "name": "Shaan Puri",
+      "role": "Unternehmer, Co-Host von My First Million",
+      "success": "Verkaufte Bebo, 2013 für 1 Mio. $ gekauft, 2019 an Twitch und Amazon für bis zu 25 Mio. $.",
+      "method": "Er nutzt ein Raster aus altem und neuem Problem mal alter und neuer Lösung. Dazu kommen eine wöchentliche Stunde mit Menschen an der Technikfront und tektonische Verschiebungen als Ausgangspunkt. Ideen werden billig getestet, nicht monatelang modelliert.",
+      "publications": [
+        {"title": "My First Million (Podcast)", "year": "", "url": ""},
+        {"title": "The Guide on Generating Startup Ideas (Ep. 80)", "year": "", "url": ""},
+        {"title": "Shamelessly Cloning (Essay)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "Humans are surprisingly bad at copying successful ideas.",
+        "de": "Menschen sind überraschend schlecht darin, erfolgreiche Ideen zu kopieren.",
+        "where": "Shamelessly Cloning (sources/F_shaan_cloning.md)"
+      },
+      "sources": [
+        {"title": "Shaan Puri, Guide to Generating Startup Ideas", "url": "https://www.myfirstmillion.org/episodes/80-the-guide-on-generating-startup-ideas", "local": "sources/F_shaan_idea_guide.md"},
+        {"title": "Shaan Puri, Shamelessly Cloning", "url": "https://shaanpuri.com/essays/shamelessly-cloning", "local": "sources/F_shaan_cloning.md"},
+        {"title": "Twitch/Bebo Deal (TechCrunch)", "url": "https://techcrunch.com/2019/06/18/amazon-twitch-bebo-esports", "local": "sources/F_puri_bebo.md"}
+      ]
+    },
+    {
+      "id": "F-P03",
+      "name": "Greg Isenberg",
+      "role": "Gründer von Late Checkout, Newsletter-Autor",
+      "success": "Newsletter mit 147.135 und mehr Abonnenten und nach eigener Zählung 2.122 und mehr kostenlose Ideen seit 2020.",
+      "method": "Er unterscheidet vier Ideenarten: Verteilung, Nische, Start-up und Kreativität. Nischen sucht er in YouTube, TikTok und Reddit mit GummySearch, kopiert die Distributionsstrategie eines wachsenden Start-ups in einen unbekannten Markt und führt eine Ideensammlung.",
+      "publications": [
+        {"title": "Greg's Letter (Newsletter)", "year": "", "url": ""},
+        {"title": "Why Ideas Matter More Than Ever (Blog)", "year": "2024", "url": ""},
+        {"title": "Startup Ideas Podcast", "year": "", "url": ""},
+        {"title": "Ideabrowser", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "In 2024, execution is worthless. Ideas are everything.",
+        "de": "2024 ist Ausführung wertlos. Ideen sind alles.",
+        "where": "sources/F_isenberg_ideas.md"
+      },
+      "sources": [
+        {"title": "Greg Isenberg, Why Ideas Matter", "url": "https://www.gregisenberg.com/blog/why-ideas-matter-more-than-ever", "local": "sources/F_isenberg_ideas.md"}
+      ]
+    },
+    {
+      "id": "F-P04",
+      "name": "Codie Sanchez",
+      "role": "Investorin, Gründerin von Contrarian Thinking",
+      "success": "Neunstellige Holding mit 30 und mehr Portfoliounternehmen, laut eigener Seite 14.000 und mehr geschulte Unternehmer. Ihre erste Firma war ein Waschsalon für unter 100.000 $ mit 60.000 $ Gewinn im ersten Jahr.",
+      "method": "Sie kauft langweilige Firmen in Reinigung, Sanitär, Elektrik und Bau. Sie sucht motivierte Verkäufer, baut zuerst eine Beziehung, finanziert über Verkäuferdarlehen, behält das Team und optimiert erst nach dem Kauf.",
+      "publications": [
+        {"title": "Main Street Millionaire", "year": "2024", "url": ""},
+        {"title": "Own or Be Owned", "year": "2026", "url": ""},
+        {"title": "Contrarian Thinking (Newsletter und Podcast)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "It's never that somebody doesn't have enough money to buy a business, it's that they don't know enough about doing deals.",
+        "de": "Es liegt nie daran, dass jemand nicht genug Geld hat, um eine Firma zu kaufen; es liegt daran, dass er zu wenig über Deals weiß.",
+        "where": "CNBC Select (sources/F_sanchez_cnbc.md)"
+      },
+      "sources": [
+        {"title": "Codie Sanchez, Books", "url": "https://codiesanchez.com/book", "local": "sources/F_sanchez_book.md"},
+        {"title": "Codie Sanchez, How to Buy a Business (CNBC)", "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez", "local": "sources/F_sanchez_cnbc.md"}
+      ]
+    },
+    {
+      "id": "F-P05",
+      "name": "Alex Hormozi",
+      "role": "Unternehmer, Investor bei Acquisition.com",
+      "success": "Gym Launch und Prestige Labs 2021 für 46,2 Mio. $ verkauft; das Portfolio macht 250 Mio. $ und mehr Jahresumsatz; $100M Money Models verkaufte sich laut CAA 2,9 Mio. Mal an einem Tag.",
+      "method": "Er beginnt mit dem Markt: großer Schmerz, Kaufkraft, leichte Erreichbarkeit und Wachstum. Dann folgt die Wertformel aus Traumergebnis und Erfolgswahrscheinlichkeit geteilt durch Zeit und Aufwand. Die Nische wird so eng, dass man der Typ für genau dieses Problem ist.",
+      "publications": [
+        {"title": "$100M Offers", "year": "2021", "url": ""},
+        {"title": "$100M Leads", "year": "2022", "url": ""},
+        {"title": "$100M Money Models", "year": "2025", "url": ""},
+        {"title": "The Game (Podcast)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "Starving Crowd (market) > Offer Strength > Persuasion Skills.",
+        "de": "Hungrige Menge (Markt) > Angebotsstärke > Überzeugungskraft.",
+        "where": "$100M Offers (sources/F_hormozi_offers.md)"
+      },
+      "sources": [
+        {"title": "Hormozi, $100M Offers Summary", "url": "https://thepowermoves.com/100-million-offers-summary-review", "local": "sources/F_hormozi_offers.md"},
+        {"title": "Hormozi, CAA Speaker Bio", "url": "https://www.caa.com/caaspeakers/alex-hormozi/", "local": "sources/F_hormozi_caa.md"}
+      ]
+    },
+    {
+      "id": "F-P06",
+      "name": "Noah Kagan",
+      "role": "Gründer von AppSumo und weiteren Firmen",
+      "success": "Hat nach eigener Angabe 8 Firmen mit je 1 Mio. $ und mehr Wert gebaut, die meisten an einem Wochenende.",
+      "method": "Million Dollar Weekend: heute starten, ein eigenes Problem lösen, vor dem Bau verkaufen, mit 10 Kunden sprechen, einen 48-Stunden-Test setzen und wöchentlich wiederholen.",
+      "publications": [
+        {"title": "Million Dollar Weekend", "year": "2024", "url": ""},
+        {"title": "Noah Kagan Presents (YouTube und Podcast)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "I've built 8 businesses each worth +$1 million (Kickflip, Gambit, KingSumo, SendFox, Sumo, Tidycal, Monthly1K, AppSumo). And… most were started in a single weekend.",
+        "de": "Ich habe 8 Firmen mit je über 1 Mio. $ aufgebaut (Kickflip, Gambit, KingSumo, SendFox, Sumo, Tidycal, Monthly1K, AppSumo). Und die meisten wurden an einem einzigen Wochenende gestartet.",
+        "where": "sources/F_kagan_mdw.md"
+      },
+      "sources": [
+        {"title": "Noah Kagan, Million Dollar Weekend", "url": "https://noahkagan.com/mdwbook", "local": "sources/F_kagan_mdw.md"}
+      ]
+    },
+    {
+      "id": "F-P07",
+      "name": "Tim Ferriss",
+      "role": "Autor, Angel-Investor, Podcaster",
+      "success": "The 4-Hour Workweek (2007) verkaufte sich rund 2,1 Mio. Mal, stand vier Jahre auf der NYT-Liste und erschien in 40 Sprachen.",
+      "method": "Die Muse ist ein kleines, automatisiertes Produkt, das Zeit und Ort frei macht. Er testet mit kleinen Budgets, nutzt Fear-Setting statt Zielträumerei und die 80/20-Regel: 20 % der Kunden bringen 80 % des Umsatzes.",
+      "publications": [
+        {"title": "The 4-Hour Workweek", "year": "2007", "url": ""},
+        {"title": "Tools of Titans", "year": "2016", "url": ""},
+        {"title": "Tribe of Mentors", "year": "2017", "url": ""},
+        {"title": "The Tim Ferriss Show (Podcast)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "This will generally take at least a half hour and it will be the best time perhaps you've ever spent.",
+        "de": "Das dauert mindestens eine halbe Stunde und ist vielleicht die beste Zeit, die du je investiert hast.",
+        "where": "CNBC 2019 (sources/F_ferriss_fear.md)"
+      },
+      "sources": [
+        {"title": "Tim Ferriss, Fear-Setting (CNBC)", "url": "https://www.cnbc.com/2019/02/14/tim-ferriss-says-this-3-step-exercise-can-help-you-overcome-your-fears.html", "local": "sources/F_ferriss_fear.md"},
+        {"title": "The 4-Hour Workweek (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_4-Hour_Workweek", "local": "sources/F_ferriss_4hww.md"}
+      ]
+    },
+    {
+      "id": "F-P08",
+      "name": "Derek Sivers",
+      "role": "Gründer von CD Baby, Autor",
+      "success": "Verkaufte CD Baby 2008 für 22 Mio. $ und spendete den Erlös nach Steuern.",
+      "method": "Hell yeah or no: Löst ein Projekt kein begeistertes Hell yeah aus, sagt er nein. Das schützt Zeit und Energie für die wenigen Dinge, die zählen. Dazu rät er, klein anzufangen, direkt zu verkaufen und Kunden wie Menschen zu behandeln.",
+      "publications": [
+        {"title": "Anything You Want", "year": "2011", "url": ""},
+        {"title": "Hell Yeah or No", "year": "2020", "url": ""},
+        {"title": "How to Live", "year": "2021", "url": ""},
+        {"title": "No yes. Either HELL YEAH! or no. (Essay)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "If you're not saying \"HELL YEAH!\" about something, say no.",
+        "de": "Wenn du zu etwas nicht HELL YEAH sagst, sag nein.",
+        "where": "sources/F_sivers_hell_yeah.md"
+      },
+      "sources": [
+        {"title": "Derek Sivers, Hell Yeah or No", "url": "https://sive.rs/hellyeah", "local": "sources/F_sivers_hell_yeah.md"},
+        {"title": "CD Baby (Wikipedia)", "url": "https://en.wikipedia.org/wiki/CD_Baby", "local": "sources/F_sivers_cdbaby.md"}
+      ]
+    },
+    {
+      "id": "F-P09",
+      "name": "Seth Godin",
+      "role": "Autor und Marketing-Denker",
+      "success": "21 Bestseller in 40 Sprachen; Yoyodyne 1998 an Yahoo! verkauft; Aufnahme in die Marketing Hall of Fame 2018.",
+      "method": "Ein Produkt in einem Markt voller Durchschnittsware muss bemerkenswert sein, also wert, darüber zu reden. Er sucht eine kleine Gruppe von Besessenen, die otaku, spricht ihre Sprache und baut für sie statt für alle. Ideen verbreiten sich wie Viren über Patient zero, Ansteckung und Kontext.",
+      "publications": [
+        {"title": "Purple Cow", "year": "2003", "url": ""},
+        {"title": "Tribes", "year": "2008", "url": ""},
+        {"title": "Linchpin", "year": "2010", "url": ""},
+        {"title": "This Is Strategy", "year": "2024", "url": ""}
+      ],
+      "quote": {
+        "orig": "In a world where we have too many choices and too little time, the obvious thing to do is just ignore stuff.",
+        "de": "In einer Welt mit zu vielen Wahlmöglichkeiten und zu wenig Zeit ist das Naheliegende: einfach ignorieren.",
+        "where": "NPR TED Radio Hour (sources/F_godin_npr.md)"
+      },
+      "sources": [
+        {"title": "Seth Godin, TED Radio Hour (NPR)", "url": "https://www.npr.org/transcripts/468878832", "local": "sources/F_godin_npr.md"},
+        {"title": "Seth Godin, Bio", "url": "https://seths.blog/bio/", "local": "sources/F_godin_bio.md"}
+      ]
+    },
+    {
+      "id": "F-P10",
+      "name": "Kevin Kelly",
+      "role": "Mitgründer von Wired, Autor",
+      "success": "Mitgründer von Wired 1993 und Autor von Out of Control 1994; sein Essay 1,000 True Fans von 2008 gilt als einer der meistzitierten Texte der Creator Economy.",
+      "method": "Statt Masse rechnet er mit 1.000 wahren Fans mal 100 $ Gewinn, also 100.000 $ pro Jahr. Er setzt auf direkten Kontakt ohne Zwischenhändler, einen neuen Fan pro Tag und bessere Pflege der bestehenden Fans.",
+      "publications": [
+        {"title": "Out of Control", "year": "1994", "url": ""},
+        {"title": "New Rules for the New Economy", "year": "1998", "url": ""},
+        {"title": "Excellent Advice for Living", "year": "2023", "url": ""},
+        {"title": "1,000 True Fans (Essay)", "year": "2008", "url": ""}
+      ],
+      "quote": {
+        "orig": "You need only thousands of true fans.",
+        "de": "Du brauchst nur Tausende wahre Fans.",
+        "where": "sources/F_kelly_1000_true_fans.md"
+      },
+      "sources": [
+        {"title": "Kevin Kelly, 1,000 True Fans", "url": "https://kk.org/thetechnium/1000-true-fans/", "local": "sources/F_kelly_1000_true_fans.md"}
+      ]
+    },
+    {
+      "id": "F-P11",
+      "name": "Naval Ravikant",
+      "role": "Mitgründer von AngelList, Investor",
+      "success": "Mitgründer von AngelList und Frühinvestor in Uber, Twitter, Postmates und Yammer.",
+      "method": "Vermögen besteht aus Werten, die verdienen, während man arbeitet. Er setzt auf spezifisches Wissen, das niemand kopieren kann, auf Verantwortung, auf Hebel durch Code und Medien und auf geduldiges Kapital.",
+      "publications": [
+        {"title": "How to Get Rich (without getting lucky) (Tweetstorm)", "year": "2018", "url": ""},
+        {"title": "The Almanack of Naval Ravikant (Eric Jorgenson)", "year": "2020", "url": ""}
+      ],
+      "quote": {
+        "orig": "Wealth is assets that earn while you sleep.",
+        "de": "Vermögen sind Werte, die verdienen, während du schläfst.",
+        "where": "sources/F_naval_how_to_get_rich.md"
+      },
+      "sources": [
+        {"title": "Naval, How to Get Rich", "url": "https://nav.al/rich", "local": "sources/F_naval_how_to_get_rich.md"},
+        {"title": "Wikipedia-Kurzfassungen (Personen)", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries.md"}
+      ]
+    },
+    {
+      "id": "F-P12",
+      "name": "Daniel Priestley",
+      "role": "Unternehmer und Autor, Gründer von Dent Global",
+      "success": "Baute nach eigener Angabe Multi-Millionen-Dollar-Unternehmen in Australien, Großbritannien und Singapur.",
+      "method": "Er legt zuerst die Kapazität fest und startet dann eine Kampagne mit Starttermin. Veröffentlicht wird erst, wenn die Nachfrage größer als das Angebot ist. Vier Treiber sind Innovation, Beziehung, Bequemlichkeit und Preis.",
+      "publications": [
+        {"title": "Oversubscribed", "year": "2015", "url": ""},
+        {"title": "24 Assets", "year": "2017", "url": ""},
+        {"title": "Entrepreneur Revolution", "year": "2013", "url": ""}
+      ],
+      "quote": {
+        "orig": "Demand and Supply Set the Price",
+        "de": "Nachfrage und Angebot bestimmen den Preis.",
+        "where": "Oversubscribed (sources/F_priestley_summary.md)"
+      },
+      "sources": [
+        {"title": "Daniel Priestley, Oversubscribed Summary", "url": "https://www.charellegriffith.com/oversubscribed-daniel-priestley-book-summary-review", "local": "sources/F_priestley_summary.md"},
+        {"title": "Daniel Priestley, Oversubscribed Book", "url": "https://danielpriestley.com/oversubscribed-book", "local": "sources/F_priestley_oversubscribed.md"}
+      ]
+    },
+    {
+      "id": "F-P13",
+      "name": "Sahil Bloom",
+      "role": "Investor, Autor, Newsletter-Autor",
+      "success": "Newsletter mit über 800.000 Abonnenten; Investor bei SRB Ventures; Buch The 5 Types of Wealth 2025.",
+      "method": "Er lernt jede Woche einen Denkrahmen, wendet ihn an und schreibt darüber. Sein Framework Handbook sammelt 20 Rahmen, darunter Regret Minimization, First Principles und Inversion. Öffentliches Lernen erzeugt Vertrauen und Publikum.",
+      "publications": [
+        {"title": "The Framework Handbook", "year": "", "url": ""},
+        {"title": "The 5 Types of Wealth", "year": "2025", "url": ""}
+      ],
+      "quote": {
+        "orig": "Frameworks are compasses—they provide clarity by creating structure through which to evaluate situations, deploy shortcuts, and execute sound decisions.",
+        "de": "Frameworks sind Kompasse. Sie schaffen Klarheit, indem sie eine Struktur geben, mit der man Situationen bewertet, Abkürzungen nutzt und gute Entscheidungen trifft.",
+        "where": "sources/F_bloom_frameworks.md"
+      },
+      "sources": [
+        {"title": "Sahil Bloom, Framework Handbook", "url": "https://sahilbloom.substack.com/p/the-framework-handbook", "local": "sources/F_bloom_frameworks.md"},
+        {"title": "Sahil Bloom, About", "url": "https://sahilbloom.com/about", "local": "sources/F_bloom_about.md"}
+      ]
+    },
+    {
+      "id": "F-P14",
+      "name": "Justin Welsh",
+      "role": "Solo-Unternehmer und Kursanbieter",
+      "success": "Solo-Business mit 10 Mio. $ Gesamtumsatz in 5 Jahren und 9 Monaten.",
+      "method": "Er nutzt zwei einfache Modelle: Dienstleistung und Online-Kurs. Ideen findet er über zwei Fragen: Wofür bitten mich Familie und Freunde oft um Hilfe, das ich gern tue? Und wofür kommen Kollegen zu mir? Danach folgen täglich Inhalt, Newsletter, Landingpage und Verkauf.",
+      "publications": [
+        {"title": "Newsletter und Essays", "year": "", "url": ""},
+        {"title": "The LinkedIn Operating System (Kurs)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "What is something my family and friends ask me for help with often, that I enjoy doing?",
+        "de": "Wofür bitten mich Familie und Freunde oft um Hilfe, das ich gern tue?",
+        "where": "sources/F_welsh_side_business.md"
+      },
+      "sources": [
+        {"title": "Justin Welsh, 2 Favorite Ways", "url": "https://www.justinwelsh.me/essays/my-2-favorite-ways-to-start-a-side-business", "local": "sources/F_welsh_side_business.md"},
+        {"title": "Justin Welsh, $10M Journey", "url": "https://justinwelsh.me/essays/my-10m-journey", "local": "sources/F_welsh_10m.md"}
+      ]
+    },
+    {
+      "id": "F-P15",
+      "name": "Dan Koe",
+      "role": "Ein-Personen-Unternehmer und Autor",
+      "success": "Ein-Personen-Business mit 5 Mio. $ Umsatz 2024 und 98 % Marge; 2 Mio. Follower auf Instagram und 1,44 Mio. auf YouTube.",
+      "method": "Er löst sein eigenes Problem, dokumentiert den Weg und verpackt die Lösung in kleine Produkte. Marke und Inhalte sind Teile seiner selbst, die Produkte sind Prozesse, die ein Problem in seinem Leben gelöst haben. Newsletter, YouTube und X dienen als Verteilung ohne Team.",
+      "publications": [
+        {"title": "The Art of Focus", "year": "2024", "url": ""},
+        {"title": "The Koe Letter (Newsletter)", "year": "", "url": ""},
+        {"title": "How I'd Build a One-Person Business (Essay)", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "Your products are processes that solved a problem in your life and led to something better.",
+        "de": "Deine Produkte sind Prozesse, die ein Problem in deinem Leben gelöst und zu etwas Besserem geführt haben.",
+        "where": "sources/F_koe_one_person.md"
+      },
+      "sources": [
+        {"title": "Dan Koe, One-Person Business", "url": "https://letters.thedankoe.com/p/how-id-build-a-one-person-business", "local": "sources/F_koe_one_person.md"},
+        {"title": "Dan Koe, Revenue (Economic Times)", "url": "https://economictimes.indiatimes.com/world/business/dan-koe-how-he-built-a-multimillion-dollar-solo-business/articleshow/134989571.cms", "local": "sources/F_koe_revenue.md"}
+      ]
+    },
+    {
+      "id": "F-P16",
+      "name": "Jeff Bezos",
+      "role": "Gründer von Amazon",
+      "success": "Gründer von Amazon; Vermögen laut Wikipedia und Forbes 2026 rund 284 Mrd. $.",
+      "method": "Working backwards: erst Pressemitteilung und FAQ, dann bauen. Day 1 bedeutet Kundenbesessenheit, Skepsis gegen Prozess-Ersatz und schnelle Entscheidungen. Bei Lebensentscheidungen fragt er, welche Wahl er mit 80 bereuen würde.",
+      "publications": [
+        {"title": "Aktionärsbriefe 1997 bis 2020, besonders 2016", "year": "2016", "url": ""},
+        {"title": "Invent and Wander", "year": "2020", "url": ""},
+        {"title": "Working Backwards (Bryar/Carr)", "year": "2021", "url": ""}
+      ],
+      "quote": {
+        "orig": "Day 2 is stasis. Followed by irrelevance. Followed by excruciating, painful decline. Followed by death. And that is why it is always Day 1.",
+        "de": "Tag 2 ist Stillstand. Danach folgt Bedeutungslosigkeit. Danach folgt ein quälender, schmerzhafter Niedergang. Danach der Tod. Darum ist es immer Tag 1.",
+        "where": "Aktionärsbrief 2016 (sources/F_bezos_day1_2016.md)"
+      },
+      "sources": [
+        {"title": "Bezos, 2016 Letter to Shareholders", "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders", "local": "sources/F_bezos_day1_2016.md"},
+        {"title": "Wikipedia-Kurzfassungen (Personen)", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries.md"}
+      ]
+    },
+    {
+      "id": "F-P17",
+      "name": "Elon Musk",
+      "role": "CEO und größter Aktionär von Tesla und SpaceX",
+      "success": "Laut Forbes November 2026 Vermögen von 849,7 Mrd. $.",
+      "method": "First Principles: Er zerlegt ein Problem in Grundwahrheiten, prüft Materialkosten und baut von dort neu auf. Denken per Analogie vermeidet er. Dazu kommen schnelle Iteration, die Fabrik als Produkt und senkrechte Integration.",
+      "publications": [
+        {"title": "Interviews 2012 (Kevin Rose) und TED 2013", "year": "2013", "url": ""},
+        {"title": "Elon Musk (Ashlee Vance)", "year": "2015", "url": ""},
+        {"title": "Elon Musk (Walter Isaacson)", "year": "2023", "url": ""}
+      ],
+      "quote": {
+        "orig": "Boil things down to their fundamental truths and reason up from there, as opposed to reasoning by analogy.",
+        "de": "Koche die Dinge auf ihre Grundwahrheiten herunter und schließe von dort nach oben, statt per Analogie zu denken.",
+        "where": "TED 2013 via CNBC (sources/F_musk_first_principles.md)"
+      },
+      "sources": [
+        {"title": "Musk, First Principles (CNBC)", "url": "https://www.cnbc.com/make-it/2020/02/28/billionaire-elon-musk-this-is-a-powerful-way-of-thinking-but-hard-to-do-how-it-works.html", "local": "sources/F_musk_first_principles.md"},
+        {"title": "Wikipedia-Kurzfassungen (Personen)", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries.md"}
+      ]
+    },
+    {
+      "id": "F-P18",
+      "name": "Steve Jobs",
+      "role": "Mitgründer von Apple",
+      "success": "Mitgründer von Apple 1976; kaufte Pixar 1986 für 60 Mio. $; Apple wurde nach seiner Rückkehr zum wertvollsten Unternehmen der Welt.",
+      "method": "Connecting the dots: unterschiedliche Erfahrungen sammeln und verbinden. Er setzt nicht auf Marktforschung, sondern zeigt, was Menschen noch nicht wissen, dass sie es wollen. Einfachheit bedeutet so wenig wie möglich.",
+      "publications": [
+        {"title": "Stanford-Rede", "year": "2005", "url": ""},
+        {"title": "Wired-Interview", "year": "1996", "url": ""},
+        {"title": "Steve Jobs (Walter Isaacson)", "year": "2011", "url": ""}
+      ],
+      "quote": {
+        "orig": "Again, you can't connect the dots looking forward. You can only connect them looking backwards.",
+        "de": "Du kannst die Punkte nicht vorwärts verbinden. Du kannst sie nur rückwärts verbinden.",
+        "where": "Stanford 2005 (sources/F_jobs_stanford_rev.md)"
+      },
+      "sources": [
+        {"title": "Jobs, Stanford Commencement 2005", "url": "https://news.stanford.edu/2005/06/14/jobs-061505/", "local": "sources/F_jobs_stanford_rev.md"},
+        {"title": "Jobs, Wired 1996", "url": "https://www.wired.com/1996/02/jobs-2/", "local": "sources/F_jobs_wired_1996.md"}
+      ]
+    },
+    {
+      "id": "F-P19",
+      "name": "Warren Buffett",
+      "role": "CEO von Berkshire Hathaway",
+      "success": "Vermögen laut Forbes 2026 157,5 Mrd. $.",
+      "method": "Er investiert nur in Geschäfte, die er wirklich versteht, also in seinem Kreis der Kompetenz. Er kauft mit Sicherheitspuffer, hält langfristig und handelt nicht. Fehler vermeiden ist ihm wichtiger als Genie.",
+      "publications": [
+        {"title": "Jährliche Aktionärsbriefe", "year": "seit 1965", "url": ""},
+        {"title": "The Essays of Warren Buffett (Lawrence Cunningham)", "year": "1997", "url": ""}
+      ],
+      "quote": {
+        "orig": "The important thing is to know which ones you do understand and when you're operating within what I call your circle of competence.",
+        "de": "Wichtig ist zu wissen, welche du verstehst und wann du in deinem Kreis der Kompetenz arbeitest.",
+        "where": "Berkshire-Jahresversammlung 1999, via CNBC (sources/F_buffett_circle.md)"
+      },
+      "sources": [
+        {"title": "Buffett, Circle of Competence (CNBC)", "url": "https://www.cnbc.com/2019/02/25/warren-buffett-this-is-the-most-important-thing-when-investing.html", "local": "sources/F_buffett_circle.md"},
+        {"title": "Wikipedia-Kurzfassungen, Teil 2", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries2.md"}
+      ]
+    },
+    {
+      "id": "F-P20",
+      "name": "Charlie Munger",
+      "role": "Vize-Chairman von Berkshire Hathaway 1978 bis 2023",
+      "success": "Buffett nannte ihn den Architekten der modernen Berkshire-Philosophie.",
+      "method": "Er sammelt Denkmodelle aus vielen Fächern und legt sie übereinander. Inversion fragt, wie man etwas sicher scheitern lässt. Er trifft wenige große Entscheidungen und bereitet sie gründlich vor.",
+      "publications": [
+        {"title": "A Lesson on Elementary Worldly Wisdom (USC)", "year": "1994", "url": ""},
+        {"title": "Poor Charlie's Almanack", "year": "2005", "url": ""}
+      ],
+      "quote": {
+        "orig": "If the facts don't hang together on a latticework of theory, you don't have them in a usable form.",
+        "de": "Wenn die Fakten nicht an einem Gitterwerk von Theorie hängen, hast du sie nicht in brauchbarer Form.",
+        "where": "USC 1994 (sources/F_munger_worldly_wisdom.md)"
+      },
+      "sources": [
+        {"title": "Munger, A Lesson on Elementary Worldly Wisdom", "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/", "local": "sources/F_munger_worldly_wisdom.md"},
+        {"title": "Munger, Inversion", "url": "https://fs.blog/2018/06/inversion/", "local": "sources/F_munger_inversion.md"}
+      ]
+    },
+    {
+      "id": "F-P21",
+      "name": "Ray Dalio",
+      "role": "Gründer von Bridgewater Associates",
+      "success": "Bridgewater ist einer der größten Hedgefonds der Welt; 2024 verwaltete er laut Reuters rund 92 Mrd. $.",
+      "method": "Radikale Wahrheit und radikale Transparenz. In der Ideen-Meritokratie werden Meinungen nach Glaubwürdigkeit gewichtet und nicht nach Rang. Fehler dienen als Lernschleife, Prinzipien werden aufgeschrieben und getestet.",
+      "publications": [
+        {"title": "Principles", "year": "2017", "url": ""},
+        {"title": "Principles for Dealing with the Changing World Order", "year": "2021", "url": ""}
+      ],
+      "quote": {
+        "orig": "A believability-weighted idea meritocracy is the best system for making effective decisions.",
+        "de": "Eine glaubwürdigkeitsgewichtete Ideen-Meritokratie ist das beste System für wirksame Entscheidungen.",
+        "where": "sources/F_dalio_believability.md"
+      },
+      "sources": [
+        {"title": "Dalio, Believability-Weighted Idea Meritocracy", "url": "https://www.principles.com/principles/63fd198e-0b49-4fa9-9571-86b096a7c846", "local": "sources/F_dalio_believability.md"},
+        {"title": "Bridgewater AUM 2024 (Reuters)", "url": "https://www.reuters.com/business/finance/hedge-fund-bridgewaters-assets-down-921-billion-2024-2025-03-31/", "local": ""}
+      ]
+    },
+    {
+      "id": "F-P22",
+      "name": "Peter Thiel",
+      "role": "Mitgründer von PayPal und Palantir, Gründer von Founders Fund",
+      "success": "Erster externer Investor in Facebook; Vermögen 2026 laut Forbes 37,7 Mrd. $.",
+      "method": "Echte Innovation schafft etwas Neues und ist keine Kopie. Er fragt nach dem Geheimnis: Welche wichtige Wahrheit glauben nur wenige? Dann sucht er einen kleinen Markt, den er dominieren kann, und verlangt 10-mal besser statt 10 % besser.",
+      "publications": [
+        {"title": "Zero to One (mit Blake Masters)", "year": "2014", "url": ""},
+        {"title": "Competition Is for Losers (WSJ)", "year": "2014", "url": ""}
+      ],
+      "quote": {
+        "orig": "Every business is successful exactly to the extent that it does something others cannot.",
+        "de": "Jedes Geschäft ist genau in dem Maß erfolgreich, in dem es etwas tut, das andere nicht können.",
+        "where": "WSJ 2014 (sources/F_thiel_competition.md)"
+      },
+      "sources": [
+        {"title": "Thiel, Competition Is for Losers", "url": "https://www.wsj.com/articles/peter-thiel-competition-is-for-losers-1410535536", "local": "sources/F_thiel_competition.md"},
+        {"title": "Wikipedia-Kurzfassungen (Personen)", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries.md"}
+      ]
+    },
+    {
+      "id": "F-P23",
+      "name": "Reid Hoffman",
+      "role": "Mitgründer von LinkedIn, Investor",
+      "success": "Microsoft kaufte LinkedIn 2016 für 26,2 Mrd. $.",
+      "method": "Schnell launchen, aus echten Nutzern lernen und iterieren. Blitzscaling heißt, in gewonnenen Märkten schneller zu skalieren als alle anderen. Netzwerkeffekte kommen zuerst.",
+      "publications": [
+        {"title": "The Start-Up of You", "year": "2012", "url": ""},
+        {"title": "Blitzscaling", "year": "2018", "url": ""},
+        {"title": "Impromptu", "year": "2023", "url": ""},
+        {"title": "Masters of Scale (Podcast)", "year": "seit 2017", "url": ""}
+      ],
+      "quote": {
+        "orig": "If you're not embarrassed by the first version of your product, you've launched too late.",
+        "de": "Wenn dir die erste Version deines Produkts nicht peinlich ist, hast du zu spät gestartet.",
+        "where": "via Mint (sources/F_hoffman_embarrassed.md)"
+      },
+      "sources": [
+        {"title": "Hoffman, Embarrassed Quote (Mint)", "url": "https://www.livemint.com/news/trends/quote-of-the-day-reid-hoffman-on-innovation-if-you-re-not-embarrassed-you-ve-launched-too-late-11774957184034.html", "local": "sources/F_hoffman_embarrassed.md"},
+        {"title": "Microsoft closes LinkedIn acquisition", "url": "https://techcrunch.com/2016/12/08/microsoft-officially-closes-its-26-2b-acquisition-of-linkedin", "local": "sources/F_hoffman_linkedin.md"}
+      ]
+    },
+    {
+      "id": "F-P24",
+      "name": "Brian Chesky",
+      "role": "Mitgründer und CEO von Airbnb",
+      "success": "Vermögen laut Forbes 9,2 Mrd. $ bei rund 10 % Anteil.",
+      "method": "Do things that don't scale: selbst zu Kunden gehen, Wohnungen fotografieren und mit Cereal-Boxen Marketing machen. Das Problem kam zuerst: Menschen brauchten billige Schlafplätze bei Konferenzen. Später diente die 11-Sterne-Erfahrung als Denkrahmen.",
+      "publications": [
+        {"title": "Masters of Scale (Folge)", "year": "", "url": ""},
+        {"title": "Airbnb Cereal Story (Wired)", "year": "2017", "url": ""}
+      ],
+      "quote": {
+        "orig": "It was like doing giant origami on my kitchen table.",
+        "de": "Es war wie riesiges Origami auf meinem Küchentisch.",
+        "where": "Wired 2017 (sources/F_chesky_cereal_wired.md)"
+      },
+      "sources": [
+        {"title": "Chesky/Airbnb Cereal Story (Wired)", "url": "https://www.wired.com/2017/02/airbnbs-surprising-path-to-y-combinator", "local": "sources/F_chesky_cereal_wired.md"},
+        {"title": "Wikipedia-Kurzfassungen, Teil 2", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries2.md"}
+      ]
+    },
+    {
+      "id": "F-P25",
+      "name": "Sara Blakely",
+      "role": "Gründerin von Spanx",
+      "success": "Gründete Spanx 2000 mit 5.000 $ Ersparnissen und ohne externe Investoren; 2021 bewertete Blackstone Spanx mit 1,2 Mrd. $, bis dahin hielt sie 100 %.",
+      "method": "Sie begann mit einem eigenen Problem: Strumpfhosen waren unbequem. Sie schnitt die Füße ab und testete zuerst bei sich, dann bei Freundinnen. Statt eines Businessplans verkaufte sie und rief Kaufhäuser an, bis eines ja sagte.",
+      "publications": [
+        {"title": "Stanford GSB Interview", "year": "", "url": ""},
+        {"title": "Masters of Scale: How to find your big idea", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "I pay attention to things that haven't evolved and why. I ask myself questions all day, every day.",
+        "de": "Ich achte auf Dinge, die sich nicht weiterentwickelt haben, und frage warum. Ich stelle mir den ganzen Tag Fragen.",
+        "where": "Stanford GSB (sources/F_blakely_stanford.md)"
+      },
+      "sources": [
+        {"title": "Sara Blakely, Stanford GSB", "url": "https://www.gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast", "local": "sources/F_blakely_stanford.md"},
+        {"title": "Spanx $1.2B Valuation (CNBC)", "url": "https://www.cnbc.com/2021/10/20/blackstone-buys-majority-stake-in-shapewear-maker-spanx-valuing-it-at-1point2-billion.html", "local": "sources/F_blakely_spanx.md"}
+      ]
+    },
+    {
+      "id": "F-P26",
+      "name": "James Dyson",
+      "role": "Erfinder und Gründer von Dyson",
+      "success": "Baute den beutellosen Staubsauger nach 5.127 Prototypen; Familie laut Sunday Times Rich List 2023 25 Mrd. £.",
+      "method": "Er zerlegt das Problem, baut einen Prototyp, scheitert, misst und wiederholt. Er hört nicht auf, bis die Physik stimmt. Nachdem die Lizenz an Hersteller scheiterte, baute er eine eigene Fabrik und nutzte Design als Unterschied.",
+      "publications": [
+        {"title": "Against the Odds", "year": "1997", "url": ""},
+        {"title": "Fast-Company-Interview", "year": "2007", "url": ""}
+      ],
+      "quote": {
+        "orig": "I made about 5,127 prototypes of my vacuum before I got it right. There were 5,126 failures. But I learned from each one.",
+        "de": "Ich habe etwa 5.127 Prototypen meines Staubsaugers gebaut, bevor es klappte. Es waren 5.126 Fehlschläge. Aber ich lernte aus jedem.",
+        "where": "Fast Company 2007, via Wikipedia (sources/F_dyson_wiki.md)"
+      },
+      "sources": [
+        {"title": "James Dyson (Wikipedia)", "url": "https://en.wikipedia.org/wiki/James_Dyson", "local": "sources/F_dyson_wiki.md"}
+      ]
+    },
+    {
+      "id": "F-P27",
+      "name": "Yvon Chouinard",
+      "role": "Gründer von Patagonia",
+      "success": "Gründete Patagonia 1973; übertrug 2022 98 % an die Holdfast Collective und einen Treuhandfonds, mit rund 100 Mio. $ Dividende pro Jahr für den Umweltschutz.",
+      "method": "Produkt zuerst: reparierbar, langlebig und funktional. Sein eigenes Problem beim Klettern war der Ausgangspunkt. Er wuchs langsam, blieb unabhängig von der Börse und nutzte das Unternehmen für eine Mission.",
+      "publications": [
+        {"title": "Let My People Go Surfing", "year": "2005/2016", "url": ""},
+        {"title": "Patagonia-Pressemitteilung", "year": "2022", "url": ""}
+      ],
+      "quote": {
+        "orig": "We're making Earth our only shareholder. I am dead serious about saving this planet.",
+        "de": "Wir machen die Erde zu unserem einzigen Aktionär. Es ist mir ernst mit der Rettung dieses Planeten.",
+        "where": "Patagonia, 14. Sept. 2022 (sources/F_chouinard_earth.md)"
+      },
+      "sources": [
+        {"title": "Yvon Chouinard, Earth as Shareholder", "url": "https://patagoniaworks.com/press/2022/9/14/patagonias-next-chapter-earth-is-now-our-only-shareholder", "local": "sources/F_chouinard_earth.md"}
+      ]
+    },
+    {
+      "id": "F-P28",
+      "name": "Sam Walton",
+      "role": "Gründer von Walmart",
+      "success": "Gründete Walmart 1962; 2014/15 hatte Walmart 11.000 und mehr Filialen und 486 Mrd. $ Umsatz.",
+      "method": "Copy and improve: Er besuchte Konkurrenten, notierte Preise und Displays und übernahm gute Praktiken. Dazu kamen Dezentralisierung, kleine Filialen, eigene Lagerhaltung und Sparen bei jedem Cent.",
+      "publications": [
+        {"title": "Made in America (mit John Huey)", "year": "1992", "url": ""}
+      ],
+      "quote": {
+        "orig": "Most everything I've done I've copied from someone else.",
+        "de": "Fast alles, was ich getan habe, habe ich von jemand anderem kopiert.",
+        "where": "Made in America, via Business Insider (sources/F_walton_copy2.md)"
+      },
+      "sources": [
+        {"title": "Sam Walton Copying (Business Insider)", "url": "https://www.businessinsider.com/wal-mart-strategy-of-copying-rivals-2015-6", "local": "sources/F_walton_copy2.md"}
+      ]
+    },
+    {
+      "id": "F-P29",
+      "name": "Ray Kroc",
+      "role": "Gründer und Aufbauer von McDonald's",
+      "success": "Kaufte 1961 die Rechte an McDonald's für 2,7 Mio. $; 1983 gab es 7.500 Filialen und 8 Mrd. $ Systemumsatz.",
+      "method": "Er kopierte ein bewährtes System und skalierte es, statt selbst zu erfinden. Standardisierung über Quality, Service, Cleanliness and Value. Ein Standort pro Franchise sicherte die Kontrolle, Lieferanten wurden Partner im three-legged stool.",
+      "publications": [
+        {"title": "Grinding It Out", "year": "1977", "url": ""},
+        {"title": "McDonald's-Geschichte", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "If I had a brick for every time I've repeated the phrase Quality, Service, Cleanliness and Value, I think I'd probably be able to bridge the Atlantic Ocean with them.",
+        "de": "Wenn ich für jedes Mal, das ich Qualität, Service, Sauberkeit und Wert gesagt habe, einen Ziegel hätte, könnte ich damit wohl den Atlantik überbrücken.",
+        "where": "McDonald's History (sources/F_kroc_story.md)"
+      },
+      "sources": [
+        {"title": "Ray Kroc (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ray_Kroc", "local": "sources/F_kroc_wiki.md"},
+        {"title": "Ray Kroc Story (McDonald's)", "url": "https://web.archive.org/web/20151217220254/http:/www.mcdonalds.com/us/en/our_story/our_history/the_ray_kroc_story.html", "local": "sources/F_kroc_story.md"}
+      ]
+    },
+    {
+      "id": "F-P30",
+      "name": "Richard Branson",
+      "role": "Gründer der Virgin Group",
+      "success": "Virgin Group mit 400 und mehr Unternehmen in Musik, Luftfahrt, Bahn, Telekom und Raumfahrt.",
+      "method": "Screw it, let's do it: Klingt eine Gelegenheit gut, sagt er ja und lernt unterwegs. Dazu kommen kleine Einheiten, eine starke Marke und Mitarbeiter, die wie Unternehmer handeln. Ideen aus Meetings verfolgt er sofort.",
+      "publications": [
+        {"title": "Losing My Virginity", "year": "1998", "url": ""},
+        {"title": "Screw It, Let's Do It", "year": "2006", "url": ""},
+        {"title": "Screw Business as Usual", "year": "2011", "url": ""}
+      ],
+      "quote": {
+        "orig": "My approach is just to screw it. Let's do it and let's give it a try.",
+        "de": "Mein Ansatz ist: Scheiß drauf. Machen wir es und probieren es aus.",
+        "where": "TED (sources/F_branson_ted.md)"
+      },
+      "sources": [
+        {"title": "Richard Branson, TED", "url": "https://www.ted.com/podcasts/richard-branson-on-saying-yes-now-and-figuring-it-out-later-transcript", "local": "sources/F_branson_ted.md"}
+      ]
+    },
+    {
+      "id": "F-P31",
+      "name": "Masayoshi Son",
+      "role": "Gründer und CEO von SoftBank",
+      "success": "Verkaufte mit 20 Jahren eine Erfindung an Sharp für 1 Mio. $; gründete 1981 SoftBank.",
+      "method": "Er erfindet durch Kombination: 300 Nomen-Karten, drei ziehen, daraus ein Produkt erzwingen. Danach bewertet er 40 Geschäftsideen gegen 25 Kriterien wie Leidenschaft für 10 Jahre, Einzigartigkeit, Nummer 1 in 10 Jahren und wachsende Branche.",
+      "publications": [
+        {"title": "HBR-Interview (Alan M. Webber)", "year": "1992", "url": ""},
+        {"title": "Aiming High (Atsuo Inoue)", "year": "2012", "url": ""}
+      ],
+      "quote": {
+        "orig": "For me, thinking of new businesses is like inventing new products.",
+        "de": "Für mich ist das Denken über neue Geschäfte wie das Erfinden neuer Produkte.",
+        "where": "HBR 1992 (sources/F_son_250_inventions.md)"
+      },
+      "sources": [
+        {"title": "Masayoshi Son, HBR 1992", "url": "https://attachments.are.na/3622766/09e8951a25cd29515bd6d6029817aa9b.pdf", "local": "sources/F_son_250_inventions.md"},
+        {"title": "Masayoshi Son, Aiming High Notes", "url": "http://manassaloi.com/booksummaries/2025/07/25/aiming-high-atsuo.html", "local": "sources/F_son_aiming_high.md"}
+      ]
+    },
+    {
+      "id": "F-P32",
+      "name": "Andrew Wilkinson",
+      "role": "Mitgründer von Tiny",
+      "success": "Tiny wurde 2006 gegründet und ist seit 2023 an der TSX; Tiny hält unter anderem Letterboxd, AeroPress, Serato und Dribbble und kauft Firmen mit mindestens 1 Mio. $ Jahresgewinn.",
+      "method": "Buy and hold nach Berkshire-Vorbild: profitable Internet-Firmen kaufen, Gründer behalten, nicht hebeln und nicht weiterverkaufen. Ideen kommen aus einer akribischen Ideendatenbank und aus der Beobachtung, welche einfachen Geschäfte seit Jahrzehnten Geld verdienen.",
+      "publications": [
+        {"title": "Never Enough", "year": "2024", "url": ""},
+        {"title": "Tiny-Website", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "I kept a meticulous database of ideas.",
+        "de": "Ich führte eine akribische Datenbank mit Ideen.",
+        "where": "Never Enough (sources/F_wilkinson_excerpt.md)"
+      },
+      "sources": [
+        {"title": "Andrew Wilkinson, Never Enough Excerpt", "url": "https://www.neverenough.com/book/excerpt", "local": "sources/F_wilkinson_excerpt.md"},
+        {"title": "Andrew Wilkinson, What is Tiny", "url": "https://www.neverenough.com/what-is-tiny", "local": "sources/F_wilkinson_tiny.md"}
+      ]
+    },
+    {
+      "id": "F-P33",
+      "name": "Jason Fried und David Heinemeier Hansson",
+      "role": "Gründer von 37signals und Basecamp",
+      "success": "Gründeten 37signals 1999 und Basecamp 2004; das Unternehmen ist bis heute unabhängig, profitabel und ohne Venture-Kapital, Rework wurde ein Bestseller.",
+      "method": "Scratch your own itch: Baue, was du selbst brauchst. Klein bleiben, profitabel sein, keine Investoren. Lieber ein halbes Produkt als ein halbfertiges; das Du im Produkt können Konkurrenten nicht kopieren.",
+      "publications": [
+        {"title": "Getting Real", "year": "2006", "url": ""},
+        {"title": "Rework", "year": "2010", "url": ""},
+        {"title": "Remote", "year": "2013", "url": ""},
+        {"title": "It Doesn't Have to Be Crazy at Work", "year": "2018", "url": ""}
+      ],
+      "quote": {
+        "orig": "The easiest, most straightforward way to create a great product or service is to make something you want to use.",
+        "de": "Der einfachste Weg zu einem großartigen Produkt ist, etwas zu bauen, das du selbst nutzen willst.",
+        "where": "Rework, S. 34 (sources/F_fried_rework_quotes.md)"
+      },
+      "sources": [
+        {"title": "Jason Fried/DHH, Rework Quotes", "url": "https://blog.cliffano.com/2010/07/22/quotes-from-37signals-rework", "local": "sources/F_fried_rework_quotes.md"}
+      ]
+    },
+    {
+      "id": "F-P34",
+      "name": "Marc, Oliver und Alexander Samwer",
+      "role": "Gründer von Rocket Internet",
+      "success": "Rocket Internet 2007 mit über 3 Mrd. $ Marktkapitalisierung, zeitweise über 6 Mrd. $, und 30.000 und mehr Mitarbeitern in Portfoliounternehmen; CityDeal 2010 nach 5 Monaten für 170 Mio. $ an Groupon verkauft.",
+      "method": "Bewährte US-Modelle kopieren, in neue Märkte bringen, aggressiv skalieren und an den Originalkäufer verkaufen. Die Bewertung fragt: Kann das Modell mit Kapital und Ausführung gewonnen werden? Community- und markengetriebene Modelle wie Airbnb funktionierten nicht.",
+      "publications": [
+        {"title": "Interviews (TechCrunch 2015, VentureBeat)", "year": "2015", "url": ""},
+        {"title": "Analysen in The Hustle", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "The picking process (where we figured out which businesses we'd clone) was not sophisticated. The barrier to entry was capital and execution.",
+        "de": "Der Auswahlprozess, in dem wir festlegten, welche Geschäfte wir klonen, war nicht raffiniert. Die Hürde waren Kapital und Ausführung.",
+        "where": "The Hustle, Zitat eines ehemaligen Rocket-CEO (sources/F_samwer_rocket.md)"
+      },
+      "sources": [
+        {"title": "Rocket Internet (The Hustle)", "url": "https://thehustle.co/rocket-internet-like-work-startup-clone-factory", "local": "sources/F_samwer_rocket.md"}
+      ]
+    },
+    {
+      "id": "F-P35",
+      "name": "Frank Thelen",
+      "role": "Investor, Gründer von Freigeist Capital",
+      "success": "Machte laut eigener Darstellung mit 24 Jahren den ersten Million; gründete 2017 Freigeist Capital und den 10xDNA-Fonds; bekannt aus Die Höhle der Löwen.",
+      "method": "Er prüft zuerst Gründer und Produkt, dann einen unfairen Vorteil; die Finanzplanung kommt ganz zuletzt. Er sucht Technologien mit exponentiellem Wandel wie KI, Robotik, Quanten und Synthetik und vermeidet private Schulden.",
+      "publications": [
+        {"title": "10xDNA: Das Mindset der Zukunft", "year": "2020", "url": ""},
+        {"title": "Keynotes", "year": "", "url": ""}
+      ],
+      "quote": {
+        "orig": "I look at the founders in combination with their product. I have to see why the founders have an unfair advantage with their product. Financial planning comes at the very end.",
+        "de": "Ich schaue auf die Gründer zusammen mit ihrem Produkt. Ich muss sehen, warum die Gründer mit ihrem Produkt einen unfairen Vorteil haben. Die Finanzplanung kommt ganz am Ende.",
+        "where": "sources/F_thelen_10xdna.md"
+      },
+      "sources": [
+        {"title": "Frank Thelen, 10xDNA", "url": "https://premium-speakers.com/en/magazin/frank-thelen-dna-for-a-sustainable-technological-future", "local": "sources/F_thelen_10xdna.md"}
+      ]
+    },
+    {
+      "id": "F-P36",
+      "name": "Hermann Simon",
+      "role": "Unternehmensberater und Wirtschaftsprofessor, prägte den Begriff Hidden Champions",
+      "success": "Deutschland hat laut seinem Portal etwa 1.600 solcher Weltmarktführer, rund die Hälfte aller globalen.",
+      "method": "Er sucht Nischen, in denen man Weltmarktführer werden kann, oft B2B, oft ländlich und oft unspektakulär. Die Kriterien sind Nummer 1 bis 3 weltweit oder Nummer 1 in Europa, 10 Mio. bis 5 Mrd. € Umsatz und mindestens 50 Mitarbeiter. Tiefe statt Breite, Kundennähe und Internationalisierung.",
+      "publications": [
+        {"title": "Hidden Champions", "year": "1990/1996", "url": ""},
+        {"title": "Manage Like a Spartan", "year": "2021", "url": ""}
+      ],
+      "quote": {
+        "orig": "Hidden Champions sind die heimlichen Helden unserer Wirtschaft.",
+        "de": "Hidden Champions sind die heimlichen Helden unserer Wirtschaft.",
+        "where": "hidden-champions.de (sources/F_simon_hidden_champions.md)"
+      },
+      "sources": [
+        {"title": "Hermann Simon, Hidden Champions", "url": "https://www.hidden-champions.de/ueber-hidden-champions", "local": "sources/F_simon_hidden_champions.md"}
+      ]
+    },
+    {
+      "id": "F-P37",
+      "name": "Reinhold Würth",
+      "role": "Unternehmer, führte die Würth-Gruppe",
+      "success": "Übernahm 1954 mit 19 Jahren einen Zwei-Mann-Betrieb; die Würth-Gruppe machte 2020 14,4 Mrd. € Umsatz, Forbes schätzte das Familienvermögen 2024 auf 27,5 Mrd. $.",
+      "method": "Er setzt auf tiefe Kundenbeziehung statt anonymen Katalog: Außendienst, persönliche Beratung und ein Sortiment für Handwerker. Er wuchs langsam, hielt das Unternehmen über Generationen und reinvestierte die Gewinne.",
+      "publications": [
+        {"title": "Erfolgsgeheimnis Führungskultur", "year": "2009", "url": ""},
+        {"title": "Unternehmensgeschichte und Zitate", "year": "", "url": ""}
+      ],
+      "quote": {"orig": "", "de": "", "where": ""},
+      "sources": [
+        {"title": "Reinhold Würth (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Reinhold_W%C3%BCrth", "local": "sources/F_wuerth_wiki.md"},
+        {"title": "Reinhold Würth, 85. Geburtstag", "url": "https://news.wuerth.com/prof-dr-h-c-mult-reinhold-wuerth-turns-85", "local": "sources/F_wuerth_news.md"},
+        {"title": "Reinhold Würth, Zitate", "url": "https://www.stimme.de/hohenlohe/reinhold-wuerth-zitate-aussagen-arbeitsmoral-unternehmer-aeussert-sich-arroganz-schraubenkoenig-spitzname-motto-art-5194420", "local": "sources/F_wuerth_zitate.md"}
+      ]
+    }
+  ],
+  "patterns": [
+    {"pattern": "Problem zuerst, nicht Produkt", "count": 10, "who": "Parr, Blakely, Fried, Chouinard, Kagan, Welsh, Koe, Godin, Sanchez, Puri", "auto": "Ja. Probleme aus Reddit, X und App-Stores clustern."},
+    {"pattern": "Nische und kleiner Markt", "count": 7, "who": "Isenberg, Hormozi, Koe, Simon, Kelly, Godin, Thiel", "auto": "Ja. Subreddits, Etsy und Nischen-Suchbegriffe auswerten."},
+    {"pattern": "Kopieren und verbessern", "count": 5, "who": "Walton, Kroc, Samwer, Wilkinson, Puri", "auto": "Ja. Erfolgreiche Modelle aus anderen Ländern finden."},
+    {"pattern": "Verteilung und Publikum zuerst", "count": 8, "who": "Isenberg, Naval, Koe, Welsh, Bloom, Godin, Kelly, Parr", "auto": "Teilweise. Kanäle und Reichweite messen, Beziehungen nicht."},
+    {"pattern": "Klein und billig testen", "count": 7, "who": "Kagan, Ferriss, Hoffman, Bezos, Sivers, Priestley, Sanchez", "auto": "Ja. Testkosten, Wartelisten und Vorverkauf."},
+    {"pattern": "Erst zahlen lassen, dann bauen", "count": 4, "who": "Kagan, Priestley, Hoffman, Ferriss", "auto": "Teilweise. Vorverkauf ist automatisierbar, Vertrauen nicht."},
+    {"pattern": "First Principles und Denkmodelle", "count": 5, "who": "Musk, Munger, Buffett, Dalio, Bloom", "auto": "Teilweise. Checklisten und Gegenargumente."},
+    {"pattern": "Inversion und Fehler vermeiden", "count": 5, "who": "Munger, Buffett, Dalio, Ferriss, Bezos", "auto": "Teilweise. Wie scheitert das? als Pflichtfrage."},
+    {"pattern": "Kaufen statt gründen", "count": 3, "who": "Sanchez, Wilkinson, Buffett", "auto": "Teilweise. Firmendatenbanken durchsuchen."},
+    {"pattern": "Lange halten und 10 Jahre denken", "count": 6, "who": "Buffett, Munger, Wilkinson, Chouinard, Son, Bezos", "auto": "Nein. Braucht menschliche Überzeugung."},
+    {"pattern": "Mission und Sinn als Filter", "count": 3, "who": "Chouinard, Godin, Simon", "auto": "Nein."},
+    {"pattern": "Kombinieren und Analogien", "count": 2, "who": "Jobs, Son", "auto": "Ja. Wörter und Branchen kombinieren."},
+    {"pattern": "Knappheit und Oversubscribed", "count": 2, "who": "Priestley, Godin", "auto": "Teilweise. Wartelisten und Kapazität."},
+    {"pattern": "Regret Minimization", "count": 3, "who": "Bezos, Ferriss, Bloom", "auto": "Teilweise. Fragenkatalog."}
+  ],
+  "studies": [
+    {
+      "topic": "Warum Start-ups scheitern",
+      "finding": "Fehlende Produkt-Markt-Passung ist der häufigste genannte Grund.",
+      "number": "43 % von 431",
+      "who": "CB Insights, März 2026",
+      "n": "431 gescheiterte VC-Start-ups seit 2023",
+      "source": {"title": "CB Insights: Why Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/F_cbinsights_fail.md"}
+    },
+    {
+      "topic": "Timing als Grund für Start-up-Fehlschläge",
+      "finding": "Schlechtes Timing war der zweithäufigste genannte Grund.",
+      "number": "29 % von 431",
+      "who": "CB Insights, März 2026",
+      "n": "431 gescheiterte VC-Start-ups seit 2023",
+      "source": {"title": "CB Insights: Why Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/F_cbinsights_fail.md"}
+    },
+    {
+      "topic": "Hidden Champions in Deutschland",
+      "finding": "Deutschland hat etwa 1.600 solcher Weltmarktführer und damit rund die Hälfte aller weltweiten.",
+      "number": "etwa 1.600",
+      "who": "Hermann Simon, hidden-champions.de",
+      "n": "",
+      "source": {"title": "Hermann Simon, Hidden Champions", "url": "https://www.hidden-champions.de/ueber-hidden-champions", "local": "sources/F_simon_hidden_champions.md"}
+    }
+  ],
+  "myths": [
+    {
+      "claim": "Henry Ford sagte: Hätte ich die Leute gefragt, hätten sie schnellere Pferde gewollt.",
+      "verdict": "falsch",
+      "text": "Quote Investigator fand keinen Beleg für den Satz. Er ist trotzdem beliebt, weil er Kundenforschung abwertet. Besser: Kunden kennen oft nicht die Lösung, aber sie kennen ihr Problem, und danach muss man fragen.",
+      "sources": [
+        {"title": "Quote Investigator: Ford faster horse", "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse", "local": "sources/F_qi_ford_horse.md"}
+      ]
+    },
+    {
+      "claim": "Genie ist 1 % Inspiration und 99 % Transpiration, und das ist eine feste Regel.",
+      "verdict": "stimmt, aber",
+      "text": "Der Satz ist Edison zuzuschreiben, aber er verwendete auch 2 % und 98 %. Die Zahl ist eine Anekdote und kein Naturgesetz. Für Ideenarbeit heißt das: Inspiration ist selten der Engpass, Durchhalten schon.",
+      "sources": [
+        {"title": "Quote Investigator: Edison genius ratio", "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/", "local": "sources/F_qi_edison.md"}
+      ]
+    },
+    {
+      "claim": "Wer nie aufgibt, wird erfolgreich, wie Dyson, Jobs, Bezos und Musk zeigen.",
+      "verdict": "umstritten",
+      "text": "Wir sehen nur die Überlebenden. Tausende haben mit derselben Methode aufgegeben oder sind gescheitert. Die Methoden sind keine Garantie, sondern verbessern nur die Wahrscheinlichkeit.",
+      "sources": []
+    },
+    {
+      "claim": "Erfolg über Nacht kommt aus einem einzigen Geistesblitz.",
+      "verdict": "stimmt, aber",
+      "text": "Die Erzählungen unterschlagen jahrelange Vorarbeit: Airbnb vor den Cereal-Boxen, Dyson vor dem 5.127. Prototyp, Son vor den 40 Ideen. Wer die Geschichte hört, unterschätzt die Zeit und überschätzt den Geistesblitz.",
+      "sources": []
+    },
+    {
+      "claim": "Ideen sind wertlos, nur die Ausführung zählt.",
+      "verdict": "umstritten",
+      "text": "Bezos sagt, Ideen seien billig, Isenberg sagt 2024 das Gegenteil. Beide überspitzen. Fehlende Produkt-Markt-Passung ist laut CB Insights der Top-Grund für Fehlschläge, also zählt die Idee. Gute Ideen scheitern aber auch an Verteilung und Ausführung.",
+      "sources": [
+        {"title": "CB Insights: Why Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/F_cbinsights_fail.md"}
+      ]
+    },
+    {
+      "claim": "Eine bestimmte Ideenmethode bringt systematisch mehr Erfolg.",
+      "verdict": "falsch",
+      "text": "Es gibt keine Studie, die das zeigt. Viele konkrete 10-mal- oder 100-Mio.-Behauptungen sind Einzelfälle und keine Stichproben.",
+      "sources": []
+    },
+    {
+      "claim": "Masayoshi Son hatte 250 Erfindungen.",
+      "verdict": "umstritten",
+      "text": "Die Zahl ist schwach belegt. Belegt sind 40 Geschäftsideen, 25 Kriterien und 300 Karten. Das Dossier arbeitet deshalb mit den belegten Zahlen.",
+      "sources": [
+        {"title": "Masayoshi Son, HBR 1992", "url": "https://attachments.are.na/3622766/09e8951a25cd29515bd6d6029817aa9b.pdf", "local": "sources/F_son_250_inventions.md"},
+        {"title": "Masayoshi Son, Aiming High Notes", "url": "http://manassaloi.com/booksummaries/2025/07/25/aiming-high-atsuo.html", "local": "sources/F_son_aiming_high.md"}
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "question": "Ist die Idee wertlos?",
+      "a": "Bezos: Ideen sind billig; Thiel: Ausführung und Monopol zählen",
+      "b": "Isenberg: Ausführung ist wertlos, Ideen sind alles",
+      "resolution": "Idee mal Verteilung mal Ausführung; der schwächste Faktor entscheidet."
+    },
+    {
+      "question": "Kopieren oder Geheimnis?",
+      "a": "Walton, Kroc und Samwer: kopieren und skalieren",
+      "b": "Thiel: nur ein Monopol schafft dauerhaften Gewinn",
+      "resolution": "Kopieren als Einstieg, Differenzierung als Ziel."
+    },
+    {
+      "question": "Nische oder großer Markt?",
+      "a": "Isenberg und Simon: klein und tief",
+      "b": "Hormozi: großer Markt mit großem Schmerz",
+      "resolution": "Nische gewinnen, dann expandieren."
+    },
+    {
+      "question": "Leidenschaft oder Problem?",
+      "a": "Jobs: love what you do",
+      "b": "Blakely und Fried: eigenes Problem",
+      "resolution": "Leidenschaft für das Problem, nicht für die Lösung."
+    },
+    {
+      "question": "Klein bleiben oder schnell skalieren?",
+      "a": "Fried und Chouinard: klein, profitabel, unabhängig",
+      "b": "Hoffman, Branson und Samwer: blitzscaling, sagen wir ja",
+      "resolution": "Risiko und Kapital bestimmen die Antwort."
+    },
+    {
+      "question": "Selbst bauen oder kaufen?",
+      "a": "Kagan und Blakely: selbst gründen",
+      "b": "Sanchez, Wilkinson und Buffett: kaufen",
+      "resolution": "Kaufen, wenn Cashflow und Team schon da sind."
+    },
+    {
+      "question": "Sofort testen oder 10 Jahre lieben?",
+      "a": "Kagan und Hoffman: diese Woche starten",
+      "b": "Son: mindestens 10 Jahre lieben",
+      "resolution": "Erst billig testen, dann langfristig binden."
+    }
+  ],
+  "unconventional": [
+    "Zufallswörter als Ideenmaschine (Son): 300 Karten, drei ziehen, kombinieren, und das Ganze mit einem selbst geschriebenen Computerprogramm bewerten. Das ist Ideenfindung als Algorithmus, Jahrzehnte vor den heutigen Ideengeneratoren.",
+    "Cereal-Boxen als Finanzierung (Chesky): Airbnb verkaufte 1.000 Obama-O's und Cap'n McCain's für 40 $, obwohl die Box 4 $ kostete. Das rettete die Firma und überzeugte Y Combinator mit dem Satz: You guys are like cockroaches.",
+    "Der Verkauf als Beweis (Kroc, Walton, Samwer): Nicht die Erfindung, sondern das Kopieren und Skalieren eines bewährten Systems machte sie reich.",
+    "Unternehmen verschenken (Chouinard): 98 % an eine Stiftung und 100 Mio. $ Dividende pro Jahr für den Planeten. Eigentum wird zum Hebel für eine Mission.",
+    "10 Jahre warten (Son): Eine Idee muss so gut sein, dass man sie mindestens zehn Jahre liebt. Das ist das Gegenteil von schnell testen.",
+    "Sag ja, lerne es später (Branson): Erst zusagen, dann crash-lernen. Das funktioniert nur mit starker Marke und Mut.",
+    "5.126 Fehlschläge (Dyson): Nicht fail fast, sondern fail often, learn each time über 15 Jahre.",
+    "Kaufen statt gründen (Sanchez, Wilkinson): Der schnellste Weg zum Unternehmer ist oft ein Kaufvertrag und keine Gründung.",
+    "Ideen sind billig (Bezos) gegen Ideen sind alles (Isenberg): Beide Extrempositionen sind teilweise richtig. Die Wahrheit liegt in der Verbindung von Idee, Verteilung und Ausführung."
+  ],
+  "books": [
+    {"title": "Made in America", "author": "Sam Walton", "year": "1992", "why": "Wie Kopieren, Sparsamkeit und Kundennähe einen Weltkonzern bauen."},
+    {"title": "Zero to One", "author": "Peter Thiel", "year": "2014", "why": "Das Gegenprogramm zum Kopieren: Geheimnis, Monopol und 10-mal besser."},
+    {"title": "$100M Offers", "author": "Alex Hormozi", "year": "2021", "why": "Die beste praktische Anleitung, ein Angebot zu bewerten und zu verbessern."},
+    {"title": "Oversubscribed", "author": "Daniel Priestley", "year": "2015", "why": "Nachfrage vor Kapazität, ideal für Dienstleister und kleine Produkte."},
+    {"title": "Rework", "author": "Jason Fried und David Heinemeier Hansson", "year": "2010", "why": "Klein, profitabel, scratch your own itch, und schnell zu lesen."},
+    {"title": "1,000 True Fans", "author": "Kevin Kelly", "year": "2008", "why": "Die Rechnung, die das Publikum statt die Masse stellt."},
+    {"title": "A Lesson on Elementary Worldly Wisdom", "author": "Charlie Munger", "year": "1994", "why": "Denkmodelle und Inversion, die beste kurze Rede über Urteilsvermögen."},
+    {"title": "Aktionärsbrief 2016", "author": "Jeff Bezos", "year": "2016", "why": "Day 1 und Entscheidungsgeschwindigkeit, kostenlos online."},
+    {"title": "The 4-Hour Workweek", "author": "Tim Ferriss", "year": "2007", "why": "Die Muse und Fear-Setting, heute noch der beste Einstieg in Ortsunabhängigkeit."},
+    {"title": "Anything You Want", "author": "Derek Sivers", "year": "2011", "why": "40 Lektionen über ein Geschäft, das dem Kunden dient und nicht dem Ego."}
+  ],
+  "sources": [
+    {"title": "Kevin Kelly, 1,000 True Fans", "url": "https://kk.org/thetechnium/1000-true-fans/", "local": "sources/F_kelly_1000_true_fans.md"},
+    {"title": "Naval, How to Get Rich", "url": "https://nav.al/rich", "local": "sources/F_naval_how_to_get_rich.md"},
+    {"title": "Derek Sivers, Hell Yeah or No", "url": "https://sive.rs/hellyeah", "local": "sources/F_sivers_hell_yeah.md"},
+    {"title": "Bezos, 2016 Letter to Shareholders", "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders", "local": "sources/F_bezos_day1_2016.md"},
+    {"title": "Jobs, Stanford Commencement 2005", "url": "https://news.stanford.edu/2005/06/14/jobs-061505/", "local": "sources/F_jobs_stanford_rev.md"},
+    {"title": "Jobs, Wired 1996", "url": "https://www.wired.com/1996/02/jobs-2/", "local": "sources/F_jobs_wired_1996.md"},
+    {"title": "Munger, A Lesson on Elementary Worldly Wisdom", "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/", "local": "sources/F_munger_worldly_wisdom.md"},
+    {"title": "My First Million, 6-Step Process", "url": "https://podscripts.co/podcasts/my-first-million/my-6-step-process-to-find-1000000-business-ideas", "local": "sources/F_mfm_6step_ideas.md"},
+    {"title": "Greg Isenberg, Why Ideas Matter", "url": "https://www.gregisenberg.com/blog/why-ideas-matter-more-than-ever", "local": "sources/F_isenberg_ideas.md"},
+    {"title": "Noah Kagan, Million Dollar Weekend", "url": "https://noahkagan.com/mdwbook", "local": "sources/F_kagan_mdw.md"},
+    {"title": "Codie Sanchez, Books", "url": "https://codiesanchez.com/book", "local": "sources/F_sanchez_book.md"},
+    {"title": "Codie Sanchez, Main Street Millionaire Summary", "url": "https://www.shortform.com/summary/main-street-millionaire-summary-codie-sanchez", "local": "sources/F_sanchez_summary.md"},
+    {"title": "Hormozi, $100M Offers Summary", "url": "https://thepowermoves.com/100-million-offers-summary-review", "local": "sources/F_hormozi_offers.md"},
+    {"title": "Hormozi, CAA Speaker Bio", "url": "https://www.caa.com/caaspeakers/alex-hormozi/", "local": "sources/F_hormozi_caa.md"},
+    {"title": "Tim Ferriss, Fear-Setting (CNBC)", "url": "https://www.cnbc.com/2019/02/14/tim-ferriss-says-this-3-step-exercise-can-help-you-overcome-your-fears.html", "local": "sources/F_ferriss_fear.md"},
+    {"title": "The 4-Hour Workweek (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_4-Hour_Workweek", "local": "sources/F_ferriss_4hww.md"},
+    {"title": "CD Baby (Wikipedia)", "url": "https://en.wikipedia.org/wiki/CD_Baby", "local": "sources/F_sivers_cdbaby.md"},
+    {"title": "Seth Godin, TED Radio Hour (NPR)", "url": "https://www.npr.org/transcripts/468878832", "local": "sources/F_godin_npr.md"},
+    {"title": "Seth Godin, Bio", "url": "https://seths.blog/bio/", "local": "sources/F_godin_bio.md"},
+    {"title": "Daniel Priestley, Oversubscribed Summary", "url": "https://www.charellegriffith.com/oversubscribed-daniel-priestley-book-summary-review", "local": "sources/F_priestley_summary.md"},
+    {"title": "Daniel Priestley, Oversubscribed Book", "url": "https://danielpriestley.com/oversubscribed-book", "local": "sources/F_priestley_oversubscribed.md"},
+    {"title": "Sahil Bloom, About", "url": "https://sahilbloom.com/about", "local": "sources/F_bloom_about.md"},
+    {"title": "Sahil Bloom, Framework Handbook", "url": "https://sahilbloom.substack.com/p/the-framework-handbook", "local": "sources/F_bloom_frameworks.md"},
+    {"title": "Justin Welsh, 2 Favorite Ways", "url": "https://www.justinwelsh.me/essays/my-2-favorite-ways-to-start-a-side-business", "local": "sources/F_welsh_side_business.md"},
+    {"title": "Justin Welsh, $10M Journey", "url": "https://justinwelsh.me/essays/my-10m-journey", "local": "sources/F_welsh_10m.md"},
+    {"title": "Dan Koe, One-Person Business", "url": "https://letters.thedankoe.com/p/how-id-build-a-one-person-business", "local": "sources/F_koe_one_person.md"},
+    {"title": "Dan Koe, Revenue (Economic Times)", "url": "https://economictimes.indiatimes.com/world/business/dan-koe-how-he-built-a-multimillion-dollar-solo-business/articleshow/134989571.cms", "local": "sources/F_koe_revenue.md"},
+    {"title": "Musk, First Principles (CNBC)", "url": "https://www.cnbc.com/make-it/2020/02/28/billionaire-elon-musk-this-is-a-powerful-way-of-thinking-but-hard-to-do-how-it-works.html", "local": "sources/F_musk_first_principles.md"},
+    {"title": "Dalio, Believability-Weighted Idea Meritocracy", "url": "https://www.principles.com/principles/63fd198e-0b49-4fa9-9571-86b096a7c846", "local": "sources/F_dalio_believability.md"},
+    {"title": "Thiel, Competition Is for Losers", "url": "https://www.wsj.com/articles/peter-thiel-competition-is-for-losers-1410535536", "local": "sources/F_thiel_competition.md"},
+    {"title": "Hoffman, Embarrassed Quote (Mint)", "url": "https://www.livemint.com/news/trends/quote-of-the-day-reid-hoffman-on-innovation-if-you-re-not-embarrassed-you-ve-launched-too-late-11774957184034.html", "local": "sources/F_hoffman_embarrassed.md"},
+    {"title": "Microsoft closes LinkedIn acquisition", "url": "https://techcrunch.com/2016/12/08/microsoft-officially-closes-its-26-2b-acquisition-of-linkedin", "local": "sources/F_hoffman_linkedin.md"},
+    {"title": "Chesky/Airbnb Cereal Story (Wired)", "url": "https://www.wired.com/2017/02/airbnbs-surprising-path-to-y-combinator", "local": "sources/F_chesky_cereal_wired.md"},
+    {"title": "Sara Blakely, Stanford GSB", "url": "https://www.gsb.stanford.edu/insights/sara-blakely-start-small-think-big-scale-fast", "local": "sources/F_blakely_stanford.md"},
+    {"title": "Spanx $1.2B Valuation (CNBC)", "url": "https://www.cnbc.com/2021/10/20/blackstone-buys-majority-stake-in-shapewear-maker-spanx-valuing-it-at-1point2-billion.html", "local": "sources/F_blakely_spanx.md"},
+    {"title": "James Dyson (Wikipedia)", "url": "https://en.wikipedia.org/wiki/James_Dyson", "local": "sources/F_dyson_wiki.md"},
+    {"title": "Yvon Chouinard, Earth as Shareholder", "url": "https://patagoniaworks.com/press/2022/9/14/patagonias-next-chapter-earth-is-now-our-only-shareholder", "local": "sources/F_chouinard_earth.md"},
+    {"title": "Sam Walton Copying (Business Insider)", "url": "https://www.businessinsider.com/wal-mart-strategy-of-copying-rivals-2015-6", "local": "sources/F_walton_copy2.md"},
+    {"title": "Ray Kroc (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ray_Kroc", "local": "sources/F_kroc_wiki.md"},
+    {"title": "Ray Kroc Story (McDonald's)", "url": "https://web.archive.org/web/20151217220254/http:/www.mcdonalds.com/us/en/our_story/our_history/the_ray_kroc_story.html", "local": "sources/F_kroc_story.md"},
+    {"title": "Richard Branson, TED", "url": "https://www.ted.com/podcasts/richard-branson-on-saying-yes-now-and-figuring-it-out-later-transcript", "local": "sources/F_branson_ted.md"},
+    {"title": "Masayoshi Son, HBR 1992", "url": "https://attachments.are.na/3622766/09e8951a25cd29515bd6d6029817aa9b.pdf", "local": "sources/F_son_250_inventions.md"},
+    {"title": "Masayoshi Son, Aiming High Notes", "url": "http://manassaloi.com/booksummaries/2025/07/25/aiming-high-atsuo.html", "local": "sources/F_son_aiming_high.md"},
+    {"title": "Andrew Wilkinson, What is Tiny", "url": "https://www.neverenough.com/what-is-tiny", "local": "sources/F_wilkinson_tiny.md"},
+    {"title": "Andrew Wilkinson, Never Enough Excerpt", "url": "https://www.neverenough.com/book/excerpt", "local": "sources/F_wilkinson_excerpt.md"},
+    {"title": "Jason Fried/DHH, Rework Quotes", "url": "https://blog.cliffano.com/2010/07/22/quotes-from-37signals-rework", "local": "sources/F_fried_rework_quotes.md"},
+    {"title": "Rocket Internet (The Hustle)", "url": "https://thehustle.co/rocket-internet-like-work-startup-clone-factory", "local": "sources/F_samwer_rocket.md"},
+    {"title": "Frank Thelen, 10xDNA", "url": "https://premium-speakers.com/en/magazin/frank-thelen-dna-for-a-sustainable-technological-future", "local": "sources/F_thelen_10xdna.md"},
+    {"title": "Hermann Simon, Hidden Champions", "url": "https://www.hidden-champions.de/ueber-hidden-champions", "local": "sources/F_simon_hidden_champions.md"},
+    {"title": "Reinhold Würth (Wikipedia)", "url": "https://de.wikipedia.org/wiki/Reinhold_W%C3%BCrth", "local": "sources/F_wuerth_wiki.md"},
+    {"title": "Reinhold Würth, 85. Geburtstag", "url": "https://news.wuerth.com/prof-dr-h-c-mult-reinhold-wuerth-turns-85", "local": "sources/F_wuerth_news.md"},
+    {"title": "Reinhold Würth, Zitate", "url": "https://www.stimme.de/hohenlohe/reinhold-wuerth-zitate-aussagen-arbeitsmoral-unternehmer-aeussert-sich-arroganz-schraubenkoenig-spitzname-motto-art-5194420", "local": "sources/F_wuerth_zitate.md"},
+    {"title": "Wikipedia-Kurzfassungen (Personen)", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries.md"},
+    {"title": "Wikipedia-Kurzfassungen, Teil 2", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries2.md"},
+    {"title": "Wikipedia-Kurzfassungen, Teil 3", "url": "https://en.wikipedia.org/", "local": "sources/F_wikipedia_summaries3.md"},
+    {"title": "Quote Investigator: Ford faster horse", "url": "https://quoteinvestigator.com/2011/07/28/ford-faster-horse", "local": "sources/F_qi_ford_horse.md"},
+    {"title": "Quote Investigator: Edison genius ratio", "url": "https://quoteinvestigator.com/2012/12/14/genius-ratio/", "local": "sources/F_qi_edison.md"},
+    {"title": "Quote Investigator: Creativity hides sources", "url": "https://quoteinvestigator.com/2014/06/01/creative/", "local": "sources/F_qi_creative.md"},
+    {"title": "Quote Investigator: Jump off the cliff", "url": "https://quoteinvestigator.com/2012/06/17/cliff-wings", "local": "sources/F_qi_cliff.md"},
+    {"title": "Bezos: Ideas are cheap (Working Backwards)", "url": "https://workingbackwards.com/blog/how-the-pr-faq-process-filters-the-best-product-ideas", "local": "sources/F_bezos_ideas_cheap.md"},
+    {"title": "Shaan Puri, Guide to Generating Startup Ideas", "url": "https://www.myfirstmillion.org/episodes/80-the-guide-on-generating-startup-ideas", "local": "sources/F_shaan_idea_guide.md"},
+    {"title": "The Hustle/HubSpot Deal (TechCrunch)", "url": "https://techcrunch.com/2021/02/04/hubspot-acquires-media-startup-the-hustle", "local": "sources/F_parr_hustle.md"},
+    {"title": "Twitch/Bebo Deal (TechCrunch)", "url": "https://techcrunch.com/2019/06/18/amazon-twitch-bebo-esports", "local": "sources/F_puri_bebo.md"},
+    {"title": "Bridgewater AUM 2024 (Reuters)", "url": "https://www.reuters.com/business/finance/hedge-fund-bridgewaters-assets-down-921-billion-2024-2025-03-31/", "local": ""},
+    {"title": "Würth CV (PDF)", "url": "https://wuerth.de/web/media/downloads/pdf/business_school/cv/CV_Reinhold_Wuerth.pdf", "local": ""},
+    {"title": "CB Insights: Why Startups Fail", "url": "https://www.cbinsights.com/research/startup-failure-reasons-top/", "local": "sources/F_cbinsights_fail.md"},
+    {"title": "Shaan Puri, Shamelessly Cloning", "url": "https://shaanpuri.com/essays/shamelessly-cloning", "local": "sources/F_shaan_cloning.md"},
+    {"title": "Codie Sanchez, How to Buy a Business (CNBC)", "url": "https://www.cnbc.com/select/how-to-buy-a-business-codie-sanchez", "local": "sources/F_sanchez_cnbc.md"}
+  ]
+}
