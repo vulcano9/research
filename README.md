@@ -45,6 +45,7 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 ├── motivation/index.html           Motivationsseite: Bilder aus motivation/ als Grid, 10 Ratschläge von Warren Buffett (EN/DE), Fragen an Bruce Lee (EN/DE) und am Ende das Video
 ├── habits/index.html               Habits: Flywheel-Gewohnheiten mit Tages-Checkliste, Videos zu Hüftmobilität, Nacken-Drill und Wand-Dehnung gegen den Nackenbuckel
 ├── planung/                        Planungsseiten (z. B. Reiseanreise)
+├── attraktivitaet/index.html       Attraktivität: Video „Frauen ansprechen in 5 Schritten“ (@menlifelegacy) mit Schritten auf Deutsch und Originaltext
 ├── .nojekyll                       GitHub Pages ohne Jekyll
 ├── .gitignore
 └── researches/
