@@ -1,0 +1,2473 @@
+[
+ {
+  "id": "q1",
+  "teil": "A",
+  "title": "cors.dev: Google-Trends-Zugang",
+  "url": "https://cors.dev/guides/google-trends-api",
+  "local": "sources/google_trends_dataforseo.md"
+ },
+ {
+  "id": "q2",
+  "teil": "A",
+  "title": "Reddit: API-Preise",
+  "url": "https://www.reddireach.com/blog/reddit-api-pricing",
+  "local": ""
+ },
+ {
+  "id": "q3",
+  "teil": "A",
+  "title": "X API: Pay-per-Usage (Credits), keine Abos/Verträge mehr",
+  "url": "https://docs.x.com/x-api/getting-started/pricing",
+  "local": "sources/x_api.md"
+ },
+ {
+  "id": "q4",
+  "teil": "A",
+  "title": "BNetzA: Data Act, Factsheet",
+  "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/DL/Factsheet2.pdf",
+  "local": ""
+ },
+ {
+  "id": "q5",
+  "teil": "A",
+  "title": "Anwaltskanzlei KI: OLG Hamburg zum TDM",
+  "url": "https://anwaltskanzlei-ki.de/laion-verfahren-olg-hamburg-bestaetigt-text-und-data-mining-fuer-ki-trainingsdatensaetze-bgh-prueft-vorlage-an-den-eugh",
+  "local": "sources/olg_hamburg_laion_2025.md"
+ },
+ {
+  "id": "q6",
+  "teil": "A",
+  "title": "§ 44b UrhG (Text und Data Mining)",
+  "url": "https://www.gesetze-im-internet.de/urhg/__44b.html",
+  "local": "sources/urhg_44b.md"
+ },
+ {
+  "id": "q7",
+  "teil": "A",
+  "title": "Rechtsanwalt Marian Härtel, Stand 2. Dezember 2026",
+  "url": "https://itmedialaw.com/knowledge-base/web-scraping",
+  "local": "sources/scraping_recht.md"
+ },
+ {
+  "id": "q8",
+  "teil": "A",
+  "title": "BNetzA: Gegenleistung",
+  "url": "https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct/G/Gegenleistung.html",
+  "local": ""
+ },
+ {
+  "id": "q9",
+  "teil": "A",
+  "title": "Cooley: EU Data Act",
+  "url": "https://www.cooley.com/services/practice/european-tech-regulation/data-protection-data-privacy/the-data-act",
+  "local": ""
+ },
+ {
+  "id": "q10",
+  "teil": "A",
+  "title": "Handelsregister: Abruf und API",
+  "url": "https://mehr-b2b-neukunden.de/ratgeber/handelsregister-api",
+  "local": "sources/handelsregister.md"
+ },
+ {
+  "id": "q11",
+  "teil": "A",
+  "title": "DataForSEO: Google-Trends-Preise",
+  "url": "https://dataforseo.com/pricing/keywords-data/google-trends",
+  "local": ""
+ },
+ {
+  "id": "q12",
+  "teil": "A",
+  "title": "Google Ads: Keyword-Planung",
+  "url": "https://developers.google.com/google-ads/api/docs/keyword-planning/overview",
+  "local": ""
+ },
+ {
+  "id": "q13",
+  "teil": "A",
+  "title": "Amazon Conditions of Use 14.08.2026)",
+  "url": "https://imisofts.com/blog/amazon-creators-api",
+  "local": "sources/amazon_creators.md"
+ },
+ {
+  "id": "q14",
+  "teil": "A",
+  "title": "ReplyArgus: App-Store-RSS",
+  "url": "https://www.replyargus.com/blog/app-store-reviews-rss-feed",
+  "local": ""
+ },
+ {
+  "id": "q15",
+  "teil": "A",
+  "title": "YouTube: commentThreads",
+  "url": "https://developers.google.com/youtube/data/reference/rest/v3/commentThreads/list",
+  "local": ""
+ },
+ {
+  "id": "q16",
+  "teil": "A",
+  "title": "HN Search API auf Basis von Algolia",
+  "url": "https://hn.algolia.com/api",
+  "local": "sources/nachfrage_apis.md"
+ },
+ {
+  "id": "q17",
+  "teil": "A",
+  "title": "API.stackexchange.com: Throttle",
+  "url": "https://api.stackexchange.com/docs/throttle",
+  "local": ""
+ },
+ {
+  "id": "q18",
+  "teil": "A",
+  "title": "Trustpilot: API",
+  "url": "https://developers.trustpilot.com/api-module-overview",
+  "local": ""
+ },
+ {
+  "id": "q19",
+  "teil": "A",
+  "title": "BaFin Beschwerdestatistik 2025",
+  "url": "https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/beschwerdestatistik/2025/2025.html",
+  "local": "sources/bafin_schlichtung.md"
+ },
+ {
+  "id": "q20",
+  "teil": "A",
+  "title": "immittelstand: Verbraucherschlichtung 2025",
+  "url": "https://immittelstand.de/2026/10/06/verbraucherschlichtung-146-446-antrge-im-jahr-2025-schlichtungsstellen-nennen-ki-werkzeuge-der-kundschaft-als-einen-treiber-des-zuwachses",
+  "local": ""
+ },
+ {
+  "id": "q21",
+  "teil": "A",
+  "title": "Verbraucherzentrale: Warnungen",
+  "url": "https://verbraucherzentrale.de/warnungen",
+  "local": ""
+ },
+ {
+  "id": "q22",
+  "teil": "A",
+  "title": "Safety Gate: Wochenbericht XML",
+  "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/de",
+  "local": "sources/beschwerden_produkte.md"
+ },
+ {
+  "id": "q23",
+  "teil": "A",
+  "title": "openJur: Urteilsdatenbank",
+  "url": "https://openjur.org/",
+  "local": "sources/justiz.md"
+ },
+ {
+  "id": "q24",
+  "teil": "A",
+  "title": "norden.social: Beitrag zu Open Data",
+  "url": "https://norden.social/@datenschatz/116107552025353763",
+  "local": ""
+ },
+ {
+  "id": "q25",
+  "teil": "A",
+  "title": "OffeneRegister: Firmendaten als Open Data",
+  "url": "https://offeneregister.de/",
+  "local": ""
+ },
+ {
+  "id": "q26",
+  "teil": "A",
+  "title": "Unternehmensregister: Kosten",
+  "url": "https://www.unternehmensregister.de/de/so-gehts/kosten",
+  "local": ""
+ },
+ {
+  "id": "q27",
+  "teil": "A",
+  "title": "InsOConnect-API: offizielle API des Insolvenz-Portals (insolvenzbekanntmachungen.de)",
+  "url": "https://insoconnect.insolvenz-portal.de/",
+  "local": "sources/register_weitere.md"
+ },
+ {
+  "id": "q28",
+  "teil": "A",
+  "title": "Destatis: GENESIS-API",
+  "url": "https://www.destatis.de/DE/Service/OpenData/genesis-api-webservice-oberflaeche.html",
+  "local": "sources/destatis.md"
+ },
+ {
+  "id": "q29",
+  "teil": "A",
+  "title": "Marktstammdatenregister: Webdienst",
+  "url": "https://www.marktstammdatenregister.de/MaSTrHilfe/subpages/webdienst.html",
+  "local": ""
+ },
+ {
+  "id": "q30",
+  "teil": "A",
+  "title": "BA-Jobsuche: API",
+  "url": "https://jobsuche.api.bund.dev/",
+  "local": ""
+ },
+ {
+  "id": "q31",
+  "teil": "A",
+  "title": "TED: Entwickler-Schnittstellen",
+  "url": "https://ted.europa.eu/de/simap/developers-corner-for-reusers",
+  "local": "sources/oeffentliche_apis.md"
+ },
+ {
+  "id": "q32",
+  "teil": "A",
+  "title": "Foerderdatenbank: XML-Export",
+  "url": "https://www.foerderdatenbank.de/FDB/Content/DE/FAQ/05-export-foerderdatenbank.html",
+  "local": ""
+ },
+ {
+  "id": "q33",
+  "teil": "A",
+  "title": "EPO Open Patent Services (OPS)",
+  "url": "https://www.epo.org/en/searching-for-patents/data/web-services/ops",
+  "local": "sources/epo_ops.md"
+ },
+ {
+  "id": "q34",
+  "teil": "A",
+  "title": "OpenAlex: alle Daten frei",
+  "url": "https://help.openalex.org/access/pricing/",
+  "local": "sources/openalex_hf.md"
+ },
+ {
+  "id": "q35",
+  "teil": "A",
+  "title": "Hugging Face: Modell- und Dataset-Zahlen",
+  "url": "https://huggingface.co/posts/PhysiQuanty/623765920517369",
+  "local": ""
+ },
+ {
+  "id": "q36",
+  "teil": "A",
+  "title": "LinkedIn: Papers with Code geht zu Hugging Face",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7354483119762153472",
+  "local": ""
+ },
+ {
+  "id": "q37",
+  "teil": "A",
+  "title": "GH Archive: stuendliche GitHub-Events",
+  "url": "https://gharchive.org",
+  "local": ""
+ },
+ {
+  "id": "q38",
+  "teil": "A",
+  "title": "clinicaltrials.gov: Data API",
+  "url": "https://clinicaltrials.gov/data-api",
+  "local": ""
+ },
+ {
+  "id": "q39",
+  "teil": "A",
+  "title": "documentation.dataspace.copernicus.eu: APIs",
+  "url": "https://documentation.dataspace.copernicus.eu/APIs.html",
+  "local": ""
+ },
+ {
+  "id": "q40",
+  "teil": "A",
+  "title": "wiki.openstreetmap.org: Overpass API",
+  "url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+  "local": ""
+ },
+ {
+  "id": "q41",
+  "teil": "A",
+  "title": "DWD: entgeltfreie Versorgung mit Geodaten über seit Änderung des",
+  "url": "https://www.dwd.de/DE/leistungen/opendata/opendata.html",
+  "local": "sources/physische_welt.md"
+ },
+ {
+  "id": "q42",
+  "teil": "A",
+  "title": "mobilithek.info: Search and use data",
+  "url": "https://mobilithek.info/search-and-use-data",
+  "local": ""
+ },
+ {
+  "id": "q43",
+  "teil": "A",
+  "title": "smard.de: Datennutzung",
+  "url": "https://www.smard.de/home/datennutzung",
+  "local": ""
+ },
+ {
+  "id": "q44",
+  "teil": "A",
+  "title": "dataimpulse.com: Marine traffic API",
+  "url": "https://dataimpulse.com/blog/marine-traffic-api/",
+  "local": ""
+ },
+ {
+  "id": "q45",
+  "teil": "A",
+  "title": "Common Crawl: freie Webdaten",
+  "url": "https://commoncrawl.org/get-started",
+  "local": "sources/grossdaten.md"
+ },
+ {
+  "id": "q46",
+  "teil": "A",
+  "title": "wikidata.org: Wikidata:Database download",
+  "url": "https://www.wikidata.org/wiki/Wikidata:Database_download",
+  "local": ""
+ },
+ {
+  "id": "q47",
+  "teil": "A",
+  "title": "Exploding Topics: Preise",
+  "url": "https://explodingtopics.com/pricing",
+  "local": "sources/ideation_tools.md"
+ },
+ {
+  "id": "q48",
+  "teil": "A",
+  "title": "outlierkit.com: Glimpse pricing",
+  "url": "https://outlierkit.com/resources/glimpse-pricing/",
+  "local": ""
+ },
+ {
+  "id": "q49",
+  "teil": "A",
+  "title": "sparktoro.com: Pricing",
+  "url": "https://sparktoro.com/pricing",
+  "local": ""
+ },
+ {
+  "id": "q50",
+  "teil": "A",
+  "title": "similarweb.com: Pricing",
+  "url": "https://www.similarweb.com/pricing",
+  "local": ""
+ },
+ {
+  "id": "q51",
+  "teil": "A",
+  "title": "enrich.chat: Crunchbase API pricing",
+  "url": "https://enrich.chat/blog/crunchbase-api-pricing/",
+  "local": ""
+ },
+ {
+  "id": "q52",
+  "teil": "A",
+  "title": "TrustMRR (Marc Lou)",
+  "url": "https://trustmrr.com/llms.txt",
+  "local": "sources/trustmrr.md"
+ },
+ {
+  "id": "q53",
+  "teil": "A",
+  "title": "ideabrowser.com: Pricing",
+  "url": "https://www.ideabrowser.com/pricing",
+  "local": ""
+ },
+ {
+  "id": "q54",
+  "teil": "A",
+  "title": "GummySearch: Final chapter",
+  "url": "https://gummysearch.com/final-chapter",
+  "local": "sources/reddit_gummysearch.md"
+ },
+ {
+  "id": "q55",
+  "teil": "B",
+  "title": "Definitionen (Helmer)",
+  "url": "https://jacobwallenberg.com/posts/notes-on-7-powers/",
+  "local": "sources/b_helmer_7powers.md"
+ },
+ {
+  "id": "q56",
+  "teil": "B",
+  "title": "NVIDIA, Q4 und GJ 2026",
+  "url": "https://finance.yahoo.com/news/nvidia-q4-fy26-net-income-102517354.html",
+  "local": "sources/b_nvidia_fy26.md"
+ },
+ {
+  "id": "q57",
+  "teil": "B",
+  "title": "NFX: Network Effects Manual",
+  "url": "https://www.nfx.com/post/network-effects-manual",
+  "local": "sources/b_nfx_network_effects.md"
+ },
+ {
+  "id": "q58",
+  "teil": "B",
+  "title": "Sequoia: Services, the new software",
+  "url": "https://sequoiacap.com/article/services-the-new-software",
+  "local": "sources/b_sequoia_services.md"
+ },
+ {
+  "id": "q59",
+  "teil": "B",
+  "title": "TUeV SUeD: Geschaeftsbericht 2025",
+  "url": "https://geschaeftsbericht.tuvsud.com/2025/",
+  "local": "sources/b_tuev_dekra.md"
+ },
+ {
+  "id": "q60",
+  "teil": "B",
+  "title": "Stockanalysis: groesste Unternehmen (13.12.2026)",
+  "url": "https://stockanalysis.com/list/biggest-companies/",
+  "local": "sources/b_top20_marketcap.md"
+ },
+ {
+  "id": "q61",
+  "teil": "B",
+  "title": "DEKRA: Ergebnis 2025",
+  "url": "https://www.dekra.com/en/results-in-anniversary-year-2025/",
+  "local": "sources/b_tuev_dekra.md"
+ },
+ {
+  "id": "q62",
+  "teil": "B",
+  "title": "Stratechery: Aggregation Theory",
+  "url": "https://stratechery.com/2015/aggregation-theory/",
+  "local": "sources/b_stratechery_aggregation.md"
+ },
+ {
+  "id": "q63",
+  "teil": "B",
+  "title": "Ben Thompson, \"Netflix and the Conservation of Attractive Profits\", 8. Juli 2015",
+  "url": "https://stratechery.com/2015/netflix-and-the-conservation-of-attractive-profits/",
+  "local": "sources/b_stratechery_coap.md"
+ },
+ {
+  "id": "q64",
+  "teil": "B",
+  "title": "Joel Spolsky: Strategy letter V",
+  "url": "https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/",
+  "local": ""
+ },
+ {
+  "id": "q65",
+  "teil": "B",
+  "title": "chian.io: Economic moat",
+  "url": "https://chian.io/projects/buffett-letters/concepts/economic-moat",
+  "local": ""
+ },
+ {
+  "id": "q66",
+  "teil": "B",
+  "title": "a16z: The empty promise of data moats",
+  "url": "https://a16z.com/the-empty-promise-of-data-moats",
+  "local": "sources/b_a16z_data_moats.md"
+ },
+ {
+  "id": "q67",
+  "teil": "B",
+  "title": "YC Requests for Startups, Liste Winter 2027",
+  "url": "https://questd.ai/yc-rfs/summer-2026",
+  "local": "sources/b_yc_rfs.md"
+ },
+ {
+  "id": "q68",
+  "teil": "B",
+  "title": "BCG: SaaS-Pricing und agentische KI",
+  "url": "https://bcg.com/publications/2026/saas-pricing-must-change-agentic-ai",
+  "local": "sources/b_bcg_saaspocalypse.md"
+ },
+ {
+  "id": "q69",
+  "teil": "B",
+  "title": "Sierra: Outcome-Based Pricing",
+  "url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents",
+  "local": "sources/b_parloa_sierra.md"
+ },
+ {
+  "id": "q70",
+  "teil": "B",
+  "title": "Leonis Capital: The 2026 Leonis AI 100",
+  "url": "https://www.leoniscap.com/research/the-2026-leonis-ai-100",
+  "local": "sources/b_leonis_ai100.md"
+ },
+ {
+  "id": "q71",
+  "teil": "B",
+  "title": "Lovable: annualisierter Umsatz (ARR) über 600 Mio",
+  "url": "https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off",
+  "local": "sources/b_tc_lovable.md"
+ },
+ {
+  "id": "q72",
+  "teil": "B",
+  "title": "Anthropic: annualisierter Umsatz (Run-Rate) über 65 Mrd",
+  "url": "https://techcrunch.com/2026/08/17/anthropics-annualized-revenue-surges-to-65b/",
+  "local": "sources/b_tc_anthropic_65b.md"
+ },
+ {
+  "id": "q73",
+  "teil": "B",
+  "title": "OpenAI: ~50 Mrd",
+  "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+  "local": "sources/b_tc_openai_50b.md"
+ },
+ {
+  "id": "q74",
+  "teil": "B",
+  "title": "AI Industry Reviews: Bruttomargen von KI-Startups 2026",
+  "url": "https://ai-industry-reviews.com/research/ai-startup-gross-margin-statistics-2026",
+  "local": "sources/b_gross_margins_2026.md"
+ },
+ {
+  "id": "q75",
+  "teil": "B",
+  "title": "Jasper AI: Serie A 2022 bei 1,5 Mrd",
+  "url": "https://www.maginative.com/article/jasper-cuts-internal-valuation-as-ai-growth-slows/",
+  "local": "sources/b_jasper.md"
+ },
+ {
+  "id": "q76",
+  "teil": "B",
+  "title": "Builder.ai (Engineer.ai Corporation)",
+  "url": "https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/",
+  "local": "sources/b_builderai.md"
+ },
+ {
+  "id": "q77",
+  "teil": "B",
+  "title": "Reuters: Microsoft agreed pay inflection 650 mln while hiring its staff",
+  "url": "https://www.reuters.com/technology/microsoft-agreed-pay-inflection-650-mln-while-hiring-its-staff-information-2024-03-21",
+  "local": ""
+ },
+ {
+  "id": "q78",
+  "teil": "B",
+  "title": "CRN: Google lizenziert Character.AI",
+  "url": "https://crn.com/news/ai/2024/google-s-2-7b-character-ai-deal-elevates-gemini-vs-microsoft-aws-partners",
+  "local": ""
+ },
+ {
+  "id": "q79",
+  "teil": "B",
+  "title": "David Cahn, Sequoia, \"AI's $600B Question\", 20. Juni 2024",
+  "url": "https://www.sequoiacap.com/article/ais-600b-question/",
+  "local": "sources/b_sequoia_600b.md"
+ },
+ {
+  "id": "q80",
+  "teil": "B",
+  "title": "Google: offene Standards fuer Agenten (MCP)",
+  "url": "https://opensource.googleblog.com/2026/11/scaling-ai-agents-open-standards-mcp-aaif.html",
+  "local": "sources/b_mcp_standard.md"
+ },
+ {
+  "id": "q81",
+  "teil": "B",
+  "title": "Parloa",
+  "url": "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/",
+  "local": "sources/b_parloa_sierra.md"
+ },
+ {
+  "id": "q82",
+  "teil": "B",
+  "title": "General Catalyst: The future of services",
+  "url": "https://www.generalcatalyst.com/stories/the-future-of-services",
+  "local": "sources/b_gc_services_rollup.md"
+ },
+ {
+  "id": "q83",
+  "teil": "B",
+  "title": "Y Combinator: Requests for Startups",
+  "url": "https://www.ycombinator.com/rfs",
+  "local": "sources/b_yc_rfs.md"
+ },
+ {
+  "id": "q84",
+  "teil": "B",
+  "title": "YC Requests for Startups, Liste Winter 2027",
+  "url": "https://questd.ai/yc-rfs/fall-2025",
+  "local": "sources/b_yc_rfs.md"
+ },
+ {
+  "id": "q85",
+  "teil": "B",
+  "title": "London Business School: Winner-take-all",
+  "url": "https://london.edu/faculty-and-research/lbsr/nine-reasons-why-tech-markets-are-winner-take-all",
+  "local": ""
+ },
+ {
+  "id": "q86",
+  "teil": "B",
+  "title": "thefilingdesk.net: Mco vs spgi",
+  "url": "https://thefilingdesk.net/compare/mco-vs-spgi",
+  "local": ""
+ },
+ {
+  "id": "q87",
+  "teil": "B",
+  "title": "SAP: Geschaeftsergebnis 2025",
+  "url": "https://news.sap.com/2026/01/sap-announces-q4-and-fy-2025-results",
+  "local": "sources/b_sap_2025.md"
+ },
+ {
+  "id": "q88",
+  "teil": "B",
+  "title": "Celonis",
+  "url": "https://teardown.ai/companies/celonis",
+  "local": "sources/b_celonis.md"
+ },
+ {
+  "id": "q89",
+  "teil": "B",
+  "title": "Sacra",
+  "url": "https://sacra.com/c/n8n/",
+  "local": "sources/b_n8n.md"
+ },
+ {
+  "id": "q90",
+  "teil": "B",
+  "title": "Helsing",
+  "url": "https://bfl.ai/blog/our-300m-series-b",
+  "local": "sources/b_helsing_bfl.md"
+ },
+ {
+  "id": "q91",
+  "teil": "C",
+  "title": "Weltbank: privater Konsum weltweit",
+  "url": "https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.PRVT.CD?format=json",
+  "local": "sources/worldbank_consumption.md"
+ },
+ {
+  "id": "q92",
+  "teil": "C",
+  "title": "larrybridwell.com: Maslo",
+  "url": "https://larrybridwell.com/Maslo.pdf",
+  "local": ""
+ },
+ {
+  "id": "q93",
+  "teil": "C",
+  "title": "Tay & Diener (2011), Needs and Subjective Well-Being Around the World, JPSP 101(2)",
+  "url": "https://www.apa.org/pubs/journals/releases/psp-101-2-354.pdf",
+  "local": "sources/beduerfnisse_sdt_maslow.md"
+ },
+ {
+  "id": "q94",
+  "teil": "C",
+  "title": "doi.org: Pspi0000459",
+  "url": "https://doi.org/10.1037/pspi0000459",
+  "local": ""
+ },
+ {
+  "id": "q95",
+  "teil": "C",
+  "title": "selfdeterminationtheory.org: SarikaEtAl SystematicReview",
+  "url": "https://selfdeterminationtheory.org/wp-content/uploads/2026/09/2026_SarikaEtAl_SystematicReview.pdf",
+  "local": ""
+ },
+ {
+  "id": "q96",
+  "teil": "C",
+  "title": "Max-Neef, Human Scale Development (1986/1991)",
+  "url": "https://en.wikipedia.org/wiki/Manfred_Max-Neef%27s_Fundamental_human_needs",
+  "local": "sources/maxneef_lindy.md"
+ },
+ {
+  "id": "q97",
+  "teil": "C",
+  "title": "Nelissen & Meertens (2011), Social benefits of luxury brands as costly signals of wealth",
+  "url": "https://doi.org/10.1016/j.evolhumbehav.2010.12.002",
+  "local": "sources/costly_signaling.md"
+ },
+ {
+  "id": "q98",
+  "teil": "C",
+  "title": "stinehelmke.github.io: Signaling sh jmp",
+  "url": "https://stinehelmke.github.io/assets/signaling_sh_jmp.pdf",
+  "local": ""
+ },
+ {
+  "id": "q99",
+  "teil": "C",
+  "title": "Clayton Christensen, Jobs to be Done / Milkshake-Beispiel",
+  "url": "https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing",
+  "local": "sources/jtbd.md"
+ },
+ {
+  "id": "q100",
+  "teil": "C",
+  "title": "en.wikipedia.org: Lindy effect",
+  "url": "https://en.wikipedia.org/wiki/Lindy_effect",
+  "local": ""
+ },
+ {
+  "id": "q101",
+  "teil": "C",
+  "title": "Destatis: EVS-Konsumausgaben 2023",
+  "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/konsumausgaben-gb-evs.html",
+  "local": "sources/destatis_evs.md"
+ },
+ {
+  "id": "q102",
+  "teil": "C",
+  "title": "Destatis/dpa",
+  "url": "https://www.zeit.de/news/2026-04/02/gesundheitsausgaben-lagen-2025-weit-ueber-500-milliarden-euro",
+  "local": "sources/gesundheit_ausgaben.md"
+ },
+ {
+  "id": "q103",
+  "teil": "C",
+  "title": "BLS, Consumer Expenditures, 2025, for release 29. Oktober 2026 (USDL-26-1619)",
+  "url": "https://www.bls.gov/news.release/pdf/cesan.pdf",
+  "local": "sources/bls_ces2025.md"
+ },
+ {
+  "id": "q104",
+  "teil": "C",
+  "title": "bain.com: Finding a new longevity for luxury",
+  "url": "https://www.bain.com/insights/finding-a-new-longevity-for-luxury/",
+  "local": ""
+ },
+ {
+  "id": "q105",
+  "teil": "C",
+  "title": "grandviewresearch.com: Creator economy market report",
+  "url": "https://www.grandviewresearch.com/industry-analysis/creator-economy-market-report",
+  "local": ""
+ },
+ {
+  "id": "q106",
+  "teil": "C",
+  "title": "Visual Capitalist: Inflation nach Kategorie 2000-2025",
+  "url": "https://visualcapitalist.com/chart-inflation-hit-the-hardest-by-category-2000-2025",
+  "local": "sources/baumol_preise.md"
+ },
+ {
+  "id": "q107",
+  "teil": "C",
+  "title": "WHO: Social connection und Gesundheit",
+  "url": "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+  "local": "sources/who_loneliness.md"
+ },
+ {
+  "id": "q108",
+  "teil": "C",
+  "title": "apps.who.int: Item2 07 03",
+  "url": "https://apps.who.int/gb/MSPI/pdf_files/2024/03/Item2_07-03.pdf",
+  "local": ""
+ },
+ {
+  "id": "q109",
+  "teil": "C",
+  "title": "BiB: Einsamkeit und Institutionenvertrauen",
+  "url": "https://www.bib.bund.de/DE/Presse/Mitteilungen/2026/2026-12-09-Einsame-Menschen-vertrauen-Institutionen-seltener.html",
+  "local": "sources/bib_einsamkeit.md"
+ },
+ {
+  "id": "q110",
+  "teil": "C",
+  "title": "FBI Internet Crime Complaint Center (IC3), 2025 Internet Crime Report",
+  "url": "https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf",
+  "local": "sources/ic3_fbi.md"
+ },
+ {
+  "id": "q111",
+  "teil": "C",
+  "title": "BKA: Bundeslagebild Cybercrime 2025",
+  "url": "https://www.bka.de/SharedDocs/Pressemitteilungen/DE/Presse_2026/pm260512_BLB_Cybercrime.pdf?__blob=publicationFile&v=3",
+  "local": "sources/bka_cybercrime.md"
+ },
+ {
+  "id": "q112",
+  "teil": "C",
+  "title": "Bitkom: Wirtschaftsschutz 2025",
+  "url": "https://www.bitkom.org/sites/main/files/2025-12/bitkom-studienbericht-wirtschaftsschutz-2025.pdf",
+  "local": ""
+ },
+ {
+  "id": "q113",
+  "teil": "C",
+  "title": "Graphite: Anteil KI-geschriebener Artikel",
+  "url": "https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do",
+  "local": ""
+ },
+ {
+  "id": "q114",
+  "teil": "C",
+  "title": "intelevoresearch.com: Deepfake detection software market",
+  "url": "https://www.intelevoresearch.com/reports/deepfake-detection-software-market/",
+  "local": ""
+ },
+ {
+  "id": "q115",
+  "teil": "C",
+  "title": "Gallup, State of the Global Workplace 2026",
+  "url": "https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx",
+  "local": "sources/gallup_graphite_luxus.md"
+ },
+ {
+  "id": "q116",
+  "teil": "C",
+  "title": "WirtschaftsWoche, 1.12.2025, Sonderauswertung Arbeitsmarktreport 2025",
+  "url": "https://www.wiwo.de/erfolg/beruf/ki-jeder-sechste-sorgt-sich-wegen-ki-um-eigenen-arbeitsplatz/100179785.html",
+  "local": "sources/ki_angst_echtheit.md"
+ },
+ {
+  "id": "q117",
+  "teil": "C",
+  "title": "SEC: Eli Lilly Geschaeftsbericht 2025",
+  "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R48.htm",
+  "local": "sources/glp1.md"
+ },
+ {
+  "id": "q118",
+  "teil": "C",
+  "title": "Sacra: Character.AI Umsatz und Nutzung",
+  "url": "https://sacra.com/c/character-ai/",
+  "local": "sources/characterai_ai_companion.md"
+ },
+ {
+  "id": "q119",
+  "teil": "C",
+  "title": "aicompanioncapital.com: Replika revenue",
+  "url": "https://aicompanioncapital.com/guides/replika-revenue",
+  "local": ""
+ },
+ {
+  "id": "q120",
+  "teil": "C",
+  "title": "grandviewresearch.com: Ai companion market report",
+  "url": "https://www.grandviewresearch.com/industry-analysis/ai-companion-market-report",
+  "local": ""
+ },
+ {
+  "id": "q121",
+  "teil": "C",
+  "title": "empower.com: Shifting american spending habits research",
+  "url": "https://www.empower.com/the-currency/money/shifting-american-spending-habits-research",
+  "local": ""
+ },
+ {
+  "id": "q122",
+  "teil": "C",
+  "title": "Meta-Analyse Verlustaversion (JEL 2023)",
+  "url": "https://doi.org/10.1257/jel.20221698",
+  "local": "sources/loss_aversion.md"
+ },
+ {
+  "id": "q123",
+  "teil": "C",
+  "title": "Goldstein et al.: Defaults-Wissenschaft",
+  "url": "https://www.dangoldstein.com/papers/DefaultsScience.pdf",
+  "local": "sources/defaults_abos.md"
+ },
+ {
+  "id": "q124",
+  "teil": "C",
+  "title": "Cheung, Tymula, Wang: Diskontieren",
+  "url": "https://www.tymula.com/agnieszka/wp-content/uploads/sites/3/2024/02/2023_CheungTymulaWang.pdf",
+  "local": ""
+ },
+ {
+  "id": "q125",
+  "teil": "C",
+  "title": "journals.plos.org: Article",
+  "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0289602",
+  "local": ""
+ },
+ {
+  "id": "q126",
+  "teil": "C",
+  "title": "doi.org: J.jretai.2022.06.003",
+  "url": "https://doi.org/10.1016/j.jretai.2022.06.003",
+  "local": ""
+ },
+ {
+  "id": "q127",
+  "teil": "C",
+  "title": "Norton, Mochon & Ariely (2011/2012), The IKEA Effect",
+  "url": "https://doi.org/10.1016/j.jcps.2011.08.002",
+  "local": "sources/verhalten_ikea_peak_knappheit.md"
+ },
+ {
+  "id": "q128",
+  "teil": "C",
+  "title": "anderson.ucla.edu: Kahneman ExperiencedUtility00",
+  "url": "https://www.anderson.ucla.edu/faculty_pages/keith.chen/negot.%20papers/Kahneman_ExperiencedUtility00.pdf",
+  "local": ""
+ },
+ {
+  "id": "q129",
+  "teil": "C",
+  "title": "thedesk.net: Cnet subscription survey",
+  "url": "https://thedesk.net/2025/05/cnet-subscription-survey-2025/",
+  "local": ""
+ },
+ {
+  "id": "q130",
+  "teil": "C",
+  "title": "Abito & Salant, Extended Warranties",
+  "url": "https://doi.org/10.1007/s11166-010-9094-9",
+  "local": "sources/wtp_painkiller_b2b.md"
+ },
+ {
+  "id": "q131",
+  "teil": "C",
+  "title": "NKR: Jahresbericht 2025",
+  "url": "https://www.normenkontrollrat.bund.de/Webs/NKR/SharedDocs/Pressemitteilungen/DE/2025/2025-10-02-nkr-jahresbericht-2025.html",
+  "local": "sources/nkr_jahresbericht_2025.md"
+ },
+ {
+  "id": "q132",
+  "teil": "C",
+  "title": "IW Köln, KOFA-Kompakt 10/2026, Fachkräftereport Q3 2026",
+  "url": "https://www.iwkoeln.de/fileadmin/user_upload/Studien/KOFA_kompakt_und_Studien/2026/KOFA_Kompakt_10-2026-Fachkr%C3%A4ftereport-Q3.pdf",
+  "local": "sources/iw_fachkraefte.md"
+ },
+ {
+  "id": "q133",
+  "teil": "C",
+  "title": "IfM Bonn: Trotz demografischem wandel stagnieren die nachfolgezahlen",
+  "url": "https://www.ifm-bonn.org/presse/pressemitteilungen/meldung/trotz-demografischem-wandel-stagnieren-die-nachfolgezahlen",
+  "local": "sources/nachfolge.md"
+ },
+ {
+  "id": "q134",
+  "teil": "C",
+  "title": "KfW Research: Nachfolge-Monitoring Mittelstand 2025",
+  "url": "https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-526-Januar-2026-Nachfolge-Monitoring.pdf",
+  "local": ""
+ },
+ {
+  "id": "q135",
+  "teil": "C",
+  "title": "Destatis",
+  "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Pflege/aktuell-vorausberechnung-pflegebeduerftige.html",
+  "local": "sources/pflege.md"
+ },
+ {
+  "id": "q136",
+  "teil": "C",
+  "title": "vdek",
+  "url": "https://www.vdek.com/presse/pressemitteilungen/2025/pflegeheim-monatliche-eigenbeteiligung-steigt-stationaere-pflege/_jcr_content/par/download/file.res/vdek_pm_20250722_Eigenanteile_Pflege.pdf",
+  "local": ""
+ },
+ {
+  "id": "q137",
+  "teil": "C",
+  "title": "RP Online / Handelsblatt (Studie)",
+  "url": "https://rp-online.de/politik/deutschland/wohnungsmarkt-in-deutschland-fehlen-rund-1-35-millionen-wohnungen_aid-153653427",
+  "local": "sources/wohnen.md"
+ },
+ {
+  "id": "q138",
+  "teil": "C",
+  "title": "GREIX",
+  "url": "https://www.zdfheute.de/wirtschaft/mieten-steigen-immobilien-wohnen-100.html",
+  "local": ""
+ },
+ {
+  "id": "q139",
+  "teil": "C",
+  "title": "Bitkom",
+  "url": "https://www.bitkom.org/Presse/Presseinformation/Digitalisierung-Deutschland-EU-Vergleich-Platz-14",
+  "local": "sources/desi.md"
+ },
+ {
+  "id": "q140",
+  "teil": "C",
+  "title": "Destatis",
+  "url": "https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/Aeltere-Menschen/bevoelkerung-ab-65-j.html",
+  "local": "sources/demografie.md"
+ },
+ {
+  "id": "q141",
+  "teil": "C",
+  "title": "Eurostat/BDEW",
+  "url": "https://industrie-fachwissen.de/data/industriestrompreise-deutschland-eu-vergleich-eurostat-2026",
+  "local": ""
+ },
+ {
+  "id": "q142",
+  "teil": "C",
+  "title": "BMWSB",
+  "url": "https://www.bmwsb.bund.de/SharedDocs/faqs/DE/buergerkom/Heizen/heizen-FAQ-artikel.html",
+  "local": "sources/geg.md"
+ },
+ {
+  "id": "q143",
+  "teil": "C",
+  "title": "prospeo.io: B2b vs b2c",
+  "url": "https://prospeo.io/s/b2b-vs-b2c",
+  "local": ""
+ },
+ {
+  "id": "q144",
+  "teil": "C",
+  "title": "enforcementtracker.com: Statistics",
+  "url": "https://www.enforcementtracker.com/statistics",
+  "local": ""
+ },
+ {
+  "id": "q145",
+  "teil": "C",
+  "title": "bertelsmann-stiftung.de: Nachhilfeunterricht in deutschland",
+  "url": "https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/nachhilfeunterricht-in-deutschland",
+  "local": ""
+ },
+ {
+  "id": "q146",
+  "teil": "C",
+  "title": "virconlegal.com: Painkiller vs vitamin",
+  "url": "https://virconlegal.com/term/painkiller-vs-vitamin/",
+  "local": ""
+ },
+ {
+  "id": "q147",
+  "teil": "C",
+  "title": "insight.kellogg.northwestern.edu: Extended warranty worth it",
+  "url": "https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it",
+  "local": ""
+ },
+ {
+  "id": "q148",
+  "teil": "D",
+  "title": "Destatis: KI-Nutzung in Unternehmen 2026",
+  "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html",
+  "local": "sources/destatis_ki_2026.md"
+ },
+ {
+  "id": "q149",
+  "teil": "D",
+  "title": "KI-Nutzung in Deutschland 2025: Zeitreihe im EU-Vergleich",
+  "url": "https://buero-wissen.de/ki-deutschland-europa-zeitreihe",
+  "local": "sources/eurostat_ki_zeitreihe.md"
+ },
+ {
+  "id": "q150",
+  "teil": "D",
+  "title": "How Many Businesses Are Using AI?",
+  "url": "https://eig.org/how-many-businesses-are-using-ai",
+  "local": "sources/eig_btos_2025.md"
+ },
+ {
+  "id": "q151",
+  "teil": "D",
+  "title": "WZB: KI-Nutzung am Arbeitsplatz, Europa und USA",
+  "url": "https://www.wzb.eu/de/pressemitteilung/europa-liegt-bei-ki-nutzung-am-arbeitsplatz-deutlich-hinter-den-usa-0",
+  "local": "sources/wzb_ki_nutzung_2026.md"
+ },
+ {
+  "id": "q152",
+  "teil": "D",
+  "title": "Alles über Zalando, eine Chronik (Gründerszene, 14.2.2014)",
+  "url": "https://www.businessinsider.de/gruenderszene/allgemein/zalando-geschichte-chronik/",
+  "local": "sources/zalando_chronik.md"
+ },
+ {
+  "id": "q153",
+  "teil": "D",
+  "title": "The legal AI vendors law firms pay for in 2026",
+  "url": "https://sobalabs.ai/blog/legal-ai-vendors-law-firms-pay-for/",
+  "local": "sources/legal_ai_2026.md"
+ },
+ {
+  "id": "q154",
+  "teil": "D",
+  "title": "C.H.BECK investiert mehr als 100 Millionen Euro in Kooperation mit Noxtua (23.9.2026)",
+  "url": "https://www.noxtua.com/de/news/press-releases/series-c",
+  "local": "sources/noxtua_series_c.md"
+ },
+ {
+  "id": "q155",
+  "teil": "D",
+  "title": "Generation Tech Partners: KI-Buy-and-Build",
+  "url": "https://generationtech.partners/ki-buy-and-build",
+  "local": "sources/ki_rollup_gtp.md"
+ },
+ {
+  "id": "q156",
+  "teil": "D",
+  "title": "KI-Nachfrage steigt: Telekom erweitert KI-Fabrik in München (9.11.2026)",
+  "url": "https://telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/ki-nachfrage-steigt-telekom-erweitert-ki-fabrik-in-muenchen",
+  "local": "sources/telekom_ki_fabrik.md"
+ },
+ {
+  "id": "q157",
+  "teil": "D",
+  "title": "Software Developer Salaries by Country in 2026",
+  "url": "https://arrowbin.com/blog/developer-salaries-by-country",
+  "local": "sources/gehaelter_2026.md"
+ },
+ {
+  "id": "q158",
+  "teil": "D",
+  "title": "poland-devjobs.com: Poland vs germany for developers",
+  "url": "https://poland-devjobs.com/guides/poland-vs-germany-for-developers",
+  "local": ""
+ },
+ {
+  "id": "q159",
+  "teil": "D",
+  "title": "zep.de: Lohnnebenkosten",
+  "url": "https://www.zep.de/blog/lohnnebenkosten",
+  "local": ""
+ },
+ {
+  "id": "q160",
+  "teil": "D",
+  "title": "Internationaler Energiepreisvergleich für die Industrie",
+  "url": "https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Wirtschaftspolitik/2026/Downloads/Internationaler-Energiepreisvergleich.pdf",
+  "local": "sources/energiepreise_2026.md"
+ },
+ {
+  "id": "q161",
+  "teil": "D",
+  "title": "What does electricity cost a data centre in Europe? 2026 prices by country",
+  "url": "https://dcblueprint.com/insights/data-centre-electricity-price-europe-2026",
+  "local": "sources/rechenzentrum_strom_2026.md"
+ },
+ {
+  "id": "q162",
+  "teil": "D",
+  "title": "European GPU price report: December 2026",
+  "url": "http://kraftcompute.com/price-report/2026-12",
+  "local": "sources/gpu_preise_eu_2026.md"
+ },
+ {
+  "id": "q163",
+  "teil": "D",
+  "title": "GmbH Steuern 2026 (Fideus, Stand 10.11.2026)",
+  "url": "https://fideus.de/wissen/gmbh-steuern",
+  "local": "sources/gmbh_steuern_2026.md"
+ },
+ {
+  "id": "q164",
+  "teil": "D",
+  "title": "Der Delaware Flip: Wie eine deutsche GmbH unter eine US-Holding wechselt (M56, 11.11.2026)",
+  "url": "https://m56-law.com/wissen/us-flip-delaware-startup",
+  "local": "sources/delaware_flip_astg.md"
+ },
+ {
+  "id": "q165",
+  "teil": "D",
+  "title": "§ 4 FZulG, Höhe der Forschungszulage",
+  "url": "https://www.gesetze-im-internet.de/fzulg/__4.html",
+  "local": "sources/forschungszulage.md"
+ },
+ {
+  "id": "q166",
+  "teil": "D",
+  "title": "EXIST-Gruendungsstipendium",
+  "url": "https://exist.de/programm/gruendungsstipendium/",
+  "local": "sources/exist_stipendium.md"
+ },
+ {
+  "id": "q167",
+  "teil": "D",
+  "title": "HTGF startet Fundraising für fünften Seedfonds (26.8.2026)",
+  "url": "https://www.htgf.de/innovationen-fuer-ein-neues-wirtschaftswunder/",
+  "local": "sources/htgf_2026.md"
+ },
+ {
+  "id": "q168",
+  "teil": "D",
+  "title": "Haufe: 9. StBAendG",
+  "url": "https://www.haufe.de/personal/entgelt/zukunftsfinanzierungsgesetz-zur-mitarbeiterkapitalbeteiligung_78_594610.html",
+  "local": "sources/zukunftsfinanzierung.md"
+ },
+ {
+  "id": "q169",
+  "teil": "D",
+  "title": "Zypern vs Estland im Vergleich (2026)",
+  "url": "https://baltpartners.com/de/vergleich/zypern-vs-estland",
+  "local": "sources/estland_zypern.md"
+ },
+ {
+  "id": "q170",
+  "teil": "D",
+  "title": "Kennzahlen der KMU nach Definition der EU-Kommission, Deutschland (IfM Bonn, Daten 2024)",
+  "url": "https://www.ifm-bonn.org/statistiken/mittelstand-im-ueberblick/kennzahlen-der-kmu-nach-definition-des-ifm-bonn/kennzahlen-deutschland",
+  "local": "sources/ifm_kmu_2024.md"
+ },
+ {
+  "id": "q171",
+  "teil": "D",
+  "title": "1.500 Hidden Champions in Deutschland",
+  "url": "https://www.zew.de/presse/pressearchiv/1500-hidden-champions-in-deutschland-das-erfolgsgeheimnis-der-heimlichen-weltmarktfuehrer",
+  "local": "sources/hidden_champions.md"
+ },
+ {
+  "id": "q172",
+  "teil": "D",
+  "title": "globalwirtschaft: Maschinenbau in Zahlen",
+  "url": "https://globalwirtschaft.de/branchen/industrie/maschinenbau-umsatz-beschaeftigte-deutschland/",
+  "local": "sources/maschinenbau_2025.md"
+ },
+ {
+  "id": "q173",
+  "teil": "D",
+  "title": "Wirtschaftlicher Stellenwert des Handwerks 2025 (ZDH, Stand Juni 2026)",
+  "url": "https://zdh.de/daten-und-fakten/kennzahlen-des-handwerks/wirtschaftlicher-stellenwert-des-handwerks-2025",
+  "local": "sources/handwerk_2025.md"
+ },
+ {
+  "id": "q174",
+  "teil": "D",
+  "title": "Babyboomer in Rente: Bis 2036 fehlen 4,3 Millionen Arbeitskräfte (IW Köln, 15.6.2026)",
+  "url": "https://iwkoeln.de/presse/pressemitteilungen/babyboomer-in-rente-bis-2036-fehlen-43-millionen-arbeitskraefte.html",
+  "local": "sources/iw_babyboomer_2026.md"
+ },
+ {
+  "id": "q175",
+  "teil": "D",
+  "title": "KfW: Nachfolge-Monitoring 2025, Meldung",
+  "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_876800.html",
+  "local": "sources/kfw_nachfolge_2025.md"
+ },
+ {
+  "id": "q176",
+  "teil": "D",
+  "title": "DUB: KMU-Multiples Q3/2026",
+  "url": "https://www.dub.de/de/kmu-multiples",
+  "local": "sources/kmu_multiples_2026.md"
+ },
+ {
+  "id": "q177",
+  "teil": "D",
+  "title": "Gesundheitsdatennutzungsgesetz (GDNG) und Forschungsdatenzentrum Gesundheit (BMG)",
+  "url": "https://www.bundesgesundheitsministerium.de/themen/digitalisierung/daten-fuer-die-forschung-und-versorgung/gesundheitsdatennutzungsgesetz",
+  "local": "sources/gdng_2024.md"
+ },
+ {
+  "id": "q178",
+  "teil": "D",
+  "title": "KI-Omnibus 2026: Trilog-Einigung bringt längere Fristen (Heuking, 1.7.2026)",
+  "url": "https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/ki-omnibus-2026-trilog-einigung-zur-aenderung-des-ai-act-bringt-laengere-fristen-und-weniger-buerokratie.html",
+  "local": "sources/ai_act_omnibus.md"
+ },
+ {
+  "id": "q179",
+  "teil": "D",
+  "title": "Gartner: European spending on sovereign cloud IaaS to nearly double in 2026 (10.2.2026)",
+  "url": "https://www.computerworld.com/article/4129552/gartner-european-spending-on-sovereign-cloud-iaas-to-nearly-double-in-2026.html",
+  "local": "sources/sovereign_cloud_2026.md"
+ },
+ {
+  "id": "q180",
+  "teil": "D",
+  "title": "Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen",
+  "url": "https://www.heise.de/news/Adieu-Microsoft-Schleswig-Holstein-setzt-auf-Open-Source-und-spart-Millionen-11105389.html",
+  "local": "sources/schleswig_holstein_oss.md"
+ },
+ {
+  "id": "q181",
+  "teil": "D",
+  "title": "Gartner: Markt für KI-Sicherheit und KI-Governance (Aug. 2026)",
+  "url": "https://xcademia.com/news/gartner-forecasts-ai-security-market-to-reach-4-8-billion-in-2027",
+  "local": "sources/ai_governance_markt.md"
+ },
+ {
+  "id": "q182",
+  "teil": "D",
+  "title": "Anu Bradford Analyzes 'The Brussels Effect' (Columbia Law School)",
+  "url": "https://www.law.columbia.edu/news/archive/anu-bradford-analyzes-brussels-effect-her-groundbreaking-new-book",
+  "local": "sources/bruessel_effekt.md"
+ },
+ {
+  "id": "q183",
+  "teil": "E",
+  "title": "Epoch AI: The plunging price of thought",
+  "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+  "local": "sources/e_epoch_price.md"
+ },
+ {
+  "id": "q184",
+  "teil": "E",
+  "title": "WorldJobsData, \"What Anthropic's AI Jobs Report Actually Says",
+  "url": "https://www.worldjobsdata.com/blog/anthropic-labor-market-data-explained",
+  "local": "sources/e_anthropic_exposure.md"
+ },
+ {
+  "id": "q185",
+  "teil": "E",
+  "title": "§ 11 EnEfG (Rechenzentren)",
+  "url": "https://www.gesetze-im-internet.de/enefg/__11.html",
+  "local": "sources/e_enefg.md"
+ },
+ {
+  "id": "q186",
+  "teil": "E",
+  "title": "LLMStiger: SWE-bench Verified",
+  "url": "https://llmstiger.com/benchmarks/swe-verified",
+  "local": "sources/e_swebench.md"
+ },
+ {
+  "id": "q187",
+  "teil": "E",
+  "title": "Epoch AI: Trends in GPU price and performance",
+  "url": "https://epoch.ai/publications/trends-in-gpu-price-performance",
+  "local": "sources/e_gpu_price.md"
+ },
+ {
+  "id": "q188",
+  "teil": "E",
+  "title": "VLSI Korea",
+  "url": "https://www.vlsi.kr/en/frontier-model-training-cost-en/",
+  "local": "sources/e_gpt6_cost.md"
+ },
+ {
+  "id": "q189",
+  "teil": "E",
+  "title": "Cottier & Rahman (Epoch AI)",
+  "url": "https://epoch.ai/data-insights/cost-trend-large-scale",
+  "local": "sources/e_training_cost.md"
+ },
+ {
+  "id": "q190",
+  "teil": "E",
+  "title": "IEA: Energy and AI",
+  "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+  "local": "sources/e_iea_energy.md"
+ },
+ {
+  "id": "q191",
+  "teil": "E",
+  "title": "Our World in Data",
+  "url": "https://ourworldindata.org/data-insights/solar-panel-prices-have-fallen-by-around-20-every-time-global-capacity-doubled",
+  "local": "sources/e_owid_solar.md"
+ },
+ {
+  "id": "q192",
+  "teil": "E",
+  "title": "BloombergNEF",
+  "url": "https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef",
+  "local": "sources/e_bnef_battery.md"
+ },
+ {
+  "id": "q193",
+  "teil": "E",
+  "title": "TheMimic",
+  "url": "https://themimic.io/articles/humanoid-robot-price-2026",
+  "local": "sources/e_humanoids.md"
+ },
+ {
+  "id": "q194",
+  "teil": "E",
+  "title": "SeqDesk, \"Cost to sequence a human genome",
+  "url": "https://seqdesk.org/data/cost-per-genome",
+  "local": "sources/e_genome.md"
+ },
+ {
+  "id": "q195",
+  "teil": "E",
+  "title": "Orbit Economics",
+  "url": "https://orbiteconomics.com/cost-to-launch-a-satellite",
+  "local": "sources/e_launch.md"
+ },
+ {
+  "id": "q196",
+  "teil": "E",
+  "title": "Y Combinator: Requests for Startups",
+  "url": "https://ycombinator.com/rfs?batch=Fall%202026",
+  "local": "sources/e_yc_rfs.md"
+ },
+ {
+  "id": "q197",
+  "teil": "E",
+  "title": "METR: Capability update Q4 2026",
+  "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update",
+  "local": "sources/e_metr.md"
+ },
+ {
+  "id": "q198",
+  "teil": "E",
+  "title": "Google DeepMind",
+  "url": "https://deepmind.google/blog/alphafold-five-years-of-impact",
+  "local": "sources/e_alphafold.md"
+ },
+ {
+  "id": "q199",
+  "teil": "E",
+  "title": "Second Derivative / grain64, \"Did GNoME's 2.2 million new crystals hold up?\", 04.12.2026",
+  "url": "https://grain64.com/seconddev/articles/gnome-2-2-million-crystals/",
+  "local": "sources/e_gnome.md"
+ },
+ {
+  "id": "q200",
+  "teil": "E",
+  "title": "Schmidgall et al",
+  "url": "https://arxiv.org/html/2608.26701",
+  "local": "sources/e_coscientist.md"
+ },
+ {
+  "id": "q201",
+  "teil": "E",
+  "title": "The Verge: Google, 75 Prozent KI-Code",
+  "url": "https://www.theverge.com/tech/917163/google-says-75-percent-of-all-its-new-code-is-ai-generated",
+  "local": "sources/e_code_share.md"
+ },
+ {
+  "id": "q202",
+  "teil": "E",
+  "title": "Load Factor: Wartezeiten Netzanschluss",
+  "url": "https://loadfactorenergy.com/insights/interconnection-wait-times-doubled",
+  "local": "sources/e_grid_queue.md"
+ },
+ {
+  "id": "q203",
+  "teil": "E",
+  "title": "Sedaily: SK hynix, HBM-Nachfrage",
+  "url": "https://en.sedaily.com/finance/2026/10/28/sk-hynix-posts-record-quarter-as-hbm-demand-doubles-supply",
+  "local": "sources/e_hbm.md"
+ },
+ {
+  "id": "q204",
+  "teil": "E",
+  "title": "IEA, \"Global Critical Minerals Outlook 2026\", Executive Summary",
+  "url": "https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary",
+  "local": "sources/e_minerals.md"
+ },
+ {
+  "id": "q205",
+  "teil": "E",
+  "title": "Munich Re",
+  "url": "https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html",
+  "local": "sources/e_munichre.md"
+ },
+ {
+  "id": "q206",
+  "teil": "E",
+  "title": "Pew: Wie viel des Internets ist KI-geschrieben",
+  "url": "https://www.pewresearch.org/data-labs/2026/08/20/how-much-of-the-internet-is-written-with-ai/",
+  "local": "sources/e_pew_web.md"
+ },
+ {
+  "id": "q207",
+  "teil": "E",
+  "title": "Moonsoo Kim",
+  "url": "https://aibusinessreview.ac/abs/2611.00014",
+  "local": "sources/e_baumol.md"
+ },
+ {
+  "id": "q208",
+  "teil": "E",
+  "title": "Klein & Wieczorek",
+  "url": "https://arxiv.org/pdf/2602.21401",
+  "local": "sources/e_coase.md"
+ },
+ {
+  "id": "q209",
+  "teil": "E",
+  "title": "TechCrunch, \"6-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash\"",
+  "url": "http://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash",
+  "local": "sources/e_base44.md"
+ },
+ {
+  "id": "q210",
+  "teil": "E",
+  "title": "Tkachenko, \"Thermodynamic bounds on energy use in Deep Neural Networks",
+  "url": "https://arxiv.org/html/2503.09980v2",
+  "local": "sources/e_landauer.md"
+ },
+ {
+  "id": "q211",
+  "teil": "E",
+  "title": "MIT: AI Labor Exposure Map",
+  "url": "https://ctl.mit.edu/news/mit-center-transportation-and-logistics-launches-ai-labor-exposure-map-quantifying-14-trillion",
+  "local": "sources/e_mit_wages.md"
+ },
+ {
+  "id": "q212",
+  "teil": "E",
+  "title": "OpenAI: GDPval",
+  "url": "https://arxiv.org/html/2510.04374",
+  "local": "sources/e_gdpval.md"
+ },
+ {
+  "id": "q213",
+  "teil": "E",
+  "title": "IAB-Forum: KI und Berufseinsteiger",
+  "url": "https://iab-forum.de/ki-als-jobkiller-fuer-berufseinsteiger-entwarnung-mit-vorbehalt",
+  "local": "sources/e_iab.md"
+ },
+ {
+  "id": "q214",
+  "teil": "E",
+  "title": "Paul Graham, \"How to Get Startup Ideas\", November 2012",
+  "url": "https://www.paulgraham.com/startupideas.html",
+  "local": "sources/e_paulgraham.md"
+ },
+ {
+  "id": "q215",
+  "teil": "E",
+  "title": "The 40 TRIZ Principles",
+  "url": "https://www.triz40.com/aff_Principles.htm",
+  "local": "sources/e_triz.md"
+ },
+ {
+  "id": "q216",
+  "teil": "E",
+  "title": "Si et al.: LLM-Ideen im Blind-Review",
+  "url": "https://arxiv.org/html/2409.04109",
+  "local": "sources/e_si_ideas.md"
+ },
+ {
+  "id": "q217",
+  "teil": "E",
+  "title": "proceedings.iclr.cc: 78d84ad7c99601a422301e4bdc4274ce Abstract Conference",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html",
+  "local": "sources/e_ideation_gap.md"
+ },
+ {
+  "id": "q218",
+  "teil": "E",
+  "title": "Choi, Shin, Lee, Shim (KAIST AI)",
+  "url": "https://arxiv.org/html/2608.11616",
+  "local": "sources/e_mba_bench.md"
+ },
+ {
+  "id": "q219",
+  "teil": "F",
+  "title": "OnDEA, Online-Datenbank des Erfüllungsaufwands (Destatis)",
+  "url": "https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/Erfuellungsaufwand/OnDEA.html",
+  "local": "sources/ondea.md"
+ },
+ {
+  "id": "q220",
+  "teil": "F",
+  "title": "ondea.de: Vorgabe Einzelansicht",
+  "url": "https://www.ondea.de/SiteGlobals/Functions/Datenbank/Vorgaben/Einzelansicht/Vorgabe_Einzelansicht.html?idVorgabe=82081",
+  "local": ""
+ },
+ {
+  "id": "q221",
+  "teil": "F",
+  "title": "Destatis: Methode",
+  "url": "https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/Ex-ante-Schaetzung/Methoden/Methode.html",
+  "local": ""
+ },
+ {
+  "id": "q222",
+  "teil": "F",
+  "title": "heise: Buerokratiekosten 2026",
+  "url": "https://www.heise.de/news/Berichtspflichten-62-Milliarden-Euro-Buerokratiekosten-fuer-Unternehmen-11151828.html",
+  "local": "sources/heise_buerokratiekosten_2026.md"
+ },
+ {
+  "id": "q223",
+  "teil": "F",
+  "title": "IW/INSM-Gutachten \"Bürokratie in Deutschland\", Köln 15.07.2026",
+  "url": "https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2026/IW-INSM-Gutachten-B%C3%BCrokratie-in-Deutschland.pdf",
+  "local": "sources/iw_insm_buerokratie_2026.md"
+ },
+ {
+  "id": "q224",
+  "teil": "F",
+  "title": "ifo: Buerokratie kostet bis 146 Mrd. Euro",
+  "url": "https://www.ifo.de/pressemitteilung/2024-11-14/buerokratie-deutschland-kostet-jaehrlich-146-milliarden-euro",
+  "local": "sources/ifo_146_mrd.md"
+ },
+ {
+  "id": "q225",
+  "teil": "F",
+  "title": "Belastungsbarometer (Destatis), amtliche Statistikpflichten",
+  "url": "https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/Erfuellungsaufwand/belastungsbarometer.html",
+  "local": "sources/destatis_belastungsbarometer.md"
+ },
+ {
+  "id": "q226",
+  "teil": "F",
+  "title": "IHK Kassel-Marburg",
+  "url": "https://ihk.de/kassel-marburg/beratung-service/e-rechnung-6158474",
+  "local": "sources/erechnung.md"
+ },
+ {
+  "id": "q227",
+  "teil": "F",
+  "title": "BT-Drs. 19/28653",
+  "url": "https://dserver.bundestag.de/btd/19/286/1928653.pdf",
+  "local": "sources/bfsg.md"
+ },
+ {
+  "id": "q228",
+  "teil": "F",
+  "title": "BSI: NIS 2 Umsetzungsgesetz in Kraft",
+  "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251205_NIS-2-Umsetzungsgesetz_in-Kraft.html",
+  "local": "sources/bsi_nis2.md"
+ },
+ {
+  "id": "q229",
+  "teil": "F",
+  "title": "BSI: NIS-2 in Zahlen",
+  "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen.html",
+  "local": ""
+ },
+ {
+  "id": "q230",
+  "teil": "F",
+  "title": "secjur",
+  "url": "https://secjur.com/blog/nis2-kosten",
+  "local": "sources/secjur_nis2_kosten.md"
+ },
+ {
+  "id": "q231",
+  "teil": "F",
+  "title": "EU-Kommission",
+  "url": "https://digital-strategy.ec.europa.eu/de/faqs/navigating-ai-act",
+  "local": ""
+ },
+ {
+  "id": "q232",
+  "teil": "F",
+  "title": "BNetzA",
+  "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/_functions/Hinweispapier.pdf?__blob=publicationFile&v=2",
+  "local": ""
+ },
+ {
+  "id": "q233",
+  "teil": "F",
+  "title": "Rat 29.6.2026",
+  "url": "https://www.consilium.europa.eu/de/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/",
+  "local": "sources/ai_act_digital_omnibus.md"
+ },
+ {
+  "id": "q234",
+  "teil": "F",
+  "title": "IWD: CSRD-Berichtspflicht",
+  "url": "https://www.iwd.de/pdf/csrd-berichtspflicht-fuer-rund-15000-unternehmen-626952",
+  "local": "sources/csrd_omnibus.md"
+ },
+ {
+  "id": "q235",
+  "teil": "F",
+  "title": "consilium.europa.eu: Council signs off simplification of sustainability",
+  "url": "https://www.consilium.europa.eu/de/press/press-releases/2026/02/24/council-signs-off-simplification-of-sustainability-reporting-and-due-diligence-requirements-to-boost-eu-competitiveness/",
+  "local": ""
+ },
+ {
+  "id": "q236",
+  "teil": "F",
+  "title": "Umweltpakt Bayern",
+  "url": "https://umweltpakt.bayern.de/energie_klima/recht/bund/491/wpg-waermeplanungsgesetz",
+  "local": "sources/wpg_waermeplanung.md"
+ },
+ {
+  "id": "q237",
+  "teil": "F",
+  "title": "BMF: Erklaerung grundsteuerreform",
+  "url": "https://www.bundesfinanzministerium.de/Monatsberichte/2022/06/Inhalte/Kapitel-3-Analysen/3-1-erklaerung-grundsteuerreform.html",
+  "local": "sources/grundsteuer.md"
+ },
+ {
+  "id": "q238",
+  "teil": "F",
+  "title": "Berliner Wirtschaft 9.12.2026",
+  "url": "https://berliner-wirtschaft.de/politik/registrierkassenpflicht-2028-kassengesetz",
+  "local": "sources/kassengesetz_2028.md"
+ },
+ {
+  "id": "q239",
+  "teil": "F",
+  "title": "eprgermanyrep/ZSVR-Register",
+  "url": "https://eprgermanyrep.com/de/daten/lucid-anzahl-registrierter-hersteller/",
+  "local": "sources/lucid_verpackung.md"
+ },
+ {
+  "id": "q240",
+  "teil": "F",
+  "title": "§12 HinSchG",
+  "url": "https://www.gesetze-im-internet.de/hinschg/%5F%5F12.html",
+  "local": "sources/hinweisgeber.md"
+ },
+ {
+  "id": "q241",
+  "teil": "F",
+  "title": "BMZ/rue",
+  "url": "https://rue.bmz.de/rue/veroeffentlichungen/309182-309182",
+  "local": "sources/batterieverordnung.md"
+ },
+ {
+  "id": "q242",
+  "teil": "F",
+  "title": "EU-Kommission",
+  "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+  "local": "sources/dpp_espr.md"
+ },
+ {
+  "id": "q243",
+  "teil": "F",
+  "title": "EU Access2Markets",
+  "url": "https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung",
+  "local": "sources/eudr.md"
+ },
+ {
+  "id": "q244",
+  "teil": "F",
+  "title": "Gebührenrechtsreformen 2025: StBVV und RVG",
+  "url": "https://stbk-duesseldorf.de/verguetungsrecht-aenderungen-der-stbvv-und-des-rvg-2850955/",
+  "local": "sources/gebuehren_2025.md"
+ },
+ {
+  "id": "q245",
+  "teil": "F",
+  "title": "Anwaltsblatt: RVG und KostBRAEG 2025",
+  "url": "https://anwaltsblatt.anwaltverein.de/de/themen/recht-gesetz/rvg-kostbraeg-2025",
+  "local": ""
+ },
+ {
+  "id": "q246",
+  "teil": "F",
+  "title": "Gesetze im Internet: BJNR258610013",
+  "url": "https://www.gesetze-im-internet.de/gnotkg/BJNR258610013.html",
+  "local": ""
+ },
+ {
+  "id": "q247",
+  "teil": "F",
+  "title": "bundeswirtschaftsministerium.de: Honorarordnung fuer architekten und ingenieure",
+  "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/OeffentlicheAuftraegeUndVergabe/honorarordnung_fuer_architekten_und_ingenieure_hoai.html",
+  "local": ""
+ },
+ {
+  "id": "q248",
+  "teil": "F",
+  "title": "bundesaerztekammer.de: Goae novellierung",
+  "url": "https://www.bundesaerztekammer.de/themen/aerzte/honorar/goae-novellierung",
+  "local": ""
+ },
+ {
+  "id": "q249",
+  "teil": "F",
+  "title": "IWW: GOAE-Reform",
+  "url": "https://www.iww.de/aaa/recht/goae-reform-der-weg-bis-zum-inkrafttreten-einer-goaeneu-f177683",
+  "local": ""
+ },
+ {
+  "id": "q250",
+  "teil": "F",
+  "title": "ingenieurkammer.de: Neue verguetungssaetze fuer sachverstaendige",
+  "url": "https://www.ingenieurkammer.de/aktuelles/detail/neue-verguetungssaetze-fuer-sachverstaendige",
+  "local": ""
+ },
+ {
+  "id": "q251",
+  "teil": "F",
+  "title": "bundesrat.de",
+  "url": "https://www.bundesrat.de/SharedDocs/drucksachen/2020/0001-0100/93-20.pdf?__blob=publicationFile&v=1",
+  "local": ""
+ },
+ {
+  "id": "q252",
+  "teil": "F",
+  "title": "dsgv.de",
+  "url": "https://www.dsgv.de/api/download/6429/",
+  "local": ""
+ },
+ {
+  "id": "q253",
+  "teil": "F",
+  "title": "bstbk.de: Berufsstatistik",
+  "url": "https://www.bstbk.de/mediapool/bstbk/ebooks/Berufsstatistik-2025/",
+  "local": ""
+ },
+ {
+  "id": "q254",
+  "teil": "F",
+  "title": "DE.statista.com: Rechtsberatung",
+  "url": "https://de.statista.com/themen/1479/rechtsberatung/",
+  "local": ""
+ },
+ {
+  "id": "q255",
+  "teil": "F",
+  "title": "brak.de: Star2025 bericht",
+  "url": "https://www.brak.de/fileadmin/04_fuer_journalisten/statistiken/2026/star2025_bericht.pdf",
+  "local": ""
+ },
+ {
+  "id": "q256",
+  "teil": "F",
+  "title": "Notariate: 1.707 Unternehmen, 2.582 Mio. € Umsatz (2024)",
+  "url": "https://nischenradar.de/nische/notare/",
+  "local": "sources/notare_wp.md"
+ },
+ {
+  "id": "q257",
+  "teil": "F",
+  "title": "Architektur- und Ingenieurbüros: 108.294 Unternehmen, 82,9 Mrd. € (2024)",
+  "url": "https://finanzstatistiken.de/branchen/architektur-und-ingenieurbueros/",
+  "local": "sources/architekten_ingenieure.md"
+ },
+ {
+  "id": "q258",
+  "teil": "F",
+  "title": "KBV: Medizinische Versorgungszentren zum 31.12.2025",
+  "url": "https://www.kbv.de/documents/infothek/zahlen-und-fakten/mvz/mvz-aktuell.pdf",
+  "local": "sources/mvz_goae.md"
+ },
+ {
+  "id": "q259",
+  "teil": "F",
+  "title": "EuGH C-295/23 Halmer Rechtsanwaltsgesellschaft, Urteil 19.12.2024",
+  "url": "https://rakba.de/f/e/source/Aktuelles/2024/12/PM-EuGH.pdf",
+  "local": "sources/eugh_halmer.md"
+ },
+ {
+  "id": "q260",
+  "teil": "F",
+  "title": "Anwaltsblatt: RVG und KostBRAEG 2025",
+  "url": "https://anwaltsblatt.anwaltverein.de/files/anwaltsblatt.de/anwaltsblatt-online/2022-411.pdf",
+  "local": ""
+ },
+ {
+  "id": "q261",
+  "teil": "F",
+  "title": "9. StBÄndG: Fremdbesitzverbot verschärft, in Kraft 3.7.2026",
+  "url": "https://stbk-sh.de/aktuelles/9-steuerberatungsaenderungsgesetz-im-bundesgesetzblatt-veroeffentlicht",
+  "local": "sources/fremdbesitz_stberg_2026.md"
+ },
+ {
+  "id": "q262",
+  "teil": "F",
+  "title": "heuking.de: Heuking.de",
+  "url": "https://www.heuking.de/",
+  "local": ""
+ },
+ {
+  "id": "q263",
+  "teil": "F",
+  "title": "wpk.de: Mittelbarer fremdbesitz an wirtschaftspruefungsgesellschaften",
+  "url": "https://wpk.de/neu/mittelbarer-fremdbesitz-an-wirtschaftspruefungsgesellschaften-abschlussprueferrichtlinie-und-wirtschaftsprueferordnung-weisen-den-weg",
+  "local": ""
+ },
+ {
+  "id": "q264",
+  "teil": "F",
+  "title": "mvzsnrw.de: Mvz traegerschaft wer steht dahinter",
+  "url": "https://mvzsnrw.de/ratgeber/mvz-traegerschaft-wer-steht-dahinter",
+  "local": ""
+ },
+ {
+  "id": "q265",
+  "teil": "F",
+  "title": "BGH: I ZR 113 20",
+  "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_113-20.pdf",
+  "local": ""
+ },
+ {
+  "id": "q266",
+  "teil": "F",
+  "title": "beck-aktuell.de: Chatgpt individuelle rechtsberatung KI jura",
+  "url": "https://www.beck-aktuell.de/rechtsbranche/legal-tech-digitalisierung/chatgpt-individuelle-rechtsberatung-ki-jura-rechtsdienstleistung-2025-11-11",
+  "local": ""
+ },
+ {
+  "id": "q267",
+  "teil": "F",
+  "title": "Schwarzbuch 2026: Förderprogramme und Fördermittelvolumen",
+  "url": "https://www.schwarzbuch.de/wissenswertes/fokus-foerderprogramme",
+  "local": "sources/foerdertoepfe.md"
+ },
+ {
+  "id": "q268",
+  "teil": "F",
+  "title": "unternehmensfoerdermittel.de: Aktuell",
+  "url": "https://unternehmensfoerdermittel.de/aktuell",
+  "local": ""
+ },
+ {
+  "id": "q269",
+  "teil": "F",
+  "title": "Foerderdatenbank: Schnittstellenbeschreibung download xml",
+  "url": "https://foerderdatenbank.de/FDB/Content/DE/Download/Anlage/Aktuelles/2026/schnittstellenbeschreibung-download-xml.pdf?__blob=publicationFile&v=5",
+  "local": ""
+ },
+ {
+  "id": "q270",
+  "teil": "F",
+  "title": "familienunternehmen.de: Freiburger subventionsbericht",
+  "url": "https://www.familienunternehmen.de/.../freiburger_subventionsbericht_2026",
+  "local": ""
+ },
+ {
+  "id": "q271",
+  "teil": "F",
+  "title": "Germany Facts: Subventionen aller Ebenen",
+  "url": "https://www.germany-facts.com/kennzahl/subventionen-aller-ebenen-bund-laender-gemeinden-erp-eu",
+  "local": ""
+ },
+ {
+  "id": "q272",
+  "teil": "F",
+  "title": "KTF 2025: nur 72 % der Mittel abgerufen",
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-06/68672751-mittel-aus-klimafonds-wurden-2025-nicht-vollstaendig-abgerufen-003.htm",
+  "local": "sources/ktf_beg.md"
+ },
+ {
+  "id": "q273",
+  "teil": "F",
+  "title": "bafa.de: Energieberatung wohngebaeude node",
+  "url": "https://www.bafa.de/DE/Energie/Energieberatung/Energieberatung_Wohngebaeude/energieberatung_wohngebaeude_node.html",
+  "local": ""
+ },
+ {
+  "id": "q274",
+  "teil": "F",
+  "title": "zfk.de: Beg foerderung 2025 waermepumpen antraege rekord",
+  "url": "https://www.zfk.de/politik/deutschland/beg-foerderung-2025-waermepumpen-antraege-rekord",
+  "local": ""
+ },
+ {
+  "id": "q275",
+  "teil": "F",
+  "title": "Bescheinigung Forschungszulage: Zahlen",
+  "url": "https://www.bescheinigung-forschungszulage.de/",
+  "local": ""
+ },
+ {
+  "id": "q276",
+  "teil": "F",
+  "title": "novaris-consulting.com: Forschungszulage report",
+  "url": "https://novaris-consulting.com/forschungszulage-report-2026",
+  "local": ""
+ },
+ {
+  "id": "q277",
+  "teil": "F",
+  "title": "Honorare von Fördermittelberatern",
+  "url": "https://foerdermittelheft.de/beratungskosten-und-verguetungsmodelle-bewerten",
+  "local": "sources/foerdermittelberater.md"
+ },
+ {
+  "id": "q278",
+  "teil": "F",
+  "title": "subventa.de: Subventa.de",
+  "url": "https://www.subventa.de/",
+  "local": ""
+ },
+ {
+  "id": "q279",
+  "teil": "F",
+  "title": "KBA: Hauptuntersuchungen nach Überwachungsinstitutionen 2015, 2024",
+  "url": "https://www.kba.de/DE/Statistik/Fahrzeuge/Fahrzeuguntersuchungen/_fahrzeuguntersuchungen_inhalt.html",
+  "local": "sources/kba_hauptuntersuchung.md"
+ },
+ {
+  "id": "q280",
+  "teil": "F",
+  "title": "Anlagensicherheitsreport 2026 der ZÜS (März 2026), Aufzüge",
+  "url": "https://www.technische-ueberwachung.de/fileadmin/user_upload/Content_local/2026_Anlagensicherheitsreport_Web.pdf",
+  "local": "sources/pruefungen_technisch.md"
+ },
+ {
+  "id": "q281",
+  "teil": "F",
+  "title": "ram-fm.de: Dguv3 prufung",
+  "url": "https://www.ram-fm.de/dguv3-prufung",
+  "local": ""
+ },
+ {
+  "id": "q282",
+  "teil": "F",
+  "title": "certiscan.de: Dguv v3 kosten rechner",
+  "url": "https://certiscan.de/tools/dguv-v3-kosten-rechner",
+  "local": ""
+ },
+ {
+  "id": "q283",
+  "teil": "F",
+  "title": "Legionellenprüfung: rund 2 Millionen Mehrfamilienhäuser betroffen",
+  "url": "https://www.stadtwerke-karlsruhe.de/de/pk/dienstleistungen/legionellen-pruefung.php",
+  "local": "sources/legionellen_rauchmelder.md"
+ },
+ {
+  "id": "q284",
+  "teil": "F",
+  "title": "Feuerwehrmagazin: Rauchmelder-Studie",
+  "url": "https://www.feuerwehrmagazin.de/nachrichten/rauchmelder-nur-jeder-dritte-erfuellt-ausstattung-und-pruefung-145890",
+  "local": ""
+ },
+ {
+  "id": "q285",
+  "teil": "F",
+  "title": "schornsteinfeger.de: Zahlen und fakten",
+  "url": "https://www.schornsteinfeger.de/.../06-2024-zahlen-und-fakten.pdf",
+  "local": ""
+ },
+ {
+  "id": "q286",
+  "teil": "FC",
+  "title": "BusinessWire: Character.AI Chapter 11",
+  "url": "https://www.businesswire.com/news/home/20261012656385/en/",
+  "local": ""
+ },
+ {
+  "id": "q287",
+  "teil": "FC",
+  "title": "CNBC: Character.AI Chapter 11 und Disney-Gebot",
+  "url": "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html",
+  "local": ""
+ },
+ {
+  "id": "q288",
+  "teil": "FC",
+  "title": "Forbes: Disney hired bankrupt characterai engineers not its characters",
+  "url": "https://www.forbes.com/sites/maureenkerr/2026/10/19/disney-hired-bankrupt-characterai-engineers-not-its-characters",
+  "local": ""
+ },
+ {
+  "id": "q289",
+  "teil": "FC",
+  "title": "TechCrunch: Reddit schliesst die oeffentliche API",
+  "url": "https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots",
+  "local": ""
+ },
+ {
+  "id": "q290",
+  "teil": "FC",
+  "title": "Reddit: Changelog Oktober 2026",
+  "url": "https://support.reddithelp.com/hc/en-us/articles/54353370049684-Changelog-October-8-2026",
+  "local": ""
+ },
+ {
+  "id": "q291",
+  "teil": "FC",
+  "title": "reddit.com: 1wubcvf",
+  "url": "https://www.reddit.com/r/redditdev/comments/1wubcvf/",
+  "local": ""
+ },
+ {
+  "id": "q292",
+  "teil": "FC",
+  "title": "bigideasdb.com: Gummysearch shutting down",
+  "url": "https://bigideasdb.com/gummysearch-shutting-down",
+  "local": ""
+ },
+ {
+  "id": "q293",
+  "teil": "FC",
+  "title": "OLG Hamburg: Urteil 5 U 104/24 (LAION)",
+  "url": "https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/ki-und-urheberrecht-hanseatisches-oberlandesgericht-weist-berufung-zurueck-1126528",
+  "local": ""
+ },
+ {
+  "id": "q294",
+  "teil": "FC",
+  "title": "BGH: Termin I ZR 281/25",
+  "url": "https://www.bundesgerichtshof.de/SharedDocs/Termine/DE/Termine/IZR281-25.html",
+  "local": ""
+ },
+ {
+  "id": "q295",
+  "teil": "FC",
+  "title": "staemmler.legal: Olg hamburg 5 u 104 24",
+  "url": "https://staemmler.legal/rechtsprechung/olg-hamburg-5-u-104-24",
+  "local": ""
+ },
+ {
+  "id": "q296",
+  "teil": "FC",
+  "title": "Vossius: OLG Hamburg zu KI-Trainingsdaten",
+  "url": "https://vossius.eu/ch/news/detail/urteil-des-olg-hamburg-zu-ki-trainingsdatensaetzen",
+  "local": ""
+ },
+ {
+  "id": "q297",
+  "teil": "FC",
+  "title": "ICONIQ: State of AI 2026",
+  "url": "https://www.iconiq.com/growth/reports/state-of-ai-2026",
+  "local": ""
+ },
+ {
+  "id": "q298",
+  "teil": "FC",
+  "title": "CloudZero: AI gross margin benchmarks",
+  "url": "https://cloudzero.com/blog/ai-gross-margin",
+  "local": ""
+ },
+ {
+  "id": "q299",
+  "teil": "FC",
+  "title": "Stockanalysis: Anthropic Marktkapitalisierung",
+  "url": "https://stockanalysis.com/stocks/ant/market-cap",
+  "local": ""
+ },
+ {
+  "id": "q300",
+  "teil": "FC",
+  "title": "CNBC: Anthropic says annualized revenue climbed to 65 billion in july",
+  "url": "https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html",
+  "local": ""
+ },
+ {
+  "id": "q301",
+  "teil": "FC",
+  "title": "CNBC: Openai revenue target wsj",
+  "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+  "local": ""
+ },
+ {
+  "id": "q302",
+  "teil": "FC",
+  "title": "Leonis Capital: The 2026 Leonis AI 100",
+  "url": "https://leoniscap.com/research/the-2026-leonis-ai-100",
+  "local": ""
+ },
+ {
+  "id": "q303",
+  "teil": "FC",
+  "title": "dealroom.co: Cursor tops 4b annualized revenue june",
+  "url": "https://dealroom.co/news/134107-cursor-tops-4b-annualized-revenue-june-2026",
+  "local": ""
+ },
+ {
+  "id": "q304",
+  "teil": "FC",
+  "title": "Forbes: Cursor 4 billion annualized revenue",
+  "url": "https://www.forbes.com/sites/richardnieva/2026/06/08/cursor-4-billion-annualized-revenue",
+  "local": ""
+ },
+ {
+  "id": "q305",
+  "teil": "FC",
+  "title": "FBI IC3: Internet Crime Report 2025",
+  "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+  "local": ""
+ },
+ {
+  "id": "q306",
+  "teil": "FC",
+  "title": "theregister.com",
+  "url": "https://www.theregister.com/2026/04/",
+  "local": ""
+ },
+ {
+  "id": "q307",
+  "teil": "FC",
+  "title": "fbi.gov: Ic3report",
+  "url": "https://fbi.gov/file-repository/2025_ic3report.pdf",
+  "local": ""
+ },
+ {
+  "id": "q308",
+  "teil": "FC",
+  "title": "BKA: Bundeslagebild Cybercrime 2025",
+  "url": "https://bka.de/SharedDocs/Pressemitteilungen/DE/Presse_2026/pm260512_BLB_Cybercrime.pdf",
+  "local": ""
+ },
+ {
+  "id": "q309",
+  "teil": "FC",
+  "title": "Bitkom: Russland China deutsche Wirtschaft Visier",
+  "url": "https://bitkom.org/Presse/Presseinformation/Russland-China-deutsche-Wirtschaft-Visier",
+  "local": ""
+ },
+ {
+  "id": "q310",
+  "teil": "FC",
+  "title": "bitkom-research.de: Wirtschaftsschutz",
+  "url": "https://bitkom-research.de/studien/wirtschaftsschutz-2025",
+  "local": ""
+ },
+ {
+  "id": "q311",
+  "teil": "FC",
+  "title": "IfM Bonn: Daten und Fakten 37, Unternehmensnachfolge",
+  "url": "https://ifm-bonn.org/fileadmin/data/redaktion/publikationen/daten_und_fakten/dokumente/Daten-und-Fakten-37_2025.pdf",
+  "local": ""
+ },
+ {
+  "id": "q312",
+  "teil": "FC",
+  "title": "Bundesamt fuer Justiz: Bundesjustizamt.de",
+  "url": "https://www.bundesjustizamt.de/",
+  "local": ""
+ },
+ {
+  "id": "q313",
+  "teil": "FC",
+  "title": "blog.otto-schmidt.de: Akzeptanz der verbraucherschlichtung laesst weiterhin zu",
+  "url": "https://blog.otto-schmidt.de/zkm-report/2026/09/14/akzeptanz-der-verbraucherschlichtung-laesst-weiterhin-zu-wuenschen-uebrig",
+  "local": ""
+ },
+ {
+  "id": "q314",
+  "teil": "FC",
+  "title": "pressebox.de",
+  "url": "https://pressebox.de/pressemitteilung/provimedia-gmbh/Verbraucherschlichtung-146-446-Antrge-im-Jahr-2025-.../boxid/1312287",
+  "local": ""
+ },
+ {
+  "id": "q315",
+  "teil": "FC",
+  "title": "Reuters: German AI startup parloa triples valuation 3 billion latest fundraise",
+  "url": "https://www.reuters.com/business/german-ai-startup-parloa-triples-valuation-3-billion-latest-fundraise-2026-01-15",
+  "local": ""
+ },
+ {
+  "id": "q316",
+  "teil": "FC",
+  "title": "TechCrunch: Parloa triples its valuation in 8 months to 3b with 350m raise",
+  "url": "https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise",
+  "local": ""
+ },
+ {
+  "id": "q317",
+  "teil": "FC",
+  "title": "St. Louis Fed: Measuring AI adoption among firms",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/jun/measuring-ai-adoption-firms-how-you-ask-matters",
+  "local": ""
+ },
+ {
+  "id": "q318",
+  "teil": "FC",
+  "title": "doi.org: Wp.2026.003",
+  "url": "https://doi.org/10.20955/wp.2026.003",
+  "local": ""
+ },
+ {
+  "id": "q319",
+  "teil": "FC",
+  "title": "St. Louis Fed: Mind the gap, AI adoption in Europe and the US",
+  "url": "https://www.stlouisfed.org/on-the-economy/2026/mar/mind-gap-ai-adoption-europe-us",
+  "local": ""
+ },
+ {
+  "id": "q320",
+  "teil": "FC",
+  "title": "KfW: Venture-Capital-Dashboard 2025",
+  "url": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_876672.html",
+  "local": "sources/kfw_vc_2025.md"
+ },
+ {
+  "id": "q321",
+  "teil": "FC",
+  "title": "PitchBook/NVCA Venture Monitor Q4 2025",
+  "url": "https://nvca.org/wp-content/uploads/2026/01/q4-2025-pitchbook-nvca-venture-monitor.pdf",
+  "local": ""
+ },
+ {
+  "id": "q322",
+  "teil": "FC",
+  "title": "DCD: Souveraene Cloud in Europa",
+  "url": "https://www.datacenterdynamics.com/en/news/europe-spending-on-sovereign-cloud-infrastructure-to-triple-from-2025-2027-gartner",
+  "local": ""
+ },
+ {
+  "id": "q323",
+  "teil": "FC",
+  "title": "Gartner: Souveraene Cloud 2026",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-09-gartner-says-worldwide-sovereign-cloud-iaas-spending-will-total-us-dollars-80-billion-in-2026",
+  "local": ""
+ },
+ {
+  "id": "q324",
+  "teil": "FC",
+  "title": "web.archive.org: Llm inference price trends",
+  "url": "https://web.archive.org/web/20260129234052/https://epoch.ai/data-insights/llm-inference-price-trends",
+  "local": ""
+ },
+ {
+  "id": "q325",
+  "teil": "FC",
+  "title": "arXiv: 2503.14499",
+  "url": "https://arxiv.org/html/2503.14499",
+  "local": ""
+ },
+ {
+  "id": "q326",
+  "teil": "FC",
+  "title": "LBNL: Queued Up 2026",
+  "url": "https://emp.lbl.gov/publications/queued-2026-edition-characteristics",
+  "local": ""
+ },
+ {
+  "id": "q327",
+  "teil": "FC",
+  "title": "eta-publications.lbl.gov: Queued up 2026 edition",
+  "url": "https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf",
+  "local": ""
+ },
+ {
+  "id": "q328",
+  "teil": "FC",
+  "title": "CNBC: Mit study finds AI can already replace 11point7percent of us workforce",
+  "url": "https://www.cnbc.com/2025/11/26/mit-study-finds-ai-can-already-replace-11point7percent-of-us-workforce.html",
+  "local": ""
+ },
+ {
+  "id": "q329",
+  "teil": "FC",
+  "title": "Anthropic: Labor market impacts of AI",
+  "url": "https://www.anthropic.com/research/labor-market-impacts",
+  "local": ""
+ },
+ {
+  "id": "q330",
+  "teil": "FC",
+  "title": "INSM: Beschaeftigung in KI-Berufen",
+  "url": "https://www.insm.de/aktuelles/news/minus-38-prozent-beschaeftigung-junger-menschen-in-ki-exponierten-berufen-gesunken",
+  "local": ""
+ },
+ {
+  "id": "q331",
+  "teil": "FC",
+  "title": "blog.google: Cloud next 2026 sundar pichai",
+  "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/",
+  "local": ""
+ },
+ {
+  "id": "q332",
+  "teil": "FC",
+  "title": "The Verge: Anthropic claude code opus hype moment",
+  "url": "https://www.theverge.com/report/874308/anthropic-claude-code-opus-hype-moment",
+  "local": ""
+ },
+ {
+  "id": "q333",
+  "teil": "FC",
+  "title": "NHGRI: DNA-Sequencing-Kosten",
+  "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data",
+  "local": ""
+ },
+ {
+  "id": "q334",
+  "teil": "FC",
+  "title": "BGBl",
+  "url": "https://www.recht.bund.de/bgbl/1/2026/197/VO.html",
+  "local": ""
+ },
+ {
+  "id": "q335",
+  "teil": "FC",
+  "title": "§ 55a StBerG (Fremdbesitz)",
+  "url": "https://www.gesetze-im-internet.de/stberg/__55a.html",
+  "local": ""
+ },
+ {
+  "id": "q336",
+  "teil": "FC",
+  "title": "Noerr: Verschaerfung des StBerG",
+  "url": "https://www.noerr.com/de/insights/verscharfung-des-stberg-was-fur-betroffene-strukturen-jetzt-wichtig-ist",
+  "local": ""
+ },
+ {
+  "id": "q337",
+  "teil": "FC",
+  "title": "Haufe: 9. StBAendG",
+  "url": "https://www.haufe.de/id/beitrag/neuntes-gesetz-zur-aenderung-von-vorschriften-im-steuerbe-4-verschaerfung-des-fremdbesitzverbots-HI17166577.html",
+  "local": ""
+ },
+ {
+  "id": "q338",
+  "teil": "FC",
+  "title": "EuGH: Urteil C-295/23 (Halmer)",
+  "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-12/cp240202de.pdf",
+  "local": ""
+ },
+ {
+  "id": "q339",
+  "teil": "FC",
+  "title": "EUR-Lex",
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX:62023CJ0295",
+  "local": ""
+ },
+ {
+  "id": "q340",
+  "teil": "FC",
+  "title": "ihk.de: Wohnimmobilienverwalter",
+  "url": "https://ihk.de/potsdam/ihk-service-und-beratung/brancheninfos2/versicherung-finanzdienstleistung/wohnimmobilienverwalter-4086808",
+  "local": ""
+ },
+ {
+  "id": "q341",
+  "teil": "FC",
+  "title": "§ 7 HwO (Betriebsleiter)",
+  "url": "https://www.gesetze-im-internet.de/hwo/__7.html",
+  "local": ""
+ },
+ {
+  "id": "q342",
+  "teil": "FC",
+  "title": "lfst.bayern.de: Merkblatt Buchfuehrungshilfe September",
+  "url": "https://lfst.bayern.de/fileadmin/RESSOURCEN/LfSt/Recht_zur_Steuerberatung/Merkblatt_Buchfuehrungshilfe_September_2026.pdf",
+  "local": ""
+ },
+ {
+  "id": "q343",
+  "teil": "FC",
+  "title": "Kapellmann: Novelle des ABKG Berlin",
+  "url": "https://kapellmann.de/en/news/novelle-des-berliner-abkg-mehr-flexibilitaet-bei-der-gesellschaftsrechtlichen-gestaltung",
+  "local": ""
+ },
+ {
+  "id": "q344",
+  "teil": "FC",
+  "title": "Medizinrecht-Blog: iMVZ-Regulierung",
+  "url": "https://medizinrecht-blog.de/mvz/imvz-regulierung-wo-stehen-wir-im-herbst-2026",
+  "local": ""
+ },
+ {
+  "id": "q345",
+  "teil": "FC",
+  "title": "Freie Berufe Niedersachsen: Fremdbesitz",
+  "url": "https://freie-berufe-niedersachsen.de/fbn-blickt-mit-sorge-auf-zunehmende-tendenz-zum-fremdbesitz-bei-freien-berufen",
+  "local": ""
+ },
+ {
+  "id": "q346",
+  "teil": "FC",
+  "title": "BSI: NIS-2-Umsetzungsgesetz",
+  "url": "https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251113_NIS-2-Umsetzungsgesetz.html",
+  "local": ""
+ },
+ {
+  "id": "q347",
+  "teil": "FC",
+  "title": "BSI: NIS2 resiliente Cybernation",
+  "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html",
+  "local": ""
+ },
+ {
+  "id": "q348",
+  "teil": "FC",
+  "title": "BSI: Nis 2 in zahlen node",
+  "url": "https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen_node.html",
+  "local": ""
+ },
+ {
+  "id": "q349",
+  "teil": "FC",
+  "title": "BT-Drs. 21/1501 (NIS-2-Kosten)",
+  "url": "https://dserver.bundestag.de/btd/21/015/2101501.pdf",
+  "local": ""
+ },
+ {
+  "id": "q350",
+  "teil": "FC",
+  "title": "VO (EU) 2026/1744 (Digital Omnibus KI)",
+  "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=de",
+  "local": ""
+ },
+ {
+  "id": "q351",
+  "teil": "FC",
+  "title": "BMF: Abschluss KTF/SVIK 2025",
+  "url": "https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2026/01/Inhalte/Kapitel-2-Analysen/2-1-abschluss-bundeshaushalt-ktf-svik-2025.html",
+  "local": ""
+ },
+ {
+  "id": "q352",
+  "teil": "FC",
+  "title": "Wissenschaftliche Dienste: KTF-Abruf 2025 (WD 4-043/26)",
+  "url": "https://www.bundestag.de/resource/blob/1201078/WD-4-043-26.pdf",
+  "local": ""
+ },
+ {
+  "id": "q353",
+  "teil": "FC",
+  "title": "RL (EU) 2026/470 (CSRD-Omnibus)",
+  "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj?locale=de",
+  "local": ""
+ }
+]

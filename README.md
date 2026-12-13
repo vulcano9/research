@@ -8,9 +8,11 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 
 | Datum | Thema | Bericht |
 | --- | --- | --- |
+| 13.12.2026 | Die Gradienten-Raffinerie: Strategie aus ersten Prinzipien, um im KI-Zeitalter sehr große Geschäftsideen zu finden. 7 Prinzipien, 9 Linsen aus Physik, Chemie, Mathematik, Spieltheorie und Psychologie, Daten-Explorer mit 49 Quellen und Zugang/Recht, Burggräben, Bedürfnisse, Geo-Arbitrage Deutschland (Nachfolge, Fremdbesitz, Pflichten), 6 Thesen mit Gradienten-Rechner, Firmenwert-, Treffer- und Rollup-Rechner, 3 Faktenchecks | [bericht.html](researches/26.12.13_ki_ideen_maschine/bericht.html) |
 | 02.12.2026 | William James: Die sieben Seiten über Gewohnheit aus „The Principles of Psychology“ (1890), aus den Bildern eines Tweets von @BlondB00 gelesen und auf Deutsch übersetzt, Absatz für Absatz mit Original und Buchseiten, die 4 Regeln, Faktencheck mit heutiger Forschung (Lally 2010) und 66-Tage-Plan zum Abhaken | [bericht.html](researches/26.12.02_william_james_gewohnheit/bericht.html) |
 | 02.12.2026 | USB-Heizpads für Oberschenkel und Hände mit Powerbank, für kurze oder 3/4-Hose: Pads im Vergleich, Rainlegs als Windschutz, Lenkerstulpen vs. Heiz-Liner, Laufzeit-, Wärme- und Kostenrechner, Temperatur-Skala und OCOOPA-Rückruf | [bericht.html](researches/26.12.02_usb_heizpads_oberschenkel_handschuhe/bericht.html) |
 | 02.12.2026 | Ahnengalerie: Porträts meiner Vorbilder (Buffett, Munger, Lesch, Gaßner, Feynman, Riemann, Hotz und aus Star Trek Picard, Data, Seven of Nine) mit geprüften Hauptzitaten, weiteren Zitaten, Lehren und Steckbrief, „Frag die Galerie“ nach Themen und Zitat des Tages | [bericht.html](researches/26.12.02_ahnengalerie_vorbilder/bericht.html) |
+| 01.12.2026 | Quellen für den EFI-2027-Abstract „Anti-HLA-DQ4 antibodies before unrelated donor HSCT“: 29 in PubMed geprüfte Quellen nur aus der Stammzelltransplantation (inkl. Fallberichte mit Klasse-II-Antikörpern) im AMA-Stil der Zeitschrift HLA, Word-Datei mit hochgestellten Zitaten und Literaturverzeichnis | [bericht.html](researches/26.12.01_efi2027_anti_hla_dq4_quellen/bericht.html) |
 | 01.12.2026 | Was hält uns von Typ II ab? 26 Flaschenhälse auf dem Weg zur Kardaschow-Zivilisation (Energie, Raumfahrt, Fabrik im All, Chips, Recht), Kernthese Schließgrad der Selbstvermehrung, mit Wachstums-, Abwärme- und Schließgrad-Rechner und 108 Quellen | [bericht.html](researches/26.12.01_kardaschow_typ2_flaschenhaelse/bericht.html) |
 | 30.11.2026 | Wie viel API-Wert steckt in einem KI-Abo? Grafik von Priors (28.11.2026): API-Dollar pro bezahltem Dollar für Claude, Google, ChatGPT, X, Kimi, Devin, OpenCode Go und weitere, mit kurzer Leseanleitung | [bericht.html](researches/26.11.30_abo_wert_api_dollar/bericht.html) |
 | 27.11.2026 | Welche Firma steckt in meinem Lager? Ersatzteil-Detektiv (Originalteil finden oder per CAD-Agent nachbauen), KI-Patient für die Fachsprachprüfung verworfen (12 Konkurrenten), 3 Gründe fürs Scheitern mit Quellen, Auftragsrechner und 72-Stunden-Checkliste | [bericht.html](researches/26.11.27_firma_aus_dem_lager/bericht.html) |
@@ -44,8 +46,8 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 ├── index.html                      Übersichtsseite mit Suchfeld, nach Kategorien gegliedert
 ├── motivation/index.html           Motivationsseite: Bilder aus motivation/ als Grid, 10 Ratschläge von Warren Buffett (EN/DE), Fragen an Bruce Lee (EN/DE) und am Ende das Video
 ├── habits/index.html               Habits: Flywheel-Gewohnheiten mit Tages-Checkliste, Videos zu Hüftmobilität, Nacken-Drill und Wand-Dehnung gegen den Nackenbuckel
-├── planung/                        Planungsseiten (z. B. Reiseanreise)
 ├── attraktivitaet/index.html       Attraktivität: Video „Frauen ansprechen in 5 Schritten“ (@menlifelegacy) mit Schritten auf Deutsch und Originaltext
+├── planung/                        Planungsseiten (z. B. Reiseanreise)
 ├── .nojekyll                       GitHub Pages ohne Jekyll
 ├── .gitignore
 └── researches/

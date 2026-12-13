@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Die Gradienten-Raffinerie</title>
+<meta name="description" content="Eine Strategie aus ersten Prinzipien, um im KI-Zeitalter sehr große Geschäftsideen zu finden, mit Daten, Burggräben und Geo-Arbitrage für Deutschland. Stand 13.12.2026.">
+<style>
+:root{
+  --paper:#fcfbf8; --ink:#211f1b; --muted:#66625a; --rule:#e2ddd3;
+  --soft:#f4f1ea; --card:#ffffff; --link:#35586f;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  font-size:17px;line-height:1.65}
+.wrap{max-width:840px;margin:0 auto;padding:24px 20px 64px}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:hover{color:#1f3d50}
+.back{display:inline-block;font-size:.88rem;color:var(--muted);text-decoration:none;margin-bottom:16px}
+.back:hover{color:var(--ink);text-decoration:underline}
+h1{font-size:clamp(1.75rem,4.4vw,2.3rem);line-height:1.18;letter-spacing:-.015em;font-weight:600;margin:0 0 12px}
+.sub{font-size:1rem;color:var(--muted);margin:0 0 24px;max-width:46em}
+h2{font-size:1.45rem;line-height:1.25;font-weight:600;letter-spacing:-.01em;margin:48px 0 12px;scroll-margin-top:16px}
+h3{font-size:1.08rem;line-height:1.35;font-weight:600;margin:28px 0 8px;scroll-margin-top:16px}
+h4{font-size:.98rem;line-height:1.35;font-weight:600;margin:18px 0 6px}
+p{margin:10px 0}
+ul,ol{padding-left:20px;margin:10px 0}
+li{margin:6px 0}
+.small{font-size:.88rem;color:var(--muted)}
+.summary{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:16px 20px 12px;margin:0 0 24px}
+.sumtitle{font-weight:600;margin:0 0 6px}
+.summary ul{margin:0;padding-left:20px}
+.note{background:#f7f4ed;border:1px solid var(--rule);border-radius:6px;padding:12px 16px;
+  font-size:.92rem;line-height:1.55;color:#48443c;margin:16px 0}
+.note p{margin:0}
+.note p+p{margin-top:6px}
+.btn{font:inherit;font-size:.88rem;line-height:1.2;min-height:38px;padding:6px 12px;
+  border:1px solid #cdc6b8;border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}
+.btn:hover{background:#f6f2ea}
+.btn.sm{font-size:.82rem;min-height:32px;padding:4px 10px}
+.btn[aria-pressed="true"]{background:#2a2824;color:#fff;border-color:#2a2824}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.src{display:block;font-size:.82rem;line-height:1.5;color:var(--muted);margin-top:3px;word-break:break-word}
+.src a{font-size:.82rem}
+.src .loc{color:var(--muted)}
+.tablewrap{overflow-x:auto;border:1px solid var(--rule);border-radius:8px;background:var(--card);margin:16px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+thead th{font-weight:600;color:var(--muted);font-size:.78rem;line-height:1.3}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:500}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.t4{min-width:640px}
+.t5{min-width:760px}
+.t6{min-width:680px}
+.tool{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:16px 20px;margin:16px 0}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.ctrl{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.88rem;line-height:1.35}
+.ctrl output{color:var(--muted);font-variant-numeric:tabular-nums;font-size:.85rem;white-space:nowrap}
+.ctrl input[type="range"]{width:100%;height:28px;margin:6px 0 0;accent-color:#2a2824}
+.simstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0 0;padding-top:16px;border-top:1px solid var(--rule)}
+.simstats.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.simstat b{display:block;font-size:1.3rem;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
+.simstat span{display:block;font-size:.8rem;color:var(--muted);line-height:1.4;margin-top:2px}
+.hint{margin:12px 0 0;font-size:.95rem;line-height:1.55}
+.formula{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:14px 18px;
+  font-size:1.05rem;line-height:1.7;margin:16px 0;overflow-wrap:anywhere}
+.formula b{font-weight:600}
+.formula .big{display:block;font-size:1.18rem;line-height:1.6;margin-top:4px}
+.principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.pcard{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:0;min-width:0}
+.pcard>button{font:inherit;color:inherit;text-align:left;cursor:pointer;background:none;border:0;
+  width:100%;padding:14px 16px;display:flex;gap:10px;align-items:flex-start;border-radius:8px}
+.pcard>button:hover{background:#faf8f3}
+.pcard>button:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+.pcard .num{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px;flex:none}
+.pcard .pt{font-weight:600;line-height:1.35;font-size:.98rem;display:block}
+.pcard .ps{display:block;font-size:.88rem;color:#55514a;line-height:1.5;margin-top:4px}
+.pcard .sig{color:var(--muted);font-size:1.1rem;margin-left:auto;flex:none;line-height:1.4}
+.pbody{padding:0 16px 14px;border-top:1px solid #efece4}
+.pbody p{font-size:.9rem;line-height:1.6;margin:10px 0}
+.lensgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.lens{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;min-width:0}
+.lens h3{margin:0 0 8px;font-size:.95rem}
+.lens p{font-size:.86rem;line-height:1.5;margin:6px 0}
+.lens p b{font-weight:600}
+.chartbox{margin:18px 0 4px}
+canvas{width:100%;height:250px;display:block}
+canvas.tall{height:270px}
+.chartnote{font-size:.8rem;color:var(--muted);margin:4px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;min-width:0}
+.stat b{display:block;font-size:1.45rem;line-height:1.15;font-weight:600;font-variant-numeric:tabular-nums}
+.stat span{display:block;font-size:.82rem;color:var(--muted);line-height:1.45;margin-top:4px}
+.bars{margin:16px 0}
+.brow{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 64px;gap:10px;align-items:center;
+  padding:5px 0;border-bottom:1px solid #efece4;font-size:.86rem}
+.brow:last-child{border-bottom:0}
+.blabel{line-height:1.35}
+.btrack{height:14px;background:#f1eee6;border-radius:3px;position:relative;min-width:0;overflow:hidden}
+.bfill{position:absolute;left:0;top:0;bottom:0;background:#5c6f63;border-radius:3px}
+.bval{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.drow{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr) 64px;gap:10px;align-items:center;
+  padding:5px 0;border-bottom:1px solid #efece4;font-size:.86rem}
+.drow:last-child{border-bottom:0}
+.dtrack{height:14px;position:relative;min-width:0}
+.dtrack::before{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:#d8d2c6}
+.dbar{position:absolute;top:0;bottom:0;background:#8a6f4e;border-radius:2px}
+.dbar.neg{background:#5c6f63}
+.dcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:16px 0}
+.dcols .cap{font-size:.82rem;color:var(--muted);margin:0 0 6px}
+.flow{display:block;width:100%;height:auto;margin:14px 0}
+.flownarrow{display:none}
+.steps{margin:8px 0 0}
+.steps li{margin:12px 0}
+.steps b{font-weight:600}
+.gradwrap{margin:12px 0 0}
+.gradwrap .tablewrap{margin:0}
+.gradtable input{font:inherit;font-size:.86rem;width:3.2em;padding:3px 4px;text-align:center;
+  border:1px solid #cdc6b8;border-radius:4px;background:#fff;color:var(--ink)}
+.gradtable th{white-space:nowrap}
+.gradtable td.score{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.rank{display:inline-block;min-width:1.4em;color:var(--muted);font-variant-numeric:tabular-nums}
+.tdetail summary{cursor:pointer;font-size:.82rem;color:var(--link)}
+.tdetail p{font-size:.84rem;line-height:1.5;margin:8px 0 0;color:#45413a}
+.weightrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:12px 0 0}
+.wctrl{min-width:0}
+.wctrl label{display:flex;justify-content:space-between;gap:6px;font-size:.8rem;color:var(--muted)}
+.wctrl output{font-variant-numeric:tabular-nums}
+.wctrl input{width:100%;accent-color:#2a2824}
+.filterbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 10px}
+.filterbar .lbl{font-size:.82rem;color:var(--muted);margin-right:2px}
+.search{font:inherit;font-size:.9rem;padding:7px 10px;border:1px solid #cdc6b8;border-radius:6px;
+  background:#fff;color:var(--ink);min-width:0;flex:1 1 180px}
+.fcount{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+.explorer{table-layout:fixed;min-width:0}
+.explorer th,.explorer td{padding:7px 7px;font-size:.75rem;line-height:1.4;overflow-wrap:break-word}
+.explorer thead th{font-size:.7rem}
+.tdetail{background:none;border:0;border-radius:0;margin:6px 0 0}
+.tdetail>summary{padding:0;font-weight:400;font-size:.78rem;color:var(--link);display:inline-flex;gap:6px;align-items:baseline}
+.tdetail>summary::after{font-size:.85rem}
+.tdetail>summary:hover{background:none;text-decoration:underline}
+.tdetail .dbody{padding:6px 0 0}
+.timeline{list-style:none;padding:0;margin:18px 0;border-left:1px solid var(--rule)}
+.timeline li{position:relative;margin:0 0 20px;padding:0 0 0 24px}
+.timeline li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;
+  background:var(--card);border:2px solid #8b8474}
+.tl-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline}
+.tl-head b{font-size:1.02rem}
+.tl-head span{font-size:.82rem;color:var(--muted)}
+.timeline p{margin:4px 0;font-size:.92rem}
+.timeline .ziel{font-weight:600}
+.corr td{font-size:.84rem}
+.foot{font-size:.85rem;color:var(--muted);border-top:1px solid var(--rule);margin-top:32px;padding-top:16px;line-height:1.6}
+details{background:var(--card);border:1px solid var(--rule);border-radius:8px;margin:10px 0}
+details>summary{cursor:pointer;padding:12px 16px;font-weight:600;font-size:.96rem;line-height:1.4;
+  display:flex;justify-content:space-between;align-items:baseline;gap:12px;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary::after{content:"+";color:var(--muted);font-weight:400;font-size:1.1rem;flex:none}
+details[open]>summary::after{content:"-"}
+details>summary:hover{background:#faf8f3;border-radius:8px}
+.dbody{padding:0 16px 14px}
+.dbody p:first-child{margin-top:0}
+.sources{list-style:none;padding:0;margin:10px 0}
+.sources li{margin:0 0 8px;font-size:.88rem;line-height:1.5}
+.sources .loc{display:block;color:var(--muted);font-size:.78rem;margin-top:1px}
+.sources .loc a{color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (max-width:760px){
+  .lensgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .weightrow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dcols{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .controls,.principles,.simstats,.simstats.two{grid-template-columns:minmax(0,1fr)}
+  .gradtable th:last-child,.gradtable td.score{display:none}
+  .gradtable .rank::after{content:" · " attr(data-s) " Punkte";font-weight:400;color:var(--muted)}
+  .flowwide{display:none}
+  .flownarrow{display:block}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:20px 16px 48px}
+  h2{font-size:1.3rem;margin-top:40px}
+  .tool{padding:14px 16px}
+  table{font-size:.84rem}
+  .lensgrid{grid-template-columns:minmax(0,1fr)}
+  .brow,.drow{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 56px;gap:8px}
+  .explorer{table-layout:auto;min-width:700px}
+  .brow .blabel,.drow .blabel{grid-column:1/-1;font-weight:500}
+}
+@media (max-width:430px){
+  .stats{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../../index.html">← Zur Übersicht</a>
+<h1>Die Gradienten-Raffinerie</h1>
+<p class="sub">Eine Strategie aus ersten Prinzipien, um im KI-Zeitalter sehr große Geschäftsideen zu finden, mit Daten, Burggräben und Geo-Arbitrage für Deutschland. Stand 13.12.2026.</p>
+<div class="summary"><p class="sumtitle">Kurz gesagt</p><ul>
+<li>Ideen sind im KI-Zeitalter Massenware.</li>
+<li>Knapp sind drei Dinge: Wahrheit (geprüfte Signale, was Menschen wirklich bezahlen), Einführung (dass KI tatsächlich arbeitet statt nur könnte) und Vertrauen (wer haftet).</li>
+<li>Die beste Ideen-Strategie sucht deshalb keine Ideen.</li>
+<li>Sie sucht Gefälle (Gradienten), prüft sie billig und in großer Zahl.</li>
+<li>Und sie besitzt am Ende das knappe Gut selbst.</li>
+<li>Der Vorteil gegenüber üblichen Methoden: 50- bis 100-mal mehr geprüfte Versuche pro Jahr, mit Signalen, die andere nicht haben.</li>
+</ul></div>
+<h2>Die Grundgleichung</h2>
+<p>Der Wert einer Firma entsteht aus vier Größen. Die meisten Methoden optimieren nur die zweite. Der größte Hebel sind Geldfluss und Dauer.</p>
+<div class="formula"><b>Firmenwert</b> ≈ Geldfluss im Problemfeld × Verbesserungsfaktor × festgehaltener Anteil (Burggraben) × Dauer des Schutzes<p class="small" style="margin:6px 0 0">Eigene Rechnung: als Barwert der Gewinne über die Dauer, mit Abzinsung.</p></div>
+<div class="tool"><div class="controls">
+<div class="ctrl"><label for="fwFlow"><span>Geldfluss im Problemfeld (10 Mio. € bis 1 Bio. €)</span><output for="fwFlow" id="fwFlowOut"></output></label><input type="range" id="fwFlow" min="0" max="600" step="1" value="360"></div>
+<div class="ctrl"><label for="fwShare"><span>Festgehaltener Anteil (0,1 bis 20 %)</span><output for="fwShare" id="fwShareOut"></output></label><input type="range" id="fwShare" min="0.1" max="20" step="0.1" value="2"></div>
+<div class="ctrl"><label for="fwMargin"><span>Gewinnmarge auf diesen Umsatz (5 bis 60 %)</span><output for="fwMargin" id="fwMarginOut"></output></label><input type="range" id="fwMargin" min="5" max="60" step="1" value="25"></div>
+<div class="ctrl"><label for="fwYears"><span>Dauer des Schutzes (1 bis 30 Jahre)</span><output for="fwYears" id="fwYearsOut"></output></label><input type="range" id="fwYears" min="1" max="30" step="1" value="10"></div>
+<div class="ctrl"><label for="fwRate"><span>Abzinsung (5 bis 15 %)</span><output for="fwRate" id="fwRateOut"></output></label><input type="range" id="fwRate" min="5" max="15" step="0.5" value="10"></div>
+</div>
+<div class="simstats"><div class="simstat"><b id="fwRevenue">200,00 Mio. €</b><span>Umsatz pro Jahr</span></div><div class="simstat"><b id="fwProfit">50,00 Mio. €</b><span>Gewinn pro Jahr</span></div><div class="simstat"><b id="fwValue">307,23 Mio. €</b><span>Firmenwert als Barwert</span></div></div>
+<p class="hint" id="fwSentence"></p>
+<p class="small">Formel: Firmenwert = Gewinn × (1 − (1 + Abzinsung)<sup>−Dauer</sup>) / Abzinsung. Der Regler für den Geldfluss läuft logarithmisch von 10 Mio. bis 1 Bio. Euro.</p>
+</div>
+<h2>Sieben erste Prinzipien</h2>
+<p>Jedes Prinzip hat eine Zahl, die es trägt. Aufklappen zeigt den Beleg.</p>
+<div class="principles"><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb0" data-p="0"><span class="num">1</span><span><span class="pt">Denken wird Ware</span><span class="ps">Der Preis für eine gleich gute KI-Fähigkeit fällt um 13-mal pro Jahr, die Hardware nur um 2-mal alle 2,46 Jahre. Der Verfall kommt aus der Software.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb0" hidden><p>Bei gleichem Benchmark-Niveau fällt der Preis um 47 % pro Quartal, das sind rund 13-mal pro Jahr. Frisch erreichte Spitze: 66 % pro Quartal, also 75-mal pro Jahr. Rechenleistung pro Dollar verdoppelt sich alle 2,46 Jahre, das sind 1,33-mal pro Jahr. Der Preis verfällt damit rund zehnmal schneller als die Hardware (eigene Rechnung: 13 gegen 1,33 pro Jahr).</p><p class="src"><a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI: Preise für Denkleistung</a> <a class="loc" href="sources/e_epoch_price.md">lokale Kopie</a> · <a href="https://epoch.ai/publications/trends-in-gpu-price-performance">Epoch AI: GPU-Preis und Leistung</a> <a class="loc" href="sources/e_gpu_price.md">lokale Kopie</a></p></div></div><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb1" data-p="1"><span class="num">2</span><span><span class="pt">Gewinn wandert zum Engpass</span><span class="ps">Wer nur ein Modell aufruft, hält nichts. Die Marge sitzt beim Engpass: bei Chips, Modellen und Haftung.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb1" hidden><p>Nvidia: 71,1 % Bruttomarge bei 215,9 Mrd. $ Umsatz im Geschäftsjahr 2026. Anthropic: 1,66 Bio. $ Börsenwert, Rang 10 der wertvollsten Firmen. Anwendungen kommen auf 45 % Bruttomarge im Jahr 2025, mit Prognose 53 % für 2026 und 59 % für 2027 (ICONIQ); klassische Software liegt bei 75 bis 85 %.</p><p class="src"><a href="https://finance.yahoo.com/news/nvidia-q4-fy26-net-income-102517354.html">Nvidia: Geschäftsjahr 2026</a> <a class="loc" href="sources/b_nvidia_fy26.md">lokale Kopie</a> · <a href="https://www.iconiq.com/growth/reports/state-of-ai-2026">ICONIQ: State of AI 2026</a> · <a href="https://stockanalysis.com/list/biggest-companies/">Stockanalysis: größte Firmen</a> <a class="loc" href="sources/b_top20_marketcap.md">lokale Kopie</a></p></div></div><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb2" data-p="2"><span class="num">3</span><span><span class="pt">Das große Geld liegt bei den Löhnen</span><span class="ps">US-Dienstleistungen sind 16-mal größer als der Softwaremarkt. Wer Ergebnisse statt Werkzeuge verkauft, greift das Lohnbudget an.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb2" hidden><p>Über 6 Bio. $ pro Jahr in Information Services, Professional, Scientific and Technical Services und Administrative Support, gegenüber 370 Mrd. $ Softwaremarkt, also rund 16 zu 1. Sequoia rechnet: auf jeden Dollar Software kommen sechs Dollar Dienstleistung.</p><p class="src"><a href="https://www.generalcatalyst.com/stories/the-future-of-services">General Catalyst: Services</a> <a class="loc" href="sources/b_gc_services_rollup.md">lokale Kopie</a> · <a href="https://sequoiacap.com/article/services-the-new-software">Sequoia: Services as Software</a> <a class="loc" href="sources/b_sequoia_services.md">lokale Kopie</a></p></div></div><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb3" data-p="3"><span class="num">4</span><span><span class="pt">Die Einführungslücke ist größer als die Fähigkeitslücke</span><span class="ps">KI könnte 94 % der Aufgaben in exponierten Berufen erledigen, beobachtet werden 33 %.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb3" hidden><p>Anthropic: 94 % theoretische Abdeckung in Computer- und Mathematikberufen, 33 % tatsächliche Nutzung durch Claude. In Deutschland nutzen 32 % der Beschäftigten KI, aber in weniger als einem Drittel der US-Arbeitszeit; die USA liegen bei 5 % der Arbeitszeit. 37 % der Unternehmen ab 10 Beschäftigten nutzten 2026 KI, 2025 waren es 26 %.</p><p class="src"><a href="https://www.anthropic.com/research/labor-market-impacts">Anthropic: Arbeitsmarktwirkung</a> · <a href="https://www.wzb.eu/de/pressemitteilung/europa-liegt-bei-ki-nutzung-am-arbeitsplatz-deutlich-hinter-den-usa-0">WZB: KI am Arbeitsplatz</a> <a class="loc" href="sources/wzb_ki_nutzung_2026.md">lokale Kopie</a> · <a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html">Destatis: KI in Unternehmen 2026</a> <a class="loc" href="sources/destatis_ki_2026.md">lokale Kopie</a></p></div></div><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb4" data-p="4"><span class="num">5</span><span><span class="pt">Ideen sind billig, ihre Ausführung nicht</span><span class="ps">LLM-Ideen wirken neuer und verlieren nach der Umsetzung. Der Prüfer ist der Engpass, nicht der Generator.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb4" hidden><p>Si et al. (ICLR 2025): LLM-Ideen sind im Blind-Review signifikant neuer als Ideen von Experten (p unter 0,05), aber schwächer in der Machbarkeit. Ideation-Execution-Gap (ICLR 2026): 43 Experten führten Ideen je über 100 Stunden aus, danach fielen die LLM-Ideen in allen Metriken stärker als menschliche, das Ranking drehte sich.</p><p class="src"><a href="https://arxiv.org/html/2409.04109">Si et al.: LLM-Ideen</a> <a class="loc" href="sources/e_si_ideas.md">lokale Kopie</a> · <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html">ICLR 2026: Ideation-Execution-Gap</a> <a class="loc" href="sources/e_ideation_gap.md">lokale Kopie</a></p></div></div><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb5" data-p="5"><span class="num">6</span><span><span class="pt">Nachfrage-Daten werden privatisiert</span><span class="ps">Reddit schließt die API, X rechnet pro Lesevorgang, Google Trends hat keine offene API. Eigene Nachfrage-Daten muss man selbst erzeugen.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb5" hidden><p>Reddit nimmt keine neuen Anträge mehr ab 31.10.2026, die Data API schließt im März 2027. GummySearch hatte 135.000 Nutzer, stellte am 30.11.2025 Neuanmeldungen ein und schloss endgültig am 01.12.2026; der Grund war die Reddit-Lizenz. Offen bleiben Register, Ausschreibungen, Patente, Stellen und Förderprogramme.</p><p class="src"><a href="https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots">TechCrunch: Reddit schließt API</a> · <a href="https://gummysearch.com/final-chapter">GummySearch: Abschied</a> <a class="loc" href="sources/reddit_gummysearch.md">lokale Kopie</a> · <a href="https://cors.dev/guides/google-trends-api">cors.dev: Google Trends</a> <a class="loc" href="sources/google_trends_dataforseo.md">lokale Kopie</a></p></div></div><div class="pcard"><button type="button" aria-expanded="false" aria-controls="pb6" data-p="6"><span class="num">7</span><span><span class="pt">Die physische Welt taktet langsamer</span><span class="ps">Netzanschluss, Speicher und Rohstoffe folgen keiner Lernkurve. Was an Atomen und Genehmigungen hängt, bleibt länger geschützt.</span></span><span class="sig" aria-hidden="true">+</span></button><div class="pbody" id="pb6" hidden><p>US-Netzanschluss: Median 5,1 Jahre für Projekte, die 2025 ans Netz gingen (LBNL). Eine Auswertung von Load Factor kommt auf 5,5 Jahre für 2025 und 6,4 Jahre für 2026, jeder vierte wartet rund 8,8 Jahre; in der Warteschlange stehen rund 2.000 GW. HBM-Speicher: die Nachfrage läuft mit doppelter Angebotsgeschwindigkeit. Kupfer: rund 25 % Angebotslücke bis 2035 projiziert.</p><p class="src"><a href="https://emp.lbl.gov/publications/queued-2026-edition-characteristics">LBNL: Queued Up 2026</a> · <a href="https://loadfactorenergy.com/insights/interconnection-wait-times-doubled">Load Factor: Wartezeiten</a> <a class="loc" href="sources/e_grid_queue.md">lokale Kopie</a> · <a href="https://en.sedaily.com/finance/2026/10/28/sk-hynix-posts-record-quarter-as-hbm-demand-doubles-supply">Sedaily: SK hynix</a> <a class="loc" href="sources/e_hbm.md">lokale Kopie</a></p></div></div></div>
+<div class="chartbox"><canvas id="cPrice" class="tall" role="img" aria-label="Zwei Linien über fünf Jahre: Preis für gleiche Fähigkeit fällt auf ein Dreiunderttausendstel, Rechenleistung pro Dollar steigt auf das Vierfache"></canvas>
+<p class="chartnote">Eigene Rechnung aus den Raten in Dossier E und Faktencheck 2: Preis 13-mal pro Jahr im Fall, Rechenleistung pro Dollar Verdopplung alle 2,46 Jahre. Index 1 = heute, logarithmische Achse.</p>
+</div>
+<p class="src"><a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI: Preise für Denkleistung</a> <a class="loc" href="sources/e_epoch_price.md">lokale Kopie</a> · <a href="https://epoch.ai/publications/trends-in-gpu-price-performance">Epoch AI: GPU-Preis und Leistung</a> <a class="loc" href="sources/e_gpu_price.md">lokale Kopie</a></p>
+<h2>Linsen aus den Wissenschaften</h2>
+<p>Neun Denkweisen, jede mit einem Werkzeug und einem belegten Beispiel. Sie liefern die Fragen, nicht die Antworten.</p>
+<div class="lensgrid"><article class="lens"><h3>Physik, Gefälle</h3><p><b>Prinzip.</b> Ströme fließen an Gefällen. Eine Firma ist eine Struktur, die an einem Gefälle Energie abzweigt.</p><p><b>Werkzeug.</b> Gradientenkarte über Preis, Einführung, Ort, Zeit, Information und Vertrauen.</p><p><b>Beispiel.</b> KI-Kosten fallen 13-mal pro Jahr, Löhne steigen. Das Gefälle zwischen Token und Arbeitsstunde wächst damit jedes Jahr um mehr als das Zehnfache.</p><p class="src"><a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI: Preise für Denkleistung</a> <a class="loc" href="sources/e_epoch_price.md">lokale Kopie</a></p></article><article class="lens"><h3>Physik, Phasenübergang</h3><p><b>Prinzip.</b> Märkte kippen an Schwellen, nicht stetig.</p><p><b>Werkzeug.</b> Schwellen-Kalender je Tätigkeit: ab wann wird der Einkauf umgestellt.</p><p><b>Beispiel.</b> Drei Bedingungen müssen zugleich erfüllt sein: KI-Kosten unter einem Zehntel des Lohns, Qualität über der Grenze, jemand haftet. Bei der E-Rechnung ist die Schwelle ein Datum: 1.1.2027 für Unternehmen über 800.000 Euro Umsatz, 1.1.2028 für alle.</p><p class="src"><a href="https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/ki-omnibus-2026-trilog-einigung-zur-aenderung-des-ai-act-bringt-laengere-fristen-und-weniger-buerokratie.html">Heuking: KI-Omnibus</a> <a class="loc" href="sources/ai_act_omnibus.md">lokale Kopie</a></p></article><article class="lens"><h3>Chemie, Aktivierungsenergie</h3><p><b>Prinzip.</b> Viele Käufe scheitern an der Startschwelle: Papierkram, Wechsel, Angst.</p><p><b>Werkzeug.</b> Onboarding als Katalysator, der die Schwelle senkt und an jeder Reaktion mitverdient.</p><p><b>Beispiel.</b> Klima- und Transformationsfonds 2025: 26,6 von 36 Mrd. Euro abgerufen, das sind 73,9 %. Rund 10 Mrd. Euro blieben liegen; es fehlte nicht das Geld, sondern der Abruf.</p><p class="src"><a href="https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2026/01/Inhalte/Kapitel-2-Analysen/2-1-abschluss-bundeshaushalt-ktf-svik-2025.html">BMF: KTF-Abschluss 2025</a> · <a href="https://www.bundestag.de/resource/blob/1201078/WD-4-043-26.pdf">Bundestag: WD 4-043/26</a></p></article><article class="lens"><h3>Chemie, Le Chatelier</h3><p><b>Prinzip.</b> Systeme wehren sich gegen Eingriffe. Die Rückkraft ist dort stark, wo Besitzstandsrechte bedroht sind.</p><p><b>Werkzeug.</b> Nicht gegen die Rückkraft bauen, sondern dort, wo sie fehlt.</p><p><b>Beispiel.</b> Das 9. StBÄndG verschärft ab 3.7.2026 den Fremdbesitz bei Steuerberatern, ohne Bestandsschutz. Anwaltsgesellschaften bleiben für reine Finanzinvestoren geschlossen (EuGH C-295/23).</p><p class="src"><a href="https://www.recht.bund.de/bgbl/1/2026/197/VO.html">BGBl. 2026 I Nr. 197</a> · <a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-12/cp240202de.pdf">EuGH: C-295/23</a></p></article><article class="lens"><h3>Biologie, Massensterben und Ausbreitung</h3><p><b>Prinzip.</b> Nach dem Einschlag sind Nischen frei. Gleichzeitig läuft die Red Queen: der Vorsprung muss jedes Jahr neu verdient werden.</p><p><b>Werkzeug.</b> Nischenkarte plus Tempo-Messung: wie schnell wächst der Beste, wie schnell der Durchschnitt.</p><p><b>Beispiel.</b> 35 KI-Firmen kommen auf mindestens 100 Mio. $ Run-Rate, im Vorjahr waren es 14. Der Median stieg in einem Jahr von 16 auf 100 Mio. $; das schnellste Zehntel wächst 11-mal und mehr.</p><p class="src"><a href="https://www.leoniscap.com/research/the-2026-leonis-ai-100">Leonis: AI 100</a> <a class="loc" href="sources/b_leonis_ai100.md">lokale Kopie</a></p></article><article class="lens"><h3>Mathematik, Potenzgesetz und Suchtheorie</h3><p><b>Prinzip.</b> Die Trefferwahrscheinlichkeit steigt mit der Zahl der Versuche, nicht mit der Qualität der Idee allein.</p><p><b>Werkzeug.</b> Versuchsdurchsatz mal Signalqualität, mit Kelly-Regel: nie alles auf eine Wette.</p><p><b>Beispiel.</b> Bei 2 % Trefferwahrscheinlichkeit: 2 Versuche ergeben 4 %, 100 Versuche 87 %, 200 Versuche 98 % (eigene Rechnung).</p></article><article class="lens"><h3>Informationstheorie</h3><p><b>Prinzip.</b> Der Wert einer Information ist ihre Überraschung. Konsens ist im Preis enthalten.</p><p><b>Werkzeug.</b> Suche nach dem, was richtig ist und trotzdem kaum einer glaubt.</p><p><b>Beispiel.</b> Character.AI: rund 12 Mio. Monatsnutzer laut Gerichtsakten, 23,6 Mio. $ Umsatz 2025, Chapter 11 am 12.10.2026. TÜV und DEKRA sind Quasi-Monopole mit nur rund 6 % EBIT-Marge.</p><p class="src"><a href="https://www.businesswire.com/news/home/20261012656385/en/">BusinessWire: Chapter 11</a> · <a href="https://www.dekra.com/en/results-in-anniversary-year-2025/">DEKRA: Ergebnis 2025</a> <a class="loc" href="sources/b_tuev_dekra.md">lokale Kopie</a></p></article><article class="lens"><h3>Spieltheorie</h3><p><b>Prinzip.</b> Ein Modell, das der Platzhirsch nicht kopieren kann, ohne sich selbst zu schaden, ist mehr wert als ein besseres Modell.</p><p><b>Werkzeug.</b> Gegen-Positionierung und Standard-Punkt prüfen: wer zuerst Standard ist, bleibt es.</p><p><b>Beispiel.</b> Parloa verkauft Ergebnisse statt Sitze: 3 Mrd. $ Bewertung bei über 50 Mio. $ ARR, rund 60-mal ARR. MCP und Agent Skills liegen seit 2026 bei der Linux Foundation und werden von Google, Anthropic und OpenAI gemeinsam gepflegt.</p><p class="src"><a href="https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/">TechCrunch: Parloa</a> <a class="loc" href="sources/b_parloa_sierra.md">lokale Kopie</a> · <a href="https://opensource.googleblog.com/2026/11/scaling-ai-agents-open-standards-mcp-aaif.html">Google: MCP-Standard</a> <a class="loc" href="sources/b_mcp_standard.md">lokale Kopie</a></p></article><article class="lens"><h3>Psychologie</h3><p><b>Prinzip.</b> Verluste wiegen fast doppelt so schwer wie Gewinne, und der Default entscheidet öfter als das Argument.</p><p><b>Werkzeug.</b> Den Pflichtprozess als Default besetzen und Strafe, Betrug und Haftung verkaufen statt Gewinn.</p><p><b>Beispiel.</b> Verlustaversion 1,96 (Meta-Analyse, 607 Schätzungen aus 150 Artikeln). Organspende: 82 % Zustimmung bei Opt-out, 42 % bei Opt-in.</p><p class="src"><a href="https://doi.org/10.1257/jel.20221698">Meta-Analyse Verlustaversion</a> <a class="loc" href="sources/loss_aversion.md">lokale Kopie</a> · <a href="https://www.dangoldstein.com/papers/DefaultsScience.pdf">Goldstein: Defaults</a> <a class="loc" href="sources/defaults_abos.md">lokale Kopie</a></p></article></div>
+<h3>Der Trefferrechner</h3>
+<p>Wie viel bringt mehr Versuchsdurchsatz? Die Formel ist P(mindestens ein Treffer) = 1 − (1 − p)<sup>n</sup>.</p>
+<div class="tool"><div class="controls">
+<div class="ctrl"><label for="hitP"><span>Trefferwahrscheinlichkeit je Versuch</span><output for="hitP" id="hitPOut"></output></label><input type="range" id="hitP" min="0.5" max="20" step="0.5" value="2"></div>
+<div class="ctrl"><label for="hitN"><span>Versuche pro Jahr</span><output for="hitN" id="hitNOut"></output></label><input type="range" id="hitN" min="1" max="300" step="1" value="2"></div>
+</div>
+<div class="simstats two"><div class="simstat"><b id="hitAtLeast">4,0 %</b><span>mindestens ein Treffer</span></div><div class="simstat"><b id="hitExp">0,04 Treffer</b><span>erwartete Treffer</span></div></div>
+<div class="filterbar" style="margin-top:16px"><button type="button" class="btn sm" data-hit="2">Klassischer Gründer (2 pro Jahr)</button><button type="button" class="btn sm" data-hit="200">Raffinerie (200 pro Jahr)</button></div>
+<div class="chartbox"><canvas id="cHit" role="img" aria-label="Kurve der Trefferwahrscheinlichkeit über die Zahl der Versuche"></canvas></div>
+</div>
+<h2>Warum übliche Methoden schwach sind</h2>
+<div class="tablewrap"><table class="t5"><thead><tr><th>Methode</th><th>Signal</th><th>Preis-Signal</th><th>Burggraben-Filter</th><th class="num">Versuche pro Jahr</th><th>Lernkreis</th></tr></thead><tbody><tr><td>Brainstorming</td><td>Ideen der Teilnehmer</td><td>nein</td><td>nein</td><td class="num">1 bis 3</td><td>nein</td></tr><tr><td>Trendlisten (Exploding Topics 39 $/Monat, 1,1 Mio. Trends; Glimpse 99 bis 299 $/Monat; SparkToro 150 $/Monat)</td><td>Such- und Social-Trends</td><td>schwach, ein Trend ist kein Preis</td><td>nein</td><td class="num">1 bis 3</td><td>nein</td></tr><tr><td>YC-Wunschliste</td><td>was YC gerade sucht</td><td>nein</td><td>nein</td><td class="num">1 bis 3</td><td>nein</td></tr><tr><td>US-Modell kopieren</td><td>was in den USA läuft</td><td>schwach</td><td>teils</td><td class="num">1 bis 3</td><td>teils</td></tr><tr><td>Gradienten-Raffinerie</td><td>sieben Datenschichten, Preis-Signal, Pflichten mit Stichtag</td><td>ja</td><td>ja</td><td class="num">50 bis 200</td><td>ja</td></tr></tbody></table></div>
+<p class="small">Alle Spalten außer den Preisen der Werkzeuge sind Einschätzungen des Autors. Preise aus Dossier A.</p>
+<p class="src"><a href="https://explodingtopics.com/pricing">Exploding Topics: Preise</a> <a class="loc" href="sources/ideation_tools.md">lokale Kopie</a></p>
+<h2>Die Strategie in sechs Stufen</h2>
+<svg class="flow flowwide" viewBox="0 0 900 132" role="img" aria-label="Sechs Stufen der Strategie"><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b8474"/></marker></defs><rect x="8" y="18" width="128" height="86" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="20" y="40" font-size="11" fill="#8b8474">1</text><text x="20" y="60" font-size="13" fill="#211f1b">Ernten</text><line x1="140" y1="61" x2="154" y2="61" stroke="#8b8474" stroke-width="1" marker-end="url(#ar)"/><rect x="158" y="18" width="128" height="86" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="170" y="40" font-size="11" fill="#8b8474">2</text><text x="170" y="60" font-size="13" fill="#211f1b">Gradienten-</text><text x="170" y="77" font-size="13" fill="#211f1b">karte</text><line x1="290" y1="61" x2="304" y2="61" stroke="#8b8474" stroke-width="1" marker-end="url(#ar)"/><rect x="308" y="18" width="128" height="86" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="320" y="40" font-size="11" fill="#8b8474">3</text><text x="320" y="60" font-size="13" fill="#211f1b">Schwellen-</text><text x="320" y="77" font-size="13" fill="#211f1b">Kalender</text><line x1="440" y1="61" x2="454" y2="61" stroke="#8b8474" stroke-width="1" marker-end="url(#ar)"/><rect x="458" y="18" width="128" height="86" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="470" y="40" font-size="11" fill="#8b8474">4</text><text x="470" y="60" font-size="13" fill="#211f1b">Burggraben-</text><text x="470" y="77" font-size="13" fill="#211f1b">Filter</text><line x1="590" y1="61" x2="604" y2="61" stroke="#8b8474" stroke-width="1" marker-end="url(#ar)"/><rect x="608" y="18" width="128" height="86" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="620" y="40" font-size="11" fill="#8b8474">5</text><text x="620" y="60" font-size="13" fill="#211f1b">Wahrheits-</text><text x="620" y="77" font-size="13" fill="#211f1b">schleife</text><line x1="740" y1="61" x2="754" y2="61" stroke="#8b8474" stroke-width="1" marker-end="url(#ar)"/><rect x="758" y="18" width="128" height="86" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="770" y="40" font-size="11" fill="#8b8474">6</text><text x="770" y="60" font-size="13" fill="#211f1b">Kapital-</text><text x="770" y="77" font-size="13" fill="#211f1b">Schwungrad</text></svg>
+<svg class="flow flownarrow" viewBox="0 0 360 478" role="img" aria-label="Sechs Stufen der Strategie"><defs><marker id="ar2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b8474"/></marker></defs><rect x="6" y="6" width="300" height="54" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="18" y="22" font-size="10" fill="#8b8474">1</text><text x="18" y="42" font-size="13" fill="#211f1b">Ernten</text><line x1="156" y1="62" x2="156" y2="80" stroke="#8b8474" stroke-width="1" marker-end="url(#ar2)"/><rect x="6" y="84" width="300" height="54" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="18" y="100" font-size="10" fill="#8b8474">2</text><text x="18" y="120" font-size="13" fill="#211f1b">Gradienten-karte</text><line x1="156" y1="140" x2="156" y2="158" stroke="#8b8474" stroke-width="1" marker-end="url(#ar2)"/><rect x="6" y="162" width="300" height="54" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="18" y="178" font-size="10" fill="#8b8474">3</text><text x="18" y="198" font-size="13" fill="#211f1b">Schwellen-Kalender</text><line x1="156" y1="218" x2="156" y2="236" stroke="#8b8474" stroke-width="1" marker-end="url(#ar2)"/><rect x="6" y="240" width="300" height="54" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="18" y="256" font-size="10" fill="#8b8474">4</text><text x="18" y="276" font-size="13" fill="#211f1b">Burggraben-Filter</text><line x1="156" y1="296" x2="156" y2="314" stroke="#8b8474" stroke-width="1" marker-end="url(#ar2)"/><rect x="6" y="318" width="300" height="54" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="18" y="334" font-size="10" fill="#8b8474">5</text><text x="18" y="354" font-size="13" fill="#211f1b">Wahrheits-schleife</text><line x1="156" y1="374" x2="156" y2="392" stroke="#8b8474" stroke-width="1" marker-end="url(#ar2)"/><rect x="6" y="396" width="300" height="54" rx="6" fill="#ffffff" stroke="#e2ddd3"/><text x="18" y="412" font-size="10" fill="#8b8474">6</text><text x="18" y="432" font-size="13" fill="#211f1b">Kapital-Schwungrad</text></svg>
+<p>Die Raffinerie prüft viele billige Hypothesen und behält die wenigen, die Messdaten überstehen. Jede Stufe verkleinert den Eingang der nächsten.</p>
+<ol class="steps">
+<li><b>Ernten.</b> Sieben Datenschichten von Fluss bis Nachfolge-Zielen, jede mit einem eigenen Signal. Die öffentlichen Quellen sind kostenlos, die Nachfrage-Daten sind teuer oder geschlossen.</li>
+<li><b>Gradientenkarte.</b> Jede Zelle ist eine Tätigkeit kreuz eine Branche und eine Region. Die Punktzahl verbindet Geld, Lücke, Zwang und Schmerz mit den Bremsen. Der Rechner unten zeigt die Formel an sechs Beispielen.</li>
+<li><b>Schwellen-Kalender.</b> Die Kostenkurve der Technik läuft gegen den Lohn je Tätigkeit, daraus fällt ein Datum des Kippens. Vor der Schwelle bauen, an der Schwelle verkaufen.</li>
+<li><b>Burggraben-Filter.</b> Welche der sieben Powers ist erreichbar, und welches knappe Komplement besitzt man: Haftung, Recht, Daten aus der echten Welt, Kundenbeziehung? Baut das Labor das Produkt selbst?</li>
+<li><b>Wahrheitsschleife.</b> Fünf billige Prüfungen in fester Reihenfolge: Suchvolumen mal Klickpreis, Ausschreibungspreise, Scheintür, Vorverkauf, Concierge-Dienst. Das Budget verteilt Thompson Sampling über 50 bis 200 Hypothesen, jede Messung landet im Experiment-Buch.</li>
+<li><b>Kapital-Schwungrad.</b> Gewinner werden GmbHs unter einer Holding, Anteilsverkäufe bleiben nach § 8b KStG zu 95 % steuerfrei. Gewinne fließen in neue Wetten oder in Betriebe ohne Nachfolger.</li>
+</ol>
+<div class="formula">Punktzahl der Gradientenkarte<span class="big"><b>G</b> = Fluss × Lücke × Zwang × Schmerz / (Angebotsdichte × Plattformrisiko × Kapitalbedarf)</span></div>
+<h3>Der Gradienten-Rechner für die sechs Thesen</h3>
+<p>Jeder Faktor wird mit 1 bis 5 bewertet. Vier Faktoren wirken positiv, drei negativ. Die Gewichte lassen sich verschieben, die Tabelle sortiert sich neu.</p>
+<div class="tool"><div class="gradwrap"><div class="tablewrap"><table class="gradtable t6"><thead><tr><th>These</th><th>Fluss</th><th>Lücke</th><th>Zwang</th><th>Schmerz</th><th>Angebots-<br>dichte</th><th>Plattform-<br>risiko</th><th>Kapital-<br>bedarf</th><th class="num">Punktzahl</th></tr></thead><tbody id="gradTbody"><tr data-t="T1"><td><span class="rank"></span> <b>T1</b> Nachfolge-Rollup mit KI<details class="tdetail"><summary>Begründung</summary><p>Fluss 5: 3,52 Mio. KMU mit 2,8 Bio. Euro Umsatz, Kaufpreise 3,4 bis 5,1-mal EBITDA im Maschinenbau. Lücke 3: die KI-Fähigkeit ist da, die Einführung im Mittelstand langsam, aber der Kauf ist selbst der Hebel. Zwang 4: 545.000 Übergaben bis 2029, 114.000 Stilllegungspläne pro Jahr. Schmerz 4: fehlende Nachfolger und offene Bewertungsfragen. Angebotsdichte 3: in Deutschland wenige spezialisierte Fonds, Generation Tech Partners mit über 60 Mio. Euro. Plattformrisiko 1: der Kern ist ein Betrieb, kein Modell. Kapitalbedarf 4: jeder Kauf bindet Kapital, der Cashflow trägt ihn.</p></details></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="fluss" aria-label="T1, Faktor fluss" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="luecke" aria-label="T1, Faktor luecke" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="zwang" aria-label="T1, Faktor zwang" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="schmerz" aria-label="T1, Faktor schmerz" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="angebot" aria-label="T1, Faktor angebot" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="1" data-f="plattform" aria-label="T1, Faktor plattform" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="kapital" aria-label="T1, Faktor kapital" inputmode="numeric"></td><td class="score"></td></tr>
+<tr data-t="T2"><td><span class="rank"></span> <b>T2</b> KI-native Prüforganisation<details class="tdetail"><summary>Begründung</summary><p>Fluss 4: 31,05 Mio. Hauptuntersuchungen 2024, 723.270 Aufzugsanlagen mit 1,1 Mio. Prüfungen, TÜV SÜD 3,6 und DEKRA 4,4 Mrd. Euro Umsatz. Lücke 4: Prüfen ist Handarbeit, die Marge liegt bei rund 6 % EBIT. Zwang 5: wiederkehrende Pflichtprüfungen mit Stichtag. Schmerz 3: Mängel und Stilllegungen treffen Betreiber, nicht Prüfer. Angebotsdichte 2: Quasi-Monopole, aber Zulassung und Haftung sind hohe Hürden. Plattformrisiko 2: Prüfbescheid und Haftung kann ein Sprachmodell nicht übernehmen. Kapitalbedarf 4: Zulassung, Prüfer, Versicherung.</p></details></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="fluss" aria-label="T2, Faktor fluss" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="luecke" aria-label="T2, Faktor luecke" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="zwang" aria-label="T2, Faktor zwang" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="schmerz" aria-label="T2, Faktor schmerz" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="angebot" aria-label="T2, Faktor angebot" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="plattform" aria-label="T2, Faktor plattform" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="kapital" aria-label="T2, Faktor kapital" inputmode="numeric"></td><td class="score"></td></tr>
+<tr data-t="T3"><td><span class="rank"></span> <b>T3</b> Data-Act-Treuhand<details class="tdetail"><summary>Begründung</summary><p>Fluss 3: Maschinenbau 264 Mrd. Euro Umsatz in 14.000 Betrieben, dazu Landmaschinen, Speicher und Ladeinfrastruktur. Lücke 5: der Zugang ist seit 12.09.2025 gesetzlich geregelt, die Zugangsarchitektur existiert nicht als Produkt. Zwang 4: Data Act mit Fristen, Kapitel IV ab 12.09.2027 auch für Altverträge. Schmerz 3: Hersteller blockieren, Nutzer brauchen Hilfe. Angebotsdichte 2: kaum Anbieter. Plattformrisiko 3: die Hersteller kontrollieren die Geräte und können selbst liefern. Kapitalbedarf 3: Integration je Maschinenpark.</p></details></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="fluss" aria-label="T3, Faktor fluss" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="luecke" aria-label="T3, Faktor luecke" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="zwang" aria-label="T3, Faktor zwang" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="schmerz" aria-label="T3, Faktor schmerz" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="angebot" aria-label="T3, Faktor angebot" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="plattform" aria-label="T3, Faktor plattform" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="kapital" aria-label="T3, Faktor kapital" inputmode="numeric"></td><td class="score"></td></tr>
+<tr data-t="T4"><td><span class="rank"></span> <b>T4</b> Pflicht- und Förder-Autopilot<details class="tdetail"><summary>Begründung</summary><p>Fluss 5: 62,5 bis 64 Mrd. Euro Bürokratiekosten pro Jahr, 2.505 Förderprogramme, 61,8 bis 104 Mrd. Euro Subventionen. Lücke 3: Werkzeuge gibt es, aber selten mit Erfolgshonorar und Default im Pflichtprozess. Zwang 5: Stichtage, Strafen, Nachweispflichten. Schmerz 5: 10 Mrd. Euro KTF-Mittel nicht abgerufen, nur 34 % der Wohnungen rauchmelderkonform. Angebotsdichte 4: DATEV, Berater und viele kleine Werkzeuge. Plattformrisiko 3: Modellanbieter können Dokumente selbst erzeugen. Kapitalbedarf 2: Software und Vertrieb.</p></details></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="fluss" aria-label="T4, Faktor fluss" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="luecke" aria-label="T4, Faktor luecke" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="zwang" aria-label="T4, Faktor zwang" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="schmerz" aria-label="T4, Faktor schmerz" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="angebot" aria-label="T4, Faktor angebot" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="plattform" aria-label="T4, Faktor plattform" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="kapital" aria-label="T4, Faktor kapital" inputmode="numeric"></td><td class="score"></td></tr>
+<tr data-t="T5"><td><span class="rank"></span> <b>T5</b> Ersatzteil aus Foto<details class="tdetail"><summary>Begründung</summary><p>Fluss 2: Ersatzteile im Maschinenbau und Handwerk, aber je Teil ein kleiner Umsatz. Lücke 4: CAD-Rekonstruktion aus Fotos ist neu und billig geworden. Zwang 2: kein Stichtag, nur Stillstandsdruck. Schmerz 3: Maschinenstillstand kostet, ein Teil fehlt tagelang. Angebotsdichte 2: wenige Anbieter. Plattformrisiko 3: Bildmodelle werden selbst besser. Kapitalbedarf 2: Drucker und Teilebibliothek sind günstig.</p></details></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="fluss" aria-label="T5, Faktor fluss" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="4" data-f="luecke" aria-label="T5, Faktor luecke" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="zwang" aria-label="T5, Faktor zwang" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="schmerz" aria-label="T5, Faktor schmerz" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="angebot" aria-label="T5, Faktor angebot" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="3" data-f="plattform" aria-label="T5, Faktor plattform" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="kapital" aria-label="T5, Faktor kapital" inputmode="numeric"></td><td class="score"></td></tr>
+<tr data-t="T6"><td><span class="rank"></span> <b>T6</b> Die Raffinerie selbst als Holding<details class="tdetail"><summary>Begründung</summary><p>Fluss 5: sie adressiert alle Felder gleichzeitig. Lücke 5: kein System kalibriert Ideen an Ausführungsergebnissen; genau das fehlt am Markt. Zwang 1: niemand muss eine Holding kaufen. Schmerz 2: der Schmerz entsteht erst beim Anleger. Angebotsdichte 2: Venture Studios gibt es, diese Kalibrierung nicht. Plattformrisiko 2: die Daten sind eigene Experimente. Kapitalbedarf 2: 50 bis 500 Euro je Test.</p></details></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="fluss" aria-label="T6, Faktor fluss" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="5" data-f="luecke" aria-label="T6, Faktor luecke" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="1" data-f="zwang" aria-label="T6, Faktor zwang" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="schmerz" aria-label="T6, Faktor schmerz" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="angebot" aria-label="T6, Faktor angebot" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="plattform" aria-label="T6, Faktor plattform" inputmode="numeric"></td><td><input type="number" min="1" max="5" step="1" value="2" data-f="kapital" aria-label="T6, Faktor kapital" inputmode="numeric"></td><td class="score"></td></tr></tbody></table></div></div>
+<div class="weightrow">
+<div class="wctrl"><label for="w_fluss"><span>Fluss</span><output for="w_fluss" id="w_flussOut"></output></label><input type="range" id="w_fluss" min="0" max="2" step="0.5" value="1"></div>
+<div class="wctrl"><label for="w_luecke"><span>Lücke</span><output for="w_luecke" id="w_lueckeOut"></output></label><input type="range" id="w_luecke" min="0" max="2" step="0.5" value="1"></div>
+<div class="wctrl"><label for="w_zwang"><span>Zwang</span><output for="w_zwang" id="w_zwangOut"></output></label><input type="range" id="w_zwang" min="0" max="2" step="0.5" value="1"></div>
+<div class="wctrl"><label for="w_schmerz"><span>Schmerz</span><output for="w_schmerz" id="w_schmerzOut"></output></label><input type="range" id="w_schmerz" min="0" max="2" step="0.5" value="1"></div>
+<div class="wctrl"><label for="w_angebot"><span>Angebotsdichte</span><output for="w_angebot" id="w_angebotOut"></output></label><input type="range" id="w_angebot" min="0" max="2" step="0.5" value="1"></div>
+<div class="wctrl"><label for="w_plattform"><span>Plattformrisiko</span><output for="w_plattform" id="w_plattformOut"></output></label><input type="range" id="w_plattform" min="0" max="2" step="0.5" value="1"></div>
+<div class="wctrl"><label for="w_kapital"><span>Kapitalbedarf</span><output for="w_kapital" id="w_kapitalOut"></output></label><input type="range" id="w_kapital" min="0" max="2" step="0.5" value="1"></div>
+</div>
+<p class="hint">Werte sind Einschätzungen des Autors. Stelle sie auf deine Sicht ein. Die Punktzahl ist ein Produkt, kein Prozentwert; sie vergleicht nur innerhalb dieser Tabelle.</p>
+</div>
+<p class="src"><a href="https://www.dub.de/de/kmu-multiples">DUB: KMU-Multiples</a> <a class="loc" href="sources/kmu_multiples_2026.md">lokale Kopie</a> · <a href="https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_876800.html">KfW: Nachfolge-Monitoring</a> <a class="loc" href="sources/kfw_nachfolge_2025.md">lokale Kopie</a></p>
+<h2>Welche Daten man braucht und wo sie liegen</h2>
+<p>Der Explorer sammelt die Quellen aus den Dossiers. Der Faktor sagt, welche der sieben Datenschichten die Quelle füttert.</p>
+<div class="filterbar"><span class="lbl">Faktor</span>
+<button type="button" class="btn sm" data-factor="alle" aria-pressed="true">alle</button>
+<button type="button" class="btn sm" data-factor="Fluss" aria-pressed="false">Fluss</button>
+<button type="button" class="btn sm" data-factor="Fähigkeit" aria-pressed="false">Fähigkeit</button>
+<button type="button" class="btn sm" data-factor="Einführung" aria-pressed="false">Einführung</button>
+<button type="button" class="btn sm" data-factor="Zwang" aria-pressed="false">Zwang</button>
+<button type="button" class="btn sm" data-factor="Schmerz" aria-pressed="false">Schmerz</button>
+<button type="button" class="btn sm" data-factor="Angebot" aria-pressed="false">Angebot</button>
+<button type="button" class="btn sm" data-factor="Fördergeld" aria-pressed="false">Fördergeld</button>
+<button type="button" class="btn sm" data-factor="Nachfolge" aria-pressed="false">Nachfolge</button>
+</div>
+<div class="filterbar"><label for="explSearch" class="lbl">Suche</label><input class="search" id="explSearch" type="search" placeholder="Quelle, Signal oder Recht"></div>
+<div class="tablewrap"><table class="explorer"><colgroup><col style="width:22%"><col style="width:16%"><col style="width:14%"><col style="width:11%"><col style="width:17%"><col style="width:5%"><col style="width:15%"></colgroup><thead><tr><th>Quelle</th><th>Signal</th><th>Zugang</th><th>Kosten</th><th>Recht DE</th><th class="num">Wert<br>1-5</th><th>Faktor</th></tr></thead><tbody id="explBody"><tr data-f="Einführung"><td>Google Trends (RSS, Autocomplete)</td><td>relative Suchnachfrage</td><td>undokumentiert, kein Schlüssel</td><td>0</td><td>Graubereich, keine AGB-Freigabe</td><td class="num">3</td><td>Einführung</td></tr>
+<tr data-f="Einführung"><td>DataForSEO Trends</td><td>Suchnachfrage</td><td>REST, Vertrag</td><td>0,003 bis 0,011 $ je Task</td><td>sauber, Vertragspartner</td><td class="num">4</td><td>Einführung</td></tr>
+<tr data-f="Einführung"><td>Google Ads Keyword Planner</td><td>absolute Suchvolumina, Klickpreise</td><td>Developer Token, Access Level</td><td>0 im Ads-Konto</td><td>ToS-konform, Rate-Limits</td><td class="num">5</td><td>Einführung</td></tr>
+<tr data-f="Schmerz"><td>Google Suggest</td><td>Problemsprache</td><td>undokumentiertes JSON</td><td>0</td><td>AGB-Risiko bei Masse</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Amazon Creators API</td><td>Rezensionen, Kaufnachfrage</td><td>10 Verkäufe in 30 Tagen</td><td>0, Umsatzhürde</td><td>ToS: 24 h Speicherung, kein Training</td><td class="num">3</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>App-Store-Bewertungen</td><td>Feature-Lücken, Wechselgründe</td><td>Apple-RSS, sonst Scraper</td><td>0 bis niedrig</td><td>Graubereich, DSGVO bei Namen</td><td class="num">5</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Reddit</td><td>ehrlichste Problemsprache</td><td>nur genehmigte Apps</td><td>kommerziell unbekannt</td><td>Zugang endet März 2027</td><td class="num">2</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>YouTube-Kommentare</td><td>Produktkritik in Reviews</td><td>Data API, 10.000 Units/Tag</td><td>0 in der Quote</td><td>ToS, Speicherlimits</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>X API</td><td>Echtzeit-Reaktionen</td><td>pay-per-use</td><td>0,005 $ je Post-Read</td><td>Vertrag, Weiterverbreitung begrenzt</td><td class="num">3</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Hacker News</td><td>technische Schmerzpunkte</td><td>Firebase, Algolia, keylos</td><td>0</td><td>offen</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Stack Exchange API</td><td>technische Probleme</td><td>300 Anfragen pro Tag</td><td>0</td><td>offen, CC BY-SA</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Fähigkeit"><td>GH Archive, GitHub</td><td>Issues, Repo-Dynamik</td><td>BigQuery, REST 5.000/h</td><td>0 plus Query-Kosten</td><td>offen</td><td class="num">5</td><td>Fähigkeit</td></tr>
+<tr data-f="Schmerz"><td>Trustpilot</td><td>Serviceversagen</td><td>nur Business-Add-on</td><td>vierstellig, unbelegt</td><td>ToS, DSGVO</td><td class="num">3</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Google Maps Rezensionen</td><td>lokale Qualität</td><td>Places API, Feld-Abrechnung</td><td>17 bis 32 $ je 1.000, unbelegt</td><td>ToS: Speicherung begrenzt</td><td class="num">3</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>BaFin-Beschwerden</td><td>Finanzprodukt-Versagen</td><td>PDF, jährlich</td><td>0</td><td>offen</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Schlichtungsstellen</td><td>eskalierte Konflikte</td><td>Jahresberichte als PDF</td><td>0</td><td>offen</td><td class="num">5</td><td>Schmerz</td></tr>
+<tr data-f="Zwang"><td>Safety Gate (RAPEX)</td><td>Produktsicherheit</td><td>wöchentliches XML</td><td>0</td><td>offen</td><td class="num">4</td><td>Zwang</td></tr>
+<tr data-f="Schmerz"><td>openJur, rechtsprechung-im-internet</td><td>Rechtsstreit als Signal</td><td>Web, kein API</td><td>0</td><td>amtliche Texte gemeinfrei</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Schmerz"><td>Bundestagspetitionen</td><td>politische Problemhitze</td><td>kein Open Data</td><td>0</td><td>Scraping gegen AGB</td><td class="num">2</td><td>Schmerz</td></tr>
+<tr data-f="Angebot"><td>Handelsregister</td><td>Gründungen, Wettbewerber</td><td>Einzelabruf, 60 pro Stunde</td><td>0</td><td>§ 9 HGB, kein Massenabruf</td><td class="num">3</td><td>Angebot</td></tr>
+<tr data-f="Angebot"><td>OffeneRegister</td><td>Gesamtbestand der Firmen</td><td>Bulk und API, CC BY 4.0</td><td>0</td><td>offen</td><td class="num">5</td><td>Angebot</td></tr>
+<tr data-f="Fluss"><td>Unternehmensregister, Bundesanzeiger</td><td>Bilanzen, Umsatz, Krise</td><td>Online-Einsicht</td><td>0</td><td>offen, kein API</td><td class="num">4</td><td>Fluss</td></tr>
+<tr data-f="Schmerz"><td>Insolvenzbekanntmachungen</td><td>Ausfälle, freie Kunden</td><td>InsOConnect, Drittanbieter</td><td>mittel</td><td>amtlich, DSGVO bei Privat</td><td class="num">4</td><td>Schmerz</td></tr>
+<tr data-f="Fluss"><td>GENESIS, Eurostat</td><td>Makro-Kontext</td><td>REST, JSON</td><td>0</td><td>DL-DE-BY 2.0</td><td class="num">3</td><td>Fluss</td></tr>
+<tr data-f="Angebot"><td>Marktstammdatenregister</td><td>Anlagen, Standorte, Leistung</td><td>Webdienst</td><td>0</td><td>offen</td><td class="num">5</td><td>Angebot</td></tr>
+<tr data-f="Einführung"><td>BA-Jobsuche</td><td>Skill-Engpässe, 821.306 Stellen</td><td>API mit Schlüssel</td><td>0</td><td>offen</td><td class="num">5</td><td>Einführung</td></tr>
+<tr data-f="Angebot"><td>TED, service.bund.de</td><td>Bedarf mit Budget</td><td>API, Bulk-XML, RSS</td><td>0</td><td>offen</td><td class="num">5</td><td>Angebot</td></tr>
+<tr data-f="Fördergeld"><td>Förderdatenbank</td><td>2.505 Programme</td><td>XML-Export</td><td>0</td><td>offen</td><td class="num">4</td><td>Fördergeld</td></tr>
+<tr data-f="Fähigkeit"><td>EPO OPS, DPMA, Google Patents</td><td>Technologie-Frontier</td><td>REST, OAuth, BigQuery</td><td>0 bis 4 GB/Woche, dann 2.800 €/Jahr</td><td>Fair Use, offen</td><td class="num">4</td><td>Fähigkeit</td></tr>
+<tr data-f="Fähigkeit"><td>arXiv, OpenAlex</td><td>Forschung 12 bis 24 Monate voraus</td><td>API, Snapshots</td><td>0</td><td>je Paper verschiedene Lizenzen</td><td class="num">4</td><td>Fähigkeit</td></tr>
+<tr data-f="Fähigkeit"><td>Hugging Face Hub</td><td>Modell- und Dataset-Dynamik</td><td>API, Downloads</td><td>0</td><td>je Lizenz</td><td class="num">4</td><td>Fähigkeit</td></tr>
+<tr data-f="Fluss"><td>ClinicalTrials.gov</td><td>Pipeline, Studienbedarf</td><td>API v2</td><td>0</td><td>offen</td><td class="num">3</td><td>Fluss</td></tr>
+<tr data-f="Angebot"><td>Copernicus</td><td>Erdbeobachtung</td><td>S3, openEO, OGC</td><td>0 mit Quoten</td><td>offen</td><td class="num">3</td><td>Angebot</td></tr>
+<tr data-f="Angebot"><td>OpenStreetMap</td><td>Standort- und POI-Struktur</td><td>Overpass</td><td>0</td><td>ODbL, Share-Alike</td><td class="num">4</td><td>Angebot</td></tr>
+<tr data-f="Fluss"><td>DWD Open Data</td><td>Wetter, Klima</td><td>opendata.dwd.de</td><td>0</td><td>entgeltfrei seit 2017</td><td class="num">3</td><td>Fluss</td></tr>
+<tr data-f="Fluss"><td>SMARD</td><td>Strommarkt</td><td>API</td><td>0</td><td>§ 111d EnWG, frei</td><td class="num">3</td><td>Fluss</td></tr>
+<tr data-f="Angebot"><td>Common Crawl</td><td>Web-Rohmaterial</td><td>S3</td><td>0 plus AWS-Kosten</td><td>ToS der Zielseiten beachten</td><td class="num">2</td><td>Angebot</td></tr>
+<tr data-f="Angebot"><td>Wikipedia, Wikidata</td><td>Strukturwissen</td><td>Dumps</td><td>0</td><td>CC BY-SA, CC0</td><td class="num">3</td><td>Angebot</td></tr>
+<tr data-f="Fluss"><td>EU Data Act, Gerätedaten</td><td>Verhalten und Fehler realer Geräte</td><td>Anspruch des Nutzers</td><td>Nutzer 0, Dritte FRAND</td><td>Anspruch seit 12.09.2025</td><td class="num">5</td><td>Fluss</td></tr>
+<tr data-f="Zwang"><td>OnDEA (Erfüllungsaufwand)</td><td>Kosten je Pflicht, 28.000 Vorgaben</td><td>nur Web-Oberfläche</td><td>0</td><td>amtlich, kein offener Export</td><td class="num">4</td><td>Zwang</td></tr>
+<tr data-f="Zwang"><td>NIS-2-Registrierungen (BSI)</td><td>Compliance-Lücken</td><td>BSI-Übersichten</td><td>0</td><td>öffentlich</td><td class="num">4</td><td>Zwang</td></tr>
+<tr data-f="Zwang"><td>LUCID-Verpackungsregister</td><td>1.991.939 Registrierungen</td><td>öffentliches Register</td><td>0</td><td>offen</td><td class="num">3</td><td>Zwang</td></tr>
+<tr data-f="Zwang"><td>KBA-Hauptuntersuchungen</td><td>31,05 Mio. Prüfungen 2024</td><td>XLSX frei</td><td>0</td><td>offen</td><td class="num">4</td><td>Zwang</td></tr>
+<tr data-f="Zwang"><td>Aufzugsprüfungen</td><td>723.270 Anlagen, 1,1 Mio. Prüfungen</td><td>PDF-Report</td><td>0</td><td>offen</td><td class="num">4</td><td>Zwang</td></tr>
+<tr data-f="Nachfolge"><td>KfW- und IfM-Nachfolgezahlen</td><td>545.000 Übergaben bis 2029</td><td>PDF, Meldung</td><td>0</td><td>offen</td><td class="num">5</td><td>Nachfolge</td></tr>
+<tr data-f="Nachfolge"><td>Bilanzen im Bundesanzeiger</td><td>EBITDA, Kaufpreis-Basis</td><td>Online-Einsicht</td><td>0</td><td>offen, kein API</td><td class="num">4</td><td>Nachfolge</td></tr>
+<tr data-f="Fähigkeit"><td>METR-Zeithorizont</td><td>Verdopplung alle 3,6 Monate</td><td>Blog, Download</td><td>0</td><td>offen</td><td class="num">4</td><td>Fähigkeit</td></tr>
+<tr data-f="Fähigkeit"><td>Anthropic Economic Index</td><td>Aufgabenanteile je Beruf</td><td>Download</td><td>0</td><td>offen</td><td class="num">4</td><td>Fähigkeit</td></tr>
+<tr data-f="Fähigkeit"><td>IAB-Substituierbarkeit</td><td>Berufe nach Automatisierbarkeit</td><td>Download, Forum</td><td>0</td><td>offen</td><td class="num">4</td><td>Fähigkeit</td></tr></tbody></table></div>
+<p class="fcount" id="explCount">49 von 49 Quellen</p>
+<p class="small">Der Wert 1 bis 5 steht so im Dossier, wo es einen nennt; sonst ist er eine Einschätzung des Autors. Der Faktor ordnet die Quelle einer der sieben Datenschichten zu.</p>
+<div class="note"><p><b>Recht, drei Punkte.</b> § 44b UrhG erlaubt Text- und Data-Mining, solange kein maschinenlesbarer Nutzungsvorbehalt besteht. Ob das für kommerzielle Datensätze gilt, entscheidet der BGH am 17.12.2026 (I ZR 281/25); das OLG Hamburg hatte am 10.12.2025 zugunsten des gemeinnützigen Vereins LAION entschieden, gestützt auf § 44b und § 60d.</p><p>Der EU Data Act gilt seit 12.09.2025: Nutzer vernetzter Produkte können ihre Daten unentgeltlich verlangen und an Dritte weitergeben. Die Designpflichten für neue Produkte folgen nach 12.09.2026, Kapitel IV für Altverträge ab 12.09.2027.</p><p>Bei der Ansprache von Personen gelten DSGVO und UWG. Öffentlich sichtbare personenbezogene Daten bleiben personenbezogen; Kaltansprache braucht eine Rechtsgrundlage und darf nicht belästigen. Die Nachfolge-Ansprache ist deshalb eine Hypothese, kein fertiges Produkt.</p><p><b>Die Lehre aus GummySearch.</b> 135.000 Nutzer und ein profitables Produkt halfen nicht, als Reddit die Lizenz verweigerte. Das Produkt schloss am 01.12.2026. Wer auf einer fremden Plattform baut, braucht einen Plan für den Tag, an dem sie schließt.</p></div>
+<p class="src"><a href="https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/ki-und-urheberrecht-hanseatisches-oberlandesgericht-weist-berufung-zurueck-1126528">OLG Hamburg: Urteil 5 U 104/24</a> · <a href="https://www.bundesgerichtshof.de/SharedDocs/Termine/DE/Termine/IZR281-25.html">BGH: Termin I ZR 281/25</a> · <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/DL/Factsheet2.pdf">BNetzA: Data Act</a></p>
+<h2>Burggräben im KI-Zeitalter</h2>
+<p>KI schwächt jeden Graben, der aus Code und Features besteht. Sie stärkt jeden Graben, der aus Recht, Vertrauen, Prozess und physischem Zugang besteht.</p>
+<div class="tablewrap"><table class="t4"><thead><tr><th>Moat-Typ</th><th>Durch KI</th><th>Warum</th><th>Beispiel 2025/26</th></tr></thead><tbody><tr><td>Scale Economies im Code</td><td>schwächer</td><td>Baukosten für Software fallen um 10 bis 100-mal, Feature-Parität in Monaten</td><td>YC: SaaS Challengers</td></tr><tr><td>Scale Economies bei Compute und Silizium</td><td>stärker</td><td>Kapitalintensität, Fabs, HBM-Knappheit</td><td>Nvidia 71,1 % Bruttomarge, Micron auf Rang 16</td></tr><tr><td>Direkte Netzwerkeffekte</td><td>neutral bis stärker</td><td>KI senkt die Kosten für Inhalte, das Netz bleibt Netz; Spam und Deepfakes erhöhen den Wert verifizierter Netze</td><td>Meta 1,76 Bio. $, NFX: 70 % des Tech-Werts</td></tr><tr><td>Daten-Netzwerkeffekte allgemein</td><td>schwächer</td><td>Der Grenzwert neuer Daten sinkt, die Kosten steigen; synthetische Daten ersetzen vieles</td><td>a16z 2019, 2026 bestätigt</td></tr><tr><td>Proprietäre Transaktionsdaten</td><td>stärker</td><td>nicht kopierbar, rechtlich exklusiv, KI erhöht den Auswertungswert</td><td>Schufa 304 Mio. Euro, Betrugsprävention plus 25 %</td></tr><tr><td>Switching Costs bei Prozessen</td><td>schwächer bei Werkzeugen, stärker bei Systemen</td><td>eine Oberfläche ist austauschbar, das führende System nicht</td><td>SAP: 86 % wiederkehrend, Aktie minus 18 %</td></tr><tr><td>Branding und Vertrauen</td><td>stärker</td><td>bei angeglichenen Modellen entscheidet Vertrauen, Haftung, Marke</td><td>Anthropic 1,66 Bio. $, TÜV und DEKRA</td></tr><tr><td>Regulierung und Zertifizierung</td><td>stärker</td><td>jede Automatisierung erzeugt Prüf-, Haftungs- und Nachweispflichten</td><td>DEKRA 4,4 Mrd. Euro, TÜV SÜD 3,6 Mrd. Euro</td></tr><tr><td>Cornered Resource, physisch</td><td>stärker</td><td>Energie, Fabs, Speicher und Lagerstätten sind nicht generativ</td><td>Aramco, TSMC, Lilly</td></tr><tr><td>Prozess-Power</td><td>stärker</td><td>KI verstärkt eingeschliffene Organisationen, sie ersetzt sie nicht</td><td>TSMC, SpaceX</td></tr><tr><td>Counter-Positioning, Autopilot</td><td>stärker</td><td>der Platzhirsch kann das Arbeitsbudget nicht bepreisen, ohne seine Marge zu zerstören</td><td>Crosby, Parloa</td></tr><tr><td>Aggregation, Nachfragebesitz</td><td>stärker, aber angreifbar</td><td>KI-Antwortmaschinen umgehen den Aggregator</td><td>Alphabet 3,31 Bio. $ gegen Chat-Konkurrenz</td></tr><tr><td>Seat-Pricing und Lizenz</td><td>schwächer</td><td>Agenten ersetzen Sitze; US-Softwareaktien verloren Anfang 2026 rund 2 Bio. $ Marktwert</td><td>BCG, SaaSpocalypse</td></tr><tr><td>Wrapper auf Fremdmodell</td><td>sehr schwach</td><td>der Modellanbieter ist Lieferant und Konkurrent zugleich</td><td>Jasper, Builder.ai, Character.AI</td></tr></tbody></table></div>
+<div class="stats">
+<div class="stat"><b>16 : 1</b><span>Dienstleistungen über 6 Bio. $ gegen 370 Mrd. $ Softwaremarkt</span></div>
+<div class="stat"><b>71,1 %</b><span>Nvidia Bruttomarge im Geschäftsjahr 2026 bei 215,9 Mrd. $ Umsatz</span></div>
+<div class="stat"><b>45 auf 59 %</b><span>Bruttomarge von KI-Anwendungen 2025 bis 2027 (ICONIQ); Bessemer nennt 25 bis 60 %, klassische Software 75 bis 85 %</span></div>
+<div class="stat"><b>35</b><span>KI-Firmen mit mindestens 100 Mio. $ Run-Rate, im Vorjahr 14 (Leonis)</span></div>
+<div class="stat"><b>1,66 Bio. $</b><span>Anthropic Börsenwert, Rang 10 der wertvollsten Firmen</span></div>
+<div class="stat"><b>12 Mio.</b><span>Monatsnutzer von Character.AI laut Akten, 23,6 Mio. $ Umsatz, Chapter 11 am 12.10.2026</span></div>
+</div>
+<p class="src"><a href="https://www.generalcatalyst.com/stories/the-future-of-services">General Catalyst: Services</a> <a class="loc" href="sources/b_gc_services_rollup.md">lokale Kopie</a> · <a href="https://finance.yahoo.com/news/nvidia-q4-fy26-net-income-102517354.html">Nvidia: Geschäftsjahr 2026</a> <a class="loc" href="sources/b_nvidia_fy26.md">lokale Kopie</a> · <a href="https://www.iconiq.com/growth/reports/state-of-ai-2026">ICONIQ: State of AI 2026</a> · <a href="https://www.leoniscap.com/research/the-2026-leonis-ai-100">Leonis: AI 100</a> <a class="loc" href="sources/b_leonis_ai100.md">lokale Kopie</a> · <a href="https://www.businesswire.com/news/home/20261012656385/en/">BusinessWire: Chapter 11</a></p>
+<h2>Was Menschen wirklich bezahlen</h2>
+<p>Die Nachfrage ist nicht gleichmäßig verteilt. In Deutschland geht mehr als ein Drittel der Haushaltsausgaben in Wohnen und Energie, Gesundheit ist als Selbstzahler klein.</p>
+<div class="dcols"><div><p class="cap">Anteil der Haushaltsausgaben in Deutschland 2023, durchschnittlich 3.032 Euro im Monat</p><div class="bars"><div class="brow"><span class="blabel">Wohnen, Energie</span><span class="btrack"><span class="bfill" style="width:100.0%"></span></span><span class="bval">37,5 %</span></div><div class="brow"><span class="blabel">Nahrung, Getränke</span><span class="btrack"><span class="bfill" style="width:38.4%"></span></span><span class="bval">14,4 %</span></div><div class="brow"><span class="blabel">Verkehr</span><span class="btrack"><span class="bfill" style="width:31.7%"></span></span><span class="bval">11,9 %</span></div><div class="brow"><span class="blabel">Freizeit, Kultur</span><span class="btrack"><span class="bfill" style="width:22.9%"></span></span><span class="bval">8,6 %</span></div><div class="brow"><span class="blabel">Gastronomie</span><span class="btrack"><span class="bfill" style="width:18.1%"></span></span><span class="bval">6,8 %</span></div><div class="brow"><span class="blabel">Information, Kommunikation</span><span class="btrack"><span class="bfill" style="width:12.5%"></span></span><span class="bval">4,7 %</span></div><div class="brow"><span class="blabel">Innenausstattung</span><span class="btrack"><span class="bfill" style="width:12.0%"></span></span><span class="bval">4,5 %</span></div><div class="brow"><span class="blabel">Bekleidung</span><span class="btrack"><span class="bfill" style="width:9.9%"></span></span><span class="bval">3,7 %</span></div><div class="brow"><span class="blabel">Sonstiges</span><span class="btrack"><span class="bfill" style="width:9.6%"></span></span><span class="bval">3,6 %</span></div><div class="brow"><span class="blabel">Gesundheit</span><span class="btrack"><span class="bfill" style="width:8.5%"></span></span><span class="bval">3,2 %</span></div><div class="brow"><span class="blabel">Bildung</span><span class="btrack"><span class="bfill" style="width:2.4%"></span></span><span class="bval">0,9 %</span></div><div class="brow"><span class="blabel">Versicherung</span><span class="btrack"><span class="bfill" style="width:0.5%"></span></span><span class="bval">0,2 %</span></div></div></div><div><p class="cap">Preisänderung in den USA 2000 bis 2025, kumuliert</p><div class="bars"><div class="drow"><span class="blabel">Krankenhausleistungen</span><span class="dtrack"><span class="dbar" style="left:50%;width:50.0%"></span></span><span class="bval">+275 %</span></div><div class="drow"><span class="blabel">Studiengebühren</span><span class="dtrack"><span class="dbar" style="left:50%;width:35.6%"></span></span><span class="bval">+196 %</span></div><div class="drow"><span class="blabel">Kinderbetreuung</span><span class="dtrack"><span class="dbar" style="left:50%;width:33.6%"></span></span><span class="bval">+185 %</span></div><div class="drow"><span class="blabel">Medizinische Versorgung</span><span class="dtrack"><span class="dbar" style="left:50%;width:23.5%"></span></span><span class="bval">+129 %</span></div><div class="drow"><span class="blabel">Wohnen</span><span class="dtrack"><span class="dbar" style="left:50%;width:20.2%"></span></span><span class="bval">+111 %</span></div><div class="drow"><span class="blabel">Nahrung</span><span class="dtrack"><span class="dbar" style="left:50%;width:18.9%"></span></span><span class="bval">+104 %</span></div><div class="drow"><span class="blabel">Alle Güter (CPI)</span><span class="dtrack"><span class="dbar" style="left:50%;width:16.7%"></span></span><span class="bval">+92 %</span></div><div class="drow"><span class="blabel">Fahrzeuge</span><span class="dtrack"><span class="dbar" style="left:50%;width:4.5%"></span></span><span class="bval">+25 %</span></div><div class="drow"><span class="blabel">Möbel</span><span class="dtrack"><span class="dbar" style="left:50%;width:1.6%"></span></span><span class="bval">+9 %</span></div><div class="drow"><span class="blabel">Kleidung</span><span class="dtrack"><span class="dbar" style="left:50%;width:0.4%"></span></span><span class="bval">+2 %</span></div><div class="drow"><span class="blabel">Mobilfunk</span><span class="dtrack"><span class="dbar neg" style="left:42.2%;width:7.8%"></span></span><span class="bval">-43 %</span></div><div class="drow"><span class="blabel">Spielzeug</span><span class="dtrack"><span class="dbar neg" style="left:36.5%;width:13.5%"></span></span><span class="bval">-74 %</span></div><div class="drow"><span class="blabel">Software</span><span class="dtrack"><span class="dbar neg" style="left:36.4%;width:13.6%"></span></span><span class="bval">-75 %</span></div><div class="drow"><span class="blabel">Fernseher</span><span class="dtrack"><span class="dbar neg" style="left:32.2%;width:17.8%"></span></span><span class="bval">-98 %</span></div></div></div></div>
+<p class="src"><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/konsumausgaben-gb-evs.html">Destatis: EVS 2023</a> <a class="loc" href="sources/destatis_evs.md">lokale Kopie</a> · <a href="https://visualcapitalist.com/chart-inflation-hit-the-hardest-by-category-2000-2025">Visual Capitalist: Preise 2000-2025</a> <a class="loc" href="sources/baumol_preise.md">lokale Kopie</a></p>
+<p>Der Baumol-Effekt erklärt die Richtung: personenintensive Dienste werden teurer, weil die Produktivität dort kaum steigt. Genau dort greift KI zuerst an, in Sprache, Dokumentation und Verwaltung.</p>
+<div class="tablewrap"><table class="t5"><thead><tr><th>Bedürfnis</th><th>Zeitstabilität</th><th>Wachstum durch KI</th><th>Zahlungsbereitschaft</th><th class="num">Belege</th></tr></thead><tbody><tr><td>Sicherheit, physisch und digital</td><td>Jahrtausende</td><td>ja</td><td>sehr hoch (202 und 289 Mrd. Euro Schaden)</td><td class="num">3</td></tr><tr><td>Schutz vor Betrug und Echtheit</td><td>Jahrtausende</td><td>ja</td><td>hoch und schnell wachsend (1,8 auf 15,6 Mrd. $)</td><td class="num">3</td></tr><tr><td>Gesundheit und Langlebigkeit</td><td>Jahrtausende</td><td>ja</td><td>sehr hoch (579,5 Mrd. Euro, GLP-1 36,5 Mrd. $)</td><td class="num">3</td></tr><tr><td>Pflege und Fürsorge</td><td>Jahrtausende</td><td>ja</td><td>sehr hoch, Zwang (3.108 Euro im Monat)</td><td class="num">2</td></tr><tr><td>Wohnen</td><td>seit der Sesshaftigkeit</td><td>0 bis ja</td><td>sehr hoch, Zwang (37,5 % der Ausgaben, Mieten plus 4,5 %)</td><td class="num">2</td></tr><tr><td>Zugehörigkeit und Einsamkeit</td><td>Jahrtausende</td><td>ja</td><td>mittel bis hoch, Zahlungsweg über Dritte</td><td class="num">3</td></tr><tr><td>Status und Ansehen</td><td>Jahrtausende</td><td>ja</td><td>hoch (358 Mrd. Euro Luxus)</td><td class="num">3</td></tr><tr><td>Partnerschaft und Dating</td><td>Jahrtausende</td><td>ja</td><td>hoch, aber preissensibel</td><td class="num">1</td></tr><tr><td>Autonomie und Kontrolle</td><td>Jahrtausende</td><td>ja</td><td>hoch (Selbstbestimmungstheorie)</td><td class="num">2</td></tr><tr><td>Kompetenz und Selbstwirksamkeit</td><td>Jahrtausende</td><td>ja</td><td>mittel (Bildung, Zertifikate)</td><td class="num">2</td></tr><tr><td>Sinn und Bedeutung</td><td>Jahrtausende</td><td>ja</td><td>mittel (10 Bio. $ Engagement-Verlust)</td><td class="num">2</td></tr><tr><td>Zeit und Muße</td><td>Jahrtausende</td><td>ja</td><td>hoch (205 $ ungenutzte Abos pro Jahr)</td><td class="num">2</td></tr><tr><td>Nahrung</td><td>Jahrtausende</td><td>0</td><td>niedrig bis mittel (14,4 % in Deutschland)</td><td class="num">2</td></tr><tr><td>Bildung und Kinder</td><td>Jahrtausende</td><td>ja</td><td>hoch (Nachhilfe 879 Mio. Euro)</td><td class="num">2</td></tr><tr><td>Ordnung und Bürokratie</td><td>modern</td><td>ja</td><td>sehr hoch (64 bis 146 Mrd. Euro)</td><td class="num">2</td></tr><tr><td>Identität und Selbstausdruck</td><td>Jahrtausende</td><td>ja</td><td>mittel (Creator Economy 252 Mrd. $)</td><td class="num">1</td></tr><tr><td>Freiheit und Unabhängigkeit</td><td>Jahrtausende</td><td>0</td><td>mittel</td><td class="num">1</td></tr><tr><td>Teilhabe und Gerechtigkeit</td><td>Jahrtausende</td><td>0</td><td>niedrig, öffentlich finanziert</td><td class="num">1</td></tr><tr><td>Neugier und Lernen</td><td>Jahrtausende</td><td>ja</td><td>niedrig bis mittel</td><td class="num">1</td></tr><tr><td>Bequemlichkeit und Effizienz</td><td>modern</td><td>ja</td><td>mittel (Abos, Online-Dienste plus 84 %)</td><td class="num">2</td></tr></tbody></table></div>
+<p class="small">Zeitstabilität: „Jahrtausende“ heißt Lindy-stark. „Wachstum durch KI“ mit ja, 0 oder 0 bis ja. Belege ist die Zahl der belastbaren Belege im Dossier.</p>
+<h3>Vier Sätze zur Psychologie</h3>
+<p>Verluste wiegen rund 1,96-mal so schwer wie gleich große Gewinne; die Meta-Analyse stützt sich auf 607 Schätzungen aus 150 Artikeln. Der Default entscheidet: Organspende erreicht 82 % bei Opt-out und 42 % bei Opt-in. Character.AI zeigt die Grenze der Intimität: 12 Mio. Monatsnutzer laut Akten, aber nur 23,6 Mio. $ Umsatz im Jahr 2025. Status wandert dorthin, was KI nicht fälschen kann: Prüfung, Präsenz, Herkunft.</p>
+<p class="src"><a href="https://doi.org/10.1257/jel.20221698">Meta-Analyse Verlustaversion</a> <a class="loc" href="sources/loss_aversion.md">lokale Kopie</a> · <a href="https://www.dangoldstein.com/papers/DefaultsScience.pdf">Goldstein: Defaults</a> <a class="loc" href="sources/defaults_abos.md">lokale Kopie</a> · <a href="https://www.businesswire.com/news/home/20261012656385/en/">BusinessWire: Chapter 11</a></p>
+<h2>Geo-Arbitrage für Deutschland</h2>
+<div class="note"><p><b>Ein verbreiteter Irrtum.</b> Deutschland sei bei KI Jahre hinter den USA. Bei der Verbreitung stimmt das nicht: 37 % der Unternehmen ab 10 Beschäftigten nutzten 2026 KI, bei vergleichbarer Frage liegen die USA nach Umrechnung der Fed bei rund 34 % (2025). Der Rückstand liegt bei der Intensität: deutsche Beschäftigte nutzen KI in weniger als einem Drittel der US-Arbeitszeit.</p></div>
+<p class="src"><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html">Destatis: KI in Unternehmen 2026</a> <a class="loc" href="sources/destatis_ki_2026.md">lokale Kopie</a> · <a href="https://www.stlouisfed.org/on-the-economy/2026/jun/measuring-ai-adoption-firms-how-you-ask-matters">St. Louis Fed: Wie man fragt</a> · <a href="https://www.wzb.eu/de/pressemitteilung/europa-liegt-bei-ki-nutzung-am-arbeitsplatz-deutlich-hinter-den-usa-0">WZB: KI am Arbeitsplatz</a> <a class="loc" href="sources/wzb_ki_nutzung_2026.md">lokale Kopie</a></p>
+<p>Daraus folgt die Richtung: keine Werkzeuge verkaufen, die ungenutzt herumstehen, sondern die Arbeit selbst übernehmen. Sechs Hebel sind belegt.</p>
+<div class="lensgrid">
+<article class="lens"><h3>Nachfolge-Stau</h3><p>545.000 Übergaben bis 2029 und 114.000 Stilllegungspläne pro Jahr. Kaufpreise 3,4 bis 5,1-mal EBITDA im Maschinenbau.</p></article>
+<article class="lens"><h3>Pflicht-Nachfrage</h3><p>62,5 bis 64 Mrd. Euro Bürokratiekosten pro Jahr. NIS-2: 29.500 Einrichtungen, 20.141 registriert am 30.9.2026, 2,2 Mrd. Euro einmalig plus 2,3 Mrd. Euro pro Jahr.</p></article>
+<article class="lens"><h3>Fördergeld</h3><p>KTF 2025: 26,6 von 36 Mrd. Euro abgerufen, 73,9 %. Rund 10 Mrd. Euro blieben liegen.</p></article>
+<article class="lens"><h3>Souveränität</h3><p>EU-Ausgaben für souveräne Cloud: 6,9, dann 12,6, dann 23,1 Mrd. $ in den Jahren 2025 bis 2027 (Gartner).</p></article>
+<article class="lens"><h3>Maschinenbau und Data Act</h3><p>264 Mrd. Euro Umsatz in 14.000 Betrieben. Der Data Act gibt Nutzern Datenrechte, der Markt dafür fehlt noch.</p></article>
+<article class="lens"><h3>Junge Fachkräfte</h3><p>20 bis 29-Jährige in stark exponierten Berufen minus 3,8 % (IAB), während exponierte Berufe insgesamt plus 1 % zulegen.</p></article>
+</div>
+<p class="src"><a href="https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_876800.html">KfW: Nachfolge-Monitoring</a> <a class="loc" href="sources/kfw_nachfolge_2025.md">lokale Kopie</a> · <a href="https://www.normenkontrollrat.bund.de/Webs/NKR/SharedDocs/Pressemitteilungen/DE/2025/2025-10-02-nkr-jahresbericht-2025.html">NKR: Jahresbericht 2025</a> <a class="loc" href="sources/nkr_jahresbericht_2025.md">lokale Kopie</a> · <a href="https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2026/01/Inhalte/Kapitel-2-Analysen/2-1-abschluss-bundeshaushalt-ktf-svik-2025.html">BMF: KTF-Abschluss 2025</a> · <a href="https://www.datacenterdynamics.com/en/news/europe-spending-on-sovereign-cloud-infrastructure-to-triple-from-2025-2027-gartner">DCD: souveräne Cloud</a> · <a href="https://globalwirtschaft.de/branchen/industrie/maschinenbau-umsatz-beschaeftigte-deutschland/">Maschinenbau in Zahlen</a> <a class="loc" href="sources/maschinenbau_2025.md">lokale Kopie</a> · <a href="https://iab-forum.de/ki-als-jobkiller-fuer-berufseinsteiger-entwarnung-mit-vorbehalt">IAB: Berufseinsteiger</a> <a class="loc" href="sources/e_iab.md">lokale Kopie</a></p>
+<h3>Nachteile, ehrlich</h3>
+<p>VC-Volumen 2025: 7,2 Mrd. Euro in Deutschland gegen 339,4 Mrd. $ in den USA, nach Währungsumrechnung rund 40-mal weniger. Industriestrom kostet rund 14 ct/kWh gegen 8 ct/kWh in USA, Kanada und China. Beides spricht gegen kapitalintensive Wetten und für Cashflow.</p>
+<p class="src"><a href="https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_876672.html">KfW: VC-Dashboard 2025</a> <a class="loc" href="sources/kfw_vc_2025.md">lokale Kopie</a> · <a href="https://nvca.org/wp-content/uploads/2026/01/q4-2025-pitchbook-nvca-venture-monitor.pdf">PitchBook/NVCA: Venture Monitor</a></p>
+<h3>Wer darf was kaufen</h3>
+<p>Ein Rollup scheitert nicht an der Technik, sondern am Berufsrecht. Diese Tabelle entscheidet, welche Branchen überhaupt offen sind.</p>
+<div class="tablewrap"><table class="t4"><thead><tr><th>Branche</th><th>Fremdbesitz für Investoren</th><th>Rechtsgrundlage</th></tr></thead><tbody><tr><td>Hausverwaltung</td><td>ja</td><td>§ 34c Abs. 1 S. 1 Nr. 4 GewO; juristische Personen sind antragsberechtigt</td></tr><tr><td>Handwerk</td><td>ja, der Betriebsleiter muss Meister sein</td><td>§ 7 Abs. 1 HwO; Inhaber kann jede Person oder Gesellschaft sein</td></tr><tr><td>Pflegedienst</td><td>ja</td><td>Versorgungsvertrag nach § 72 SGB XI, keine Eigentümer-Anforderung</td></tr><tr><td>Physiotherapie</td><td>ja</td><td>Zulassung nach § 124 SGB V über Räume und Leistungen</td></tr><tr><td>Kfz-Sachverständige</td><td>ja</td><td>Zertifizierung nach DIN EN ISO/IEC 17024 ist persönlich, keine gesellschaftsrechtliche Schranke</td></tr><tr><td>Lohn- und Finanzbuchhaltung</td><td>begrenzt</td><td>§ 6 Abs. 1 StBerG; Eigenverantwortlichkeit muss bei einer qualifizierten Person liegen</td></tr><tr><td>Architekturbüros</td><td>nein</td><td>Landesrecht verlangt mindestens 50 % Kapital und Stimmen bei Berufsangehörigen, z. B. § 7 Abs. 4 Nr. 3 ABKG Berlin</td></tr><tr><td>Zahn-MVZ</td><td>nur mittelbar</td><td>§ 95 Abs. 1a SGB V; Träger muss Arzt oder zugelassener Träger sein, Investoren nur über eine Krankenhaushülle</td></tr><tr><td>Anwaltsgesellschaften</td><td>nein</td><td>EuGH C-295/23 (Halmer): Verbot reiner Finanzinvestoren ist zulässig</td></tr><tr><td>Steuerberatungsgesellschaften</td><td>nein</td><td>§ 55a Abs. 1 S. 3 StBerG nach dem 9. StBÄndG, in Kraft 3.7.2026, kein Bestandsschutz</td></tr></tbody></table></div>
+<p class="src"><a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-12/cp240202de.pdf">EuGH: C-295/23</a> · <a href="https://www.recht.bund.de/bgbl/1/2026/197/VO.html">BGBl. 2026 I Nr. 197</a> · <a href="https://ihk.de/potsdam/ihk-service-und-beratung/brancheninfos2/versicherung-finanzdienstleistung/wohnimmobilienverwalter-4086808">IHK: Wohnimmobilienverwalter</a> · <a href="https://www.gesetze-im-internet.de/hwo/__7.html">§ 7 HwO</a></p>
+<h3>Arbitrage-Typen</h3>
+<div class="tablewrap"><table class="t4"><thead><tr><th>Arbitrage-Typ</th><th>Hebel</th><th>Haltbarkeit</th><th>Chance</th></tr></thead><tbody><tr><td>Zeitverzug, Legal AI</td><td>Harvey 15,5 Mrd. $ Bewertung und über 1,55 Mrd. $ eingesammelt gegen Noxtua mit über 100 Mio. Euro Series C, rund 15-mal Kapital</td><td>mittel, 2 bis 4 Jahre</td><td>deutschsprachige Rechts-KI mit Verlagsdaten, § 203 StGB, BSI C5, dann EU-Expansion</td></tr><tr><td>Zeitverzug, KI-Rollup</td><td>erster spezialisierter Fonds in Deutschland über 60 Mio. Euro, US-Modell etabliert</td><td>hoch, 5 bis 10 Jahre</td><td>Buy-and-build in zersplitterten B2B-Diensten</td></tr><tr><td>Kosten, Gehälter</td><td>USA zu Deutschland 1,86-mal, Deutschland zu Polen 1,31-mal, Deutschland zu Indien 4,2-mal</td><td>niedrig bis mittel</td><td>Remote-Team in Polen oder Indien, Vertrieb in den USA</td></tr><tr><td>Kosten, Energie</td><td>Deutschland zu USA 1,75-mal; ein 10-MW-Rechenzentrum zahlt 12,6 gegen 6,5 Mio. Euro pro Jahr</td><td>niedrig bis mittel</td><td>Training und Batch-Inferenz in Nordics, Latenz und Regulierung in Deutschland</td></tr><tr><td>Kosten, Steuern</td><td>GmbH 29,825 % im Jahr 2026, 24,55 % ab 2032; § 8b KStG 95 % steuerfrei</td><td>mittel bis hoch</td><td>deutsche Holding, Exit-Erlöse reinvestieren, kein früher Delaware-Flip</td></tr><tr><td>Asset, Mittelstand</td><td>3,52 Mio. KMU, 2,8 Bio. Euro Umsatz, 99,2 % aller Unternehmen</td><td>hoch, 10 Jahre und mehr</td><td>KI-Produktivität in Betrieben mit 3,4 bis 5,1-mal EBITDA</td></tr><tr><td>Asset, Maschinenbau</td><td>264 Mrd. Euro Umsatz, 198,5 Mrd. Euro Exporte, 1,03 Mio. Beschäftigte, 14.000 Betriebe</td><td>hoch</td><td>vertikale KI für Wartung, Ersatzteile, Angebote</td></tr><tr><td>Asset, Handwerk</td><td>1,04 Mio. Betriebe, 783 Mrd. Euro Umsatz</td><td>hoch</td><td>Dispatch, Angebot, Rechnung, Kundenkommunikation</td></tr><tr><td>Asset, Demografie</td><td>4,3 Mio. fehlende Arbeitskräfte bis 2036, rund 20 Mio. Babyboomer</td><td>hoch</td><td>Wissenssicherung und Assistenz für alternde Belegschaften</td></tr><tr><td>Asset, Unternehmensnachfolge</td><td>545.000 Übergaben bis Ende 2029 (KfW), 114.000 Stilllegungspläne pro Jahr, 3,4 bis 5,1-mal EBITDA</td><td>hoch</td><td>Nachfolge-Plattform plus KI-Ebene, Buy-and-build aus dem Cashflow</td></tr><tr><td>Asset, Gesundheitsdaten</td><td>GDNG seit 2024, Forschungsdatenzentrum mit Daten aller gesetzlich Versicherten</td><td>hoch, aber langsam</td><td>klinische KI und Versorgungsforschung</td></tr><tr><td>Regulierung, souveräne Cloud</td><td>EU 6,9 auf 12,6 auf 23,1 Mrd. $ (2025 bis 2027)</td><td>mittel bis hoch</td><td>Betrieb, Migration und Zertifizierung souveräner KI</td></tr><tr><td>Regulierung, AI Act</td><td>Bußgelder bis 35 Mio. Euro oder 7 %; Hochrisiko ab 2.12.2027 und 2.8.2028</td><td>mittel</td><td>Dokumentation, Audits, ISO 42001; nicht horizontale Governance-Software, der Markt ist nur 275 Mio. $ groß</td></tr><tr><td>Sprache, DACH</td><td>rund 100 Mio. Menschen: 83,6 plus 9,2 plus 9,0 Mio.</td><td>hoch</td><td>German-first in Recht, Medizin und Industrie</td></tr><tr><td>Kapitalmarkt, VC-Lücke</td><td>7,2 Mrd. Euro in Deutschland gegen 339,4 Mrd. $ in den USA, rund 40-mal</td><td>hoch, strukturell</td><td>nicht gegen den VC-Markt anfinanzieren: Cashflow-Rollups, US-Umsatz, Förderung</td></tr></tbody></table></div>
+<p class="src"><a href="https://www.dub.de/de/kmu-multiples">DUB: KMU-Multiples</a> <a class="loc" href="sources/kmu_multiples_2026.md">lokale Kopie</a> · <a href="https://www.datacenterdynamics.com/en/news/europe-spending-on-sovereign-cloud-infrastructure-to-triple-from-2025-2027-gartner">DCD: souveräne Cloud</a> · <a href="https://generationtech.partners/ki-buy-and-build">Generation Tech: Buy-and-Build</a> <a class="loc" href="sources/ki_rollup_gtp.md">lokale Kopie</a></p>
+<h3>Der Nachfolge-Rollup-Rechner</h3>
+<p>Was bringt es, Betriebe zu kaufen, die Marge zu heben und die Holding teurer zu verkaufen als die Einzelbetriebe gekostet haben?</p>
+<div class="tool"><div class="controls">
+<div class="ctrl"><label for="nbMult"><span>Kaufpreis-Multiple (3 bis 6-mal EBITDA)</span><output for="nbMult" id="nbMultOut"></output></label><input type="range" id="nbMult" min="3" max="6" step="0.1" value="4.2"></div>
+<div class="ctrl"><label for="nbEbitda"><span>EBITDA des Betriebs (100 T€ bis 5 Mio. €)</span><output for="nbEbitda" id="nbEbitdaOut"></output></label><input type="range" id="nbEbitda" min="100000" max="5000000" step="50000" value="500000"></div>
+<div class="ctrl"><label for="nbLift"><span>Margen-Hebel durch KI (0 bis 15 Prozentpunkte)</span><output for="nbLift" id="nbLiftOut"></output></label><input type="range" id="nbLift" min="0" max="15" step="1" value="5"></div>
+<div class="ctrl"><label for="nbBuys"><span>Käufe pro Jahr (1 bis 20)</span><output for="nbBuys" id="nbBuysOut"></output></label><input type="range" id="nbBuys" min="1" max="20" step="1" value="3"></div>
+<div class="ctrl"><label for="nbExit"><span>Bewertungs-Multiple der Holding (5 bis 20-mal)</span><output for="nbExit" id="nbExitOut"></output></label><input type="range" id="nbExit" min="5" max="20" step="0.5" value="10"></div>
+<div class="ctrl"><label for="nbYears"><span>Jahre (1 bis 10)</span><output for="nbYears" id="nbYearsOut"></output></label><input type="range" id="nbYears" min="1" max="10" step="1" value="7"></div>
+</div>
+<div class="simstats two"><div class="simstat"><b id="nbTotal">15,75 Mio. €</b><span>EBITDA der Gruppe nach N Jahren</span></div><div class="simstat"><b id="nbValue">157,50 Mio. €</b><span>Wert der Holding</span></div><div class="simstat"><b id="nbCapital">44,10 Mio. €</b><span>eingesetztes Kapital</span></div><div class="simstat"><b id="nbFactor">3,6-mal</b><span>Faktor auf das Kapital</span></div></div><p class="small" id="nbPerFirm">Je gekauftem Betrieb steigt das EBITDA von 500.000 Euro auf 750.000 Euro, bei 21 Betriebskäufen in 7 Jahren.</p>
+<p class="hint">Eigene Rechnung, ohne Schulden, Steuern, Fehlkäufe und Integrationskosten. Umsatz je Betrieb = EBITDA / 10 % Ausgangsmarge; der Margen-Hebel wirkt direkt auf diesen Umsatz. Multiples aus DUB Q3/2026 laut Faktencheck 2.</p>
+</div>
+<h2>Sechs Thesen aus der Maschine</h2>
+<div class="note"><p>Hypothesen, nicht geprüft. Ihr Wert entsteht erst in der Wahrheitsschleife.</p></div>
+<div class="principles" style="grid-template-columns:minmax(0,1fr)"><article class="pcard" style="padding:14px 16px"><h3 style="margin:0 0 6px">T1 Nachfolge-Rollup mit KI</h3><p style="font-size:.9rem;margin:6px 0"><b>Kern.</b> Betriebe ohne Nachfolger kaufen und mit einer KI-Ebene die Marge heben. Kaufen wie ein Handwerker, bewerten wie ein Tech-Unternehmen.</p><dl class="small" style="margin:8px 0 0"><p style="margin:4px 0"><b>Knappes Gut.</b> Kundenbeziehung und Kapitalzugang.</p><p style="margin:4px 0"><b>Burggraben.</b> Prozessdaten und Kundenstamm; der Betrieb läuft weiter, auch wenn ein Modell billiger wird.</p><p style="margin:4px 0"><b>Größtes Risiko.</b> Fehlkäufe und Integration: ein falsch bewerteter Betrieb frisst mehrere gute auf.</p><p style="margin:4px 0"><b>Erster Test.</b> Vorschlag: für 900 Euro die Bilanzen von 30 Betrieben einer Nische prüfen und drei Verkäufergespräche führen.</p></dl></article><article class="pcard" style="padding:14px 16px"><h3 style="margin:0 0 6px">T2 KI-native Prüforganisation</h3><p style="font-size:.9rem;margin:6px 0"><b>Kern.</b> Pflichtprüfungen mit KI prüfen und selbst Prüfungen für KI-Agenten anbieten. Knapp ist das Vertrauen, nicht das Modell.</p><dl class="small" style="margin:8px 0 0"><p style="margin:4px 0"><b>Knappes Gut.</b> Vertrauen und Haftung: der Prüfbescheid, den ein Kunde akzeptiert.</p><p style="margin:4px 0"><b>Burggraben.</b> Akkreditierung und eine wiederkehrende Pflicht mit Stichtag.</p><p style="margin:4px 0"><b>Größtes Risiko.</b> Ohne Zulassung kein Geschäft; ein Prüffehler kostet die Zulassung.</p><p style="margin:4px 0"><b>Erster Test.</b> Vorschlag: 20 Prüfberichte einer Nische auswerten und mit einem Prüfer einen Prototyp für 800 Euro bauen.</p></dl></article><article class="pcard" style="padding:14px 16px"><h3 style="margin:0 0 6px">T3 Data-Act-Treuhand</h3><p style="font-size:.9rem;margin:6px 0"><b>Kern.</b> Für den Mittelstand die Daten aus Maschinen holen, die ihm der Data Act gibt. Neutral, normalisiert, mit Mehrwertdiensten.</p><dl class="small" style="margin:8px 0 0"><p style="margin:4px 0"><b>Knappes Gut.</b> Neutralität und normalisierte Daten aus vielen Maschinenparks.</p><p style="margin:4px 0"><b>Burggraben.</b> Der Zugang läuft über den Nutzer, nicht über den Hersteller.</p><p style="margin:4px 0"><b>Größtes Risiko.</b> Die Hersteller liefern selbst und können den Zugang verzögern.</p><p style="margin:4px 0"><b>Erster Test.</b> Vorschlag: für 600 Euro bei drei Herstellern Daten für einen Landmaschinenpark anfragen und den Ablauf dokumentieren.</p></dl></article><article class="pcard" style="padding:14px 16px"><h3 style="margin:0 0 6px">T4 Pflicht- und Förder-Autopilot</h3><p style="font-size:.9rem;margin:6px 0"><b>Kern.</b> Pflichten und Fördermittel als Autopilot, mit Erfolgshonorar. Wer im Pflichtprozess der Default ist, gewinnt.</p><dl class="small" style="margin:8px 0 0"><p style="margin:4px 0"><b>Knappes Gut.</b> Der Default im Pflichtprozess und das Experiment-Buch über Anträge.</p><p style="margin:4px 0"><b>Burggraben.</b> Daten aus abgelehnten und bewilligten Anträgen, die kein Berater teilt.</p><p style="margin:4px 0"><b>Größtes Risiko.</b> Der Verkauf an den Mittelstand ist langsam, und Berater verteidigen ihr Revier.</p><p style="margin:4px 0"><b>Erster Test.</b> Vorschlag: 25 Betriebe anrufen, den Förderabruf prüfen und zwei Anträge für 500 Euro stellen.</p></dl></article><article class="pcard" style="padding:14px 16px"><h3 style="margin:0 0 6px">T5 Ersatzteil aus Foto</h3><p style="font-size:.9rem;margin:6px 0"><b>Kern.</b> Aus einem Foto ein Ersatzteil bauen und lokal drucken. Klein, aber billig zu prüfen.</p><dl class="small" style="margin:8px 0 0"><p style="margin:4px 0"><b>Knappes Gut.</b> Die Bibliothek parametrischer Teile und lokale Druckpartner.</p><p style="margin:4px 0"><b>Burggraben.</b> Die Teilebibliothek wächst mit jedem Auftrag.</p><p style="margin:4px 0"><b>Größtes Risiko.</b> Bildmodelle werden besser, und Originalteile bleiben oft billiger.</p><p style="margin:4px 0"><b>Erster Test.</b> Vorschlag: 10 Ersatzteile aus Fotos rekonstruieren und für 400 Euro drucken lassen.</p></dl></article><article class="pcard" style="padding:14px 16px"><h3 style="margin:0 0 6px">T6 Die Raffinerie selbst als Holding</h3><p style="font-size:.9rem;margin:6px 0"><b>Kern.</b> Die Firma, die Firmen findet, prüft und kauft. Rocket, Renaissance und Berkshire in einem Haus.</p><dl class="small" style="margin:8px 0 0"><p style="margin:4px 0"><b>Knappes Gut.</b> Das Experiment-Buch: wer kauft was zu welchem Preis.</p><p style="margin:4px 0"><b>Burggraben.</b> Kalibrierung an Ausführungsergebnissen, die kein Generator hat.</p><p style="margin:4px 0"><b>Größtes Risiko.</b> Ohne Disziplin wird die Holding zur Sammlung von Hobbys.</p><p style="margin:4px 0"><b>Erster Test.</b> Vorschlag: 50 Hypothesen mit je 50 Euro prüfen und die Trefferquote messen.</p></dl></article></div>
+<h2>Der Fahrplan</h2>
+<p>Drei Stufen mit echtem Ziel, konkretem Tun und einem Maß, an dem man merkt, dass es nicht läuft.</p>
+<ol class="timeline">
+<li><div class="tl-head"><b>Stufe A</b><span>0 bis 12 Monate</span></div><p class="ziel">Raffinerie-Kern bauen</p><p>Den Scout zum Werkzeug erweitern: Gradientenkarte und Experiment-Buch. 50 Hypothesen, je 50 bis 500 Euro Test. Dazu ein bis zwei Bargeld-Dienste mit Ergebnispreis.</p><p class="small">Vorschlag: 50 Hypothesen geprüft, davon 10 mit belastbarem Signal, ein Dienst mit zahlenden Kunden.</p></li>
+<li><div class="tl-head"><b>Stufe B</b><span>1 bis 3 Jahre</span></div><p class="ziel">Gewinner zu Firmen machen</p><p>Gewinner werden GmbHs unter einer Holding. Erste Übernahme eines kleinen Betriebs unter 1 Mio. Euro EBITDA, finanziert mit Verkäuferdarlehen.</p><p class="small">Vorschlag: eine Übernahme geschlossen, Holding steht, der Betrieb trägt seine Raten.</p></li>
+<li><div class="tl-head"><b>Stufe C</b><span>3 bis 10 Jahre</span></div><p class="ziel">Schwungrad</p><p>Rollup nach T1 oder Infrastruktur nach T2 und T3. Der Milliardenpfad läuft nur über T2, T3 oder T6.</p><p class="small">Vorschlag: wiederkehrender Cashflow finanziert weitere Käufe ohne fremdes Kapital.</p></li>
+</ol>
+<h2>Ehrliche Grenzen</h2>
+<ul>
+<li>„10x bis 100x“ heißt hier: 50- bis 100-mal mehr Versuche pro Jahr und bessere Signale. Ein Erfolg ist nicht garantiert.</li>
+<li>Viele Stichtage werden verschoben: EUDR zweimal, AI Act um 16 Monate, CSRD halbiert. Wer auf ein Datum baut, braucht einen Puffer.</li>
+<li>Plattformen können den Zugang jederzeit schließen. GummySearch ist der Beleg.</li>
+<li>Die Thesen sind ungeprüft. Ihr Wert entsteht erst in der Wahrheitsschleife.</li>
+<li>Die Rechner sind vereinfachte Modelle. Sie zeigen Größenordnungen, keine Bilanzen.</li>
+</ul>
+<details><summary>Wo die Quellen sich widersprechen und was korrigiert wurde</summary><div class="dbody">
+<p class="small">Je Zeile die alte Aussage aus einem Dossier und die korrigierte Fassung nach den drei Faktenchecks.</p>
+<div class="tablewrap"><table class="corr t4"><thead><tr><th>Alte Aussage</th><th>Korrigierte Fassung</th></tr></thead><tbody><tr><td>OLG Hamburg habe kommerzielles Text- und Data-Mining bestätigt</td><td>Der Beklagte war der gemeinnützige Verein LAION; das OLG stützte sich auf § 44b und § 60d UrhG. Ob die Forschungsschranke kommerzielle Verwertung trägt, ist die offene Frage des BGH, Verkündung 17.12.2026.</td></tr><tr><td>GummySearch habe am 30.11.2025 geschlossen</td><td>Ab 30.11.2025 gab es keine Neuanmeldungen mehr, das Produkt lief für Bestandskunden weiter. Endgültige Schließung und Datenlöschung am 01.12.2026.</td></tr><tr><td>Character.AI habe 20 Mio. Monatsnutzer und 75 Minuten pro Tag</td><td>In den Gerichtsakten stehen rund 12 Mio. Monatsnutzer und rund 120 Minuten pro Tag. Der Umsatz 2025 von 23,6 Mio. $ ist belegt.</td></tr><tr><td>KI-Anwendungen hätten 56, 43 und 31 % Bruttomarge</td><td>Die Zahlen stammen aus einer Einzelquelle ohne offengelegte Rohdaten. Belastbar ist die Richtung: ICONIQ nennt 45 % (2025), 53 % (2026) und 59 % (2027) gegen 75 bis 85 % bei klassischer Software.</td></tr><tr><td>Der VC-Abstand sei 47-mal</td><td>339,4 Mrd. $ gegen 7,2 Mrd. Euro sind nur ohne Währungsumrechnung 47-mal. Bei rund 1,16 $ je Euro sind es rund 40-mal.</td></tr><tr><td>114.000 Betriebe pro Jahr finden keinen Nachfolger</td><td>Die 114.000 sind Stilllegungspläne pro Jahr. Rund 109.000 Unternehmen pro Jahr suchen eine Nachfolgeregelung, zusammen etwa 545.000 bis Ende 2029.</td></tr><tr><td>KMU-Multiples liegen allgemein bei 3,4 bis 5,1-mal EBITDA</td><td>Die Spanne verkettet das Minimum der Metallverarbeitung mit dem Maximum des Maschinenbaus. Die DUB-Tabelle Q3/2026 nennt für Micro-Cap 2,7 bis 6,0-mal, im Maschinenbau 3,6 bis 5,1-mal.</td></tr><tr><td>NIS-2 koste 2,1 Mrd. Euro einmalig und 2,2 Mrd. Euro pro Jahr</td><td>Der Gesetzgeber beziffert 2,2 Mrd. Euro einmalig und 2,3 Mrd. Euro pro Jahr (BT-Drs. 21/1501). Das Dossier hatte beide Werte vertauscht.</td></tr><tr><td>Der Netzanschluss in den USA dauere 5,5 bis 6,4 Jahre (LBNL)</td><td>LBNL nennt 5,1 Jahre für Projekte, die 2025 ans Netz gingen. Die Werte 5,5 und 6,4 Jahre stammen aus einer anderen Auswertung (Load Factor), die zusätzlich für jeden vierten Fall rund 8,8 Jahre nennt.</td></tr><tr><td>Der Markt für souveräne Cloud wachse weltweit von 80,4 auf 110 Mrd. $</td><td>80,4 Mrd. $ ist der Wert für 2026, nicht für 2025. Europa: 6,9 Mrd. $ (2025), 12,6 Mrd. $ (2026), 23,1 Mrd. $ (2027).</td></tr><tr><td>13 % der Jobs und 16 % der Lohnsumme seien ersetzbar</td><td>Diese Zahlen sind in den Primärquellen nicht auffindbar. Belegt sind 18 Mio. Vollzeitäquivalente und 1,4 Bio. $ Lohnsumme (MIT 2026) sowie 11,7 % und 1,2 Bio. $ (Iceberg 2025).</td></tr><tr><td>Deutschland liege bei der KI-Verbreitung vorn</td><td>Ein Vorsprung lässt sich ebenso wenig belegen wie ein Rückstand. 37 % der Unternehmen ab 10 Beschäftigten nutzen 2026 KI; bei vergleichbarer Frage liegen die USA nach Umrechnung der Fed bei rund 34 % (2025).</td></tr><tr><td>Die Genomkosten seien seit 2019 auf einem Plateau</td><td>Die NHGRI-Reihe endet 2022 bei 525 $ und wird nicht fortgeschrieben. Der flache Verlauf ist teilweise ein Erhebungsartefakt, kein technologisches Plateau.</td></tr><tr><td>Das neue § 55a StBerG erfasse alle Beteiligungsebenen jeder Gesellschafterart</td><td>Der Durchgriff gilt nur in den Fällen des § 55a Abs. 1 S. 1 Nr. 3 und 4, also bei Beteiligung einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft.</td></tr></tbody></table></div>
+</div></details>
+<h2>Quellen</h2>
+<p>Alle 353 URLs aus den sechs Dossiers und den drei Faktenchecks. 181 davon liegen als lokale Kopie in <code>sources/</code>.</p>
+<details><summary>A Datenquellen (54)</summary><div class="dbody"><ul class="sources"><li><a href="https://cors.dev/guides/google-trends-api">cors.dev: Google-Trends-Zugang</a> <a class="loc" href="sources/google_trends_dataforseo.md">lokale Kopie</a></li>
+<li><a href="https://www.reddireach.com/blog/reddit-api-pricing">Reddit: API-Preise</a></li>
+<li><a href="https://docs.x.com/x-api/getting-started/pricing">X API: Pay-per-Usage (Credits), keine Abos/Verträge mehr</a> <a class="loc" href="sources/x_api.md">lokale Kopie</a></li>
+<li><a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/DL/Factsheet2.pdf">BNetzA: Data Act, Factsheet</a></li>
+<li><a href="https://anwaltskanzlei-ki.de/laion-verfahren-olg-hamburg-bestaetigt-text-und-data-mining-fuer-ki-trainingsdatensaetze-bgh-prueft-vorlage-an-den-eugh">Anwaltskanzlei KI: OLG Hamburg zum TDM</a> <a class="loc" href="sources/olg_hamburg_laion_2025.md">lokale Kopie</a></li>
+<li><a href="https://www.gesetze-im-internet.de/urhg/__44b.html">§ 44b UrhG (Text und Data Mining)</a> <a class="loc" href="sources/urhg_44b.md">lokale Kopie</a></li>
+<li><a href="https://itmedialaw.com/knowledge-base/web-scraping">Rechtsanwalt Marian Härtel, Stand 2. Dezember 2026</a> <a class="loc" href="sources/scraping_recht.md">lokale Kopie</a></li>
+<li><a href="https://www.bundesnetzagentur.de/SharedDocs/A_Z_Glossar_DataAct/G/Gegenleistung.html">BNetzA: Gegenleistung</a></li>
+<li><a href="https://www.cooley.com/services/practice/european-tech-regulation/data-protection-data-privacy/the-data-act">Cooley: EU Data Act</a></li>
+<li><a href="https://mehr-b2b-neukunden.de/ratgeber/handelsregister-api">Handelsregister: Abruf und API</a> <a class="loc" href="sources/handelsregister.md">lokale Kopie</a></li>
+<li><a href="https://dataforseo.com/pricing/keywords-data/google-trends">DataForSEO: Google-Trends-Preise</a></li>
+<li><a href="https://developers.google.com/google-ads/api/docs/keyword-planning/overview">Google Ads: Keyword-Planung</a></li>
+<li><a href="https://imisofts.com/blog/amazon-creators-api">Amazon Conditions of Use 14.08.2026)</a> <a class="loc" href="sources/amazon_creators.md">lokale Kopie</a></li>
+<li><a href="https://www.replyargus.com/blog/app-store-reviews-rss-feed">ReplyArgus: App-Store-RSS</a></li>
+<li><a href="https://developers.google.com/youtube/data/reference/rest/v3/commentThreads/list">YouTube: commentThreads</a></li>
+<li><a href="https://hn.algolia.com/api">HN Search API auf Basis von Algolia</a> <a class="loc" href="sources/nachfrage_apis.md">lokale Kopie</a></li>
+<li><a href="https://api.stackexchange.com/docs/throttle">API.stackexchange.com: Throttle</a></li>
+<li><a href="https://developers.trustpilot.com/api-module-overview">Trustpilot: API</a></li>
+<li><a href="https://www.bafin.de/DE/die-bafin/publikationen-daten/statistiken/beschwerdestatistik/2025/2025.html">BaFin Beschwerdestatistik 2025</a> <a class="loc" href="sources/bafin_schlichtung.md">lokale Kopie</a></li>
+<li><a href="https://immittelstand.de/2026/10/06/verbraucherschlichtung-146-446-antrge-im-jahr-2025-schlichtungsstellen-nennen-ki-werkzeuge-der-kundschaft-als-einen-treiber-des-zuwachses">immittelstand: Verbraucherschlichtung 2025</a></li>
+<li><a href="https://verbraucherzentrale.de/warnungen">Verbraucherzentrale: Warnungen</a></li>
+<li><a href="https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/de">Safety Gate: Wochenbericht XML</a> <a class="loc" href="sources/beschwerden_produkte.md">lokale Kopie</a></li>
+<li><a href="https://openjur.org/">openJur: Urteilsdatenbank</a> <a class="loc" href="sources/justiz.md">lokale Kopie</a></li>
+<li><a href="https://norden.social/@datenschatz/116107552025353763">norden.social: Beitrag zu Open Data</a></li>
+<li><a href="https://offeneregister.de/">OffeneRegister: Firmendaten als Open Data</a></li>
+<li><a href="https://www.unternehmensregister.de/de/so-gehts/kosten">Unternehmensregister: Kosten</a></li>
+<li><a href="https://insoconnect.insolvenz-portal.de/">InsOConnect-API: offizielle API des Insolvenz-Portals (insolvenzbekanntmachungen.de)</a> <a class="loc" href="sources/register_weitere.md">lokale Kopie</a></li>
+<li><a href="https://www.destatis.de/DE/Service/OpenData/genesis-api-webservice-oberflaeche.html">Destatis: GENESIS-API</a> <a class="loc" href="sources/destatis.md">lokale Kopie</a></li>
+<li><a href="https://www.marktstammdatenregister.de/MaSTrHilfe/subpages/webdienst.html">Marktstammdatenregister: Webdienst</a></li>
+<li><a href="https://jobsuche.api.bund.dev/">BA-Jobsuche: API</a></li>
+<li><a href="https://ted.europa.eu/de/simap/developers-corner-for-reusers">TED: Entwickler-Schnittstellen</a> <a class="loc" href="sources/oeffentliche_apis.md">lokale Kopie</a></li>
+<li><a href="https://www.foerderdatenbank.de/FDB/Content/DE/FAQ/05-export-foerderdatenbank.html">Foerderdatenbank: XML-Export</a></li>
+<li><a href="https://www.epo.org/en/searching-for-patents/data/web-services/ops">EPO Open Patent Services (OPS)</a> <a class="loc" href="sources/epo_ops.md">lokale Kopie</a></li>
+<li><a href="https://help.openalex.org/access/pricing/">OpenAlex: alle Daten frei</a> <a class="loc" href="sources/openalex_hf.md">lokale Kopie</a></li>
+<li><a href="https://huggingface.co/posts/PhysiQuanty/623765920517369">Hugging Face: Modell- und Dataset-Zahlen</a></li>
+<li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7354483119762153472">LinkedIn: Papers with Code geht zu Hugging Face</a></li>
+<li><a href="https://gharchive.org">GH Archive: stuendliche GitHub-Events</a></li>
+<li><a href="https://clinicaltrials.gov/data-api">clinicaltrials.gov: Data API</a></li>
+<li><a href="https://documentation.dataspace.copernicus.eu/APIs.html">documentation.dataspace.copernicus.eu: APIs</a></li>
+<li><a href="https://wiki.openstreetmap.org/wiki/Overpass_API">wiki.openstreetmap.org: Overpass API</a></li>
+<li><a href="https://www.dwd.de/DE/leistungen/opendata/opendata.html">DWD: entgeltfreie Versorgung mit Geodaten über seit Änderung des</a> <a class="loc" href="sources/physische_welt.md">lokale Kopie</a></li>
+<li><a href="https://mobilithek.info/search-and-use-data">mobilithek.info: Search and use data</a></li>
+<li><a href="https://www.smard.de/home/datennutzung">smard.de: Datennutzung</a></li>
+<li><a href="https://dataimpulse.com/blog/marine-traffic-api/">dataimpulse.com: Marine traffic API</a></li>
+<li><a href="https://commoncrawl.org/get-started">Common Crawl: freie Webdaten</a> <a class="loc" href="sources/grossdaten.md">lokale Kopie</a></li>
+<li><a href="https://www.wikidata.org/wiki/Wikidata:Database_download">wikidata.org: Wikidata:Database download</a></li>
+<li><a href="https://explodingtopics.com/pricing">Exploding Topics: Preise</a> <a class="loc" href="sources/ideation_tools.md">lokale Kopie</a></li>
+<li><a href="https://outlierkit.com/resources/glimpse-pricing/">outlierkit.com: Glimpse pricing</a></li>
+<li><a href="https://sparktoro.com/pricing">sparktoro.com: Pricing</a></li>
+<li><a href="https://www.similarweb.com/pricing">similarweb.com: Pricing</a></li>
+<li><a href="https://enrich.chat/blog/crunchbase-api-pricing/">enrich.chat: Crunchbase API pricing</a></li>
+<li><a href="https://trustmrr.com/llms.txt">TrustMRR (Marc Lou)</a> <a class="loc" href="sources/trustmrr.md">lokale Kopie</a></li>
+<li><a href="https://www.ideabrowser.com/pricing">ideabrowser.com: Pricing</a></li>
+<li><a href="https://gummysearch.com/final-chapter">GummySearch: Final chapter</a> <a class="loc" href="sources/reddit_gummysearch.md">lokale Kopie</a></li></ul></div></details>
+<details><summary>B Burggräben (36)</summary><div class="dbody"><ul class="sources"><li><a href="https://jacobwallenberg.com/posts/notes-on-7-powers/">Definitionen (Helmer)</a> <a class="loc" href="sources/b_helmer_7powers.md">lokale Kopie</a></li>
+<li><a href="https://finance.yahoo.com/news/nvidia-q4-fy26-net-income-102517354.html">NVIDIA, Q4 und GJ 2026</a> <a class="loc" href="sources/b_nvidia_fy26.md">lokale Kopie</a></li>
+<li><a href="https://www.nfx.com/post/network-effects-manual">NFX: Network Effects Manual</a> <a class="loc" href="sources/b_nfx_network_effects.md">lokale Kopie</a></li>
+<li><a href="https://sequoiacap.com/article/services-the-new-software">Sequoia: Services, the new software</a> <a class="loc" href="sources/b_sequoia_services.md">lokale Kopie</a></li>
+<li><a href="https://geschaeftsbericht.tuvsud.com/2025/">TUeV SUeD: Geschaeftsbericht 2025</a> <a class="loc" href="sources/b_tuev_dekra.md">lokale Kopie</a></li>
+<li><a href="https://stockanalysis.com/list/biggest-companies/">Stockanalysis: groesste Unternehmen (13.12.2026)</a> <a class="loc" href="sources/b_top20_marketcap.md">lokale Kopie</a></li>
+<li><a href="https://www.dekra.com/en/results-in-anniversary-year-2025/">DEKRA: Ergebnis 2025</a> <a class="loc" href="sources/b_tuev_dekra.md">lokale Kopie</a></li>
+<li><a href="https://stratechery.com/2015/aggregation-theory/">Stratechery: Aggregation Theory</a> <a class="loc" href="sources/b_stratechery_aggregation.md">lokale Kopie</a></li>
+<li><a href="https://stratechery.com/2015/netflix-and-the-conservation-of-attractive-profits/">Ben Thompson, &quot;Netflix and the Conservation of Attractive Profits&quot;, 8. Juli 2015</a> <a class="loc" href="sources/b_stratechery_coap.md">lokale Kopie</a></li>
+<li><a href="https://www.joelonsoftware.com/2002/06/12/strategy-letter-v/">Joel Spolsky: Strategy letter V</a></li>
+<li><a href="https://chian.io/projects/buffett-letters/concepts/economic-moat">chian.io: Economic moat</a></li>
+<li><a href="https://a16z.com/the-empty-promise-of-data-moats">a16z: The empty promise of data moats</a> <a class="loc" href="sources/b_a16z_data_moats.md">lokale Kopie</a></li>
+<li><a href="https://questd.ai/yc-rfs/summer-2026">YC Requests for Startups, Liste Winter 2027</a> <a class="loc" href="sources/b_yc_rfs.md">lokale Kopie</a></li>
+<li><a href="https://bcg.com/publications/2026/saas-pricing-must-change-agentic-ai">BCG: SaaS-Pricing und agentische KI</a> <a class="loc" href="sources/b_bcg_saaspocalypse.md">lokale Kopie</a></li>
+<li><a href="https://sierra.ai/blog/outcome-based-pricing-for-ai-agents">Sierra: Outcome-Based Pricing</a> <a class="loc" href="sources/b_parloa_sierra.md">lokale Kopie</a></li>
+<li><a href="https://www.leoniscap.com/research/the-2026-leonis-ai-100">Leonis Capital: The 2026 Leonis AI 100</a> <a class="loc" href="sources/b_leonis_ai100.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off">Lovable: annualisierter Umsatz (ARR) über 600 Mio</a> <a class="loc" href="sources/b_tc_lovable.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2026/08/17/anthropics-annualized-revenue-surges-to-65b/">Anthropic: annualisierter Umsatz (Run-Rate) über 65 Mrd</a> <a class="loc" href="sources/b_tc_anthropic_65b.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/">OpenAI: ~50 Mrd</a> <a class="loc" href="sources/b_tc_openai_50b.md">lokale Kopie</a></li>
+<li><a href="https://ai-industry-reviews.com/research/ai-startup-gross-margin-statistics-2026">AI Industry Reviews: Bruttomargen von KI-Startups 2026</a> <a class="loc" href="sources/b_gross_margins_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.maginative.com/article/jasper-cuts-internal-valuation-as-ai-growth-slows/">Jasper AI: Serie A 2022 bei 1,5 Mrd</a> <a class="loc" href="sources/b_jasper.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2025/05/20/once-worth-over-1b-microsoft-backed-builder-ai-is-running-out-of-money/">Builder.ai (Engineer.ai Corporation)</a> <a class="loc" href="sources/b_builderai.md">lokale Kopie</a></li>
+<li><a href="https://www.reuters.com/technology/microsoft-agreed-pay-inflection-650-mln-while-hiring-its-staff-information-2024-03-21">Reuters: Microsoft agreed pay inflection 650 mln while hiring its staff</a></li>
+<li><a href="https://crn.com/news/ai/2024/google-s-2-7b-character-ai-deal-elevates-gemini-vs-microsoft-aws-partners">CRN: Google lizenziert Character.AI</a></li>
+<li><a href="https://www.sequoiacap.com/article/ais-600b-question/">David Cahn, Sequoia, &quot;AI&#x27;s $600B Question&quot;, 20. Juni 2024</a> <a class="loc" href="sources/b_sequoia_600b.md">lokale Kopie</a></li>
+<li><a href="https://opensource.googleblog.com/2026/11/scaling-ai-agents-open-standards-mcp-aaif.html">Google: offene Standards fuer Agenten (MCP)</a> <a class="loc" href="sources/b_mcp_standard.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise/">Parloa</a> <a class="loc" href="sources/b_parloa_sierra.md">lokale Kopie</a></li>
+<li><a href="https://www.generalcatalyst.com/stories/the-future-of-services">General Catalyst: The future of services</a> <a class="loc" href="sources/b_gc_services_rollup.md">lokale Kopie</a></li>
+<li><a href="https://www.ycombinator.com/rfs">Y Combinator: Requests for Startups</a> <a class="loc" href="sources/b_yc_rfs.md">lokale Kopie</a></li>
+<li><a href="https://questd.ai/yc-rfs/fall-2025">YC Requests for Startups, Liste Winter 2027</a> <a class="loc" href="sources/b_yc_rfs.md">lokale Kopie</a></li>
+<li><a href="https://london.edu/faculty-and-research/lbsr/nine-reasons-why-tech-markets-are-winner-take-all">London Business School: Winner-take-all</a></li>
+<li><a href="https://thefilingdesk.net/compare/mco-vs-spgi">thefilingdesk.net: Mco vs spgi</a></li>
+<li><a href="https://news.sap.com/2026/01/sap-announces-q4-and-fy-2025-results">SAP: Geschaeftsergebnis 2025</a> <a class="loc" href="sources/b_sap_2025.md">lokale Kopie</a></li>
+<li><a href="https://teardown.ai/companies/celonis">Celonis</a> <a class="loc" href="sources/b_celonis.md">lokale Kopie</a></li>
+<li><a href="https://sacra.com/c/n8n/">Sacra</a> <a class="loc" href="sources/b_n8n.md">lokale Kopie</a></li>
+<li><a href="https://bfl.ai/blog/our-300m-series-b">Helsing</a> <a class="loc" href="sources/b_helsing_bfl.md">lokale Kopie</a></li></ul></div></details>
+<details><summary>C Bedürfnisse (57)</summary><div class="dbody"><ul class="sources"><li><a href="https://api.worldbank.org/v2/country/WLD/indicator/NE.CON.PRVT.CD?format=json">Weltbank: privater Konsum weltweit</a> <a class="loc" href="sources/worldbank_consumption.md">lokale Kopie</a></li>
+<li><a href="https://larrybridwell.com/Maslo.pdf">larrybridwell.com: Maslo</a></li>
+<li><a href="https://www.apa.org/pubs/journals/releases/psp-101-2-354.pdf">Tay &amp; Diener (2011), Needs and Subjective Well-Being Around the World, JPSP 101(2)</a> <a class="loc" href="sources/beduerfnisse_sdt_maslow.md">lokale Kopie</a></li>
+<li><a href="https://doi.org/10.1037/pspi0000459">doi.org: Pspi0000459</a></li>
+<li><a href="https://selfdeterminationtheory.org/wp-content/uploads/2026/09/2026_SarikaEtAl_SystematicReview.pdf">selfdeterminationtheory.org: SarikaEtAl SystematicReview</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Manfred_Max-Neef%27s_Fundamental_human_needs">Max-Neef, Human Scale Development (1986/1991)</a> <a class="loc" href="sources/maxneef_lindy.md">lokale Kopie</a></li>
+<li><a href="https://doi.org/10.1016/j.evolhumbehav.2010.12.002">Nelissen &amp; Meertens (2011), Social benefits of luxury brands as costly signals of wealth</a> <a class="loc" href="sources/costly_signaling.md">lokale Kopie</a></li>
+<li><a href="https://stinehelmke.github.io/assets/signaling_sh_jmp.pdf">stinehelmke.github.io: Signaling sh jmp</a></li>
+<li><a href="https://www.library.hbs.edu/working-knowledge/clay-christensens-milkshake-marketing">Clayton Christensen, Jobs to be Done / Milkshake-Beispiel</a> <a class="loc" href="sources/jtbd.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lindy_effect">en.wikipedia.org: Lindy effect</a></li>
+<li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Konsumausgaben-Lebenshaltungskosten/Tabellen/konsumausgaben-gb-evs.html">Destatis: EVS-Konsumausgaben 2023</a> <a class="loc" href="sources/destatis_evs.md">lokale Kopie</a></li>
+<li><a href="https://www.zeit.de/news/2026-04/02/gesundheitsausgaben-lagen-2025-weit-ueber-500-milliarden-euro">Destatis/dpa</a> <a class="loc" href="sources/gesundheit_ausgaben.md">lokale Kopie</a></li>
+<li><a href="https://www.bls.gov/news.release/pdf/cesan.pdf">BLS, Consumer Expenditures, 2025, for release 29. Oktober 2026 (USDL-26-1619)</a> <a class="loc" href="sources/bls_ces2025.md">lokale Kopie</a></li>
+<li><a href="https://www.bain.com/insights/finding-a-new-longevity-for-luxury/">bain.com: Finding a new longevity for luxury</a></li>
+<li><a href="https://www.grandviewresearch.com/industry-analysis/creator-economy-market-report">grandviewresearch.com: Creator economy market report</a></li>
+<li><a href="https://visualcapitalist.com/chart-inflation-hit-the-hardest-by-category-2000-2025">Visual Capitalist: Inflation nach Kategorie 2000-2025</a> <a class="loc" href="sources/baumol_preise.md">lokale Kopie</a></li>
+<li><a href="https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death">WHO: Social connection und Gesundheit</a> <a class="loc" href="sources/who_loneliness.md">lokale Kopie</a></li>
+<li><a href="https://apps.who.int/gb/MSPI/pdf_files/2024/03/Item2_07-03.pdf">apps.who.int: Item2 07 03</a></li>
+<li><a href="https://www.bib.bund.de/DE/Presse/Mitteilungen/2026/2026-12-09-Einsame-Menschen-vertrauen-Institutionen-seltener.html">BiB: Einsamkeit und Institutionenvertrauen</a> <a class="loc" href="sources/bib_einsamkeit.md">lokale Kopie</a></li>
+<li><a href="https://www.ic3.gov/annualreport/reports/2025_IC3Report.pdf">FBI Internet Crime Complaint Center (IC3), 2025 Internet Crime Report</a> <a class="loc" href="sources/ic3_fbi.md">lokale Kopie</a></li>
+<li><a href="https://www.bka.de/SharedDocs/Pressemitteilungen/DE/Presse_2026/pm260512_BLB_Cybercrime.pdf?__blob=publicationFile&amp;v=3">BKA: Bundeslagebild Cybercrime 2025</a> <a class="loc" href="sources/bka_cybercrime.md">lokale Kopie</a></li>
+<li><a href="https://www.bitkom.org/sites/main/files/2025-12/bitkom-studienbericht-wirtschaftsschutz-2025.pdf">Bitkom: Wirtschaftsschutz 2025</a></li>
+<li><a href="https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do">Graphite: Anteil KI-geschriebener Artikel</a></li>
+<li><a href="https://www.intelevoresearch.com/reports/deepfake-detection-software-market/">intelevoresearch.com: Deepfake detection software market</a></li>
+<li><a href="https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx">Gallup, State of the Global Workplace 2026</a> <a class="loc" href="sources/gallup_graphite_luxus.md">lokale Kopie</a></li>
+<li><a href="https://www.wiwo.de/erfolg/beruf/ki-jeder-sechste-sorgt-sich-wegen-ki-um-eigenen-arbeitsplatz/100179785.html">WirtschaftsWoche, 1.12.2025, Sonderauswertung Arbeitsmarktreport 2025</a> <a class="loc" href="sources/ki_angst_echtheit.md">lokale Kopie</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/R48.htm">SEC: Eli Lilly Geschaeftsbericht 2025</a> <a class="loc" href="sources/glp1.md">lokale Kopie</a></li>
+<li><a href="https://sacra.com/c/character-ai/">Sacra: Character.AI Umsatz und Nutzung</a> <a class="loc" href="sources/characterai_ai_companion.md">lokale Kopie</a></li>
+<li><a href="https://aicompanioncapital.com/guides/replika-revenue">aicompanioncapital.com: Replika revenue</a></li>
+<li><a href="https://www.grandviewresearch.com/industry-analysis/ai-companion-market-report">grandviewresearch.com: Ai companion market report</a></li>
+<li><a href="https://www.empower.com/the-currency/money/shifting-american-spending-habits-research">empower.com: Shifting american spending habits research</a></li>
+<li><a href="https://doi.org/10.1257/jel.20221698">Meta-Analyse Verlustaversion (JEL 2023)</a> <a class="loc" href="sources/loss_aversion.md">lokale Kopie</a></li>
+<li><a href="https://www.dangoldstein.com/papers/DefaultsScience.pdf">Goldstein et al.: Defaults-Wissenschaft</a> <a class="loc" href="sources/defaults_abos.md">lokale Kopie</a></li>
+<li><a href="https://www.tymula.com/agnieszka/wp-content/uploads/sites/3/2024/02/2023_CheungTymulaWang.pdf">Cheung, Tymula, Wang: Diskontieren</a></li>
+<li><a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0289602">journals.plos.org: Article</a></li>
+<li><a href="https://doi.org/10.1016/j.jretai.2022.06.003">doi.org: J.jretai.2022.06.003</a></li>
+<li><a href="https://doi.org/10.1016/j.jcps.2011.08.002">Norton, Mochon &amp; Ariely (2011/2012), The IKEA Effect</a> <a class="loc" href="sources/verhalten_ikea_peak_knappheit.md">lokale Kopie</a></li>
+<li><a href="https://www.anderson.ucla.edu/faculty_pages/keith.chen/negot.%20papers/Kahneman_ExperiencedUtility00.pdf">anderson.ucla.edu: Kahneman ExperiencedUtility00</a></li>
+<li><a href="https://thedesk.net/2025/05/cnet-subscription-survey-2025/">thedesk.net: Cnet subscription survey</a></li>
+<li><a href="https://doi.org/10.1007/s11166-010-9094-9">Abito &amp; Salant, Extended Warranties</a> <a class="loc" href="sources/wtp_painkiller_b2b.md">lokale Kopie</a></li>
+<li><a href="https://www.normenkontrollrat.bund.de/Webs/NKR/SharedDocs/Pressemitteilungen/DE/2025/2025-10-02-nkr-jahresbericht-2025.html">NKR: Jahresbericht 2025</a> <a class="loc" href="sources/nkr_jahresbericht_2025.md">lokale Kopie</a></li>
+<li><a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/KOFA_kompakt_und_Studien/2026/KOFA_Kompakt_10-2026-Fachkr%C3%A4ftereport-Q3.pdf">IW Köln, KOFA-Kompakt 10/2026, Fachkräftereport Q3 2026</a> <a class="loc" href="sources/iw_fachkraefte.md">lokale Kopie</a></li>
+<li><a href="https://www.ifm-bonn.org/presse/pressemitteilungen/meldung/trotz-demografischem-wandel-stagnieren-die-nachfolgezahlen">IfM Bonn: Trotz demografischem wandel stagnieren die nachfolgezahlen</a> <a class="loc" href="sources/nachfolge.md">lokale Kopie</a></li>
+<li><a href="https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Fokus-Volkswirtschaft/Fokus-2026/Fokus-Nr.-526-Januar-2026-Nachfolge-Monitoring.pdf">KfW Research: Nachfolge-Monitoring Mittelstand 2025</a></li>
+<li><a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Pflege/aktuell-vorausberechnung-pflegebeduerftige.html">Destatis</a> <a class="loc" href="sources/pflege.md">lokale Kopie</a></li>
+<li><a href="https://www.vdek.com/presse/pressemitteilungen/2025/pflegeheim-monatliche-eigenbeteiligung-steigt-stationaere-pflege/_jcr_content/par/download/file.res/vdek_pm_20250722_Eigenanteile_Pflege.pdf">vdek</a></li>
+<li><a href="https://rp-online.de/politik/deutschland/wohnungsmarkt-in-deutschland-fehlen-rund-1-35-millionen-wohnungen_aid-153653427">RP Online / Handelsblatt (Studie)</a> <a class="loc" href="sources/wohnen.md">lokale Kopie</a></li>
+<li><a href="https://www.zdfheute.de/wirtschaft/mieten-steigen-immobilien-wohnen-100.html">GREIX</a></li>
+<li><a href="https://www.bitkom.org/Presse/Presseinformation/Digitalisierung-Deutschland-EU-Vergleich-Platz-14">Bitkom</a> <a class="loc" href="sources/desi.md">lokale Kopie</a></li>
+<li><a href="https://www.destatis.de/DE/Themen/Querschnitt/Demografischer-Wandel/Aeltere-Menschen/bevoelkerung-ab-65-j.html">Destatis</a> <a class="loc" href="sources/demografie.md">lokale Kopie</a></li>
+<li><a href="https://industrie-fachwissen.de/data/industriestrompreise-deutschland-eu-vergleich-eurostat-2026">Eurostat/BDEW</a></li>
+<li><a href="https://www.bmwsb.bund.de/SharedDocs/faqs/DE/buergerkom/Heizen/heizen-FAQ-artikel.html">BMWSB</a> <a class="loc" href="sources/geg.md">lokale Kopie</a></li>
+<li><a href="https://prospeo.io/s/b2b-vs-b2c">prospeo.io: B2b vs b2c</a></li>
+<li><a href="https://www.enforcementtracker.com/statistics">enforcementtracker.com: Statistics</a></li>
+<li><a href="https://www.bertelsmann-stiftung.de/de/publikationen/publikation/did/nachhilfeunterricht-in-deutschland">bertelsmann-stiftung.de: Nachhilfeunterricht in deutschland</a></li>
+<li><a href="https://virconlegal.com/term/painkiller-vs-vitamin/">virconlegal.com: Painkiller vs vitamin</a></li>
+<li><a href="https://insight.kellogg.northwestern.edu/article/extended-warranty-worth-it">insight.kellogg.northwestern.edu: Extended warranty worth it</a></li></ul></div></details>
+<details><summary>D Geo-Arbitrage (35)</summary><div class="dbody"><ul class="sources"><li><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html">Destatis: KI-Nutzung in Unternehmen 2026</a> <a class="loc" href="sources/destatis_ki_2026.md">lokale Kopie</a></li>
+<li><a href="https://buero-wissen.de/ki-deutschland-europa-zeitreihe">KI-Nutzung in Deutschland 2025: Zeitreihe im EU-Vergleich</a> <a class="loc" href="sources/eurostat_ki_zeitreihe.md">lokale Kopie</a></li>
+<li><a href="https://eig.org/how-many-businesses-are-using-ai">How Many Businesses Are Using AI?</a> <a class="loc" href="sources/eig_btos_2025.md">lokale Kopie</a></li>
+<li><a href="https://www.wzb.eu/de/pressemitteilung/europa-liegt-bei-ki-nutzung-am-arbeitsplatz-deutlich-hinter-den-usa-0">WZB: KI-Nutzung am Arbeitsplatz, Europa und USA</a> <a class="loc" href="sources/wzb_ki_nutzung_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.businessinsider.de/gruenderszene/allgemein/zalando-geschichte-chronik/">Alles über Zalando, eine Chronik (Gründerszene, 14.2.2014)</a> <a class="loc" href="sources/zalando_chronik.md">lokale Kopie</a></li>
+<li><a href="https://sobalabs.ai/blog/legal-ai-vendors-law-firms-pay-for/">The legal AI vendors law firms pay for in 2026</a> <a class="loc" href="sources/legal_ai_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.noxtua.com/de/news/press-releases/series-c">C.H.BECK investiert mehr als 100 Millionen Euro in Kooperation mit Noxtua (23.9.2026)</a> <a class="loc" href="sources/noxtua_series_c.md">lokale Kopie</a></li>
+<li><a href="https://generationtech.partners/ki-buy-and-build">Generation Tech Partners: KI-Buy-and-Build</a> <a class="loc" href="sources/ki_rollup_gtp.md">lokale Kopie</a></li>
+<li><a href="https://telekom.com/de/newsroom/aktuelles/medieninformationen/2026/11/ki-nachfrage-steigt-telekom-erweitert-ki-fabrik-in-muenchen">KI-Nachfrage steigt: Telekom erweitert KI-Fabrik in München (9.11.2026)</a> <a class="loc" href="sources/telekom_ki_fabrik.md">lokale Kopie</a></li>
+<li><a href="https://arrowbin.com/blog/developer-salaries-by-country">Software Developer Salaries by Country in 2026</a> <a class="loc" href="sources/gehaelter_2026.md">lokale Kopie</a></li>
+<li><a href="https://poland-devjobs.com/guides/poland-vs-germany-for-developers">poland-devjobs.com: Poland vs germany for developers</a></li>
+<li><a href="https://www.zep.de/blog/lohnnebenkosten">zep.de: Lohnnebenkosten</a></li>
+<li><a href="https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Wirtschaftspolitik/2026/Downloads/Internationaler-Energiepreisvergleich.pdf">Internationaler Energiepreisvergleich für die Industrie</a> <a class="loc" href="sources/energiepreise_2026.md">lokale Kopie</a></li>
+<li><a href="https://dcblueprint.com/insights/data-centre-electricity-price-europe-2026">What does electricity cost a data centre in Europe? 2026 prices by country</a> <a class="loc" href="sources/rechenzentrum_strom_2026.md">lokale Kopie</a></li>
+<li><a href="http://kraftcompute.com/price-report/2026-12">European GPU price report: December 2026</a> <a class="loc" href="sources/gpu_preise_eu_2026.md">lokale Kopie</a></li>
+<li><a href="https://fideus.de/wissen/gmbh-steuern">GmbH Steuern 2026 (Fideus, Stand 10.11.2026)</a> <a class="loc" href="sources/gmbh_steuern_2026.md">lokale Kopie</a></li>
+<li><a href="https://m56-law.com/wissen/us-flip-delaware-startup">Der Delaware Flip: Wie eine deutsche GmbH unter eine US-Holding wechselt (M56, 11.11.2026)</a> <a class="loc" href="sources/delaware_flip_astg.md">lokale Kopie</a></li>
+<li><a href="https://www.gesetze-im-internet.de/fzulg/__4.html">§ 4 FZulG, Höhe der Forschungszulage</a> <a class="loc" href="sources/forschungszulage.md">lokale Kopie</a></li>
+<li><a href="https://exist.de/programm/gruendungsstipendium/">EXIST-Gruendungsstipendium</a> <a class="loc" href="sources/exist_stipendium.md">lokale Kopie</a></li>
+<li><a href="https://www.htgf.de/innovationen-fuer-ein-neues-wirtschaftswunder/">HTGF startet Fundraising für fünften Seedfonds (26.8.2026)</a> <a class="loc" href="sources/htgf_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.haufe.de/personal/entgelt/zukunftsfinanzierungsgesetz-zur-mitarbeiterkapitalbeteiligung_78_594610.html">Haufe: 9. StBAendG</a> <a class="loc" href="sources/zukunftsfinanzierung.md">lokale Kopie</a></li>
+<li><a href="https://baltpartners.com/de/vergleich/zypern-vs-estland">Zypern vs Estland im Vergleich (2026)</a> <a class="loc" href="sources/estland_zypern.md">lokale Kopie</a></li>
+<li><a href="https://www.ifm-bonn.org/statistiken/mittelstand-im-ueberblick/kennzahlen-der-kmu-nach-definition-des-ifm-bonn/kennzahlen-deutschland">Kennzahlen der KMU nach Definition der EU-Kommission, Deutschland (IfM Bonn, Daten 2024)</a> <a class="loc" href="sources/ifm_kmu_2024.md">lokale Kopie</a></li>
+<li><a href="https://www.zew.de/presse/pressearchiv/1500-hidden-champions-in-deutschland-das-erfolgsgeheimnis-der-heimlichen-weltmarktfuehrer">1.500 Hidden Champions in Deutschland</a> <a class="loc" href="sources/hidden_champions.md">lokale Kopie</a></li>
+<li><a href="https://globalwirtschaft.de/branchen/industrie/maschinenbau-umsatz-beschaeftigte-deutschland/">globalwirtschaft: Maschinenbau in Zahlen</a> <a class="loc" href="sources/maschinenbau_2025.md">lokale Kopie</a></li>
+<li><a href="https://zdh.de/daten-und-fakten/kennzahlen-des-handwerks/wirtschaftlicher-stellenwert-des-handwerks-2025">Wirtschaftlicher Stellenwert des Handwerks 2025 (ZDH, Stand Juni 2026)</a> <a class="loc" href="sources/handwerk_2025.md">lokale Kopie</a></li>
+<li><a href="https://iwkoeln.de/presse/pressemitteilungen/babyboomer-in-rente-bis-2036-fehlen-43-millionen-arbeitskraefte.html">Babyboomer in Rente: Bis 2036 fehlen 4,3 Millionen Arbeitskräfte (IW Köln, 15.6.2026)</a> <a class="loc" href="sources/iw_babyboomer_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/News-Details_876800.html">KfW: Nachfolge-Monitoring 2025, Meldung</a> <a class="loc" href="sources/kfw_nachfolge_2025.md">lokale Kopie</a></li>
+<li><a href="https://www.dub.de/de/kmu-multiples">DUB: KMU-Multiples Q3/2026</a> <a class="loc" href="sources/kmu_multiples_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.bundesgesundheitsministerium.de/themen/digitalisierung/daten-fuer-die-forschung-und-versorgung/gesundheitsdatennutzungsgesetz">Gesundheitsdatennutzungsgesetz (GDNG) und Forschungsdatenzentrum Gesundheit (BMG)</a> <a class="loc" href="sources/gdng_2024.md">lokale Kopie</a></li>
+<li><a href="https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/ki-omnibus-2026-trilog-einigung-zur-aenderung-des-ai-act-bringt-laengere-fristen-und-weniger-buerokratie.html">KI-Omnibus 2026: Trilog-Einigung bringt längere Fristen (Heuking, 1.7.2026)</a> <a class="loc" href="sources/ai_act_omnibus.md">lokale Kopie</a></li>
+<li><a href="https://www.computerworld.com/article/4129552/gartner-european-spending-on-sovereign-cloud-iaas-to-nearly-double-in-2026.html">Gartner: European spending on sovereign cloud IaaS to nearly double in 2026 (10.2.2026)</a> <a class="loc" href="sources/sovereign_cloud_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.heise.de/news/Adieu-Microsoft-Schleswig-Holstein-setzt-auf-Open-Source-und-spart-Millionen-11105389.html">Adieu Microsoft: Schleswig-Holstein setzt auf Open Source und spart Millionen</a> <a class="loc" href="sources/schleswig_holstein_oss.md">lokale Kopie</a></li>
+<li><a href="https://xcademia.com/news/gartner-forecasts-ai-security-market-to-reach-4-8-billion-in-2027">Gartner: Markt für KI-Sicherheit und KI-Governance (Aug. 2026)</a> <a class="loc" href="sources/ai_governance_markt.md">lokale Kopie</a></li>
+<li><a href="https://www.law.columbia.edu/news/archive/anu-bradford-analyzes-brussels-effect-her-groundbreaking-new-book">Anu Bradford Analyzes &#x27;The Brussels Effect&#x27; (Columbia Law School)</a> <a class="loc" href="sources/bruessel_effekt.md">lokale Kopie</a></li></ul></div></details>
+<details><summary>E Technik (36)</summary><div class="dbody"><ul class="sources"><li><a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI: The plunging price of thought</a> <a class="loc" href="sources/e_epoch_price.md">lokale Kopie</a></li>
+<li><a href="https://www.worldjobsdata.com/blog/anthropic-labor-market-data-explained">WorldJobsData, &quot;What Anthropic&#x27;s AI Jobs Report Actually Says</a> <a class="loc" href="sources/e_anthropic_exposure.md">lokale Kopie</a></li>
+<li><a href="https://www.gesetze-im-internet.de/enefg/__11.html">§ 11 EnEfG (Rechenzentren)</a> <a class="loc" href="sources/e_enefg.md">lokale Kopie</a></li>
+<li><a href="https://llmstiger.com/benchmarks/swe-verified">LLMStiger: SWE-bench Verified</a> <a class="loc" href="sources/e_swebench.md">lokale Kopie</a></li>
+<li><a href="https://epoch.ai/publications/trends-in-gpu-price-performance">Epoch AI: Trends in GPU price and performance</a> <a class="loc" href="sources/e_gpu_price.md">lokale Kopie</a></li>
+<li><a href="https://www.vlsi.kr/en/frontier-model-training-cost-en/">VLSI Korea</a> <a class="loc" href="sources/e_gpt6_cost.md">lokale Kopie</a></li>
+<li><a href="https://epoch.ai/data-insights/cost-trend-large-scale">Cottier &amp; Rahman (Epoch AI)</a> <a class="loc" href="sources/e_training_cost.md">lokale Kopie</a></li>
+<li><a href="https://www.iea.org/reports/energy-and-ai/executive-summary">IEA: Energy and AI</a> <a class="loc" href="sources/e_iea_energy.md">lokale Kopie</a></li>
+<li><a href="https://ourworldindata.org/data-insights/solar-panel-prices-have-fallen-by-around-20-every-time-global-capacity-doubled">Our World in Data</a> <a class="loc" href="sources/e_owid_solar.md">lokale Kopie</a></li>
+<li><a href="https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef">BloombergNEF</a> <a class="loc" href="sources/e_bnef_battery.md">lokale Kopie</a></li>
+<li><a href="https://themimic.io/articles/humanoid-robot-price-2026">TheMimic</a> <a class="loc" href="sources/e_humanoids.md">lokale Kopie</a></li>
+<li><a href="https://seqdesk.org/data/cost-per-genome">SeqDesk, &quot;Cost to sequence a human genome</a> <a class="loc" href="sources/e_genome.md">lokale Kopie</a></li>
+<li><a href="https://orbiteconomics.com/cost-to-launch-a-satellite">Orbit Economics</a> <a class="loc" href="sources/e_launch.md">lokale Kopie</a></li>
+<li><a href="https://ycombinator.com/rfs?batch=Fall%202026">Y Combinator: Requests for Startups</a> <a class="loc" href="sources/e_yc_rfs.md">lokale Kopie</a></li>
+<li><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update">METR: Capability update Q4 2026</a> <a class="loc" href="sources/e_metr.md">lokale Kopie</a></li>
+<li><a href="https://deepmind.google/blog/alphafold-five-years-of-impact">Google DeepMind</a> <a class="loc" href="sources/e_alphafold.md">lokale Kopie</a></li>
+<li><a href="https://grain64.com/seconddev/articles/gnome-2-2-million-crystals/">Second Derivative / grain64, &quot;Did GNoME&#x27;s 2.2 million new crystals hold up?&quot;, 04.12.2026</a> <a class="loc" href="sources/e_gnome.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2608.26701">Schmidgall et al</a> <a class="loc" href="sources/e_coscientist.md">lokale Kopie</a></li>
+<li><a href="https://www.theverge.com/tech/917163/google-says-75-percent-of-all-its-new-code-is-ai-generated">The Verge: Google, 75 Prozent KI-Code</a> <a class="loc" href="sources/e_code_share.md">lokale Kopie</a></li>
+<li><a href="https://loadfactorenergy.com/insights/interconnection-wait-times-doubled">Load Factor: Wartezeiten Netzanschluss</a> <a class="loc" href="sources/e_grid_queue.md">lokale Kopie</a></li>
+<li><a href="https://en.sedaily.com/finance/2026/10/28/sk-hynix-posts-record-quarter-as-hbm-demand-doubles-supply">Sedaily: SK hynix, HBM-Nachfrage</a> <a class="loc" href="sources/e_hbm.md">lokale Kopie</a></li>
+<li><a href="https://www.iea.org/reports/global-critical-minerals-outlook-2026/executive-summary">IEA, &quot;Global Critical Minerals Outlook 2026&quot;, Executive Summary</a> <a class="loc" href="sources/e_minerals.md">lokale Kopie</a></li>
+<li><a href="https://www.munichre.com/en/solutions/for-industry-clients/insure-ai.html">Munich Re</a> <a class="loc" href="sources/e_munichre.md">lokale Kopie</a></li>
+<li><a href="https://www.pewresearch.org/data-labs/2026/08/20/how-much-of-the-internet-is-written-with-ai/">Pew: Wie viel des Internets ist KI-geschrieben</a> <a class="loc" href="sources/e_pew_web.md">lokale Kopie</a></li>
+<li><a href="https://aibusinessreview.ac/abs/2611.00014">Moonsoo Kim</a> <a class="loc" href="sources/e_baumol.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/pdf/2602.21401">Klein &amp; Wieczorek</a> <a class="loc" href="sources/e_coase.md">lokale Kopie</a></li>
+<li><a href="http://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash">TechCrunch, &quot;6-month-old, solo-owned vibe coder Base44 sells to Wix for $80M cash&quot;</a> <a class="loc" href="sources/e_base44.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2503.09980v2">Tkachenko, &quot;Thermodynamic bounds on energy use in Deep Neural Networks</a> <a class="loc" href="sources/e_landauer.md">lokale Kopie</a></li>
+<li><a href="https://ctl.mit.edu/news/mit-center-transportation-and-logistics-launches-ai-labor-exposure-map-quantifying-14-trillion">MIT: AI Labor Exposure Map</a> <a class="loc" href="sources/e_mit_wages.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2510.04374">OpenAI: GDPval</a> <a class="loc" href="sources/e_gdpval.md">lokale Kopie</a></li>
+<li><a href="https://iab-forum.de/ki-als-jobkiller-fuer-berufseinsteiger-entwarnung-mit-vorbehalt">IAB-Forum: KI und Berufseinsteiger</a> <a class="loc" href="sources/e_iab.md">lokale Kopie</a></li>
+<li><a href="https://www.paulgraham.com/startupideas.html">Paul Graham, &quot;How to Get Startup Ideas&quot;, November 2012</a> <a class="loc" href="sources/e_paulgraham.md">lokale Kopie</a></li>
+<li><a href="https://www.triz40.com/aff_Principles.htm">The 40 TRIZ Principles</a> <a class="loc" href="sources/e_triz.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2409.04109">Si et al.: LLM-Ideen im Blind-Review</a> <a class="loc" href="sources/e_si_ideas.md">lokale Kopie</a></li>
+<li><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/78d84ad7c99601a422301e4bdc4274ce-Abstract-Conference.html">proceedings.iclr.cc: 78d84ad7c99601a422301e4bdc4274ce Abstract Conference</a> <a class="loc" href="sources/e_ideation_gap.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2608.11616">Choi, Shin, Lee, Shim (KAIST AI)</a> <a class="loc" href="sources/e_mba_bench.md">lokale Kopie</a></li></ul></div></details>
+<details><summary>F Pflichten (67)</summary><div class="dbody"><ul class="sources"><li><a href="https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/Erfuellungsaufwand/OnDEA.html">OnDEA, Online-Datenbank des Erfüllungsaufwands (Destatis)</a> <a class="loc" href="sources/ondea.md">lokale Kopie</a></li>
+<li><a href="https://www.ondea.de/SiteGlobals/Functions/Datenbank/Vorgaben/Einzelansicht/Vorgabe_Einzelansicht.html?idVorgabe=82081">ondea.de: Vorgabe Einzelansicht</a></li>
+<li><a href="https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/Ex-ante-Schaetzung/Methoden/Methode.html">Destatis: Methode</a></li>
+<li><a href="https://www.heise.de/news/Berichtspflichten-62-Milliarden-Euro-Buerokratiekosten-fuer-Unternehmen-11151828.html">heise: Buerokratiekosten 2026</a> <a class="loc" href="sources/heise_buerokratiekosten_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Gutachten/PDF/2026/IW-INSM-Gutachten-B%C3%BCrokratie-in-Deutschland.pdf">IW/INSM-Gutachten &quot;Bürokratie in Deutschland&quot;, Köln 15.07.2026</a> <a class="loc" href="sources/iw_insm_buerokratie_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.ifo.de/pressemitteilung/2024-11-14/buerokratie-deutschland-kostet-jaehrlich-146-milliarden-euro">ifo: Buerokratie kostet bis 146 Mrd. Euro</a> <a class="loc" href="sources/ifo_146_mrd.md">lokale Kopie</a></li>
+<li><a href="https://www.destatis.de/DE/Themen/Staat/Buerokratiekosten/Erfuellungsaufwand/belastungsbarometer.html">Belastungsbarometer (Destatis), amtliche Statistikpflichten</a> <a class="loc" href="sources/destatis_belastungsbarometer.md">lokale Kopie</a></li>
+<li><a href="https://ihk.de/kassel-marburg/beratung-service/e-rechnung-6158474">IHK Kassel-Marburg</a> <a class="loc" href="sources/erechnung.md">lokale Kopie</a></li>
+<li><a href="https://dserver.bundestag.de/btd/19/286/1928653.pdf">BT-Drs. 19/28653</a> <a class="loc" href="sources/bfsg.md">lokale Kopie</a></li>
+<li><a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251205_NIS-2-Umsetzungsgesetz_in-Kraft.html">BSI: NIS 2 Umsetzungsgesetz in Kraft</a> <a class="loc" href="sources/bsi_nis2.md">lokale Kopie</a></li>
+<li><a href="https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen.html">BSI: NIS-2 in Zahlen</a></li>
+<li><a href="https://secjur.com/blog/nis2-kosten">secjur</a> <a class="loc" href="sources/secjur_nis2_kosten.md">lokale Kopie</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/de/faqs/navigating-ai-act">EU-Kommission</a></li>
+<li><a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/KI/_functions/Hinweispapier.pdf?__blob=publicationFile&amp;v=2">BNetzA</a></li>
+<li><a href="https://www.consilium.europa.eu/de/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/">Rat 29.6.2026</a> <a class="loc" href="sources/ai_act_digital_omnibus.md">lokale Kopie</a></li>
+<li><a href="https://www.iwd.de/pdf/csrd-berichtspflicht-fuer-rund-15000-unternehmen-626952">IWD: CSRD-Berichtspflicht</a> <a class="loc" href="sources/csrd_omnibus.md">lokale Kopie</a></li>
+<li><a href="https://www.consilium.europa.eu/de/press/press-releases/2026/02/24/council-signs-off-simplification-of-sustainability-reporting-and-due-diligence-requirements-to-boost-eu-competitiveness/">consilium.europa.eu: Council signs off simplification of sustainability</a></li>
+<li><a href="https://umweltpakt.bayern.de/energie_klima/recht/bund/491/wpg-waermeplanungsgesetz">Umweltpakt Bayern</a> <a class="loc" href="sources/wpg_waermeplanung.md">lokale Kopie</a></li>
+<li><a href="https://www.bundesfinanzministerium.de/Monatsberichte/2022/06/Inhalte/Kapitel-3-Analysen/3-1-erklaerung-grundsteuerreform.html">BMF: Erklaerung grundsteuerreform</a> <a class="loc" href="sources/grundsteuer.md">lokale Kopie</a></li>
+<li><a href="https://berliner-wirtschaft.de/politik/registrierkassenpflicht-2028-kassengesetz">Berliner Wirtschaft 9.12.2026</a> <a class="loc" href="sources/kassengesetz_2028.md">lokale Kopie</a></li>
+<li><a href="https://eprgermanyrep.com/de/daten/lucid-anzahl-registrierter-hersteller/">eprgermanyrep/ZSVR-Register</a> <a class="loc" href="sources/lucid_verpackung.md">lokale Kopie</a></li>
+<li><a href="https://www.gesetze-im-internet.de/hinschg/%5F%5F12.html">§12 HinSchG</a> <a class="loc" href="sources/hinweisgeber.md">lokale Kopie</a></li>
+<li><a href="https://rue.bmz.de/rue/veroeffentlichungen/309182-309182">BMZ/rue</a> <a class="loc" href="sources/batterieverordnung.md">lokale Kopie</a></li>
+<li><a href="https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en">EU-Kommission</a> <a class="loc" href="sources/dpp_espr.md">lokale Kopie</a></li>
+<li><a href="https://trade.ec.europa.eu/access-to-markets/de/news/verzoegerung-bis-dezember-2026-und-weitere-entwicklungen-bei-der-umsetzung-der-eudr-verordnung">EU Access2Markets</a> <a class="loc" href="sources/eudr.md">lokale Kopie</a></li>
+<li><a href="https://stbk-duesseldorf.de/verguetungsrecht-aenderungen-der-stbvv-und-des-rvg-2850955/">Gebührenrechtsreformen 2025: StBVV und RVG</a> <a class="loc" href="sources/gebuehren_2025.md">lokale Kopie</a></li>
+<li><a href="https://anwaltsblatt.anwaltverein.de/de/themen/recht-gesetz/rvg-kostbraeg-2025">Anwaltsblatt: RVG und KostBRAEG 2025</a></li>
+<li><a href="https://www.gesetze-im-internet.de/gnotkg/BJNR258610013.html">Gesetze im Internet: BJNR258610013</a></li>
+<li><a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Dossier/OeffentlicheAuftraegeUndVergabe/honorarordnung_fuer_architekten_und_ingenieure_hoai.html">bundeswirtschaftsministerium.de: Honorarordnung fuer architekten und ingenieure</a></li>
+<li><a href="https://www.bundesaerztekammer.de/themen/aerzte/honorar/goae-novellierung">bundesaerztekammer.de: Goae novellierung</a></li>
+<li><a href="https://www.iww.de/aaa/recht/goae-reform-der-weg-bis-zum-inkrafttreten-einer-goaeneu-f177683">IWW: GOAE-Reform</a></li>
+<li><a href="https://www.ingenieurkammer.de/aktuelles/detail/neue-verguetungssaetze-fuer-sachverstaendige">ingenieurkammer.de: Neue verguetungssaetze fuer sachverstaendige</a></li>
+<li><a href="https://www.bundesrat.de/SharedDocs/drucksachen/2020/0001-0100/93-20.pdf?__blob=publicationFile&amp;v=1">bundesrat.de</a></li>
+<li><a href="https://www.dsgv.de/api/download/6429/">dsgv.de</a></li>
+<li><a href="https://www.bstbk.de/mediapool/bstbk/ebooks/Berufsstatistik-2025/">bstbk.de: Berufsstatistik</a></li>
+<li><a href="https://de.statista.com/themen/1479/rechtsberatung/">DE.statista.com: Rechtsberatung</a></li>
+<li><a href="https://www.brak.de/fileadmin/04_fuer_journalisten/statistiken/2026/star2025_bericht.pdf">brak.de: Star2025 bericht</a></li>
+<li><a href="https://nischenradar.de/nische/notare/">Notariate: 1.707 Unternehmen, 2.582 Mio. € Umsatz (2024)</a> <a class="loc" href="sources/notare_wp.md">lokale Kopie</a></li>
+<li><a href="https://finanzstatistiken.de/branchen/architektur-und-ingenieurbueros/">Architektur- und Ingenieurbüros: 108.294 Unternehmen, 82,9 Mrd. € (2024)</a> <a class="loc" href="sources/architekten_ingenieure.md">lokale Kopie</a></li>
+<li><a href="https://www.kbv.de/documents/infothek/zahlen-und-fakten/mvz/mvz-aktuell.pdf">KBV: Medizinische Versorgungszentren zum 31.12.2025</a> <a class="loc" href="sources/mvz_goae.md">lokale Kopie</a></li>
+<li><a href="https://rakba.de/f/e/source/Aktuelles/2024/12/PM-EuGH.pdf">EuGH C-295/23 Halmer Rechtsanwaltsgesellschaft, Urteil 19.12.2024</a> <a class="loc" href="sources/eugh_halmer.md">lokale Kopie</a></li>
+<li><a href="https://anwaltsblatt.anwaltverein.de/files/anwaltsblatt.de/anwaltsblatt-online/2022-411.pdf">Anwaltsblatt: RVG und KostBRAEG 2025</a></li>
+<li><a href="https://stbk-sh.de/aktuelles/9-steuerberatungsaenderungsgesetz-im-bundesgesetzblatt-veroeffentlicht">9. StBÄndG: Fremdbesitzverbot verschärft, in Kraft 3.7.2026</a> <a class="loc" href="sources/fremdbesitz_stberg_2026.md">lokale Kopie</a></li>
+<li><a href="https://www.heuking.de/">heuking.de: Heuking.de</a></li>
+<li><a href="https://wpk.de/neu/mittelbarer-fremdbesitz-an-wirtschaftspruefungsgesellschaften-abschlussprueferrichtlinie-und-wirtschaftsprueferordnung-weisen-den-weg">wpk.de: Mittelbarer fremdbesitz an wirtschaftspruefungsgesellschaften</a></li>
+<li><a href="https://mvzsnrw.de/ratgeber/mvz-traegerschaft-wer-steht-dahinter">mvzsnrw.de: Mvz traegerschaft wer steht dahinter</a></li>
+<li><a href="https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2020/I_ZR_113-20.pdf">BGH: I ZR 113 20</a></li>
+<li><a href="https://www.beck-aktuell.de/rechtsbranche/legal-tech-digitalisierung/chatgpt-individuelle-rechtsberatung-ki-jura-rechtsdienstleistung-2025-11-11">beck-aktuell.de: Chatgpt individuelle rechtsberatung KI jura</a></li>
+<li><a href="https://www.schwarzbuch.de/wissenswertes/fokus-foerderprogramme">Schwarzbuch 2026: Förderprogramme und Fördermittelvolumen</a> <a class="loc" href="sources/foerdertoepfe.md">lokale Kopie</a></li>
+<li><a href="https://unternehmensfoerdermittel.de/aktuell">unternehmensfoerdermittel.de: Aktuell</a></li>
+<li><a href="https://foerderdatenbank.de/FDB/Content/DE/Download/Anlage/Aktuelles/2026/schnittstellenbeschreibung-download-xml.pdf?__blob=publicationFile&amp;v=5">Foerderdatenbank: Schnittstellenbeschreibung download xml</a></li>
+<li><a href="https://www.familienunternehmen.de/.../freiburger_subventionsbericht_2026">familienunternehmen.de: Freiburger subventionsbericht</a></li>
+<li><a href="https://www.germany-facts.com/kennzahl/subventionen-aller-ebenen-bund-laender-gemeinden-erp-eu">Germany Facts: Subventionen aller Ebenen</a></li>
+<li><a href="https://www.finanznachrichten.de/nachrichten-2026-06/68672751-mittel-aus-klimafonds-wurden-2025-nicht-vollstaendig-abgerufen-003.htm">KTF 2025: nur 72 % der Mittel abgerufen</a> <a class="loc" href="sources/ktf_beg.md">lokale Kopie</a></li>
+<li><a href="https://www.bafa.de/DE/Energie/Energieberatung/Energieberatung_Wohngebaeude/energieberatung_wohngebaeude_node.html">bafa.de: Energieberatung wohngebaeude node</a></li>
+<li><a href="https://www.zfk.de/politik/deutschland/beg-foerderung-2025-waermepumpen-antraege-rekord">zfk.de: Beg foerderung 2025 waermepumpen antraege rekord</a></li>
+<li><a href="https://www.bescheinigung-forschungszulage.de/">Bescheinigung Forschungszulage: Zahlen</a></li>
+<li><a href="https://novaris-consulting.com/forschungszulage-report-2026">novaris-consulting.com: Forschungszulage report</a></li>
+<li><a href="https://foerdermittelheft.de/beratungskosten-und-verguetungsmodelle-bewerten">Honorare von Fördermittelberatern</a> <a class="loc" href="sources/foerdermittelberater.md">lokale Kopie</a></li>
+<li><a href="https://www.subventa.de/">subventa.de: Subventa.de</a></li>
+<li><a href="https://www.kba.de/DE/Statistik/Fahrzeuge/Fahrzeuguntersuchungen/_fahrzeuguntersuchungen_inhalt.html">KBA: Hauptuntersuchungen nach Überwachungsinstitutionen 2015, 2024</a> <a class="loc" href="sources/kba_hauptuntersuchung.md">lokale Kopie</a></li>
+<li><a href="https://www.technische-ueberwachung.de/fileadmin/user_upload/Content_local/2026_Anlagensicherheitsreport_Web.pdf">Anlagensicherheitsreport 2026 der ZÜS (März 2026), Aufzüge</a> <a class="loc" href="sources/pruefungen_technisch.md">lokale Kopie</a></li>
+<li><a href="https://www.ram-fm.de/dguv3-prufung">ram-fm.de: Dguv3 prufung</a></li>
+<li><a href="https://certiscan.de/tools/dguv-v3-kosten-rechner">certiscan.de: Dguv v3 kosten rechner</a></li>
+<li><a href="https://www.stadtwerke-karlsruhe.de/de/pk/dienstleistungen/legionellen-pruefung.php">Legionellenprüfung: rund 2 Millionen Mehrfamilienhäuser betroffen</a> <a class="loc" href="sources/legionellen_rauchmelder.md">lokale Kopie</a></li>
+<li><a href="https://www.feuerwehrmagazin.de/nachrichten/rauchmelder-nur-jeder-dritte-erfuellt-ausstattung-und-pruefung-145890">Feuerwehrmagazin: Rauchmelder-Studie</a></li>
+<li><a href="https://www.schornsteinfeger.de/.../06-2024-zahlen-und-fakten.pdf">schornsteinfeger.de: Zahlen und fakten</a></li></ul></div></details>
+<details><summary>FC Faktenchecks (68)</summary><div class="dbody"><ul class="sources"><li><a href="https://www.businesswire.com/news/home/20261012656385/en/">BusinessWire: Character.AI Chapter 11</a></li>
+<li><a href="https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html">CNBC: Character.AI Chapter 11 und Disney-Gebot</a></li>
+<li><a href="https://www.forbes.com/sites/maureenkerr/2026/10/19/disney-hired-bankrupt-characterai-engineers-not-its-characters">Forbes: Disney hired bankrupt characterai engineers not its characters</a></li>
+<li><a href="https://techcrunch.com/2026/09/30/reddit-is-killing-rss-feeds-ending-public-api-access-because-of-ai-bots">TechCrunch: Reddit schliesst die oeffentliche API</a></li>
+<li><a href="https://support.reddithelp.com/hc/en-us/articles/54353370049684-Changelog-October-8-2026">Reddit: Changelog Oktober 2026</a></li>
+<li><a href="https://www.reddit.com/r/redditdev/comments/1wubcvf/">reddit.com: 1wubcvf</a></li>
+<li><a href="https://bigideasdb.com/gummysearch-shutting-down">bigideasdb.com: Gummysearch shutting down</a></li>
+<li><a href="https://justiz.hamburg.de/gerichte/oberlandesgericht/gerichtspressestelle/ki-und-urheberrecht-hanseatisches-oberlandesgericht-weist-berufung-zurueck-1126528">OLG Hamburg: Urteil 5 U 104/24 (LAION)</a></li>
+<li><a href="https://www.bundesgerichtshof.de/SharedDocs/Termine/DE/Termine/IZR281-25.html">BGH: Termin I ZR 281/25</a></li>
+<li><a href="https://staemmler.legal/rechtsprechung/olg-hamburg-5-u-104-24">staemmler.legal: Olg hamburg 5 u 104 24</a></li>
+<li><a href="https://vossius.eu/ch/news/detail/urteil-des-olg-hamburg-zu-ki-trainingsdatensaetzen">Vossius: OLG Hamburg zu KI-Trainingsdaten</a></li>
+<li><a href="https://www.iconiq.com/growth/reports/state-of-ai-2026">ICONIQ: State of AI 2026</a></li>
+<li><a href="https://cloudzero.com/blog/ai-gross-margin">CloudZero: AI gross margin benchmarks</a></li>
+<li><a href="https://stockanalysis.com/stocks/ant/market-cap">Stockanalysis: Anthropic Marktkapitalisierung</a></li>
+<li><a href="https://www.cnbc.com/2026/08/17/anthropic-says-annualized-revenue-climbed-to-65-billion-in-july.html">CNBC: Anthropic says annualized revenue climbed to 65 billion in july</a></li>
+<li><a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html">CNBC: Openai revenue target wsj</a></li>
+<li><a href="https://leoniscap.com/research/the-2026-leonis-ai-100">Leonis Capital: The 2026 Leonis AI 100</a></li>
+<li><a href="https://dealroom.co/news/134107-cursor-tops-4b-annualized-revenue-june-2026">dealroom.co: Cursor tops 4b annualized revenue june</a></li>
+<li><a href="https://www.forbes.com/sites/richardnieva/2026/06/08/cursor-4-billion-annualized-revenue">Forbes: Cursor 4 billion annualized revenue</a></li>
+<li><a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">FBI IC3: Internet Crime Report 2025</a></li>
+<li><a href="https://www.theregister.com/2026/04/">theregister.com</a></li>
+<li><a href="https://fbi.gov/file-repository/2025_ic3report.pdf">fbi.gov: Ic3report</a></li>
+<li><a href="https://bka.de/SharedDocs/Pressemitteilungen/DE/Presse_2026/pm260512_BLB_Cybercrime.pdf">BKA: Bundeslagebild Cybercrime 2025</a></li>
+<li><a href="https://bitkom.org/Presse/Presseinformation/Russland-China-deutsche-Wirtschaft-Visier">Bitkom: Russland China deutsche Wirtschaft Visier</a></li>
+<li><a href="https://bitkom-research.de/studien/wirtschaftsschutz-2025">bitkom-research.de: Wirtschaftsschutz</a></li>
+<li><a href="https://ifm-bonn.org/fileadmin/data/redaktion/publikationen/daten_und_fakten/dokumente/Daten-und-Fakten-37_2025.pdf">IfM Bonn: Daten und Fakten 37, Unternehmensnachfolge</a></li>
+<li><a href="https://www.bundesjustizamt.de/">Bundesamt fuer Justiz: Bundesjustizamt.de</a></li>
+<li><a href="https://blog.otto-schmidt.de/zkm-report/2026/09/14/akzeptanz-der-verbraucherschlichtung-laesst-weiterhin-zu-wuenschen-uebrig">blog.otto-schmidt.de: Akzeptanz der verbraucherschlichtung laesst weiterhin zu</a></li>
+<li><a href="https://pressebox.de/pressemitteilung/provimedia-gmbh/Verbraucherschlichtung-146-446-Antrge-im-Jahr-2025-.../boxid/1312287">pressebox.de</a></li>
+<li><a href="https://www.reuters.com/business/german-ai-startup-parloa-triples-valuation-3-billion-latest-fundraise-2026-01-15">Reuters: German AI startup parloa triples valuation 3 billion latest fundraise</a></li>
+<li><a href="https://techcrunch.com/2026/01/15/parloa-triples-its-valuation-in-8-months-to-3b-with-350m-raise">TechCrunch: Parloa triples its valuation in 8 months to 3b with 350m raise</a></li>
+<li><a href="https://www.stlouisfed.org/on-the-economy/2026/jun/measuring-ai-adoption-firms-how-you-ask-matters">St. Louis Fed: Measuring AI adoption among firms</a></li>
+<li><a href="https://doi.org/10.20955/wp.2026.003">doi.org: Wp.2026.003</a></li>
+<li><a href="https://www.stlouisfed.org/on-the-economy/2026/mar/mind-gap-ai-adoption-europe-us">St. Louis Fed: Mind the gap, AI adoption in Europe and the US</a></li>
+<li><a href="https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_876672.html">KfW: Venture-Capital-Dashboard 2025</a> <a class="loc" href="sources/kfw_vc_2025.md">lokale Kopie</a></li>
+<li><a href="https://nvca.org/wp-content/uploads/2026/01/q4-2025-pitchbook-nvca-venture-monitor.pdf">PitchBook/NVCA Venture Monitor Q4 2025</a></li>
+<li><a href="https://www.datacenterdynamics.com/en/news/europe-spending-on-sovereign-cloud-infrastructure-to-triple-from-2025-2027-gartner">DCD: Souveraene Cloud in Europa</a></li>
+<li><a href="https://www.gartner.com/en/newsroom/press-releases/2026-02-09-gartner-says-worldwide-sovereign-cloud-iaas-spending-will-total-us-dollars-80-billion-in-2026">Gartner: Souveraene Cloud 2026</a></li>
+<li><a href="https://web.archive.org/web/20260129234052/https://epoch.ai/data-insights/llm-inference-price-trends">web.archive.org: Llm inference price trends</a></li>
+<li><a href="https://arxiv.org/html/2503.14499">arXiv: 2503.14499</a></li>
+<li><a href="https://emp.lbl.gov/publications/queued-2026-edition-characteristics">LBNL: Queued Up 2026</a></li>
+<li><a href="https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf">eta-publications.lbl.gov: Queued up 2026 edition</a></li>
+<li><a href="https://www.cnbc.com/2025/11/26/mit-study-finds-ai-can-already-replace-11point7percent-of-us-workforce.html">CNBC: Mit study finds AI can already replace 11point7percent of us workforce</a></li>
+<li><a href="https://www.anthropic.com/research/labor-market-impacts">Anthropic: Labor market impacts of AI</a></li>
+<li><a href="https://www.insm.de/aktuelles/news/minus-38-prozent-beschaeftigung-junger-menschen-in-ki-exponierten-berufen-gesunken">INSM: Beschaeftigung in KI-Berufen</a></li>
+<li><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/">blog.google: Cloud next 2026 sundar pichai</a></li>
+<li><a href="https://www.theverge.com/report/874308/anthropic-claude-code-opus-hype-moment">The Verge: Anthropic claude code opus hype moment</a></li>
+<li><a href="https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data">NHGRI: DNA-Sequencing-Kosten</a></li>
+<li><a href="https://www.recht.bund.de/bgbl/1/2026/197/VO.html">BGBl</a></li>
+<li><a href="https://www.gesetze-im-internet.de/stberg/__55a.html">§ 55a StBerG (Fremdbesitz)</a></li>
+<li><a href="https://www.noerr.com/de/insights/verscharfung-des-stberg-was-fur-betroffene-strukturen-jetzt-wichtig-ist">Noerr: Verschaerfung des StBerG</a></li>
+<li><a href="https://www.haufe.de/id/beitrag/neuntes-gesetz-zur-aenderung-von-vorschriften-im-steuerbe-4-verschaerfung-des-fremdbesitzverbots-HI17166577.html">Haufe: 9. StBAendG</a></li>
+<li><a href="https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-12/cp240202de.pdf">EuGH: Urteil C-295/23 (Halmer)</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT?uri=CELEX:62023CJ0295">EUR-Lex</a></li>
+<li><a href="https://ihk.de/potsdam/ihk-service-und-beratung/brancheninfos2/versicherung-finanzdienstleistung/wohnimmobilienverwalter-4086808">ihk.de: Wohnimmobilienverwalter</a></li>
+<li><a href="https://www.gesetze-im-internet.de/hwo/__7.html">§ 7 HwO (Betriebsleiter)</a></li>
+<li><a href="https://lfst.bayern.de/fileadmin/RESSOURCEN/LfSt/Recht_zur_Steuerberatung/Merkblatt_Buchfuehrungshilfe_September_2026.pdf">lfst.bayern.de: Merkblatt Buchfuehrungshilfe September</a></li>
+<li><a href="https://kapellmann.de/en/news/novelle-des-berliner-abkg-mehr-flexibilitaet-bei-der-gesellschaftsrechtlichen-gestaltung">Kapellmann: Novelle des ABKG Berlin</a></li>
+<li><a href="https://medizinrecht-blog.de/mvz/imvz-regulierung-wo-stehen-wir-im-herbst-2026">Medizinrecht-Blog: iMVZ-Regulierung</a></li>
+<li><a href="https://freie-berufe-niedersachsen.de/fbn-blickt-mit-sorge-auf-zunehmende-tendenz-zum-fremdbesitz-bei-freien-berufen">Freie Berufe Niedersachsen: Fremdbesitz</a></li>
+<li><a href="https://bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251113_NIS-2-Umsetzungsgesetz.html">BSI: NIS-2-Umsetzungsgesetz</a></li>
+<li><a href="https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261204_NIS2_resiliente-Cybernation.html">BSI: NIS2 resiliente Cybernation</a></li>
+<li><a href="https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-in-Zahlen/nis-2-in-zahlen_node.html">BSI: Nis 2 in zahlen node</a></li>
+<li><a href="https://dserver.bundestag.de/btd/21/015/2101501.pdf">BT-Drs. 21/1501 (NIS-2-Kosten)</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=de">VO (EU) 2026/1744 (Digital Omnibus KI)</a></li>
+<li><a href="https://www.bundesfinanzministerium.de/Monatsberichte/Ausgabe/2026/01/Inhalte/Kapitel-2-Analysen/2-1-abschluss-bundeshaushalt-ktf-svik-2025.html">BMF: Abschluss KTF/SVIK 2025</a></li>
+<li><a href="https://www.bundestag.de/resource/blob/1201078/WD-4-043-26.pdf">Wissenschaftliche Dienste: KTF-Abruf 2025 (WD 4-043/26)</a></li>
+<li><a href="https://eur-lex.europa.eu/eli/dir/2026/470/oj?locale=de">RL (EU) 2026/470 (CSRD-Omnibus)</a></li></ul></div></details>
+<p class="foot">Recherche: 6 Agenten (DeepSeek V4.1 Flash) mit ketch, 3 Faktenchecks, Strategie und Prüfung: Claude. Stand 13.12.2026. Werte in Rechnern und Thesen-Tabelle sind Einschätzungen oder vereinfachte eigene Modelle.</p>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var FONT = '-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif';
+  var INK = "#211f1b", MUTED = "#66625a", RULE = "#e6e2d8", GREY = "#8b8474";
+
+  var NF = {};
+  function nf(v, d) {
+    if (!isFinite(v)) { return "unendlich"; }
+    var digits = (d === undefined) ? 0 : d;
+    if (!NF[digits]) {
+      NF[digits] = new Intl.NumberFormat("de-DE", {
+        minimumFractionDigits: digits, maximumFractionDigits: digits
+      });
+    }
+    return NF[digits].format(v);
+  }
+  function eur(v) {
+    if (!isFinite(v)) { return "unendlich"; }
+    if (Math.abs(v) >= 1e12) { return nf(v / 1e12, 2) + " Bio. €"; }
+    if (Math.abs(v) >= 1e9) { return nf(v / 1e9, 2) + " Mrd. €"; }
+    if (Math.abs(v) >= 1e6) { return nf(v / 1e6, 2) + " Mio. €"; }
+    if (Math.abs(v) >= 1e3) { return nf(v / 1e3, 0) + " Tsd. €"; }
+    return nf(v, 0) + " €";
+  }
+  function pct(v, d) { return nf(v * 100, (d === undefined) ? 1 : d) + " %"; }
+
+  function fit(cv) {
+    var dpr = window.devicePixelRatio || 1;
+    var w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h) { return null; }
+    var W = Math.round(w * dpr), H = Math.round(h * dpr);
+    if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
+    var ctx = cv.getContext("2d");
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    return { ctx: ctx, w: w, h: h };
+  }
+
+  /* ------------------------------------------------- Prinzipien aufklappen */
+  var pbtns = Array.prototype.slice.call(document.querySelectorAll(".pcard > button[data-p]"));
+  pbtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var id = "pb" + btn.getAttribute("data-p");
+      var panel = document.getElementById(id);
+      var open = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (panel) { panel.hidden = !open; }
+      var sig = btn.querySelector(".sig");
+      if (sig) { sig.textContent = open ? "-" : "+"; }
+    });
+  });
+
+  /* ------------------------------------------------- Firmenwert-Rechner */
+  var fw = ["fwFlow", "fwShare", "fwMargin", "fwYears", "fwRate"].map(function (id) { return document.getElementById(id); });
+  if (fw[0]) {
+    var FM = 0.1; /* Startanteil in Prozent */
+    var fwOut = {
+      flow: document.getElementById("fwFlowOut"), share: document.getElementById("fwShareOut"),
+      margin: document.getElementById("fwMarginOut"), years: document.getElementById("fwYearsOut"),
+      rate: document.getElementById("fwRateOut")
+    };
+    var fwRevenue = document.getElementById("fwRevenue");
+    var fwProfit = document.getElementById("fwProfit");
+    var fwValue = document.getElementById("fwValue");
+    var fwSentence = document.getElementById("fwSentence");
+
+    function flowFromSlider(v) { return Math.pow(10, 7 + (v / 600) * 5); }
+    function annuity(r, n) { return (1 - Math.pow(1 + r, -n)) / r; }
+    function value(flow, share, margin, years, rate) {
+      return flow * share * margin * annuity(rate, years);
+    }
+    function readFW() {
+      var flow = flowFromSlider(parseFloat(fw[0].value));
+      var share = parseFloat(fw[1].value) / 100;
+      var margin = parseFloat(fw[2].value) / 100;
+      var years = parseFloat(fw[3].value);
+      var rate = parseFloat(fw[4].value) / 100;
+      return { flow: flow, share: share, margin: margin, years: years, rate: rate };
+    }
+    function updateFW() {
+      var s = readFW();
+      var rev = s.flow * s.share;
+      var prof = rev * s.margin;
+      var val = value(s.flow, s.share, s.margin, s.years, s.rate);
+      fwOut.flow.textContent = eur(s.flow);
+      fwOut.share.textContent = nf(s.share * 100, 1) + " %";
+      fwOut.margin.textContent = nf(s.margin * 100, 0) + " %";
+      fwOut.years.textContent = nf(s.years, 0) + " Jahre";
+      fwOut.rate.textContent = nf(s.rate * 100, 1) + " %";
+      fwRevenue.textContent = eur(rev);
+      fwProfit.textContent = eur(prof);
+      fwValue.textContent = eur(val);
+      var base = value(s.flow, s.share, s.margin, s.years, s.rate);
+      var tests = [
+        ["Geldfluss", value(s.flow * 1.1, s.share, s.margin, s.years, s.rate)],
+        ["Anteil", value(s.flow, s.share * 1.1, s.margin, s.years, s.rate)],
+        ["Marge", value(s.flow, s.share, s.margin * 1.1, s.years, s.rate)],
+        ["Dauer", value(s.flow, s.share, s.margin, s.years * 1.1, s.rate)],
+        ["Abzinsung", value(s.flow, s.share, s.margin, s.years, s.rate * 1.1)]
+      ];
+      var best = 0, names = [];
+      tests.forEach(function (t, i) {
+        var d = (t[1] - base) / base;
+        t.push(d);
+        if (d > tests[best][2] + 0.0005) {
+          best = i;
+          names = [t[0]];
+        } else if (Math.abs(d - tests[best][2]) <= 0.0005) {
+          if (names.indexOf(t[0]) < 0) { names.push(t[0]); }
+        }
+      });
+      var list = names.slice(0, 3).join(", ");
+      var msg;
+      if (names.length > 1) {
+        msg = "Am stärksten wirken " + list + ": zehn Prozent mehr heben den Wert um " +
+          pct(tests[best][2]) + ". Diese Regler wirken linear, also gleich stark.";
+      } else {
+        msg = "Am stärksten wirkt " + list + ": zehn Prozent mehr heben den Wert um " +
+          pct(tests[best][2]) + ".";
+      }
+      msg += " Die Dauer wirkt stärker in der Höhe als am Rand: 1 Jahr Schutz ergibt " +
+        nf(annuity(s.rate, 1), 2) + " Jahresgewinne, 30 Jahre " + nf(annuity(s.rate, 30), 2) + ".";
+      fwSentence.textContent = msg;
+    }
+    fw.forEach(function (el) { el.addEventListener("input", updateFW); });
+    updateFW();
+  }
+
+  /* ------------------------------------------------- Trefferrechner */
+  var hitP = document.getElementById("hitP"), hitN = document.getElementById("hitN");
+  if (hitP) {
+    var hitPOut = document.getElementById("hitPOut"), hitNOut = document.getElementById("hitNOut");
+    var hitAtLeast = document.getElementById("hitAtLeast"), hitExp = document.getElementById("hitExp");
+    var hitCanvas = document.getElementById("cHit");
+    function drawHit() {
+      var p = parseFloat(hitP.value) / 100;
+      var n = parseFloat(hitN.value);
+      hitPOut.textContent = nf(p * 100, 1) + " %";
+      hitNOut.textContent = nf(n, 0) + " pro Jahr";
+      hitAtLeast.textContent = pct(1 - Math.pow(1 - p, n), 1);
+      hitExp.textContent = (n * p < 1 ? nf(n * p, 2) : nf(n * p, 1)) + " Treffer";
+      if (!hitCanvas) { return; }
+      var c = fit(hitCanvas);
+      if (!c) { return; }
+      var ctx = c.ctx, w = c.w, h = c.h;
+      var L = 42, R = 16, T = 14, B = 30;
+      var pw = w - L - R, ph = h - T - B;
+      function X(v) { return L + (v - 1) / 299 * pw; }
+      function Y(v) { return T + (1 - v) * ph; }
+      ctx.font = "11px " + FONT;
+      ctx.strokeStyle = RULE;
+      ctx.lineWidth = 1;
+      [0, 0.25, 0.5, 0.75, 1].forEach(function (v) {
+        ctx.beginPath();
+        ctx.moveTo(L, Y(v) + 0.5);
+        ctx.lineTo(L + pw, Y(v) + 0.5);
+        ctx.stroke();
+        ctx.fillStyle = MUTED;
+        ctx.textAlign = "right";
+        ctx.fillText(nf(v * 100, 0) + " %", L - 6, Y(v) + 4);
+      });
+      ctx.strokeStyle = INK;
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      for (var i = 1; i <= 300; i++) {
+        var pr = 1 - Math.pow(1 - p, i);
+        if (i === 1) { ctx.moveTo(X(i), Y(pr)); } else { ctx.lineTo(X(i), Y(pr)); }
+      }
+      ctx.stroke();
+      ctx.fillStyle = MUTED;
+      ctx.textAlign = "center";
+      [1, 50, 100, 150, 200, 250, 300].forEach(function (v) {
+        ctx.fillText(nf(v, 0), X(v), h - 10);
+      });
+      /* Marker bei n */
+      var pn = 1 - Math.pow(1 - p, n);
+      ctx.fillStyle = INK;
+      ctx.beginPath();
+      ctx.arc(X(n), Y(pn), 3.6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = INK;
+      ctx.textAlign = (n > 240) ? "right" : "left";
+      var lx = (n > 240) ? X(n) - 8 : X(n) + 8;
+      ctx.fillText(pct(pn, 1) + " bei " + nf(n, 0), lx, Math.max(T + 10, Y(pn) - 8));
+    }
+    hitP.addEventListener("input", drawHit);
+    hitN.addEventListener("input", drawHit);
+    Array.prototype.slice.call(document.querySelectorAll("[data-hit]")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        hitN.value = b.getAttribute("data-hit");
+        drawHit();
+      });
+    });
+    drawHit();
+    window.addEventListener("resize", drawHit);
+  }
+
+  /* ------------------------------------------------- Preis- und Rechenleistungs-Kurve */
+  var pc = document.getElementById("cPrice");
+  if (pc) {
+    function drawPrice() {
+      var c = fit(pc);
+      if (!c) { return; }
+      var ctx = c.ctx, w = c.w, h = c.h;
+      var compact = w < 560;
+      var L = 62, R = compact ? 104 : 150, T = 16, B = 30;
+      var pw = w - L - R, ph = h - T - B;
+      var ymin = -6, ymax = 1;
+      function X(t) { return L + t / 5 * pw; }
+      function Y(v) { return T + (ymax - Math.log10(v)) / (ymax - ymin) * ph; }
+      ctx.font = "11px " + FONT;
+      /* Gitter: nur Dekaden, Haarlinien */
+      ctx.strokeStyle = RULE;
+      ctx.lineWidth = 1;
+      [-6, -4, -2, 0].forEach(function (e) {
+        var y = T + (ymax - e) / (ymax - ymin) * ph;
+        ctx.beginPath();
+        ctx.moveTo(L, y + 0.5);
+        ctx.lineTo(L + pw, y + 0.5);
+        ctx.stroke();
+        ctx.fillStyle = MUTED;
+        ctx.textAlign = "right";
+        var lab = (e === 0) ? "1" : nf(Math.pow(10, e), -e);
+        ctx.fillText(lab, L - 8, y + 4);
+      });
+      ctx.fillStyle = MUTED;
+      ctx.textAlign = "center";
+      for (var t = 0; t <= 5; t++) {
+        ctx.fillText(nf(t, 0), X(t), h - 14);
+      }
+      ctx.textAlign = "left";
+      ctx.fillText("Jahre ab heute", L, h - 2);
+      /* Linien */
+      var price = [], comp = [];
+      for (var i = 0; i <= 60; i++) {
+        var tt = i / 60 * 5;
+        price.push([tt, Math.pow(1 / 13, tt)]);
+        comp.push([tt, Math.pow(2, tt / 2.46)]);
+      }
+      function line(arr, color) {
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 1.7;
+        ctx.beginPath();
+        arr.forEach(function (pt, i) {
+          var x = X(pt[0]), y = Y(pt[1]);
+          if (i === 0) { ctx.moveTo(x, y); } else { ctx.lineTo(x, y); }
+        });
+        ctx.stroke();
+      }
+      line(comp, "#35586f");
+      line(price, INK);
+      /* direkte Beschriftung, im Bild gehalten */
+      if (compact) {
+        /* Beschriftung mit Papierhintergrund, damit sie über der Linie lesbar bleibt */
+        function tag(x, y, text, color) {
+          ctx.textAlign = "right";
+          var tw = ctx.measureText(text).width;
+          ctx.fillStyle = "#fcfbf8";
+          ctx.fillRect(x - tw - 3, y - 11, tw + 6, 15);
+          ctx.fillStyle = color;
+          ctx.fillText(text, x, y);
+        }
+        tag(L + pw - 2, T + 12, "Rechenleistung pro Dollar: " + nf(comp[60][1], 1) + "-mal", "#35586f");
+        tag(L + pw - 2, T + ph - 14, "Preis gleicher Fähigkeit: 1/" + nf(1 / price[60][1], 0), INK);
+      } else {
+        ctx.textAlign = "left";
+        ctx.fillStyle = "#35586f";
+        ctx.fillText("Rechenleistung pro Dollar", L + pw + 8, Y(comp[60][1]) - 4);
+        ctx.fillStyle = MUTED;
+        ctx.fillText(nf(comp[60][1], 1) + "-mal nach 5 Jahren", L + pw + 8, Y(comp[60][1]) + 9);
+        /* Preislabel über dem Linienende, damit es nicht am Rand klebt */
+        var ly = Math.max(T + 24, Y(price[60][1]) - 22);
+        ctx.fillStyle = INK;
+        ctx.fillText("Preis für gleiche Fähigkeit", L + pw + 8, ly);
+        ctx.fillStyle = MUTED;
+        ctx.fillText("1/" + nf(1 / price[60][1], 0) + " nach 5 Jahren", L + pw + 8, ly + 13);
+      }
+    }
+    drawPrice();
+    window.addEventListener("resize", drawPrice);
+  }
+
+  /* ------------------------------------------------- Gradienten-Rechner */
+  var gradBody = document.getElementById("gradTbody");
+  if (gradBody) {
+    var WKEYS = ["fluss", "luecke", "zwang", "schmerz", "angebot", "plattform", "kapital"];
+    var wEls = {}, wOuts = {};
+    WKEYS.forEach(function (k) {
+      wEls[k] = document.getElementById("w_" + k);
+      wOuts[k] = document.getElementById("w_" + k + "Out");
+    });
+    function weights() {
+      var o = {};
+      WKEYS.forEach(function (k) { o[k] = parseFloat(wEls[k].value); });
+      return o;
+    }
+    function rowScore(tr, w) {
+      var v = {};
+      WKEYS.forEach(function (k) {
+        var el = tr.querySelector('[data-f="' + k + '"]');
+        v[k] = Math.min(5, Math.max(1, parseFloat(el.value) || 1));
+      });
+      var good = Math.pow(v.fluss, w.fluss) * Math.pow(v.luecke, w.luecke) *
+        Math.pow(v.zwang, w.zwang) * Math.pow(v.schmerz, w.schmerz);
+      var bad = Math.pow(v.angebot, w.angebot) * Math.pow(v.plattform, w.plattform) *
+        Math.pow(v.kapital, w.kapital);
+      return good / bad;
+    }
+    function updateGrad() {
+      var w = weights();
+      WKEYS.forEach(function (k) {
+        var lab = { fluss: "Fluss", luecke: "Lücke", zwang: "Zwang", schmerz: "Schmerz",
+          angebot: "Angebotsdichte", plattform: "Plattformrisiko", kapital: "Kapitalbedarf" }[k];
+        wOuts[k].textContent = nf(w[k], 1);
+      });
+      var rows = Array.prototype.slice.call(gradBody.querySelectorAll("tr"));
+      rows.forEach(function (tr) {
+        tr.dataset.score = String(rowScore(tr, w));
+      });
+      rows.sort(function (a, b) { return parseFloat(b.dataset.score) - parseFloat(a.dataset.score); });
+      rows.forEach(function (tr, i) {
+        var rank = tr.querySelector(".rank");
+        if (rank) {
+          rank.textContent = (i + 1) + ".";
+          rank.setAttribute("data-s", nf(parseFloat(tr.dataset.score), 1));
+        }
+        var cell = tr.querySelector("td.score");
+        if (cell) { cell.textContent = nf(parseFloat(tr.dataset.score), 1); }
+        gradBody.appendChild(tr);
+      });
+    }
+    Array.prototype.slice.call(gradBody.querySelectorAll("tr")).forEach(function (tr) {
+      Array.prototype.slice.call(tr.querySelectorAll("input[data-f]")).forEach(function (inp) {
+        inp.addEventListener("input", updateGrad);
+        inp.addEventListener("change", function () {
+          inp.value = Math.min(5, Math.max(1, parseInt(inp.value, 10) || 1));
+          updateGrad();
+        });
+      });
+    });
+    WKEYS.forEach(function (k) { wEls[k].addEventListener("input", updateGrad); });
+    updateGrad();
+  }
+
+  /* ------------------------------------------------- Daten-Explorer */
+  var explBody = document.getElementById("explBody");
+  if (explBody) {
+    var rows = Array.prototype.slice.call(explBody.querySelectorAll("tr"));
+    var search = document.getElementById("explSearch");
+    var count = document.getElementById("explCount");
+    var state = { factor: "alle" };
+
+    function apply() {
+      var q = (search && search.value || "").toLowerCase().trim();
+      var shown = 0;
+      rows.forEach(function (tr) {
+        var okF = state.factor === "alle" || tr.getAttribute("data-f") === state.factor;
+        var okQ = !q || tr.textContent.toLowerCase().indexOf(q) >= 0;
+        var vis = okF && okQ;
+        tr.hidden = !vis;
+        if (vis) { shown++; }
+      });
+      if (count) {
+        count.textContent = nf(shown, 0) + " von " + nf(rows.length, 0) + " Quellen" +
+          (state.factor === "alle" ? "" : " im Faktor " + state.factor);
+      }
+    }
+    Array.prototype.slice.call(document.querySelectorAll("[data-factor]")).forEach(function (b) {
+      b.addEventListener("click", function () {
+        state.factor = b.getAttribute("data-factor");
+        Array.prototype.slice.call(document.querySelectorAll("[data-factor]")).forEach(function (x) {
+          x.setAttribute("aria-pressed", x === b ? "true" : "false");
+        });
+        apply();
+      });
+    });
+    if (search) { search.addEventListener("input", apply); }
+    apply();
+  }
+
+  /* ------------------------------------------------- Nachfolge-Rechner */
+  var nbMult = document.getElementById("nbMult");
+  if (nbMult) {
+    var ids = ["nbMult", "nbEbitda", "nbLift", "nbBuys", "nbExit", "nbYears"];
+    var el = {}, out = {};
+    ids.forEach(function (id) {
+      el[id] = document.getElementById(id);
+      out[id] = document.getElementById(id + "Out");
+    });
+    var nbTotal = document.getElementById("nbTotal"), nbValue = document.getElementById("nbValue");
+    var nbCapital = document.getElementById("nbCapital"), nbFactor = document.getElementById("nbFactor");
+    var nbPerFirm = document.getElementById("nbPerFirm");
+    function updateNB() {
+      var mult = parseFloat(el.nbMult.value);
+      var ebitda = parseFloat(el.nbEbitda.value);
+      var lift = parseFloat(el.nbLift.value) / 100;
+      var buys = parseFloat(el.nbBuys.value);
+      var exit = parseFloat(el.nbExit.value);
+      var years = parseFloat(el.nbYears.value);
+      var revenue = ebitda / 0.10;
+      var ebitdaNew = ebitda + revenue * lift;
+      var total = ebitdaNew * buys * years;
+      var capital = ebitda * mult * buys * years;
+      var val = total * exit;
+      out.nbMult.textContent = nf(mult, 1) + "-mal";
+      out.nbEbitda.textContent = eur(ebitda);
+      out.nbLift.textContent = "+" + nf(lift * 100, 0) + " Pp";
+      out.nbBuys.textContent = nf(buys, 0);
+      out.nbExit.textContent = nf(exit, 1) + "-mal";
+      out.nbYears.textContent = nf(years, 0) + " Jahre";
+      nbTotal.textContent = eur(total);
+      nbValue.textContent = eur(val);
+      nbCapital.textContent = eur(capital);
+      nbFactor.textContent = nf(val / capital, 1) + "-mal";
+      nbPerFirm.textContent = "Je gekauftem Betrieb steigt das EBITDA von " + eur(ebitda) +
+        " auf " + eur(ebitdaNew) + ", bei " + nf(buys * years, 0) + " Betriebskäufen in " + nf(years, 0) + " Jahren.";
+    }
+    ids.forEach(function (id) { el[id].addEventListener("input", updateNB); });
+    updateNB();
+  }
+})();
+</script>
+
+</body>
+</html>
