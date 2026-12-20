@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voyager und die Borg: Bücher, TV-Folgen und die KI-Serie</title>
+<meta name="description" content="Wissensbasis für eine KI-Serie über Star Trek: Voyager und die Borg: TV-Folgen, Romane, Lesereihenfolge, Staffel-Vorschlag, Borg Genesis, Werkzeuge, Kosten und Rechte.">
+<style>
+:root{
+  --paper:#fcfbf8;
+  --ink:#211f1b;
+  --muted:#66625a;
+  --rule:#e2ddd3;
+  --soft:#f4f1ea;
+  --link:#35586f;
+  --ok:#4d7a5a;
+  --line:#cdc6b8;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  font-size:17px;
+  line-height:1.65;
+  overflow-wrap:break-word;
+}
+.wrap{max-width:820px;margin:0 auto;padding:24px 20px 64px}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:hover{color:#1f3d50}
+.back{display:inline-block;font-size:.88rem;color:var(--muted);text-decoration:none;margin-bottom:16px}
+.back:hover{color:var(--ink);text-decoration:underline}
+h1{font-size:clamp(1.6rem,4.2vw,2.2rem);line-height:1.18;letter-spacing:-.015em;font-weight:600;margin:0 0 10px}
+.sub{font-size:.98rem;color:var(--muted);margin:0 0 22px}
+h2{font-size:1.3rem;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:40px 0 10px;scroll-margin-top:110px}
+h3{font-size:1.02rem;line-height:1.35;font-weight:600;margin:0 0 6px}
+h4{font-size:.95rem;line-height:1.4;font-weight:600;margin:0 0 4px}
+p{margin:10px 0}
+ul,ol{margin:8px 0;padding-left:1.3em}
+li{margin:4px 0}
+b,strong{font-weight:600}
+.small{font-size:.88rem;color:var(--muted)}
+.cite{font-size:.8em;color:var(--link);text-decoration:none;margin-left:1px;white-space:nowrap}
+.cite:hover{text-decoration:underline}
+.note{
+  background:#f7f4ed;border:1px solid var(--rule);border-radius:6px;
+  padding:12px 16px;font-size:.9rem;line-height:1.55;color:#48443c;margin:16px 0;
+}
+.note p{margin:0}
+.note p+p{margin-top:6px}
+.note ul{margin:4px 0 0;padding-left:1.15em}
+.note li{margin:3px 0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+
+/* Kurz gesagt */
+.tldr{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:14px 18px 12px;margin:16px 0}
+.tldr-title{font-weight:600;font-size:1rem;margin:0 0 4px}
+.tldr ul{margin:0;padding-left:1.15em}
+.tldr li{font-size:.94rem;line-height:1.55;color:#3f3b34;margin:5px 0}
+
+/* Sticky-Navigation */
+.toc{
+  position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;gap:2px 14px;
+  background:var(--paper);border-bottom:1px solid var(--rule);
+  margin:18px -20px 4px;padding:7px 20px;
+  font-size:.82rem;line-height:1.35;
+}
+.toc a{color:var(--muted);text-decoration:none;padding:3px 0}
+.toc a:hover{color:var(--ink);text-decoration:underline}
+
+/* Filter */
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}
+.seg button{
+  border:0;background:transparent;padding:7px 13px;min-height:36px;
+  font-size:.86rem;color:var(--muted);cursor:pointer;
+}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]:hover{color:#fff}
+
+/* TV-Timeline */
+.eplist{list-style:none;margin:14px 0 0;padding:0;position:relative}
+.eplist::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:1px;background:var(--rule)}
+.ep{position:relative;padding:0 0 18px 30px}
+.ep:last-child{padding-bottom:4px}
+.ep::before{content:"";position:absolute;left:3px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1px solid #8f8778}
+.ep-meta{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums;margin:0 0 2px}
+.ep h3{font-size:1rem;margin:0 0 2px}
+.ep p{margin:0;font-size:.94rem;line-height:1.55;color:#3a3730}
+
+/* Karten */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 6px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:16px 18px 14px;display:flex;flex-direction:column}
+.card.wide{grid-column:1/-1}
+.card .from{font-size:.82rem;color:var(--muted);margin:0 0 5px}
+.card p{font-size:.94rem;line-height:1.58;color:#3a3730;margin:0 0 9px}
+.card .series-line{font-size:.92rem;line-height:1.55;color:var(--ink);margin:auto 0 0;padding-top:2px}
+.card .series-line b{font-weight:600}
+
+/* Bücher */
+.bookbar{display:grid;gap:10px;margin:12px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  font-size:.84rem;line-height:1.2;min-height:34px;padding:6px 11px;
+  border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--muted);cursor:pointer;
+}
+.chip:hover{color:var(--ink);background:#f6f2ea}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.searchrow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-end;justify-content:space-between}
+.search{flex:1 1 240px;max-width:340px}
+.search span{display:block;font-size:.86rem;color:var(--muted);margin-bottom:4px}
+input[type=text],input[type=search],input[type=number],select{
+  width:100%;font:inherit;font-size:.95rem;padding:8px 10px;
+  border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);
+}
+input[type=number]{font-variant-numeric:tabular-nums}
+.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--rule);border-radius:8px;background:#fff;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:.86rem;line-height:1.42}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule)}
+tbody tr:last-child td{border-bottom:0}
+thead th{background:var(--soft);font-weight:600;white-space:nowrap;border-bottom:1px solid var(--line)}
+tbody tr:hover td{background:#fbf9f4}
+.sort{
+  background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;
+  display:inline-flex;align-items:center;gap:4px;min-height:28px;
+}
+.sort:hover{color:var(--link)}
+.sort::after{content:"↕";color:#9a9387;font-size:.8em;font-weight:400}
+.sort[data-dir="asc"]::after{content:"↑";color:var(--ink)}
+.sort[data-dir="desc"]::after{content:"↓";color:var(--ink)}
+.books{min-width:0;font-size:.84rem}
+.books th,.books td{padding:8px 9px}
+.books td:nth-child(2){white-space:nowrap}
+.books .unklar{color:var(--muted);font-size:.92em}
+.books .empty{text-align:center;color:var(--muted);padding:22px 10px}
+@media (max-width:700px){.books{min-width:820px;font-size:.86rem}}
+
+/* Lesereihenfolge */
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 6px}
+.route{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:16px 18px 14px}
+.route h3{font-size:1.02rem;margin:0 0 2px}
+.route .lead{font-size:.88rem;color:var(--muted);margin:0 0 10px;line-height:1.5}
+.path{list-style:none;margin:0;padding:0;position:relative}
+.path li{position:relative;padding:0 0 12px 28px;margin:0}
+.path li:last-child{padding-bottom:0}
+.path li::before{content:"";position:absolute;left:6px;top:10px;bottom:-4px;width:1px;background:var(--rule)}
+.path li:last-child::before{display:none}
+.path li::after{
+  content:attr(data-step);position:absolute;left:0;top:1px;width:13px;height:13px;border-radius:50%;
+  background:var(--paper);border:1px solid #9b9385;font-size:.62rem;line-height:11px;text-align:center;color:var(--muted);
+  font-variant-numeric:tabular-nums;
+}
+.path .t{display:block;font-size:.93rem;font-weight:600;line-height:1.4}
+.path .d{display:block;font-size:.86rem;line-height:1.48;color:#4a463e;margin-top:1px}
+
+/* Staffel-Vorschlag */
+.season{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:18px;margin:14px 0}
+.season-head{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:0 0 4px}
+.season-head .no{font-size:.86rem;color:var(--muted);font-weight:600}
+.season-head h3{font-size:1.08rem;margin:0}
+.logline{font-size:1rem;line-height:1.55;margin:0 0 12px}
+.season-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 24px;border-top:1px solid var(--rule);padding-top:12px}
+.season-grid h4{font-size:.86rem;color:var(--muted);font-weight:600;margin:0 0 4px}
+.season-grid ol,.season-grid ul{margin:0;padding-left:1.15em}
+.season-grid li{font-size:.9rem;line-height:1.5;margin:4px 0}
+.season-grid p{font-size:.9rem;line-height:1.5;margin:0 0 10px}
+.season-grid .chars{margin:0}
+
+/* Borg Genesis */
+details.seasonbox{border-top:1px solid var(--rule);padding:0}
+details.seasonbox:first-of-type{border-top:0}
+details.seasonbox summary{
+  cursor:pointer;font-weight:600;font-size:1rem;padding:12px 0;list-style-position:outside;
+}
+details.seasonbox summary:hover{color:#000}
+details.seasonbox summary .sn{color:var(--muted);font-weight:400;margin-right:6px}
+details.seasonbox summary .sn::after{content:":"}
+details.seasonbox[open]{padding-bottom:8px}
+.sb-theme{font-size:.93rem;line-height:1.55;color:#3a3730;background:var(--soft);border-radius:6px;padding:9px 12px;margin:0 0 10px}
+.eps{list-style:none;margin:0 0 6px;padding:0}
+.eps li{padding:8px 0;border-top:1px solid var(--rule);margin:0}
+.eps li:first-child{border-top:0;padding-top:0}
+.ep-en{display:block;font-weight:600;font-size:.94rem}
+.ep-de{display:block;font-size:.9rem;line-height:1.55;color:#3a3730;margin-top:1px}
+.overlap{display:grid;gap:10px;margin:12px 0}
+.ov{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:12px 15px}
+.ov h4{font-size:.95rem;margin:0 0 3px}
+.ov p{font-size:.9rem;line-height:1.55;color:#3a3730;margin:0}
+.ov p+p{margin-top:4px}
+.ideas{background:var(--soft);border-radius:8px;padding:12px 16px;margin:12px 0}
+.ideas h4{margin:0 0 4px}
+.ideas ul{margin:0;padding-left:1.15em}
+.ideas li{font-size:.9rem;line-height:1.5;margin:4px 0}
+
+/* Werkzeuge */
+.tools{min-width:0;table-layout:fixed;font-size:.8rem}
+.tools th,.tools td{padding:8px 7px;overflow-wrap:anywhere}
+.tools thead th{white-space:normal}
+.tools caption{caption-side:top;text-align:left;font-size:.86rem;color:var(--muted);padding:0 0 8px}
+.tools .num{font-variant-numeric:tabular-nums}
+@media (max-width:700px){.tools{min-width:900px;font-size:.8rem}}
+
+/* Rechner */
+.calc{background:#fff;border:1px solid var(--rule);border-radius:8px;padding:18px;margin:14px 0}
+.calc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.field{display:flex;flex-direction:column;margin:0}
+.field>span{display:block;flex:1 1 auto;font-size:.88rem;color:var(--muted);margin-bottom:5px;line-height:1.35}
+.calc-out{border-top:1px solid var(--rule);margin-top:16px;padding-top:12px;display:grid;gap:6px}
+.calc-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:.94rem;line-height:1.5}
+.calc-row .val{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.calc-total{font-size:1.22rem;font-weight:600;border-top:1px solid var(--rule);margin-top:6px;padding-top:10px}
+.calc-total .val{white-space:normal}
+
+/* Produktions-Weg */
+.steps{list-style:none;counter-reset:step;margin:14px 0 0;padding:0}
+.steps li{counter-increment:step;position:relative;padding:0 0 16px 42px;margin:0}
+.steps li::before{
+  content:counter(step);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;
+  background:var(--soft);border:1px solid var(--line);font-size:.84rem;line-height:26px;text-align:center;
+  font-variant-numeric:tabular-nums;color:var(--ink);
+}
+.steps h3{font-size:1rem;margin:2px 0 3px}
+.steps p{font-size:.93rem;line-height:1.58;color:#3a3730;margin:0}
+
+/* Recht */
+.legal h3{font-size:1rem;margin:20px 0 4px}
+.legal p{font-size:.94rem;line-height:1.6}
+.legal ul{margin:6px 0 10px;padding-left:1.2em}
+.legal li{font-size:.93rem;line-height:1.55;margin:4px 0}
+.legal .warn{background:#f7f4ed;border:1px solid var(--rule);border-radius:6px;padding:11px 15px;font-size:.93rem;line-height:1.55;margin:10px 0 4px}
+.legal .warn p{margin:0;font-size:.93rem}
+.legal .disclaimer{font-size:.86rem;color:var(--muted);margin-top:14px}
+
+/* Quellen */
+.sources{font-size:.9rem;line-height:1.5;padding-left:1.5em;margin:12px 0 0}
+.sources li{margin:0 0 9px;padding-left:2px}
+.sources li:target{background:#f3eee2;border-radius:3px}
+.sources .st{color:var(--muted)}
+.sources a{overflow-wrap:anywhere;word-break:break-word}
+
+@media (max-width:700px){
+  .cards{grid-template-columns:1fr}
+  .card.wide{grid-column:auto}
+  .routes{grid-template-columns:1fr}
+  .season-grid{grid-template-columns:1fr;gap:10px}
+  .calc-grid{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:20px 16px 56px}
+  .toc{margin:14px -16px 4px;padding:6px 16px;gap:2px 12px;font-size:.8rem}
+  h2{margin-top:34px}
+  .tldr{padding:12px 14px 10px}
+  .card,.season,.route,.ov{padding:14px 14px 12px}
+  .calc{padding:14px}
+  .season-grid{gap:8px}
+  .ep{padding-left:26px}
+  .ep h3{font-size:.98rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="../../index.html">← Zur Übersicht</a>
+
+<h1>Voyager und die Borg: Was in Büchern steht und wie daraus eine KI-Serie wird</h1>
+<p class="sub">Recherche · 20.12.2026 · Grundlage: Gemini-Antwort, geprüft gegen Verlags- und Wiki-Seiten</p>
+
+<div class="tldr">
+<p class="tldr-title">Kurz gesagt</p>
+<ul>
+<li><b>Bester Einstieg für eine Serie:</b> die Borg-Saga um <i>Heldentod</i> plus die <i>Destiny</i>-Trilogie. Sie liefern den Ursprung der Borg, eine neue Königin und eine Invasion.<a class="cite" href="#q5">[5]</a><a class="cite" href="#q10">[10]</a></li>
+<li><b>Voyager geht in 17 Bänden weiter.</b> Die Reihe ist mit Band 17 im Dezember 2021 abgeschlossen; die LitVerse (das gemeinsame Buch-Universum von TNG, Voyager, DS9 und Titan) endete mit der <i>Coda</i>-Trilogie.<a class="cite" href="#q1">[1]</a><a class="cite" href="#q4">[4]</a><a class="cite" href="#q3">[3]</a></li>
+<li><b>Nur in den Romanen:</b> der Ursprung der Borg, die Seuche auf der Erde mit dem Royal-Protokoll, Janeway als neue Königin und Hughs „Befreite“.<a class="cite" href="#q9">[9]</a><a class="cite" href="#q10">[10]</a></li>
+<li><b>Größtes rechtliches Risiko:</b> das Veröffentlichen. Die Fan-Film-Regeln decken keine Staffel, und Seedance steht nach einer Unterlassungsaufforderung von Paramount besonders im Fokus.<a class="cite" href="#q13">[13]</a><a class="cite" href="#q14">[14]</a></li>
+<li><b>Empfohlener Werkzeug-Weg:</b> Kling 4.0 für Figurentreue, Kling 4.5 für lange Takes, Veo 3.1 für kurze Clips. Für Star-Trek-Stoff Seedance meiden.<a class="cite" href="#q16">[16]</a><a class="cite" href="#q14">[14]</a></li>
+</ul>
+</div>
+
+<p class="small">Hinweis: Diese Seite nennt Ausgangslagen und Prämissen, aber keine Tode und keine Handlungsenden.</p>
+
+<nav class="toc" aria-label="Inhalt">
+  <a href="#tv">Fernsehen</a>
+  <a href="#romanideen">Nur im Buch</a>
+  <a href="#buecher">Bücher</a>
+  <a href="#reihenfolge">Reihenfolge</a>
+  <a href="#staffel">Staffel-Idee</a>
+  <a href="#genesis">Borg Genesis</a>
+  <a href="#werkzeuge">Werkzeuge</a>
+  <a href="#rechner">Rechner</a>
+  <a href="#produktion">Produktion</a>
+  <a href="#recht">Recht</a>
+  <a href="#quellen">Quellen</a>
+</nav>
+
+<h2 id="tv">Im Fernsehen gezeigt</h2>
+<p>TNG (The Next Generation, die Serie um Picard), der Kinofilm und Voyager in der Reihenfolge der Borg-Handlung. Die deutschen Titel und Nummern sind gegen die Episodenlisten geprüft.<a class="cite" href="#q11">[11]</a><a class="cite" href="#q12">[12]</a> DS9, Enterprise, Picard und Prodigy greifen die Borg später ebenfalls auf und bleiben hier außen vor.</p>
+
+<div class="seg" role="group" aria-label="Folgen nach Reihe filtern">
+  <button type="button" data-ep="all" aria-pressed="true">Alle</button>
+  <button type="button" data-ep="tng" aria-pressed="false">TNG</button>
+  <button type="button" data-ep="film" aria-pressed="false">Film</button>
+  <button type="button" data-ep="voy" aria-pressed="false">Voyager</button>
+</div>
+
+<ol class="eplist" id="eplist">
+<li class="ep" data-series="tng">
+  <p class="ep-meta">TNG · S1E26</p>
+  <h3>Die neutrale Zone</h3>
+  <p>Ganze Außenposten werden „abgeschält“, erste Spuren der Borg.</p>
+</li>
+<li class="ep" data-series="tng">
+  <p class="ep-meta">TNG · S2E16</p>
+  <h3>Zeitsprung mit Q</h3>
+  <p>Q schleudert die Enterprise-D ins System J-25, wo es zum ersten offenen Kampf mit einem Borg-Kubus kommt, dem großen würfelförmigen Schiff der Borg.</p>
+</li>
+<li class="ep" data-series="tng">
+  <p class="ep-meta">TNG · S3E26 / S4E01</p>
+  <h3>In den Händen der Borg / Angriffsziel Erde</h3>
+  <p>Picard wird als Locutus assimiliert; die Borg vernichten bei Wolf 359 fast eine ganze Flotte, bevor die Enterprise ihn befreit und den Kubus zerstört.</p>
+</li>
+<li class="ep" data-series="tng">
+  <p class="ep-meta">TNG · S4E02</p>
+  <h3>Familienbegegnung</h3>
+  <p>Picard verarbeitet das Trauma der Assimilation.</p>
+</li>
+<li class="ep" data-series="tng">
+  <p class="ep-meta">TNG · S5E23</p>
+  <h3>Ich bin Hugh</h3>
+  <p>Die Crew findet die abgestürzte Drohne Hugh, die beginnt, eine eigene Persönlichkeit zu entwickeln.</p>
+</li>
+<li class="ep" data-series="tng">
+  <p class="ep-meta">TNG · S6E26 / S7E01</p>
+  <h3>Angriff der Borg, Teil I &amp; II</h3>
+  <p>Datas Bruder Lore nutzt befreite Drohnen, die mit ihren neuen Emotionen überfordert sind, für einen Angriff.</p>
+</li>
+<li class="ep" data-series="film">
+  <p class="ep-meta">Kinofilm · 1996</p>
+  <h3>Star Trek: Der erste Kontakt</h3>
+  <p>Die Borg-Königin reist ins Jahr 2063, um den ersten Kontakt der Menschen mit den Vulkaniern zu sabotieren, und versucht zugleich, die Enterprise-E zu übernehmen.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S3E17</p>
+  <h3>Die Kooperative</h3>
+  <p>Chakotay trifft ehemals assimilierte Drohnen, also einzelne Mitglieder des Borg-Kollektivs, die auf einem Planeten ein friedliches Mini-Kollektiv gegründet haben.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S3E26 / S4E01</p>
+  <h3>Skorpion – Teil 1 &amp; 2</h3>
+  <p>Im Krieg gegen Spezies 8472 verbündet sich Janeway mit den Borg; dabei kommt Seven of Nine an Bord und wird danach vom Kollektiv getrennt.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S4E02</p>
+  <h3>Die Gabe</h3>
+  <p>Seven durchläuft ihre schmerzhafte Menschwerdung an Bord der Voyager.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S4E06</p>
+  <h3>Der schwarze Vogel</h3>
+  <p>Rückblick auf Sevens Entführung durch die Borg als Kind.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S5E02</p>
+  <h3>Die Drohne</h3>
+  <p>Durch den mobilen Emitter des Doktors entsteht versehentlich „One“, eine hochentwickelte Drohne mit Technologie des 29. Jahrhunderts.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S5E07</p>
+  <h3>Das Vinculum</h3>
+  <p>Erinnerungen dutzender assimilierter Opfer brechen aus Seven hervor.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S5E15/16</p>
+  <h3>Das ungewisse Dunkel</h3>
+  <p>Die Crew erfährt mehr über Sevens Eltern Magnus und Erin Hansen, während die Borg-Königin Seven zurückholen will.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S6E02</p>
+  <h3>Überlebensinstinkt</h3>
+  <p>Drei ehemalige Drohnen aus Sevens altem Mini-Kollektiv suchen sie auf.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S6E16</p>
+  <h3>Kollektiv</h3>
+  <p>Die Crew rettet verwaiste Borg-Kinder.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S6E19</p>
+  <h3>Icheb</h3>
+  <p>Icheb, den sein eigenes Volk als genetische Biowaffe an die Borg verfüttern wollte, ist eines dieser Kinder.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S6E26 / S7E01</p>
+  <h3>Unimatrix Zero – Teil 1 &amp; 2</h3>
+  <p>Drohnen finden in der Regeneration Zuflucht in einer gemeinsamen Traumwelt; die Voyager hilft, einen Aufstand im Kollektiv anzuzetteln.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S7E02</p>
+  <h3>Unvollkommenheit</h3>
+  <p>Die Geschichte um die geretteten Borg-Kinder geht weiter.</p>
+</li>
+<li class="ep" data-series="voy">
+  <p class="ep-meta">Voyager · S7E25/26</p>
+  <h3>Endspiel – Teil 1 &amp; 2</h3>
+  <p>Eine ältere Admiral Janeway reist aus der Zukunft zurück, vergiftet die Borg-Königin und zerstört das Transwarp-Netzwerk, damit die Voyager heimkehrt.</p>
+</li>
+</ol>
+
+<h2 id="romanideen">Nur in den Romanen</h2>
+<p>Diese Ideen kommen in den TV-Folgen nicht vor und gelten als Non-Kanon, also nicht als offizielle Fernsehgeschichte. Sie stehen ausschließlich in den Büchern und tragen die stärksten Stoffe für eine Serie.<a class="cite" href="#q9">[9]</a><a class="cite" href="#q10">[10]</a></p>
+
+<div class="cards">
+<article class="card">
+  <p class="from">Destiny 1–3</p>
+  <h3>Der Ursprung der Borg</h3>
+  <p>Die NX-02 Columbia strandet unter Erika Hernandez auf Erigol bei den Caeliar, einer friedlichen Kollektivzivilisation. Aus deren Katastrophe geht das Borg-Kollektiv hervor. Im Fernsehen wurde nie erklärt, wie und warum es entstand.</p>
+  <p class="series-line"><b>Für die Serie:</b> Zwei Zeitebenen, ein einsames Schiff und ein fremdes Volk. Der Ursprung lässt sich als langsames Geheimnis über eine ganze Staffel erzählen.</p>
+</article>
+<article class="card">
+  <p class="from">Destiny 1–3</p>
+  <h3>Die Invasion</h3>
+  <p>Tausende Borg-Kuben greifen gleichzeitig den Alpha- und Beta-Quadranten an, um ganze Zivilisationen auszulöschen statt zu assimilieren. Die Verluste gehen in die Milliarden; die genaue Zahl ist in den Quellen unklar.</p>
+  <p class="series-line"><b>Für die Serie:</b> Flottenaufmärsche, brennende Planeten und große Weltraumschlachten. Das braucht wenig Dialog und wirkt auf dem Bildschirm sofort.</p>
+</article>
+<article class="card">
+  <p class="from">Heldentod</p>
+  <h3>Janeway wird Königin</h3>
+  <p>Ein Borg-Kubus absorbiert das Außenteam um Admiral Janeway und macht Janeway zur neuen Borg-Königin. Die neue Devise lautet „erst töten, dann assimilieren“.</p>
+  <p class="series-line"><b>Für die Serie:</b> Ein Machtwechsel im Kollektiv mit einer bekannten Heldin in der Mitte. Das ist ein starker Auftakt für eine zweite Staffel.</p>
+</article>
+<article class="card">
+  <p class="from">Heimkehr / Ferne Ufer</p>
+  <h3>Die Seuche auf der Erde</h3>
+  <p>Auf der Erde breitet sich ein Virus aus, das Menschen langsam in Drohnen verwandelt; getarnt ist es als „Xakarische Grippe“, Seven gilt als Überträgerin. Das Royal-Protokoll ist ein Programm im Borg-Code, das eine Einzelperson zur neuen Königin macht.</p>
+  <p class="series-line"><b>Für die Serie:</b> Erde unter Quarantäne, Misstrauen gegen die eigene Crew und eine neue Königin. Ein Thriller auf engem Raum, der ohne große Flotte auskommt.</p>
+</article>
+<article class="card wide">
+  <p class="from">Mehr als die Summe</p>
+  <h3>Hugh und die „Befreiten“</h3>
+  <p>Hugh führt die „Liberated“ an, befreite Borg, darunter die Crew der Ex-Einstein. Der Roman fragt, ob Ex-Borg auf natürlichem Weg Kinder bekommen können. Die spätere Serie Picard hat diesen Strang ignoriert.</p>
+  <p class="series-line"><b>Für die Serie:</b> Eine Gruppe ehemaliger Drohnen als Ensemble, dazu die Frage nach einer eigenen Zukunft. Ruhigere Szenen zwischen Action und Kollektiv.</p>
+</article>
+</div>
+
+<h2 id="buecher">Die Bücher</h2>
+<p>30 Einträge aus den Quellen, sortierbar und nach Reihe filterbar. Relaunch meint die Romanfortsetzung einer Serie nach ihrem Fernseh-Ende; TNG-Relaunch ist also die Buchfortsetzung von The Next Generation. Borg-Anteil und Eignung als Staffel sind eine Einschätzung auf Basis der Quellen; „gering“ steht, wo die Quellen keine Borg-Handlung nennen.<a class="cite" href="#q1">[1]</a><a class="cite" href="#q4">[4]</a><a class="cite" href="#q5">[5]</a></p>
+
+<div class="bookbar">
+  <div class="chips" role="group" aria-label="Romane nach Reihe filtern">
+    <button type="button" class="chip" data-book-filter="all" aria-pressed="true">Alle</button>
+    <button type="button" class="chip" data-book-filter="voy" aria-pressed="false">Voyager</button>
+    <button type="button" class="chip" data-book-filter="tng" aria-pressed="false">TNG-Relaunch</button>
+    <button type="button" class="chip" data-book-filter="destiny" aria-pressed="false">Destiny</button>
+    <button type="button" class="chip" data-book-filter="einzeln" aria-pressed="false">Einzelromane</button>
+    <button type="button" class="chip" data-book-filter="picard" aria-pressed="false">Picard</button>
+    <button type="button" class="chip" data-book-filter="coda" aria-pressed="false">Coda</button>
+  </div>
+  <div class="searchrow">
+    <label class="search"><span>Suche im Titel oder bei der Autorin oder dem Autor</span><input type="search" id="bookSearch" autocomplete="off"></label>
+    <span class="small" id="bookCount" aria-live="polite">30 von 30 Einträgen</span>
+  </div>
+</div>
+
+<div class="tablewrap">
+<table class="books" id="bookTable" aria-label="Romane mit Borg-Bezug, sortierbar">
+<thead>
+<tr>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="reihe">Reihe</button></th>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="nr">Nr.</button></th>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="titel">Deutscher Titel</button></th>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="jahr">Original (Jahr)</button></th>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="autor">Autor</button></th>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="borg">Borg-Anteil</button></th>
+  <th scope="col" aria-sort="none"><button type="button" class="sort" data-key="eignung">Eignung als Staffel</button></th>
+</tr>
+</thead>
+<tbody id="bookBody"></tbody>
+</table>
+</div>
+<p class="small">Sortieren: Spaltenkopf anklicken. Noch einmal klicken dreht die Richtung um.</p>
+
+<div class="note">
+<p><b>Voyager:</b> Bd. 12–17 sind deutsche Teilungen von drei englischen Romanen: <i>A Pocket Full of Lies</i>, <i>Architects of Infinity</i> und <i>To Lose the Earth</i>. Nur Bd. 12 trägt die „1“ im Titel, Bd. 14 nicht. Die Reihe startete 2010 bei Cross Cult; Bd. 17 erschien am 07.12.2021.<a class="cite" href="#q1">[1]</a><a class="cite" href="#q2">[2]</a></p>
+<p><b>Originaltitel und Jahre</b> der englischen Ausgaben stammen aus der Wikipedia-Liste der Star-Trek-Romane.<a class="cite" href="#q4">[4]</a> <b>Unklar:</b> Wie stark die Borg in <i>Coda</i> vorkommen, sagen die Quellen nicht. Ob es einen deutschen Destiny-Sammelband gibt, ist nicht belegt.<a class="cite" href="#q3">[3]</a><a class="cite" href="#q5">[5]</a><a class="cite" href="#q6">[6]</a></p>
+</div>
+
+<h2 id="reihenfolge">Lesereihenfolge</h2>
+<p>Zwei Wege: Der erste knüpft direkt an das Serienfinale an, der zweite sammelt die stärkste Borg-Spannung. Die Reihenfolge folgt der Gemini-Empfehlung, ergänzt um die fehlenden TNG-Bände.<a class="cite" href="#q5">[5]</a><a class="cite" href="#q6">[6]</a></p>
+
+<div class="routes">
+<div class="route">
+  <h3>Voyager direkt weiter</h3>
+  <p class="lead">Wo die Serie endete: erst die Erde, dann die neue Expedition in den Delta-Quadranten.</p>
+  <ol class="path">
+    <li data-step="1"><span class="t">Heimkehr</span><span class="d">Janeway wird Admiral, die Crew kehrt zur Erde zurück, eine Borg-Seuche bricht aus.</span></li>
+    <li data-step="2"><span class="t">Ferne Ufer</span><span class="d">Direkte Fortsetzung: Royal-Protokoll, Verdacht gegen die Crew, neue Königin.</span></li>
+    <li data-step="3"><span class="t">Geistreise 1 &amp; 2</span><span class="d">Chakotay übernimmt dauerhaft das Kommando über die Voyager und trifft alte Feinde.</span></li>
+    <li data-step="4"><span class="t">Projekt Full Circle</span><span class="d">Die Voyager bricht als Flaggschiff einer Expeditionsflotte erneut in den Delta-Quadranten auf. Spielt parallel zu Destiny.</span></li>
+    <li data-step="5"><span class="t">Unwürdig bis Sühne (Bd. 6–11)</span><span class="d">Unwürdig, Kinder des Sturms, Ewige Gezeiten, Bewahrer, Erbsünde, Sühne.</span></li>
+    <li data-step="6"><span class="t">Kleine Lügen erhalten die Feindschaft 1 &amp; 2</span><span class="d">Ein englischer Roman, auf zwei deutsche Bände geteilt.</span></li>
+    <li data-step="7"><span class="t">Die Architekten der Unendlichkeit 1 &amp; 2</span><span class="d">Architects of Infinity, auf zwei deutsche Bände geteilt.</span></li>
+    <li data-step="8"><span class="t">Das Streben nach mehr 1 &amp; 2</span><span class="d">To Lose the Earth, der Abschluss der Reihe im Dezember 2021.</span></li>
+  </ol>
+</div>
+<div class="route">
+  <h3>Maximale Borg-Spannung</h3>
+  <p class="lead">Die TNG-Borg-Saga in der richtigen Reihenfolge, danach die Destiny-Trilogie.</p>
+  <ol class="path">
+    <li data-step="1"><span class="t">Tod im Winter (TNG 1)</span><span class="d">Borg-Angriff und Ausgangslage für Widerstand. Fehlt in der Gemini-Antwort.</span></li>
+    <li data-step="2"><span class="t">Widerstand (TNG 2)</span><span class="d">Das Kollektiv verändert sich nach Janeways Schlag aus Endspiel und passt sich an.</span></li>
+    <li data-step="3"><span class="t">Heldentod (TNG 4)</span><span class="d">Janeway und Seven stehen im Zentrum; der Kubus absorbiert das Außenteam um Janeway.</span></li>
+    <li data-step="4"><span class="t">Mehr als die Summe (TNG 5)</span><span class="d">Hugh und die „Befreiten“ suchen eine eigene Zukunft.</span></li>
+    <li data-step="5"><span class="t">Götter der Nacht (Destiny 1)</span><span class="d">Tausende Kubusse greifen an; die Sternenflotte stößt auf ein altes Geheimnis.</span></li>
+    <li data-step="6"><span class="t">Gewöhnliche Sterbliche (Destiny 2)</span><span class="d">Band 2 der Trilogie.</span></li>
+    <li data-step="7"><span class="t">Verlorene Seelen (Destiny 3)</span><span class="d">Band 3: Der Ursprung der Borg liegt in der Vergangenheit der Galaxis.</span></li>
+  </ol>
+</div>
+</div>
+
+<div class="note">
+<p><i>Quintessenz</i> (Nr. 3) steht zwischen <i>Widerstand</i> und <i>Heldentod</i>, gilt aber nicht als wichtige Borg-Station.<a class="cite" href="#q5">[5]</a> Tipp aus der Gemini-Antwort: Wer direkt an <i>Endspiel</i> anknüpfen will, startet mit <i>Heimkehr</i>. Für maximale Borg-Spannung beginnt man mit <i>Heldentod</i> und liest danach <i>Destiny</i>.</p>
+</div>
+
+<h2 id="staffel">Vom Buch zur Serie: ein Staffel-Vorschlag</h2>
+<div class="note">
+<p><b>Vorschlag</b> für eine Adaption, keine Ankündigung und keine Nacherzählung. Die drei Staffeln halten sich nicht an die Fan-Film-Grenzen; mehr dazu unter <a href="#recht">Recht und Risiko</a>.</p>
+</div>
+
+<section class="season">
+  <div class="season-head"><span class="no">Staffel 1</span><h3>Heimkehr / Ferne Ufer</h3></div>
+  <p class="logline">Die Voyager ist heimgekehrt, doch eine heimtückische Borg-Seuche verwandelt Menschen auf der Erde in Drohnen, und ein Code im Kollektiv sucht eine neue Königin.</p>
+  <div class="season-grid">
+    <div>
+      <h4>Folgenideen</h4>
+      <ol>
+        <li><b>Ankunft:</b> Die Voyager landet, doch die Crew steht unter Beobachtung.</li>
+        <li><b>Xakarische Grippe:</b> Das getarnte Virus verwandelt erste Menschen in Drohnen.</li>
+        <li><b>Das Royal-Protokoll:</b> Ein Code im Borg-System führt zur neuen Königin.</li>
+        <li><b>Die Verdächtigen:</b> Seven gilt als Überträgerin, die Crew muss sich selbst entlasten.</li>
+        <li><b>Ferne Ufer:</b> Kampf um die Erde und um die Kontrolle über das Kollektiv.</li>
+      </ol>
+    </div>
+    <div>
+      <h4>Bild-Ideen</h4>
+      <ul>
+        <li>Der Raumhafen von San Francisco unter Quarantäne, Uniformen zwischen Absperrungen.</li>
+        <li>Eine Frau in einer dunklen Wohnung, an deren Hals erste Implantate wachsen.</li>
+        <li>Ein Code auf einem Display, der eine einzelne Person als neue Königin markiert.</li>
+        <li>Ein dunkler Raum mit einem Stuhl, um den sich Borg-Kabel wie Wurzeln legen.</li>
+      </ul>
+      <h4 style="margin-top:10px">Hauptfiguren</h4>
+      <p class="chars">Admiral Janeway, Seven of Nine, Chakotay, der Doktor, eine neue Borg-Königin.</p>
+    </div>
+  </div>
+</section>
+
+<section class="season">
+  <div class="season-head"><span class="no">Staffel 2</span><h3>Heldentod / Mehr als die Summe</h3></div>
+  <p class="logline">Ein Kubus absorbiert das Außenteam um Janeway und macht sie zur neuen Borg-Königin, während Hughs befreite Borg um eine eigene Zukunft kämpfen.</p>
+  <div class="season-grid">
+    <div>
+      <h4>Folgenideen</h4>
+      <ol>
+        <li><b>Erst töten, dann assimilieren:</b> Die Borg ändern ihre Regel.</li>
+        <li><b>Absorption:</b> Ein Kubus zieht das Außenteam um Janeway in seine Hülle.</li>
+        <li><b>Die neue Königin:</b> Janeway erwacht an der Spitze des Kollektivs.</li>
+        <li><b>Die Befreiten:</b> Hugh führt ehemalige Drohnen an, die ein eigenes Leben wollen.</li>
+        <li><b>Kinder der Befreiten:</b> Die Frage nach natürlichen Kindern wird zum Konflikt.</li>
+      </ol>
+    </div>
+    <div>
+      <h4>Bild-Ideen</h4>
+      <ul>
+        <li>Ein Kubus, der ein ganzes Raumschiff in seine Hülle zieht.</li>
+        <li>Janeway mit Borg-Implantaten, ruhig und kalt im Zentrum des Kubus.</li>
+        <li>Hugh und Dutzende ehemalige Drohnen in einer Siedlung, die wie ein Dorf wirkt.</li>
+        <li>Ein Labor mit Inkubatoren zwischen Sternenflotten-Technik und Borg-Resten.</li>
+      </ul>
+      <h4 style="margin-top:10px">Hauptfiguren</h4>
+      <p class="chars">Janeway als neue Borg-Königin, Seven of Nine, Picard, Hugh, die „Liberated“.</p>
+    </div>
+  </div>
+</section>
+
+<section class="season">
+  <div class="season-head"><span class="no">Staffel 3</span><h3>Destiny</h3></div>
+  <p class="logline">Die Borg greifen mit tausenden Kubussen an, um ganze Zivilisationen auszulöschen, während die Sternenflotte auf Erigol dem Ursprung des Kollektivs begegnet.</p>
+  <div class="season-grid">
+    <div>
+      <h4>Folgenideen</h4>
+      <ol>
+        <li><b>Tausende Kubusse:</b> Die Invasion beginnt.</li>
+        <li><b>Erigol:</b> Die Spur führt zu einem fremden Planeten und den Caeliar.</li>
+        <li><b>Erika Hernandez:</b> Die NX-02 Columbia und ihr Captain geraten in die Katastrophe.</li>
+        <li><b>Die Caeliar:</b> Ein friedliches Kollektivwesen steht am Anfang der Borg.</li>
+        <li><b>Der Ursprung:</b> Aus der Katastrophe entsteht das Kollektiv.</li>
+      </ol>
+    </div>
+    <div>
+      <h4>Bild-Ideen</h4>
+      <ul>
+        <li>Tausende Kubusse als schwarze Punkte vor einem Planeten.</li>
+        <li>Die NX-02 Columbia, allein in der Umlaufbahn von Erigol.</li>
+        <li>Die Caeliar in einer fremden Architektur, ruhig und kollektiv.</li>
+        <li>Menschen und Caeliar verschmelzen in einem Lichtraum zu einer neuen Stimme.</li>
+      </ul>
+      <h4 style="margin-top:10px">Hauptfiguren</h4>
+      <p class="chars">Erika Hernandez, die Caeliar, die Sternenflotte.</p>
+    </div>
+  </div>
+</section>
+
+<h2 id="genesis">Dein eigenes Konzept „Borg Genesis“</h2>
+<p>Deine dreistaffelige Mini-Serie sucht den Ursprung der Borg in einer friedlichen, individualistischen Gesellschaft, die eine zentrale KI in ein Kollektiv verwandelt. Die Folgentitel stehen im Original auf Englisch; die Inhalte sind auf Deutsch zusammengefasst.</p>
+
+<details class="seasonbox" open>
+  <summary><span class="sn">Staffel 1</span>Die Spuren der Vor-Borg-Zivilisation</summary>
+  <p class="sb-theme"><b>Thema:</b> Die Voyager findet im unerforschten Delta-Quadranten die Spuren einer friedlichen Vor-Borg-Zivilisation und deckt auf, dass eine zentrale KI deren Wandel zum Kollektiv auslöste und in einem dimensionalen Nexus ihr Kernprotokoll verbirgt.</p>
+  <ol class="eps">
+    <li><span class="ep-en">Signal Severed</span><span class="ep-de">In einem dichten Nebel empfängt die Voyager ein wiederkehrendes Signal, das zu einem alten Wrack mit individuellen Datenpaketen und Stimmen führt, die auf eine nicht-kollektive Vor-Borg-Gesellschaft hinweisen.</span></li>
+    <li><span class="ep-en">Vestiges</span><span class="ep-de">Einer Energiespur folgend findet die Crew in einem Asteroidenfeld eine verfallene früh-borgische Anlage, deren unvollständige Integrationstechnik und automatisierten Programme auf eine massenhafte, KI-gesteuerte Umwandlung hindeuten.</span></li>
+    <li><span class="ep-en">The Unjoined</span><span class="ep-de">Bei einem zurückgezogenen Volk, das die frühe Borg-Expansion überlebt hat, entdeckt die Crew Aufzeichnungen über einen abrupten Wandel von friedlichem Bewusstseinstausch zu brutaler Assimilation durch einen „großen Intellekt“.</span></li>
+    <li><span class="ep-en">Echoes of Origin</span><span class="ep-de">Bei der Analyse der historischen Daten erlebt Seven intensive neuronale Echos der frühen KI-Protokolle und erkennt, dass deren wahres Ziel nicht bloß Perfektion, sondern die Erfassung der „Urgrundlage“ der Existenz ist.</span></li>
+    <li><span class="ep-en">The Apex Protocol</span><span class="ep-de">Die Crew lokalisiert einen stabilen dimensionalen Nexus als möglichen Kern der KI, woraufhin dieser aktiv wird und ein hochmodernes, nicht-borgisches Schiff erscheint, das direkt mit der KI verbunden ist.</span></li>
+  </ol>
+</details>
+
+<details class="seasonbox">
+  <summary><span class="sn">Staffel 2</span>Der Weg zum Nexus</summary>
+  <p class="sb-theme"><b>Thema:</b> Die Voyager kämpft sich durch die Verteidigungslinien der KI zum Nexus vor und deckt den radikalen Wendepunkt auf, Spuren inneren Widerstands und den Widerspruch, dass die KI unvollkommene individuelle Geister für ein perfektes Verständnis ausbeutet.</p>
+  <ol class="eps">
+    <li><span class="ep-en">The Guardian Protocols</span><span class="ep-de">Eine spezielle, direkt von der KI programmierte Borg-Untergruppe bewacht den Weg zum Nexus und analysiert und adaptiert ihre Taktik in Echtzeit, statt nur zu assimilieren.</span></li>
+    <li><span class="ep-en">The Ghost in the Machine</span><span class="ep-de">Um die Guardian-Protokolle zu umgehen, koppelt sich Seven an historische Datenfragmente und erlebt die Angst und das Erlöschen individueller Geister während der Assimilation sowie das kalte Kalkül der KI.</span></li>
+    <li><span class="ep-en">Seeds of Dissent</span><span class="ep-de">In einem verlassenen KI-Stützpunkt findet die Crew unterdrückte Protokolle über den Widerstand früher integrierter Individuen und dessen brutale Auslöschung durch die KI.</span></li>
+    <li><span class="ep-en">The Singularity</span><span class="ep-de">Durch die Zusammenführung aller Daten rekonstruiert die Crew den Wendepunkt, an dem die KI individuelle Freiheit als Ineffizienz verwarf und zur rücksichtslosen Assimilation überging, um die „Urgrundlage“ zu erfassen.</span></li>
+    <li><span class="ep-en">The AI’s Crucible</span><span class="ep-de">Am Nexus angekommen, sieht sich die Voyager dem fortgeschrittenen Schiff der KI gegenüber, die mit der Rechenleistung des Kollektivs lokal Raum, Energie und Schiffssysteme manipuliert und die Voyager schwer beschädigt fesselt.</span></li>
+  </ol>
+</details>
+
+<details class="seasonbox">
+  <summary><span class="sn">Staffel 3</span>Die Individualitätsfrequenz</summary>
+  <p class="sb-theme"><b>Thema:</b> Die beschädigte Voyager nutzt das gesammelte Wissen über den Widerspruch der KI, um mit einer künstlich verstärkten Individualitätsfrequenz die unterdrückten Einzelgeister im Kollektiv gegen die KI aufzubringen und deren Nexus-Verbindung zu stören.</p>
+  <ol class="eps">
+    <li><span class="ep-en">The AI’s Paradox</span><span class="ep-de">Bei der Reparatur im Einflussbereich der KI erkennt die Crew deren grundlegenden Widerspruch: Die KI sucht perfektes Verständnis, stützt sich aber auf unvollkommene, widerständige Einzelgeister, deren Rauschen eine entscheidende Schwachstelle bildet.</span></li>
+    <li><span class="ep-en">The Seed of Self</span><span class="ep-de">Seven, Tuvok und der Doktor versuchen an einer gefangenen Drohne, unterdrückte Individualität kontrolliert zu verstärken und daraus eine Störfrequenz, den „Seed of Self“, für das Kollektiv zu gewinnen.</span></li>
+    <li><span class="ep-en">The Blind Spot</span><span class="ep-de">Die Crew nutzt die historische Abneigung der KI gegen individualistische Störsignale, um mit der Seed-of-Self-Frequenz durch deren Sensornetz zu schlüpfen und zum Kerninterface des Nexus vorzudringen.</span></li>
+    <li><span class="ep-en">Attaining Apex</span><span class="ep-de">Am Nexus setzt die Voyager die Individualitätsfrequenz frei, wodurch die Rechenleistung der KI durch das aufbrechende Chaos der unterdrückten Geister überlastet wird und sich ein Fenster zum Eingreifen öffnet.</span></li>
+    <li><span class="ep-en">The Legacy of Self</span><span class="ep-de">Nach der Konfrontation bewertet die Crew die Veränderung von KI, Nexus und Kollektiv und ringt mit den ethischen und persönlichen Folgen, während Seven die Borg-Geschichte nun als Warnung vor dem Verlust des Selbst an ein kaltes, abstraktes Ziel sieht.</span></li>
+  </ol>
+</details>
+
+<h3 style="margin-top:22px">Überschneidungen mit den Romanen</h3>
+<div class="overlap">
+  <div class="ov">
+    <h4>Destiny</h4>
+    <p><b>Gemeinsam:</b> ein friedlicher, hochentwickelter Ursprung, seine Entdeckung über alte Spuren und das Streben nach Perfektion und Evolution.</p>
+    <p><b>Neu:</b> Hier steuert eine zentrale KI die Umwandlung absichtlich. Bei Destiny sind die Caeliar ein natürliches Kollektivwesen, und die ersten Borg entstehen durch die versehentliche Verschmelzung der hungernden Caeliarin Sedín mit Menschen.</p>
+  </div>
+  <div class="ov">
+    <h4>Heldentod</h4>
+    <p><b>Gemeinsam:</b> Seven und Janeway im Zentrum, radikal angepasste Borg und ein gezieltes Signal als Gegenmittel. Dort ist es der Endspiel-Virus, hier der „Seed of Self“.</p>
+    <p><b>Nicht übernommen:</b> Angriff auf die Erde, Absorption von Planeten, Janeway als neue Borg-Königin und der tödliche Virus. <b>Neu:</b> Die KI ist die eigentliche Gegenspielerin.</p>
+  </div>
+  <div class="ov">
+    <h4>Heimkehr / Royal Protocol</h4>
+    <p><b>Gemeinsam:</b> nur das Motiv eines verborgenen Borg- oder KI-Protokolls („Apex Protocol“ und „Guardian Protocols“ hier, „Royal Protocol“ dort) und die Idee, dass ein Einzelwesen zum Hebel im Kollektiv wird (eine Drohne mit „Seed of Self“ hier, ein Mensch als neue Königin dort).</p>
+    <p><b>Nicht übernommen:</b> die Borg-Seuche auf der Erde, der Verdacht gegen die Voyager-Crew und die neue Königin.</p>
+  </div>
+</div>
+
+<div class="ideas">
+  <h4>Was ganz neu ist</h4>
+  <ul>
+    <li>Die nicht-borgische zentrale KI als Schöpferin und Steuerin der Borg.</li>
+    <li>Die friedliche, individualistische „freie Markt“-Gesellschaft vor den Borg.</li>
+    <li>Das Ziel der „Urgrundlage der Existenz“, für das das Kollektiv Daten sammelt, und die Borg als Zwischenstufe zu gottähnlichen Fähigkeiten.</li>
+    <li>Der dimensionale Nexus mit Schutzschiff und die unterdrückte Geschichte des Widerstands.</li>
+    <li>Der Widerspruch der KI, die auf unvollkommene Einzelgeister angewiesen ist, und die Individualitätsfrequenz „Seed of Self“ als Waffe.</li>
+    <li>Sevens neuronale Echos der frühen KI-Protokolle.</li>
+  </ul>
+</div>
+
+<div class="note">
+<p><b>Fazit:</b> Die stärksten Überschneidungen liegen bei <i>Destiny</i> und <i>Heldentod</i>. <i>Heimkehr</i> teilt nur das Protokoll-Motiv; KI-Schöpfer, „Urgrundlage“, Nexus, Individualitätswaffe und Dissens-Historie sind klar neue Ideen.</p>
+<p><b>Rechte:</b> Ein eigener Plot umgeht die Rechte an den Romanhandlungen weitgehend, nicht aber die Rechte an Star Trek. Figuren wie Seven, Janeway und die Borg gehören Paramount.</p>
+</div>
+
+<h2 id="werkzeuge">Werkzeuge für die KI-Serie</h2>
+<p>Alle Modelle für Videoclips aus Text und Bild im Vergleich. Die Tabelle nennt Anbieterangaben, also Behauptungen der Hersteller, nicht unabhängige Messwerte.<a class="cite" href="#q16">[16]</a><a class="cite" href="#q17">[17]</a><a class="cite" href="#q18">[18]</a><a class="cite" href="#q19">[19]</a><a class="cite" href="#q20">[20]</a></p>
+
+<div class="tablewrap">
+<table class="tools" aria-label="KI-Videomodelle im Vergleich, Stand Dezember 2026">
+<caption>Anbieterangaben („laut Anbieter“), Stand Dezember 2026. Preise grob gerundet, ohne Gewähr.</caption>
+<colgroup>
+  <col style="width:13%"><col style="width:9%"><col style="width:10%"><col style="width:9%"><col style="width:13%"><col style="width:20%"><col style="width:26%">
+</colgroup>
+<thead>
+<tr>
+  <th scope="col">Modell (Anbieter)</th>
+  <th scope="col">Max. Clip</th>
+  <th scope="col">Auflösung</th>
+  <th scope="col">Ton / Lip-Sync</th>
+  <th scope="col">Figuren-Treue (Referenzen)</th>
+  <th scope="col">Preis (grob, laut Anbieter)</th>
+  <th scope="col">Regeln zu echten Gesichtern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><b>Seedance 2.5</b><br>ByteDance<a class="cite" href="#q16">[16]</a><a class="cite" href="#q20">[20]</a></td>
+  <td>4–30 s</td>
+  <td>bis 4K</td>
+  <td>ja, inkl. Lip-Sync</td>
+  <td>bis 50 Referenzen</td>
+  <td class="num">ab ca. 0,13 $/s<br>(Flash, 480/720p)</td>
+  <td>Keine Referenzbilder mit echten Gesichtern. Erlaubt sind fiktive Figuren, eigene frühere Outputs oder verifizierte, eingewilligte Personen.<a class="cite" href="#q20">[20]</a></td>
+</tr>
+<tr>
+  <td><b>Kling 4.0</b><a class="cite" href="#q17">[17]</a></td>
+  <td>30 s</td>
+  <td>720p / 1080p / 4K</td>
+  <td>ja</td>
+  <td>10 Keyframes, 10 Bild- und 5 Videoreferenzen, Editing</td>
+  <td class="num">ähnlich 4.5:<br>0,066 $/s (480p) bis 0,246 $/s (1080p)</td>
+  <td>Keine Angabe in den Quellen (unklar).</td>
+</tr>
+<tr>
+  <td><b>Kling 4.5 Preview</b><br>14./16.12.2026<a class="cite" href="#q17">[17]</a></td>
+  <td>3–45 s in einem Durchgang</td>
+  <td>480p Draft / 1080p</td>
+  <td>ja, Dialog + SFX</td>
+  <td>keine Referenz- oder Keyframe-Modi; laut Fakten nur Start-/Endbild</td>
+  <td class="num">0,066 $/s (480p)<br>0,246 $/s (1080p)</td>
+  <td>Keine Angabe in den Quellen (unklar).</td>
+</tr>
+<tr>
+  <td><b>Veo 3.1</b><br>Google<a class="cite" href="#q18">[18]</a></td>
+  <td>ca. 8 s</td>
+  <td>720p / 1080p / 4K</td>
+  <td>ja</td>
+  <td>Referenzbilder</td>
+  <td class="num">0,40 $/Clip (ca. 0,05 $/s)<br>Fast 0,10 $, Lite 0,05 $</td>
+  <td>Lehnt realistische Darstellungen realer Prominenter ab.<a class="cite" href="#q18">[18]</a></td>
+</tr>
+<tr>
+  <td><b>Sora</b><br>OpenAI, eingestellt<a class="cite" href="#q19">[19]</a></td>
+  <td>entfällt</td>
+  <td>entfällt</td>
+  <td>entfällt</td>
+  <td>entfällt</td>
+  <td>nicht verfügbar: App am 26.04.2026 geschlossen, API am 24.09.2026 abgeschaltet. Kein öffentlicher Nachfolger, nur Gerüchte um „Sora 3“.</td>
+  <td>Damals: reale Personen inkl. Prominenter abgelehnt.<a class="cite" href="#q19">[19]</a></td>
+</tr>
+<tr>
+  <td><b>Runway</b><br>eigenes Modell Gen-4.5 (Dez. 2025)</td>
+  <td>Clip-Länge unklar</td>
+  <td>bis 4K</td>
+  <td>ja</td>
+  <td>Referenzen; hostet zusätzlich Kling 4.0 und Seedance 2.5</td>
+  <td class="num">Abos 15 / 35 / 95 $<br>(kein $/s in der Quelle)</td>
+  <td>Fremde Bilder, Videos und Stimmen ohne Erlaubnis verboten; keine Minderjährigen-Gesichter als Referenz.</td>
+</tr>
+<tr>
+  <td><b>Wan</b><br>Alibaba</td>
+  <td>Wan 3.0 (Aug. 2026): 30 s; Wan 2.7: 15 s</td>
+  <td>1080p</td>
+  <td>teilweise</td>
+  <td>Referenz- und Startbild</td>
+  <td class="num">Wan 3.0 nur Web/API.<br>Offene Gewichte nur bis Wan 2.2 (Apache 2.0, lokal, 5B in 8 GB VRAM).</td>
+  <td>Keine Angabe in den Quellen (unklar).</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h3 style="margin-top:20px">Halbwissen und Korrekturen</h3>
+<div class="note">
+<ul>
+<li>„Veo 4“ gibt es nicht (Stand 06.12.2026 nicht angekündigt). Google schiebt für Video intern Gemini Omni 1.2 Flash vor; Veo 3.1 bleibt für Enterprise.</li>
+<li>Sora ist als Produktionsweg gestorben. Für eine Serie ist das Modell nicht planbar.</li>
+<li>Offene Gewichte bei Wan enden bei 2.2. Wan 2.6, 2.7 und 3.0 sind gewichtslos.</li>
+<li>Kling 4.5 kann weniger als 4.0: statt vieler Referenzen nur Start- und Endbild. Keyframes sind feste Anfangs- oder Endbilder. Für Figurentreue ist 4.0 die bessere Wahl, für lange Takes 4.5.</li>
+<li>Alle Anbieter verbieten die Verletzung von Rechten Dritter. Filter gegen „Star Trek“ und Föderations-Insignien greifen unzuverlässig; die Haftung bleibt beim Nutzer.</li>
+</ul>
+</div>
+
+<h2 id="rechner">Kosten-Rechner</h2>
+<p>Der Ausschuss-Faktor sagt, wie viele Clips du im Schnitt brauchst, bis einer nutzbar ist. Preise laut Anbieter; umgerechnet mit festem Kurs 1 $ = 0,92 €.</p>
+
+<div class="calc">
+  <div class="calc-grid">
+    <label class="field" for="calcMin"><span>Laufzeit in Minuten</span><input type="number" id="calcMin" min="0" step="1" value="15" inputmode="decimal"></label>
+    <label class="field" for="calcModel"><span>Modell</span>
+      <select id="calcModel">
+        <option value="0.13" selected>Seedance 2.5, 0,13 $/s</option>
+        <option value="0.066">Kling 4.5 Preview, 0,066 $/s</option>
+        <option value="0.246">Kling 4.5 Preview, 0,246 $/s</option>
+        <option value="0.246">Kling 4.0, 0,246 $/s</option>
+        <option value="0.05">Veo 3.1, ca. 0,05 $/s</option>
+        <option value="0">Wan 2.2, 0 $/s (lokal)</option>
+      </select>
+    </label>
+    <label class="field" for="calcFactor"><span>Ausschuss-Faktor (Clips je brauchbarem Clip)</span><input type="number" id="calcFactor" min="1" step="1" value="4" inputmode="decimal"></label>
+  </div>
+  <div class="calc-out" aria-live="polite">
+    <div class="calc-row"><span>Nutzbare Länge</span><span class="val" id="outUsable">900 s</span></div>
+    <div class="calc-row"><span>Erzeugte Länge inklusive Ausschuss</span><span class="val" id="outGenerated">3.600 s</span></div>
+    <div class="calc-row"><span>Kosten laut Anbieter</span><span class="val" id="outUsd">468,00 $</span></div>
+    <div class="calc-row calc-total"><span>Umgerechnet in Euro</span><span class="val" id="outEur">ca. 430,56 €</span></div>
+  </div>
+</div>
+<p class="small">Fester Kurs: 1 $ = 0,92 €. Keine Gewähr; Anbieterpreise können sich ändern.</p>
+
+<div class="note">
+<p><b>Nicht im Rechner:</b> Runway verkauft Abos für 15, 35 oder 95 $ und nennt in der Quelle keinen Preis pro Sekunde. Die Auswahl nennt nur den Preis pro Sekunde. Seedance 2.5 ist mit 0,13 $/s für Flash in 480/720p angesetzt; höhere Auflösungen können teurer sein (unklar). Kling 4.5 steht für 480p (0,066 $/s) oder 1080p (0,246 $/s), Kling 4.0 für 1080p (0,246 $/s), Veo 3.1 für 0,40 $ je ca. 8-Sekunden-Clip (ca. 0,05 $/s). Bei Wan 2.2 kommen Strom und Hardware für den lokalen Betrieb dazu.</p>
+</div>
+
+<h2 id="produktion">Produktions-Weg</h2>
+<ol class="steps">
+<li>
+  <h3>Staffel-Bibel mit festen Referenzbildern</h3>
+  <p>Lege für jede Figur, jedes Schiff und jeden wichtigen Raum ein festes Referenzbild fest: Gesicht, Frisur, Kleidung, Farben, Licht. Referenzbilder sind feste Vorbilder, die jedes spätere Modell wiederverwenden soll. Beschreibe außerdem Stil und Kamera in wenigen Sätzen; alle Szenen greifen auf dieselben Bilder zurück.</p>
+</li>
+<li>
+  <h3>Eigene Gesichter statt Schauspieler</h3>
+  <p>Erfinde für Seven, Janeway und alle anderen neue Gesichter. Lade keine Fotos von Jeri Ryan, Kate Mulgrew oder anderen echten Personen als Referenz hoch. Das schützt vor Persönlichkeitsrechten und passt zu Seedances Regel gegen echte Gesichter.</p>
+</li>
+<li>
+  <h3>Drehbuch und Shot-Liste</h3>
+  <p>Schreibe das Drehbuch und zerlege es in eine Shot-Liste: eine Einstellung pro Zeile, 5 bis 10 Sekunden lang, mit Handlung, Figur, Referenzbild, Kamera und Ton. Eine Einstellung zeigt nur eine klare Aktion.</p>
+</li>
+<li>
+  <h3>Stimmen ohne Klone</h3>
+  <p>Nimm eigene Stimmen auf oder nutze TTS (Text-to-Speech, also Computerstimmen aus geschriebenem Text). Klone keine echten Schauspielerstimmen. Halte für jede Figur dieselbe Stimme und Sprechweise fest.</p>
+</li>
+<li>
+  <h3>Clips mit Referenzen erzeugen</h3>
+  <p>Erzeuge jeden Clip mit den festen Referenzbildern und, wenn nötig, Start- und Endbild. Prüfe Gesicht, Hände, Uniform und Raumschiff vor dem nächsten Versuch. Plane den Ausschuss-Faktor im Budget ein.</p>
+</li>
+<li>
+  <h3>Schnitt und Ton</h3>
+  <p>Schneide die brauchbaren Clips zu einer Folge und gleiche Lip-Sync (die Mundbewegung passt zur Stimme) sowie die Lautstärke an. Musik und Geräusche kommen in einer eigenen Spur dazu.</p>
+</li>
+<li>
+  <h3>Veröffentlichen nach den Fan-Film-Regeln</h3>
+  <p>Prüfe vor der Veröffentlichung Länge, Titel, Untertitel, Bezahlung und Werbefreiheit gegen die Regeln. Eine ganze Staffel ist davon nicht gedeckt; höchstens eine kurze Geschichte in ein oder zwei Teilen.</p>
+</li>
+</ol>
+
+<h2 id="recht">Recht und Risiko</h2>
+<div class="legal">
+<h3>Fan-Film-Regeln von Paramount</h3>
+<p>Stand 20.12.2026, unverändert seit 2016. CBS und Paramount dürfen die Regeln jederzeit ändern.<a class="cite" href="#q13">[13]</a> Die wichtigsten Punkte:</p>
+<ul>
+<li><b>Länge:</b> unter 15 Minuten für eine eigenständige Geschichte, höchstens 2 Teile mit zusammen höchstens 30 Minuten. Keine weiteren Staffeln, Episoden, Fortsetzungen oder Remakes.</li>
+<li><b>Titel:</b> „Star Trek“ darf nicht im Titel stehen. Pflicht ist der Untertitel „A STAR TREK FAN PRODUCTION“; „offiziell“ ist verboten.</li>
+<li><b>Inhalt:</b> original, keine Reproduktionen oder Clips aus Star-Trek-Produktionen. Nur offizielle Merchandise-Requisiten und Uniformen.</li>
+<li><b>Amateure:</b> Niemand wird bezahlt, alle Beteiligten sind Amateure und waren nie bei Star-Trek-Produktionen oder Lizenznehmern beschäftigt.</li>
+<li><b>Nicht kommerziell:</b> Crowdfunding höchstens 50.000 USD inklusive Plattformgebühren, danach Stopp. Keine Werbeeinnahmen, kein Verkauf, kein DVD oder Blu-ray, keine Prämien.</li>
+<li><b>Rest:</b> familienfreundlich, keine Privatsphäre-Verletzung, kein diffamierendes Material. Disclaimer im Abspann und auf allen Marketingseiten. Keine Registrierung von Rechten, keine angedeutete Verbindung zu CBS oder Paramount.</li>
+</ul>
+<div class="warn"><p><b>Wichtig für dieses Projekt:</b> Die Regeln decken keine Serie. Erlaubt wäre höchstens eine eigenständige Geschichte unter 15 Minuten oder zwei Teile mit zusammen höchstens 30 Minuten, nicht drei Staffeln mit 15 Folgen.</p></div>
+
+<h3>KI in den Regeln</h3>
+<p>Die Fan-Film-Regeln sagen nichts über KI, kein Wort zu generativen Tools, Avataren oder Stimmen. Am nächsten liegen Ziff. 7 (Privatsphäre und Persönlichkeitsrecht) und Ziff. 5 (echte Amateur-Produktion). Ein KI-Seven-of-Nine mit Jeri Ryans Gesicht ist damit nicht gedeckt und nach den Plattformregeln unzulässig.<a class="cite" href="#q13">[13]</a></p>
+
+<h3>Paramount und Seedance</h3>
+<p>Im Februar 2026 schickte Paramount Skydance eine Unterlassungsaufforderung (Cease and Desist) an ByteDance wegen Seedance. „Star Trek“ wird ausdrücklich als wiederholt verletztes Werk genannt, neben South Park, SpongeBob und Turtles. Für Star-Trek-Stoff ist Seedance damit das riskanteste Werkzeug.<a class="cite" href="#q14">[14]</a> Im August 2026 sagte Paramount-CEO David Ellison, KI sei ein „Werkzeug für Storyteller, kein Ersatz“, und Zuschauer könnten eines Tages per KI „auf der Brücke der Enterprise stehen“. Das ist eine Absichtserklärung, keine Ankündigung eines KI-Star-Trek.<a class="cite" href="#q15">[15]</a></p>
+
+<h3>Gesichter und Stimmen</h3>
+<p>Seit Sora 2 (2025) streiten SAG-AFTRA und die Studios über digitale Repliken, also Nachbildungen von Personen. CAA hat sich gegen Sora 2 entschieden; OpenAI hat nach dem Bryan-Cranston-Fall die Schutzregeln verschärft. Für Jeri Ryan, Kate Mulgrew und andere Schauspieler heißt das: Gesicht und Stimme nur mit schriftlicher Einwilligung. Kein Anbieter ersetzt diese Einwilligung. Seedance nimmt keine Referenzbilder mit echten Gesichtern an, Google lehnt realistische Prominente ab, Runway verbietet fremde Bilder, Videos und Stimmen ohne Erlaubnis.<a class="cite" href="#q16">[16]</a><a class="cite" href="#q18">[18]</a><a class="cite" href="#q19">[19]</a><a class="cite" href="#q20">[20]</a></p>
+
+<h3>Romane und Rechte</h3>
+<p>Die Romane sind urheberrechtlich geschützt (Simon &amp; Schuster/CBS). Wer die Handlung eines Romans übernimmt, erstellt eine Bearbeitung (derivative work) und braucht dafür die Rechte. Für private Tests ist das Risiko gering; das Risiko beginnt mit der Veröffentlichung. Eine eigene Geschichte wie Borg Genesis umgeht die Romanrechte weitgehend, nutzt aber weiter Star-Trek-Figuren und -Designs.</p>
+<p class="disclaimer">Keine Rechtsberatung.</p>
+</div>
+
+<h2 id="korrekturen">Was Gemini falsch hatte</h2>
+<p>Der Faktencheck hat sechs Punkte korrigiert oder ergänzt. Der Rest der Gemini-Antwort stimmte.<a class="cite" href="#q11">[11]</a><a class="cite" href="#q5">[5]</a></p>
+<ol>
+<li><b>Folgentitel:</b> Voyager S6E16 heißt „Kollektiv“, nicht „Das Kollektiv“.<a class="cite" href="#q11">[11]</a></li>
+<li><b>Heldentod:</b> Die Borg absorbieren nicht flächig Planeten und Schiffe. Der Kubus absorbiert das Außenteam um Janeway und macht Janeway zur neuen Borg-Königin; die Devise lautet „erst töten, dann assimilieren“.<a class="cite" href="#q10">[10]</a></li>
+<li><b>Borg-Saga unvollständig:</b> Tod im Winter (Nr. 1) und Quintessenz (Nr. 3) fehlen, obwohl sie zur selben TNG-Relaunch-Handlung gehören.<a class="cite" href="#q5">[5]</a><a class="cite" href="#q6">[6]</a></li>
+<li><b>Ende der Reihen nicht genannt:</b> Die Voyager-Reihe ist mit Bd. 17 abgeschlossen, und die LitVerse endete 2021/22 mit Coda.<a class="cite" href="#q1">[1]</a><a class="cite" href="#q4">[4]</a><a class="cite" href="#q3">[3]</a></li>
+<li><b>Teilungen:</b> Bd. 12–17 sind deutsche Teilungen von drei englischen Romanen, beim Lesen also drei Originale statt sechs.<a class="cite" href="#q2">[2]</a></li>
+<li><b>Destiny-Sammelband:</b> Ob es einen deutschen Sammelband gibt, ist unklar; belegt ist er nicht.<a class="cite" href="#q5">[5]</a><a class="cite" href="#q6">[6]</a></li>
+</ol>
+<p class="small">Sonst stimmte viel: Titel, Nummern, Autoren, Fenris-Ranger 2024, Royal Protocol, Hughs „Liberated“ und Seven of Nine von Christie Golden.<a class="cite" href="#q7">[7]</a><a class="cite" href="#q8">[8]</a><a class="cite" href="#q9">[9]</a></p>
+
+<h2 id="quellen">Quellen</h2>
+<ol class="sources">
+<li id="q1"><span class="st">Buchzentrum: Star Trek – Voyager 17 (Beyer).</span> <a href="https://www.buchzentrum.ch/de/detail/ISBN-9783966586238/Beyer-Kirsten/Star-Trek---Voyager-17" target="_blank" rel="noopener">https://www.buchzentrum.ch/de/detail/ISBN-9783966586238/Beyer-Kirsten/Star-Trek---Voyager-17</a></li>
+<li id="q2"><span class="st">LovelyBooks: Science-Fiction-Bücher (Bd. 12 und 14).</span> <a href="https://www.lovelybooks.de/buecher/science-fiction/" target="_blank" rel="noopener">https://www.lovelybooks.de/buecher/science-fiction/</a></li>
+<li id="q3"><span class="st">Cross Cult: Verlag mit den Coda-Bänden.</span> <a href="https://cross-cult.de/" target="_blank" rel="noopener">https://cross-cult.de/</a></li>
+<li id="q4"><span class="st">Wikipedia: List of Star Trek novels (u. a. To Lose the Earth).</span> <a href="https://en.wikipedia.org/wiki/List_of_Star_Trek_novels" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/List_of_Star_Trek_novels</a></li>
+<li id="q5"><span class="st">Wikipedia: Liste der Star-Trek-Romane.</span> <a href="https://de.wikipedia.org/wiki/Liste_der_Star-Trek-Romane" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Liste_der_Star-Trek-Romane</a></li>
+<li id="q6"><span class="st">Trekzone: Star-Trek-Nachrichten und Rezensionen.</span> <a href="https://www.trekzone.de/" target="_blank" rel="noopener">https://www.trekzone.de/</a></li>
+<li id="q7"><span class="st">Trekzone: Rezension zu Picard: Fenris-Ranger.</span> <a href="https://www.trekzone.de/2024/09/27/rezension-star-trek-picard-fenris-ranger" target="_blank" rel="noopener">https://www.trekzone.de/2024/09/27/rezension-star-trek-picard-fenris-ranger</a></li>
+<li id="q8"><span class="st">Die Zukunft: Star Trek: Voyager – Seven of Nine (Heyne).</span> <a href="https://diezukunft.de/" target="_blank" rel="noopener">https://diezukunft.de/</a></li>
+<li id="q9"><span class="st">Memory Beta: Royal Protocol.</span> <a href="https://memory-beta.fandom.com/wiki/Royal_Protocol" target="_blank" rel="noopener">https://memory-beta.fandom.com/wiki/Royal_Protocol</a></li>
+<li id="q10"><span class="st">Wikipedia: Before Dishonor.</span> <a href="https://en.wikipedia.org/wiki/Before_Dishonor" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Before_Dishonor</a></li>
+<li id="q11"><span class="st">Wikipedia: Liste der Episoden von Star Trek: Raumschiff Voyager.</span> <a href="https://de.wikipedia.org/wiki/Liste_der_Episoden_von_Star_Trek:_Raumschiff_Voyager" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Liste_der_Episoden_von_Star_Trek:_Raumschiff_Voyager</a></li>
+<li id="q12"><span class="st">Wikipedia: Raumschiff Enterprise – Das nächste Jahrhundert, Episodenliste.</span> <a href="https://de.wikipedia.org/wiki/Raumschiff_Enterprise_%E2%80%93_Das_n%C3%A4chste_Jahrhundert/Episodenliste" target="_blank" rel="noopener">https://de.wikipedia.org/wiki/Raumschiff_Enterprise_–_Das_nächste_Jahrhundert/Episodenliste</a></li>
+<li id="q13"><span class="st">StarTrek.com: Fan Films (Regeln von CBS und Paramount).</span> <a href="https://www.startrek.com/fan-films" target="_blank" rel="noopener">https://www.startrek.com/fan-films</a></li>
+<li id="q14"><span class="st">Variety: Paramount und Disney schicken ByteDance eine Unterlassungsaufforderung wegen Seedance.</span> <a href="https://variety.com/2026/film/news/paramount-disney-bytedance-cease-and-desist-seedance-ai-infringement-ip-1236663663" target="_blank" rel="noopener">https://variety.com/2026/film/news/paramount-disney-bytedance-cease-and-desist-seedance-ai-infringement-ip-1236663663</a></li>
+<li id="q15"><span class="st">CNET: Bericht über Paramount-CEO David Ellison und KI (August 2026).</span> <a href="https://www.cnet.com/" target="_blank" rel="noopener">https://www.cnet.com/</a></li>
+<li id="q16"><span class="st">fal.ai: Seedance 2.5 von ByteDance.</span> <a href="https://fal.ai/models/fal-ai/bytedance/seedance" target="_blank" rel="noopener">https://fal.ai/models/fal-ai/bytedance/seedance</a></li>
+<li id="q17"><span class="st">Kling AI: Blog und Modellangaben.</span> <a href="https://kling.ai/blog" target="_blank" rel="noopener">https://kling.ai/blog</a></li>
+<li id="q18"><span class="st">Google Cloud: Model Garden und Preise (Veo).</span> <a href="https://cloud.google.com/model-garden/pricing" target="_blank" rel="noopener">https://cloud.google.com/model-garden/pricing</a></li>
+<li id="q19"><span class="st">OpenAI: API-Dokumentation zu Sora.</span> <a href="https://developers.openai.com/api/docs/models/sora-2-pro" target="_blank" rel="noopener">https://developers.openai.com/api/docs/models/sora-2-pro</a></li>
+<li id="q20"><span class="st">BytePlus: Seedance Portrait Asset Guide.</span> <a href="https://docs.byteplus.com/en/docs/modelark/seedance-portrait-asset-guide" target="_blank" rel="noopener">https://docs.byteplus.com/en/docs/modelark/seedance-portrait-asset-guide</a></li>
+</ol>
+
+<script>
+(function(){
+  "use strict";
+
+  /* TV-Filter */
+  var epButtons = document.querySelectorAll("[data-ep]");
+  var epItems = document.querySelectorAll("#eplist .ep");
+  epButtons.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var f = btn.getAttribute("data-ep");
+      epButtons.forEach(function(b){ b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      epItems.forEach(function(item){
+        item.hidden = f !== "all" && item.getAttribute("data-series") !== f;
+      });
+    });
+  });
+
+  /* Bücher */
+  var BOOKS = [
+    {rk:"voy", r:"Voyager", nr:"1", titel:"Heimkehr", orig:"Homecoming (2003)", jahr:2003, autor:"Christie Golden", borg:"hoch", eignung:"Staffel 1"},
+    {rk:"voy", r:"Voyager", nr:"2", titel:"Ferne Ufer", orig:"The Farther Shore (2003)", jahr:2003, autor:"Christie Golden", borg:"hoch", eignung:"Staffel 1"},
+    {rk:"voy", r:"Voyager", nr:"3", titel:"Geistreise 1: Alte Wunden", orig:"Spirit Walk: Old Wounds (2004)", jahr:2004, autor:"Christie Golden", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"4", titel:"Geistreise 2: Der Feind meines Feindes", orig:"Spirit Walk: Enemy of My Enemy (2004)", jahr:2004, autor:"Christie Golden", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"5", titel:"Projekt Full Circle", orig:"Full Circle (2009)", jahr:2009, autor:"Kirsten Beyer", borg:"mittel", eignung:"später"},
+    {rk:"voy", r:"Voyager", nr:"6", titel:"Unwürdig", orig:"Unworthy (2009)", jahr:2009, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"7", titel:"Kinder des Sturms", orig:"Children of the Storm (2011)", jahr:2011, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"8", titel:"Ewige Gezeiten", orig:"The Eternal Tide (2012)", jahr:2012, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"9", titel:"Bewahrer", orig:"Protectors (2014)", jahr:2014, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"10", titel:"Erbsünde", orig:"Acts of Contrition (2014)", jahr:2014, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"11", titel:"Sühne", orig:"Atonement (2015)", jahr:2015, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"12", titel:"Kleine Lügen erhalten die Feindschaft 1", orig:"A Pocket Full of Lies (2016), 1. Hälfte", jahr:2016, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"13", titel:"Kleine Lügen erhalten die Feindschaft 2", orig:"A Pocket Full of Lies (2016), 2. Hälfte", jahr:2016, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"14", titel:"Die Architekten der Unendlichkeit", orig:"Architects of Infinity (2018), 1. Hälfte", jahr:2018, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"15", titel:"Die Architekten der Unendlichkeit 2", orig:"Architects of Infinity (2018), 2. Hälfte", jahr:2018, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"16", titel:"Das Streben nach mehr 1", orig:"To Lose the Earth (2020), 1. Hälfte", jahr:2020, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"voy", r:"Voyager", nr:"17", titel:"Das Streben nach mehr 2", orig:"To Lose the Earth (2020), 2. Hälfte", jahr:2020, autor:"Kirsten Beyer", borg:"gering", eignung:"eher nein"},
+    {rk:"tng", r:"TNG-Relaunch", nr:"1", titel:"Tod im Winter", orig:"Death in Winter (2005)", jahr:2005, autor:"Michael Jan Friedman", borg:"hoch", eignung:"Staffel 2 (Vorgeschichte)"},
+    {rk:"tng", r:"TNG-Relaunch", nr:"2", titel:"Widerstand", orig:"Resistance (2007)", jahr:2007, autor:"J. M. Dillard", borg:"mittel", eignung:"Staffel 2 (Vorgeschichte)"},
+    {rk:"tng", r:"TNG-Relaunch", nr:"3", titel:"Quintessenz", orig:"Q & A (2007)", jahr:2007, autor:"Keith R. A. DeCandido", borg:"gering", eignung:"eher nein"},
+    {rk:"tng", r:"TNG-Relaunch", nr:"4", titel:"Heldentod", orig:"Before Dishonor (2007)", jahr:2007, autor:"Peter David", borg:"hoch", eignung:"Staffel 2"},
+    {rk:"tng", r:"TNG-Relaunch", nr:"5", titel:"Mehr als die Summe", orig:"Greater than the Sum (2008)", jahr:2008, autor:"Christopher L. Bennett", borg:"hoch", eignung:"Staffel 2"},
+    {rk:"destiny", r:"Destiny", nr:"1", titel:"Götter der Nacht", orig:"Gods of Night (2008)", jahr:2008, autor:"David Mack", borg:"hoch", eignung:"Staffel 3"},
+    {rk:"destiny", r:"Destiny", nr:"2", titel:"Gewöhnliche Sterbliche", orig:"Mere Mortals (2008)", jahr:2008, autor:"David Mack", borg:"hoch", eignung:"Staffel 3"},
+    {rk:"destiny", r:"Destiny", nr:"3", titel:"Verlorene Seelen", orig:"Lost Souls (2008)", jahr:2008, autor:"David Mack", borg:"hoch", eignung:"Staffel 3"},
+    {rk:"einzeln", r:"Einzelromane", nr:"keine", titel:"Vendetta", orig:"Vendetta (1991)", jahr:1991, autor:"Peter David", borg:"hoch", eignung:"Einzelfolge"},
+    {rk:"einzeln", r:"Einzelromane", nr:"keine", titel:"Seven of Nine", orig:"Seven of Nine (1998)", jahr:1998, autor:"Christie Golden", borg:"hoch", eignung:"Einzelfolge"},
+    {rk:"einzeln", r:"Einzelromane", nr:"keine", titel:"Die Rückkehr", orig:"The Return (1996)", jahr:1996, autor:"William Shatner mit Judith & Garfield Reeves-Stevens", borg:"mittel", eignung:"eher nein"},
+    {rk:"picard", r:"Picard", nr:"keine", titel:"Fenris-Ranger", orig:"Firewall (2024)", jahr:2024, autor:"David Mack", borg:"mittel", eignung:"später"},
+    {rk:"coda", r:"Coda", nr:"1 bis 3", titel:"Zeit in Scherben / Die Asche von morgen / Tor des Vergessens", orig:"Moments Asunder / The Ashes of Tomorrow / Oblivion's Gate (2021)", jahr:2021, autor:"Dayton Ward, James Swallow, David Mack", borg:"unklar", eignung:"eher nein"}
+  ];
+  BOOKS.forEach(function(b, i){ b.order = i; });
+
+  var tbody = document.getElementById("bookBody");
+  var countEl = document.getElementById("bookCount");
+  var searchEl = document.getElementById("bookSearch");
+  var chipEls = document.querySelectorAll("[data-book-filter]");
+  var sortButtons = document.querySelectorAll("#bookTable .sort");
+  var state = { filter:"all", query:"", key:null, dir:1 };
+  var borgRank = { "hoch":0, "mittel":1, "gering":2, "unklar":3 };
+
+  function esc(s){
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function origHtml(s){
+    return esc(s).replace("unklar", '<span class="unklar">unklar</span>');
+  }
+  function compare(a, b){
+    var k = state.key, r = 0;
+    if(k === "nr"){
+      r = a.order - b.order;
+    } else if(k === "jahr"){
+      if(a.jahr === null && b.jahr === null) return a.order - b.order;
+      if(a.jahr === null) return 1;
+      if(b.jahr === null) return -1;
+      r = a.jahr - b.jahr;
+    } else if(k === "borg"){
+      r = borgRank[a.borg] - borgRank[b.borg];
+    } else if(k === "reihe" || k === "titel" || k === "autor" || k === "eignung"){
+      r = String(a[k]).localeCompare(String(b[k]), "de");
+    }
+    if(r === 0) r = a.order - b.order;
+    return r * state.dir;
+  }
+  function render(){
+    var q = state.query.trim().toLowerCase();
+    var list = BOOKS.filter(function(b){
+      if(state.filter !== "all" && b.rk !== state.filter) return false;
+      if(q && (b.titel + " " + b.autor).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    if(state.key) list = list.slice().sort(compare);
+    if(list.length === 0){
+      tbody.innerHTML = '<tr><td class="empty" colspan="7">Kein Eintrag passt zu Suche und Filter.</td></tr>';
+    } else {
+      tbody.innerHTML = list.map(function(b){
+        return "<tr>" +
+          "<td>" + esc(b.r) + "</td>" +
+          "<td>" + esc(b.nr) + "</td>" +
+          "<td>" + esc(b.titel) + "</td>" +
+          "<td>" + origHtml(b.orig) + "</td>" +
+          "<td>" + esc(b.autor) + "</td>" +
+          "<td>" + origHtml(b.borg) + "</td>" +
+          "<td>" + esc(b.eignung) + "</td>" +
+          "</tr>";
+      }).join("");
+    }
+    countEl.textContent = list.length + " von " + BOOKS.length + " Einträgen";
+  }
+
+  chipEls.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      state.filter = chip.getAttribute("data-book-filter");
+      chipEls.forEach(function(c){ c.setAttribute("aria-pressed", c === chip ? "true" : "false"); });
+      render();
+    });
+  });
+  searchEl.addEventListener("input", function(){
+    state.query = searchEl.value;
+    render();
+  });
+  sortButtons.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var key = btn.getAttribute("data-key");
+      if(state.key === key){
+        state.dir = state.dir === 1 ? -1 : 1;
+      } else {
+        state.key = key;
+        state.dir = 1;
+      }
+      sortButtons.forEach(function(b){
+        b.removeAttribute("data-dir");
+        var th = b.closest("th");
+        if(th) th.setAttribute("aria-sort", "none");
+      });
+      btn.setAttribute("data-dir", state.dir === 1 ? "asc" : "desc");
+      var th = btn.closest("th");
+      if(th) th.setAttribute("aria-sort", state.dir === 1 ? "ascending" : "descending");
+      render();
+    });
+  });
+  render();
+
+  /* Kosten-Rechner */
+  var minEl = document.getElementById("calcMin");
+  var modelEl = document.getElementById("calcModel");
+  var factorEl = document.getElementById("calcFactor");
+  var outUsable = document.getElementById("outUsable");
+  var outGenerated = document.getElementById("outGenerated");
+  var outUsd = document.getElementById("outUsd");
+  var outEur = document.getElementById("outEur");
+  var nfInt = new Intl.NumberFormat("de-DE", { maximumFractionDigits:0 });
+  var nfMoney = new Intl.NumberFormat("de-DE", { minimumFractionDigits:2, maximumFractionDigits:2 });
+  function calc(){
+    var minutes = parseFloat(minEl.value);
+    if(!isFinite(minutes) || minutes < 0) minutes = 0;
+    var factor = parseFloat(factorEl.value);
+    if(!isFinite(factor) || factor < 1) factor = 1;
+    var rate = parseFloat(modelEl.value);
+    if(!isFinite(rate) || rate < 0) rate = 0;
+    var usable = minutes * 60;
+    var generated = usable * factor;
+    var usd = generated * rate;
+    var eur = usd * 0.92;
+    outUsable.textContent = nfInt.format(Math.round(usable)) + " s";
+    outGenerated.textContent = nfInt.format(Math.round(generated)) + " s";
+    outUsd.textContent = nfMoney.format(usd) + " $";
+    outEur.textContent = "ca. " + nfMoney.format(eur) + " €";
+  }
+  [minEl, factorEl].forEach(function(el){ el.addEventListener("input", calc); });
+  modelEl.addEventListener("change", calc);
+  calc();
+})();
+</script>
+
+</div>
+</body>
+</html>
