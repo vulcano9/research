@@ -8,6 +8,7 @@ Sammlung meiner Forschungsberichte. Jeder Bericht ist eine einzelne HTML-Datei. 
 
 | Datum | Thema | Bericht |
 | --- | --- | --- |
+| 21.12.2026 | Gurwinder Bhogal: „Die erhellendsten Worte, die du nie lesen wirst“ – ganzer Essay auf Deutsch (Bibliothek von Babel, Slop, Information = Überraschung, Verstehen = Kompression), alle Links aus dem Original, Umschalter zum englischen Text | [bericht.html](researches/26.12.21_gurwinder_erhellende_worte/bericht.html) |
 | 21.12.2026 | George Hotz' Blog 2025–2026: Anlass (Anthropic-Sperre für KI-Forschung), Weltbild in 6 Sätzen, Zeitstrahl der Thesen mit Filter, Schwächen, Strategie über 3 Szenarien, 7 Säulen, Frühwarnsignale, 90-Tage-Plan zum Abhaken | [bericht.html](researches/26.12.21_geohot_zukunftsstrategie/bericht.html) |
 | 20.12.2026 | Voyager und die Borg: Borg-Folgen aus TNG und Voyager, was nur in den Romanen steht, alle Bücher mit Filter, Lesereihenfolge, Staffel-Vorschlag, eigenes Konzept „Borg Genesis“, KI-Video-Werkzeuge mit Kosten-Rechner, Fan-Film-Regeln und Risiken | [bericht.html](researches/26.12.20_voyager_borg_romane_ki_serie/bericht.html) |
 | 14.12.2026 | Industrial Atlas: 1.012 Ideen für eine neue KI-Firma in jeder Branche (10 Wege, KI- und Roboter-Note, erster Test), einfach erklärt | [bericht.html](researches/26.12.14_industrial_atlas/bericht.html) |
