@@ -1,0 +1,168 @@
+<h2>Was Detektoren können und was nicht</h2>
+<p>Detektoren sind Software, die rät, ob ein Text von einer KI stammt. Für Einzelne taugen sie als Stichprobe bei langen, unbearbeiteten Texten. Mehr geben die Belege nicht her.</p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Befund</th><th>Zahl</th><th>Einschränkung</th></tr></thead>
+<tbody>
+<tr><th>OpenAI-Detektor, zurückgezogen am 20.07.2023</th><td>26 % der KI-Texte erkannt, 9 % der Menschentexte falsch markiert</td><td>Eigene Zahlen von OpenAI, englischer Testsatz<a class="cite" href="sources/A_openai_classifier.md">[OpenAI]</a></td></tr>
+<tr><th>Liang et al. 2023, 7 Detektoren</th><td>61,22 % der TOEFL-Aufsätze von Nicht-Muttersprachlern als KI markiert; bei 18 von 91 sagten alle 7 Detektoren „KI“</td><td>Ältere Detektoren, die Vorhersagbarkeit messen<a class="cite" href="sources/A_liang_html.md">[Liang]</a></td></tr>
+<tr><th>Weber-Wulff et al. 2023, 14 Werkzeuge</th><td>Alle unter 80 % Genauigkeit, nur 5 über 70 %. Etwa 20 % der KI-Texte galten als menschlich, nach Umschreiben etwa 50 %</td><td>Test mit ChatGPT von 2023, kein Deutschtest. Die Werkzeuge sind inzwischen neu<a class="cite" href="sources/D_weberwulff.txt">[Weber-Wulff]</a></td></tr>
+<tr><th>Angriffe</th><td>Geführtes Umschreiben senkte die Erkennung im Mittel um 87,88 %</td><td>NeurIPS 2025, „Adversarial Paraphrasing“<a class="cite" href="sources/A_adv_paraphrasing.md">[NeurIPS]</a></td></tr>
+<tr><th>Pangram, Eigenangabe</th><td>0,0090 % Falsch-Positive auf englischen Webtexten</td><td>Herstellerzahl. Unabhängige Tests melden 0 bis 2 %<a class="cite" href="sources/A_pangram_model_card.md">[Pangram]</a><a class="cite" href="sources/A_studytexter.md">[StudyTexter]</a></td></tr>
+<tr><th>Chicago (Becker Friedman Institute), Sept. 2025</th><td>Falsch-Positive: Pangram 0,10 %, Originality.ai 0,46 %, GPTZero 0,72 %, RoBERTa 57 %. Nach einem „Humanizer“ verpasste GPTZero 56 % der KI-Texte</td><td>Zahlen aus der Zusammenfassung von Pangram, also vom Hersteller. Frühe Pangram-Version<a class="cite" href="sources/D_pangram_thirdparty.md">[Pangram-Sammlung]</a></td></tr>
+<tr><th>Menschen als Detektoren</th><td>Laut Wikipedia kaum besser als Zufall. Studie zu deutschen Abschlussarbeiten: 57 % bei KI-Texten, 64 % bei Menschentexten</td><td>Aus zweiter Hand über die Wikipedia-Seite, Originale nicht geprüft<a class="cite" href="sources/A_wikipedia_signs.md">[Wikipedia]</a></td></tr>
+</tbody></table></div>
+<p>Zwei Bilder stehen nebeneinander. Neue, trainierte Detektoren melden sehr gute Werte bei langen, unveränderten Texten. Bei kurzen, gemischten, umgeschriebenen Texten und bei Nicht-Muttersprachlern bleibt die Unsicherheit. Fast alle Bestwerte stammen von Herstellern oder von einer einzigen Bestenliste.</p>
+<p>Wasserzeichen helfen nur, wenn der Anbieter sie einbaut. Google sagt selbst, dass die Sicherheit von SynthID-Text nach gründlichem Umschreiben oder Übersetzen stark sinkt<a class="cite" href="sources/A_synthid_deepmind_blog.md">[DeepMind]</a>. Für Deutsch gibt es keine große unabhängige Messung der kommerziellen Detektoren<a class="cite" href="sources/D_manuskriptmentor.md">[Übersicht Juni 2026]</a>.</p>
+
+<h2>Wie viel Slop gibt es?</h2>
+<p>Die Firma Graphite schätzt mit drei Detektoren, wie viele neue englische Artikel überwiegend von KI stammen. Seit dem ersten Quartal 2025 liegt der Anteil bei rund 50 %.</p>
+<svg class="chart" viewBox="0 0 640 260" role="img" aria-label="Anteil überwiegend KI-geschriebener neuer englischer Artikel nach Graphite: 35,9 Prozent im November 2023, 48 Prozent im November 2024, 49,6 Prozent im ersten Quartal 2025, 50,9 Prozent im vierten Quartal 2025, 49,9 Prozent im ersten Quartal 2026.">
+<line class="ax" x1="50" y1="220" x2="620" y2="220"/>
+<line class="ax" x1="50" y1="20" x2="50" y2="220"/>
+<text x="44" y="224" text-anchor="end">0 %</text>
+<text x="44" y="157" text-anchor="end">20 %</text>
+<text x="44" y="91" text-anchor="end">40 %</text>
+<text x="44" y="24" text-anchor="end">60 %</text>
+<line class="ax" x1="50" y1="53.3" x2="620" y2="53.3" stroke-dasharray="3 4"/>
+<line class="ax" x1="50" y1="220" x2="50" y2="225"/><text x="50" y="240" text-anchor="middle">2023</text>
+<line class="ax" x1="230" y1="220" x2="230" y2="225"/><text x="230" y="240" text-anchor="middle">2024</text>
+<line class="ax" x1="410" y1="220" x2="410" y2="225"/><text x="410" y="240" text-anchor="middle">2025</text>
+<line class="ax" x1="590" y1="220" x2="590" y2="225"/><text x="590" y="240" text-anchor="middle">2026</text>
+<polyline class="ln" points="208,100.3 388,60.0 425,54.7 568,50.3 605,53.7"/>
+<circle class="pt" cx="208" cy="100.3" r="4"/>
+<text class="lb" x="208" y="122.3" text-anchor="middle">35,9 %</text>
+<circle class="pt" cx="388" cy="60.0" r="4"/>
+<text class="lb" x="388" y="48.0" text-anchor="middle">48 %</text>
+<circle class="pt" cx="425" cy="54.7" r="4"/>
+<text class="lb" x="425" y="42.7" text-anchor="middle">49,6 %</text>
+<circle class="pt" cx="568" cy="50.3" r="4"/>
+<text class="lb" x="568" y="38.3" text-anchor="middle">50,9 %</text>
+<circle class="pt" cx="605" cy="53.7" r="4"/>
+<text class="lb" x="611" y="71.7" text-anchor="end">49,9 %</text>
+</svg>
+<div class="tablewrap"><table>
+<thead><tr><th>Zeitpunkt</th><th class="num">Anteil überwiegend KI</th></tr></thead>
+<tbody>
+<tr><td>12 Monate nach ChatGPT (etwa Nov. 2023)</td><td class="num">35,9 %</td></tr>
+<tr><td>24 Monate nach ChatGPT (etwa Nov. 2024)</td><td class="num">48 %</td></tr>
+<tr><td>1. Quartal 2025</td><td class="num">49,6 %</td></tr>
+<tr><td>4. Quartal 2025</td><td class="num">50,9 %</td></tr>
+<tr><td>1. Quartal 2026</td><td class="num">49,9 %</td></tr>
+</tbody></table></div>
+<p class="small">Quelle: Graphite, Stand 15.05.2026, 55.400 URLs aus Common Crawl, Mittel aus Pangram, GPTZero und Copyleaks<a class="cite" href="sources/D_graphite.md">[Graphite]</a>. Die frühere Fassung mit nur einem Detektor lag im Schnitt 3,3 Prozentpunkte höher<a class="cite" href="sources/D_graphite_2025.md">[Graphite 2025]</a>.</p>
+<div class="note"><p>Alle Anteilszahlen stammen von Detektor-Firmen oder SEO-Firmen, die selbst Produkte verkaufen. Sie sind Schätzungen, keine Messung der Wahrheit. Die Definitionen unterscheiden sich („überwiegend KI“ bei Graphite, „irgendein KI-Anteil“ bei Ahrefs mit 74,2 %). Einen Mittelwert über die Studien zu bilden wäre falsch<a class="cite" href="sources/D_groundy_graphite2026.md">[Groundy]</a>.</p></div>
+<p>Was bei dir ankommt, ist weniger. In Google-Ergebnissen sind laut Graphite 14 % der gerankten Artikel von KI, laut Originality 19,1 % der Top-20-Treffer<a class="cite" href="sources/D_graphite_search.md">[Graphite]</a><a class="cite" href="sources/D_originality_deadinternet.md">[Originality]</a>. In sozialen Netzen streuen die Zahlen stark. Originality schätzt für LinkedIn 78 bis 81 % und für Reddit 15 bis 29 %. Pangram kommt bei LinkedIn auf „über 40 %“, die Zahl ist nur aus zweiter Hand belegt<a class="cite" href="sources/D_originality_tracker_sep.md">[Originality]</a><a class="cite" href="sources/D_linkedin_studies.md">[LinkedIn-Studien]</a>.</p>
+<div class="hbars" aria-label="Anteil Likely AI bei Langtext-Posts nach Originality, Stand September 2026">
+<div class="hb"><span>LinkedIn</span><span class="track"><i style="width:78%"></i></span><b>78 %</b></div>
+<div class="hb"><span>X</span><span class="track"><i style="width:62%"></i></span><b>62 %</b></div>
+<div class="hb"><span>Threads</span><span class="track"><i style="width:62%"></i></span><b>62 %</b></div>
+<div class="hb"><span>Facebook</span><span class="track"><i style="width:54%"></i></span><b>54 %</b></div>
+<div class="hb"><span>Reddit</span><span class="track"><i style="width:29%"></i></span><b>29 %</b></div>
+</div>
+<p class="small">Originality, September 2026, Posts ab 100 Wörtern, „Likely AI“ bei 15 % Toleranz. Die Stichprobe sind öffentliche Posts aus Suchen, nicht dein persönlicher Feed. Eine begutachtete Studie zu Reddit (La Cava et al.) fand dagegen nur geringe Anteile, in einzelnen Gruppen bis 9 %<a class="cite" href="sources/D_reddit_arxiv.md">[arXiv]</a>.</p>
+<p>Eine Studie zu 14.419 selbst veröffentlichten Romanen auf Amazon fand, dass Bücher mit wesentlichem KI-Anteil im zweiten Quartal 2026 etwa 20 % der Verkäufe ausmachten. Keines der Bücher legte KI-Nutzung offen. Das ist ein Preprint, nicht begutachtet<a class="cite" href="sources/D_arxiv_books.md">[arXiv 2607.20349]</a>.</p>
+
+<h2>Wie die KI-Labore selbst filtern</h2>
+<p>Die Labore haben dasselbe Problem wie du, nur im Maßstab von Billionen Wörtern. Sie müssen aus dem Netz die brauchbaren Texte holen. Ihre Antworten zeigen, was Maschinen über Qualität wissen und was nicht.</p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Filter</th><th>Wie er arbeitet</th><th>Schwelle</th></tr></thead>
+<tbody>
+<tr><th>Gopher (DeepMind, 2021)</th><td>Zählregeln. Wortzahl, Wortlänge, Stoppwörter und der Anteil wiederholter Wortfolgen<a class="cite" href="sources/B_gopher.txt">[Gopher]</a></td><td>50 bis 100.000 Wörter; häufigstes 2-, 3-, 4-Gramm höchstens 20, 18, 16 % der Zeichen</td></tr>
+<tr><th>C4 (Google, 2019)</th><td>Zeilenregeln. Nur Zeilen mit Satzzeichen am Ende, Seiten mit mindestens 3 Sätzen<a class="cite" href="sources/B_t5_c4.txt">[C4]</a></td><td>Regeln für Webseiten, nicht für Fließtext</td></tr>
+<tr><th>CCNet (Facebook, 2019)</th><td>Perplexität unter einem Wikipedia-Sprachmodell. Die Daten werden nur in head, middle, tail geteilt<a class="cite" href="sources/B_ccnet.txt">[CCNet]</a></td><td>Pro Sprache verschieden. Jargon und Keyword-Listen landen im tail</td></tr>
+<tr><th>FineWeb-Edu (Hugging Face, 2024)</th><td>Ein großes Sprachmodell gibt Bildungsnoten von 0 bis 5 für 460.000 Seiten. Ein kleines Modell lernt das nach<a class="cite" href="sources/B_fineweb.txt">[FineWeb]</a></td><td>Note ab 3 bleibt, F1 82 %</td></tr>
+<tr><th>DCLM (2024)</th><td>fastText-Klassifikator. Vorbild sind Anweisungsdaten und gut bewertete Posts aus r/ExplainLikeImFive<a class="cite" href="sources/B_dclm.txt">[DCLM]</a></td><td>Beste 10 % der Dokumente</td></tr>
+<tr><th>Nemotron-CC (NVIDIA, 2024)</th><td>Drei Klassifikatoren im Verbund, Maximum zählt. Schlechte Texte werden umgeschrieben<a class="cite" href="sources/B_nemotron_cc.txt">[Nemotron-CC]</a></td><td>20 Töpfe je Klassifikator</td></tr>
+</tbody></table></div>
+<p>Die Filter sind Stellvertreter. Regeln prüfen Form. Klassifikatoren prüfen die Ähnlichkeit zu einem Vorbild wie Wikipedia, Lehrbuch oder ELI5. Das Ziel ist am Ende immer, ob das Training bessere Testwerte bringt. Das ist keine Aussage über Wahrheit oder Originalität. Gopher selbst schreibt, dass hohe Wahrscheinlichkeit unter einem Modell nicht automatisch hohe Qualität heißt, denn Wiederholungen sind für ein Modell wahrscheinlich.</p>
+<p>Auch die Perplexität, das Standardmaß der Detektoren, ist unzuverlässig. Wiederholte Textstücke senken sie, obwohl der Text dadurch nicht besser wird<a class="cite" href="sources/B_ppl_unreliable.md">[Wang et al.]</a>. Die Grenze der Maschinen ist also dieselbe wie die der Detektoren, und sie führt zurück zur Kurzantwort. Maschinen sehen die Oberfläche. Absender und Risiko sehen sie nicht.</p>
+
+<h2>Werkzeuge für dich</h2>
+<p>Preise in US-Dollar, abgerufen am 22.12.2026. „H“ heißt Herstellerangabe.</p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Werkzeug</th><th>Preis</th><th>Belegte Genauigkeit</th><th>Deutsch</th></tr></thead>
+<tbody>
+<tr><th>Pangram</th><td>Individual 20 $/Monat, 7 Tage gratis<a class="cite" href="sources/D_pangram_pricing.md">[Preise]</a></td><td>Beste Werte in Drittstudien, aber kleine Stichproben und frühe Versionen. Bei stark bearbeiteten Texten verpasste es laut Nature (über Olive) 41 %<a class="cite" href="sources/D_olive_pangram.md">[Olive]</a></td><td>Ja. H: 99,44 % und 99,95 % Genauigkeit, 0,0052 % Falsch-Positive<a class="cite" href="sources/D_pangram_multiling.md">[Pangram]</a></td></tr>
+<tr><th>GPTZero</th><td>Gratis bis 10.000 Wörter/Monat, ab etwa 15 $/Monat (Sekundärquelle)</td><td>Weber-Wulff 2023: Falsch-Positive bis 50 %. Chicago: 56 % Falsch-Negative nach „Humanizer“</td><td>Ja. H: 98,9 % bei 0,62 % Falsch-Positiven<a class="cite" href="sources/D_gptzero_german.md">[GPTZero]</a></td></tr>
+<tr><th>Originality.ai</th><td>Pro 12,95 $/Monat (jährlich), 200.000 Wörter<a class="cite" href="sources/D_originality_pricing.md">[Preise]</a></td><td>Chicago: gut vor „Humanizer“. Hadra 2026: 69 % Gesamtgenauigkeit (nur aus zweiter Hand)</td><td>30 und mehr Sprachen laut Hersteller</td></tr>
+<tr><th>Copyleaks</th><td>Personal 13,99 $/Monat (jährlich), Stand 29.11.2026 laut Drittseite</td><td>VUB-Studie: 0 % bei komplett KI-geschriebenen Arbeiten. Hersteller: über 99 %</td><td>Ja, laut Hersteller</td></tr>
+<tr><th>ZeroGPT</th><td>Gratis</td><td>Deutscher Mini-Test eines Konkurrenten: 22 von 40 richtig, 7 von 20 Menschentexten falsch als KI<a class="cite" href="sources/D_de_walterwrites.md">[Walter Writes]</a></td><td>Ja</td></tr>
+<tr><th>Binoculars (Open Source)</th><td>Kostenlos, braucht Rechenleistung</td><td>Paper (H): über 90 % bei 0,01 % Falsch-Positiven, Englisch. Durch einfache Umschreibe-Tricks deutlich schwächer<a class="cite" href="sources/D_binoculars_paper.md">[Paper]</a></td><td>Nicht belegt</td></tr>
+</tbody></table></div>
+<p>Der Test von Walter Writes (60 deutsche Texte) stammt von einem Konkurrenten mit Interessenkonflikt. GPTZero schnitt dort mit 39 von 40 gut ab. Für Deutsch ist das der einzige unabhängig anmutende Test, und er ist klein.</p>
+
+<p><b>Filter für Suche und Feeds</b></p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Anbieter</th><th>Was es tut</th><th>Kosten</th></tr></thead>
+<tbody>
+<tr><th>Kagi</th><td>SlopStop: Nutzer melden Seiten, Kagi prüft. Domains mit überwiegend KI (typischerweise über 80 % der Seiten) werden heruntergestuft, nicht entfernt<a class="cite" href="sources/D_kagi_slopstop_doc.md">[Kagi]</a>. Small Web: Liste mit über 30.000 persönlichen Seiten<a class="cite" href="sources/D_kagi_smallweb.md">[Small Web]</a>. Eine Trefferquote nennt Kagi nicht</td><td>Ab 5 $/Monat. Der RSS-Feed der Small Web ist gratis<a class="cite" href="sources/D_kagi_smallweb_rss.md">[RSS]</a></td></tr>
+<tr><th>DuckDuckGo</th><td>Einstellung „KI-Bilder ausblenden“, seit 18.07.2025. Sie beruht auf einer Domain-Liste, nicht auf Bilderkennung<a class="cite" href="sources/D_ddg.md">[DDG]</a></td><td>Gratis</td></tr>
+<tr><th>TikTok, Pinterest</th><td>Regler für weniger KI im Feed<a class="cite" href="sources/D_tiktok_tc.md">[TikTok]</a><a class="cite" href="sources/D_pinterest.md">[Pinterest]</a></td><td>Gratis</td></tr>
+<tr><th>uBlock-Liste „HUGE AI Blocklist“</th><td>Von Hand gepflegte Liste von Seiten mit KI-Bildern<a class="cite" href="sources/D_ublock_huge_ai.md">[GitHub]</a></td><td>Gratis</td></tr>
+</tbody></table></div>
+<p>Herkunftsnachweise wie C2PA helfen nur, wenn der Ersteller mitmacht. Der Datenschutzbeauftragte der EU nennt als Grenze das verbreitete Entfernen der Metadaten durch Plattformen<a class="cite" href="sources/D_c2pa_edps.md">[EDPS]</a>. Für normalen Webtext bekommst du als Leser kein solches Zeichen.</p>
+
+<h2>Strategie für den Alltag</h2>
+<p>Die Belege für Leserstrategien sind dünner als die für Detektoren. Vieles hier ist Schlussfolgerung aus den Befunden und so gekennzeichnet.</p>
+<ul class="habits">
+<li><b>Wähle Quellen, bevor du liest.</b> Abonniere Absender, die du kennst, statt Suchtreffer und Feeds zu lesen. Eine Studie zur Wirkung auf den Slop-Anteil gibt es nicht. Es ist eine Schlussfolgerung.</li>
+<li><b>Lies lateral.</b> Öffne neue Tabs, statt auf der Seite zu bleiben. Professioneller Name, Logo und viele Verweise täuschten in der Stanford-Studie Historiker und Studenten<a class="cite" href="sources/C_stanford_ed_news_lateral.md">[Stanford]</a>. Slop besteht den CRAAP-Test oft mühelos. Das ist unsere Folgerung.</li>
+<li><b>Such den Absender mit Risiko.</b> Ein Mensch mit Namen, Ruf und Haftung hat einen Grund, sich um Wahrheit zu sorgen. Frankfurt nennt Text bullshit, dem die Wahrheit egal ist<a class="cite" href="sources/C_frankfurt_wiki.md">[Frankfurt]</a>. Hicks et al. wenden das auf Sprachmodelle an<a class="cite" href="sources/C_hicks_glasgow_pdf.md">[Hicks]</a>. Taleb nennt das „Skin in the Game“.</li>
+<li><b>Mach den Vorhersage-Test.</b> Schließt der Text etwas aus? Nennt er Zahl, Frist, Bedingung? Wer vage bleibt, kann nicht verlieren. Tetlock fand, dass berühmte, selbstsichere Experten oft schlechte Vorhersager waren<a class="cite" href="sources/C_tetlock_wharton.md">[Wharton]</a>.</li>
+<li><b>Schreib deine Vorhersage auf, bevor du liest.</b> Was wird der Text als Nächstes sagen? Trifft es zu, hat er dir wenig gegeben. Das ist Bhogals Übung aus Teil IV, und sie kostet nichts.</li>
+<li><b>Nimm alte Bücher und Archive.</b> Text von vor Ende 2022 ist laut Wikipedia nicht von heutigen Chatbots. Lowbackgroundsteel.ai katalogisiert solche Quellen für Forscher<a class="cite" href="sources/D_lowbgsteel.md">[Low-background steel]</a>. Für Leser ist das abgeleitet. Und Lindy: Was lange überlebt hat, hat eine Auslese bestanden. Ein Signal, kein Beweis.</li>
+<li><b>Teste an deinem Fachgebiet.</b> Stimmt eine Quelle dort nicht, vertrau ihr auch anderswo nicht (Gell-Mann-Amnesie, ein Gedankenexperiment, keine Studie).</li>
+<li><b>Rechne mit Brandolini.</b> Widerlegen kostet viel mehr als Behaupten. Prüf deshalb billig und früh, am Absender und nicht am Einzelsatz.</li>
+<li><b>Nutze Regler und Listen.</b> Sie sind gratis und unvollständig. Neue Slop-Seiten entstehen vermutlich schneller, als Listen wachsen. Dafür haben wir keinen Beleg.</li>
+<li><b>Nimm Detektoren als Stichprobe.</b> Nur für lange Texte, und nur als Hinweis. Ein Detektor sagt „KI-ähnlich“, nicht „schlecht“. Es gibt gute KI-gestützte Texte und schlechte Menschentexte.</li>
+</ul>
+<p>Sturgeons Gesetz erinnert daran, dass 90 % von allem Mist sind, auch ohne KI. Slop ändert das Verhältnis nicht, sondern die Menge und die Oberfläche<a class="cite" href="sources/C_sturgeon_wiki.md">[Sturgeon]</a>.</p>
+
+<h2>Details</h2>
+<details><summary>Wikipedia: Zeichen für KI-Text und ihre Grenzen</summary>
+<p>Die Seite „Signs of AI writing“ ist die genaueste öffentliche Merkmalsliste<a class="cite" href="sources/A_wikipedia_signs.md">[Wikipedia]</a>. Sie warnt selbst, dass nicht alles mit diesen Merkmalen von einer KI stammt, weil Modelle von Menschen lernten. Erst die Häufung mehrerer Zeichen zählt.</p>
+<ul>
+<li>Aufgeblasene Bedeutung („stands as“, „a pivotal moment“), Werbesprache, oberflächliche „-ing“-Analysen, vage Zuschreibungen („experts argue“).</li>
+<li>Negative Parallelismen („not only … but“) und die Regel der Drei.</li>
+<li>Chatbot-Reste und Absicherungssätze („I hope this helps“, „as of my last knowledge update“). Laut Seite die sichersten Zeichen.</li>
+<li>Erfundene Quellen: tote Links, Links nur auf Startseiten, ungültige DOIs.</li>
+<li>Formatierung: Title Case in Überschriften, viel Fettdruck, Emoji vor Überschriften.</li>
+</ul>
+<p>Die Wortlisten altern. „delve“ war 2023 bis Anfang 2024 berüchtigt und fiel 2025 stark ab. Die Liste der „GPT-6-Epoche“ ist auf der Seite selbst als unsichere Quelle markiert. Der Gedankenstrich ist modellabhängig und für Deutsch widersprüchlich belegt. In deutschen Fachtexten wurde kein Anstieg gemessen<a class="cite" href="sources/A_korrektur_satzbauten.md">[korrektur.de]</a>.</p>
+<p>Belegt für Deutsch sind „nicht nur … sondern auch“ (28 bis 68 % der KI-Artikel gegen 7 bis 21 % der Menschenseiten, 7 Sprachen<a class="cite" href="sources/A_hastewire.md">[Hastewire]</a>), „ist nicht X, sondern Y“ und Schlussformeln. Die besten deutschen Zahlen kommen von einem Korrekturdienst, einem Detektor-Hersteller und einem privaten Ranking. Peer-Review-Studien zu deutschen KI-Floskeln haben wir nicht gefunden.</p>
+</details>
+<details><summary>Slop in der Forschung</summary>
+<p>Shaib et al. (COLM 2026) entwickelten aus Interviews mit 19 Fachleuten sieben Kriterien für Slop: Dichte, Relevanz, Faktentreue, Bias, Struktur, Kohärenz und Ton. Menschen markierten 35 % der Texte als Slop. Wichtig für diesen Bericht ist ihr Befund, dass Text auch Slop sein kann, wenn Menschen ihn schrieben<a class="cite" href="sources/A_slop_shaib.md">[Shaib et al.]</a>.</p>
+<p>Wortlisten-Ansätze wie Antislop messen nur den Wort-Teil. Bei Fiktion fiel „elara“ in einem Modell 85.513-mal häufiger als bei Menschen<a class="cite" href="sources/A_antislop_html.md">[Antislop]</a>. In Fachtexten fand Kobak (Science Advances 2025) deutlich überrepräsentierte Wörter wie „delves“ (Faktor 28,0)<a class="cite" href="sources/A_kobak_html.md">[Kobak]</a>.</p>
+</details>
+<details><summary>Lesbarkeitsformeln im Werkzeug</summary>
+<p>Flesch (Englisch): 206,835 minus 1,015 mal Wörter je Satz minus 84,6 mal Silben je Wort. Flesch-Amstad (Deutsch, 1978): 180 minus Wörter je Satz minus 58,5 mal Silben je Wort<a class="cite" href="sources/B_de_wiki_lesbarkeitsindex.md">[Wikipedia]</a>.</p>
+<p>Beide messen nur Satz- und Wortlänge. Ein sinnloser Text mit kurzen Wörtern und Sätzen gilt als „leicht“. Es gibt keine geprüfte Quelle dafür, dass diese Formeln Slop erkennen. Eine deutsche Deutungsskala für Flesch-Amstad konnten wir nicht aus einer gesicherten Quelle ziehen, deshalb zeigt das Werkzeug keine.</p>
+<p>MTLD (McCarthy 2005) geht Wort für Wort durch den Text und zählt einen Faktor, sobald die laufende Typ-Token-Rate auf 0,72 fällt. Das Ergebnis ist Wortzahl durch Faktorenzahl, vorwärts und rückwärts gemittelt<a class="cite" href="sources/B_mtld_pmc.md">[Fergadiotis et al.]</a>.</p>
+</details>
+<details><summary>Widersprüche und Lücken</summary>
+<ul>
+<li>Keine unabhängige, große Messung der Detektoren auf deutschem Text. Deutsche Zahlen sind Hersteller- oder Konkurrenz-Tests.</li>
+<li>Pangram 4 und 4.1 sind nur vom Hersteller geprüft. Drittstudien betreffen ältere Versionen.</li>
+<li>Kagi SlopStop hat keine veröffentlichte Trefferquote.</li>
+<li>Für gzip-Rate bei Reintext, MTLD und Satzlängen-Streuung gibt es keine belegte Slop-Schwelle. Die Schwelle 4,0 von Ntoulas gilt für HTML-Seiten<a class="cite" href="sources/B_ntoulas_spam.txt">[Ntoulas]</a>. Die Streuung der Satzlängen ist eine eigene Kennzahl.</li>
+<li>Die Gopher-Zeilenregeln und die FineWeb-Regeln sind für Webseiten gedacht. Für Fließtext ohne Zeilenumbrüche gibt es keine belegte Anpassung. Wie wir Wörter und Absätze trennen, ist eine Annahme.</li>
+<li>Keine Studie testet Lateral Reading oder SIFT speziell an KI-Slop. Keine misst Konkretheit oder Überraschung als Slop-Test. Das sind Übertragungen.</li>
+<li>Die Zeitangaben für die Prüfebenen in unserer Quellenarbeit sind grobe Schätzungen. Nur die 60 Sekunden für die Quellenprüfung stammen aus der Quelle.</li>
+<li>Nicht abrufbar oder nur aus zweiter Hand: der Nature-Artikel zu Pangram, Hadra 2026, die VUB-Studie, das Buch von Tetlock, das Buch von Frankfurt.</li>
+<li>Die Zahl „57 % des Online-Materials sind GenAI“ von Pinterest hat keine erkennbare Quelle.</li>
+<li>Bhogals Essay „Perverse Incentives“ haben wir nicht gefunden. Seine Zahlen (mehr KI- als Menschenartikel) stammen aus Graphite und sind oben mit den neueren Werten eingeordnet.</li>
+</ul>
+</details>
+
+<h2>Quellen</h2>
+<p>Alle Quellen liegen als lokale Kopie im Ordner <code>sources/</code>. Die Links nennen die Originaladresse und die Kopie. Die Dateinamen beginnen mit A (Erkennen), B (Qualität messen), C (menschliche Prüfung) und D (Werkzeuge und Zahlen).</p>
+<details><summary>Alle Quellen anzeigen</summary>
+<ul class="srclist">
+@@SOURCES@@
+</ul>
+</details>
+
+<div class="note">
+<p>Stand 22.12.2026. Diese Recherche wurde mit KI-Helfern erstellt. Herstellerzahlen sind als solche gekennzeichnet. Zahlen aus zweiter Hand sind markiert. Preise und Plattform-Regeln ändern sich schnell.</p>
+</div>

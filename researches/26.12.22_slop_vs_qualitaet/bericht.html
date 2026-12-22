@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wie unterscheide ich Slop von Qualität?</title>
+<meta name="description" content="Slop ist Text ohne Absender, ohne Risiko und ohne Überraschung, egal wer ihn schrieb. Mit Text-Prüfer im Browser, Detektor-Befunden und Strategien.">
+<script>try{var t=localStorage.getItem('slop-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}</script>
+<style>
+:root{
+  --paper:#fcfbf8;--ink:#211f1b;--muted:#66625a;--rule:#e2ddd3;--soft:#f4f1ea;--surface:#fff;
+  --link:#35586f;--hover:#1f3d50;--line:#cdc6b8;
+  --hlA:#f2c9bf;--hlB:#f5e1b0;--hlC:#e3e6d2;--good:#dfeadb;--warn:#f3dcd5;
+  --bar:#35586f;--bar2:#b9a98a;
+  color-scheme:light;
+}
+:root[data-theme=dark]{
+  --paper:#17181a;--ink:#e6e2da;--muted:#a19c92;--rule:#34363a;--soft:#222427;--surface:#1d1f22;
+  --link:#8fb8d4;--hover:#b9d6ea;--line:#4a4d52;
+  --hlA:#6b3a31;--hlB:#6a5a2c;--hlC:#3d4331;--good:#2c3d2c;--warn:#4a2f29;
+  --bar:#8fb8d4;--bar2:#8b7f66;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    --paper:#17181a;--ink:#e6e2da;--muted:#a19c92;--rule:#34363a;--soft:#222427;--surface:#1d1f22;
+    --link:#8fb8d4;--hover:#b9d6ea;--line:#4a4d52;
+    --hlA:#6b3a31;--hlB:#6a5a2c;--hlC:#3d4331;--good:#2c3d2c;--warn:#4a2f29;
+    --bar:#8fb8d4;--bar2:#8b7f66;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+  font-size:17px;line-height:1.65;overflow-wrap:break-word}
+.wrap{max-width:820px;margin:0 auto;padding:24px 20px 64px}
+a{color:var(--link);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+a:hover{color:var(--hover)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.92rem}
+.top a{text-decoration:none}
+.theme{font:inherit;font-size:.84rem;border:1px solid var(--rule);border-radius:6px;background:transparent;color:var(--muted);padding:4px 10px;cursor:pointer}
+.theme:hover{color:var(--ink)}
+h1{font-size:clamp(1.6rem,4.2vw,2.2rem);line-height:1.18;letter-spacing:-.015em;font-weight:600;margin:18px 0 10px}
+.sub{font-size:.98rem;color:var(--muted);margin:0 0 20px}
+h2{font-size:1.3rem;line-height:1.3;font-weight:600;letter-spacing:-.01em;margin:44px 0 10px;scroll-margin-top:20px}
+h3{font-size:1.02rem;line-height:1.35;font-weight:600;margin:0 0 6px}
+p{margin:10px 0}
+ul,ol{margin:8px 0;padding-left:1.3em}
+li{margin:4px 0}
+b,strong{font-weight:600}
+.small{font-size:.88rem;color:var(--muted)}
+.cite{font-size:.78em;white-space:nowrap;text-decoration:none;margin-left:2px}
+.cite:hover{text-decoration:underline}
+.box{background:var(--soft);border:1px solid var(--rule);border-radius:8px;padding:14px 18px;margin:16px 0}
+.box p{margin:6px 0}
+.note{background:var(--soft);border:1px solid var(--rule);border-radius:6px;padding:12px 16px;font-size:.9rem;line-height:1.55;color:var(--muted);margin:16px 0}
+.note p{margin:4px 0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:12px 14px}
+.card p{font-size:.93rem;line-height:1.55;margin:6px 0}
+.card .meta{font-size:.82rem;color:var(--muted)}
+@media (max-width:700px){.cards{grid-template-columns:1fr}}
+blockquote{margin:12px 0;padding:8px 16px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);font-size:.95rem}
+.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--surface);-webkit-overflow-scrolling:touch;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--rule)}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+thead th{background:var(--soft);font-weight:600;border-bottom:1px solid var(--line)}
+tbody th{font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wide{min-width:680px}
+details{border:1px solid var(--rule);border-radius:8px;background:var(--surface);margin:10px 0;padding:0 14px}
+summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:.98rem}
+details[open] summary{border-bottom:1px solid var(--rule);margin-bottom:8px}
+details p,details li{font-size:.92rem}
+.srclist{columns:1;font-size:.84rem;line-height:1.45;padding-left:1.1em}
+.srclist li{margin:3px 0}
+
+/* Text-Pruefer */
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin:16px 0}
+.tool h3{margin-top:14px}
+.tool h3:first-child{margin-top:0}
+textarea{width:100%;min-height:170px;font:inherit;font-size:.95rem;line-height:1.55;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.btn{border:1px solid var(--line);background:transparent;border-radius:6px;padding:7px 14px;min-height:38px;font-size:.9rem;cursor:pointer;color:var(--ink)}
+.btn:hover{border-color:var(--muted)}
+.btn.main{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.seg button{border:0;background:transparent;padding:6px 14px;min-height:36px;font-size:.88rem;color:var(--muted);cursor:pointer}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.demo-label{font-size:.82rem;color:var(--muted)}
+.hltext{white-space:pre-wrap;border:1px solid var(--rule);border-radius:6px;padding:10px 12px;background:var(--paper);font-size:.95rem;line-height:1.7;max-height:340px;overflow:auto}
+mark{color:inherit;border-radius:3px;padding:0 1px;cursor:help}
+mark.A{background:var(--hlA)}
+mark.B{background:var(--hlB)}
+mark.C{background:var(--hlC)}
+.legend{font-size:.84rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0}
+.legend mark{cursor:default;padding:0 6px}
+.why{min-height:1.5em;font-size:.88rem;color:var(--muted);margin:6px 0}
+.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media (max-width:760px){.twocol{grid-template-columns:1fr}}
+.panel{border:1px solid var(--rule);border-radius:8px;padding:12px 14px;background:var(--paper)}
+.panel h3{margin-top:0}
+.metric{border-top:1px solid var(--rule);padding:10px 0}
+.metric:first-of-type{border-top:0}
+.metric .mh{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.metric .mv{font-variant-numeric:tabular-nums;font-weight:600}
+.metric p{font-size:.86rem;line-height:1.5;margin:3px 0;color:var(--muted)}
+.metric .ok{color:var(--ink)}
+.chip{display:inline-block;font-size:.78rem;border-radius:4px;padding:0 6px;background:var(--good)}
+.chip.out{background:var(--warn)}
+.chip.none{background:var(--soft);color:var(--muted)}
+.grp{margin:12px 0 4px;font-weight:600;font-size:.95rem}
+.q{border-top:1px solid var(--rule);padding:8px 0;display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
+.q .qt{font-size:.9rem;line-height:1.5}
+.q .qt small{display:block;color:var(--muted);font-size:.78rem}
+.q .seg{flex:none}
+.bigbar{height:10px;border-radius:5px;background:var(--rule);overflow:hidden;margin:8px 0}
+.bigbar i{display:block;height:100%;background:var(--bar)}
+.hbars{display:grid;gap:6px;margin:12px 0}
+.hb{display:grid;grid-template-columns:minmax(110px,190px) 1fr 52px;gap:8px;align-items:center;font-size:.88rem}
+.hb .track{height:14px;background:var(--soft);border-radius:3px;overflow:hidden}
+.hb .track i{display:block;height:100%;background:var(--bar)}
+.hb .track i.alt{background:var(--bar2)}
+.hb b{text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:480px){.hb{grid-template-columns:96px 1fr 44px;font-size:.82rem}}
+svg.chart{width:100%;height:auto;display:block;margin:10px 0}
+svg.chart text{fill:var(--muted);font-size:11px;font-family:inherit}
+svg.chart .ax{stroke:var(--line);stroke-width:1}
+svg.chart .ln{fill:none;stroke:var(--bar);stroke-width:2.2}
+svg.chart .pt{fill:var(--bar)}
+svg.chart .pt2{fill:var(--bar2)}
+svg.chart text.lb{fill:var(--ink);font-size:11.5px}
+ul.habits{padding-left:1.2em}
+ul.habits li{margin:8px 0}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a href="../../index.html">← Zur Übersicht</a><button type="button" class="theme" id="theme" title="Farbschema wechseln">Farben: Auto</button></div>
+<h1>Wie unterscheide ich Slop von Qualität?</h1>
+<p class="sub">Recherche · 22.12.2026 · 4 Recherche-Stränge, ~200 Quellen</p>
+
+<div class="box">
+<p><b>Kurzantwort</b></p>
+<p>Frag nicht, ob eine KI den Text geschrieben hat. Frag, was der Text leistet und wer dafür geradesteht.</p>
+<p>Slop ist Text ohne Absender, ohne Risiko und ohne Überraschung, egal wer ihn schrieb. Das ist unsere Zusammenfassung der Quellen, kein Zitat.</p>
+<p>Google schreibt in seinen Richtlinien für Qualitätsprüfer, dass der Einsatz von KI-Werkzeugen allein die Seitenqualität nicht bestimmt<a class="cite" href="sources/B_qrg.txt">[Google Rater Guidelines]</a>. Wikipedia nennt ihre Liste der KI-Zeichen „descriptive, not prescriptive“<a class="cite" href="sources/A_wikipedia_signs.md">[Wikipedia]</a>. Und Forscher zeigen, dass auch Menschen Slop schreiben<a class="cite" href="sources/A_slop_shaib.md">[Shaib et al.]</a>.</p>
+<p>Detektoren raten. Der Detektor von OpenAI erkannte 26 % der KI-Texte und markierte 9 % der Menschentexte falsch. OpenAI nahm ihn zurück<a class="cite" href="sources/A_openai_classifier.md">[OpenAI]</a>.</p>
+<p>Am besten belegt ist die Prüfung des Umfelds: Wer sagt das, und was sagen andere dazu? Am Text selbst helfen drei Fragen. Überrascht er mich, verdichtet er, und schließt er etwas aus?</p>
+<p>Der beste Schutz für Einzelne ist deshalb weniger Erkennen als Auswählen. Du wählst Quellen, die du kennst, statt Suchergebnisse und Feeds zu lesen.</p>
+</div>
+
+<p>Den Rahmen liefert Gurwinder Bhogal in seinem Essay über die Information, die wir nie lesen (<a href="../26.12.21_gurwinder_erhellende_worte/bericht.html">unser Bericht dazu</a>). Gute Information ist demnach Überraschung, Verdichtung und Vorhersage. Wer einen Text nur mit Wissen ergänzt, das er schon hat, liest nicht, er schreibt mit. Lesen ist Schreiben. Dieser Bericht fragt, wie du das im Alltag prüfst.</p>
+
+<h2>Drei Ebenen der Prüfung</h2>
+<p>Die Ebenen unterscheiden sich in Kosten und Beleglage. Je weiter unten du prüfst, desto schwächer ist die Beweislage.</p>
+<div class="cards">
+<div class="card">
+<h3>Herkunft und Umfeld</h3>
+<p>SIFT heißt: anhalten, Quelle prüfen, bessere Berichte suchen, Aussagen bis zum Original zurückverfolgen. Für die Quelle reichen laut Caulfield 60 Sekunden<a class="cite" href="sources/C_sift_caulfield.md">[Caulfield]</a>.</p>
+<p>Faktenchecker lasen unbekannte Seiten kaum und öffneten neue Tabs. Sie waren in der Stanford-Studie schneller und genauer als Historiker und Studenten. Es waren 45 Personen, also ein starker Hinweis, kein Beweis<a class="cite" href="sources/C_stanford_ed_news_lateral.md">[Stanford]</a>.</p>
+<p class="meta">Grenze: Es gibt keine Studie, die das speziell an KI-Slop testet. Und wenn Slop-Netzwerke sich gegenseitig zitieren, fehlen unabhängige Quellen.</p>
+</div>
+<div class="card">
+<h3>Der Text selbst</h3>
+<p>Muster wie Floskeln, vage Zuschreibungen und Dreierlisten. Konkretheit: Namen, Zahlen, Daten. Überraschung nach Graham und Shannon. Aussagen, die etwas ausschließen, nach Popper und Tetlock.</p>
+<p>Pseudo-tiefe Sätze erkennt man schlecht. In der Studie von Pennycook (279 Personen) lag die mittlere Tiefgründigkeits-Note für zufällige Buzzword-Sätze bei 2,6 von 5<a class="cite" href="sources/C_pennycook_bs.md">[Pennycook]</a>.</p>
+<p class="meta">Grenze: Wortlisten altern. „delve“ fiel 2025 laut Wikipedia stark ab. Konkrete Details können erfunden sein.</p>
+</div>
+<div class="card">
+<h3>Maschinen-Kennzahlen</h3>
+<p>Kompressionsrate, Wortvielfalt, Wiederholungsanteile und Lesbarkeit lassen sich im Browser rechnen. KI-Labore nutzen ähnliche Zähler, um Trainingsdaten zu sortieren<a class="cite" href="sources/B_gopher.txt">[Gopher]</a>.</p>
+<p>Alle diese Filter sind Stellvertreter. Sie messen Form und Ähnlichkeit zu einem Vorbild, nicht Wahrheit und nicht Originalität.</p>
+<p class="meta">Grenze: Für Slop gibt es bei den meisten Kennzahlen keine belegte Schwelle.</p>
+</div>
+</div>
+
+<h2>Text-Prüfer</h2>
+<p>Füge einen Text ein oder lade einen Demo-Text. Das Werkzeug markiert bekannte Muster, rechnet Kennzahlen und führt dich durch 15 Prüffragen. Alles läuft lokal in deinem Browser, nichts wird gesendet.</p>
+<div class="tool">
+<h3>Text eingeben</h3>
+<textarea id="inp" placeholder="Text hier einfügen. Mindestens 50 Wörter geben brauchbarere Zahlen." aria-label="Text zum Prüfen"></textarea>
+<div class="row">
+<button type="button" class="btn main" id="go">Prüfen</button>
+<button type="button" class="btn" id="clr">Leeren</button>
+</div>
+<div class="row"><span class="demo-label">Demo-Texte:</span>
+<button type="button" class="btn" data-demo="slop">Typischer KI-Slop</button>
+<button type="button" class="btn" data-demo="gut">Konkreter Text</button>
+<button type="button" class="btn" data-demo="bhogal">Zitat Bhogal</button>
+</div>
+<p class="small" id="demonote"></p>
+
+<div id="out" hidden>
+<h3>Markierte Muster</h3>
+<div class="legend"><span><mark class="A">Stark belegt</mark> Stufe A</span><span><mark class="B">Beobachtet</mark> Stufe B</span><span><mark class="C">Ratgeber</mark> Stufe C</span></div>
+<div class="hltext" id="hl"></div>
+<p class="why" id="why">Fahre mit der Maus über eine Markierung oder tippe darauf, um den Grund zu sehen.</p>
+<p class="small">Stufe A: in einer Quelle gemessen. B: von Wikipedia-Redakteuren beobachtet. C: Ratgeber ohne Messung. Ein Treffer ist nur ein Hinweis, erst die Häufung zählt.</p>
+<div class="panel" id="machine"></div>
+</div>
+
+<h3 style="margin-top:20px">Prüffragen und dein Urteil</h3>
+<p class="small">Antworte nur, was du weißt. „Ja“ ist das gute Ergebnis. Bei Warnfragen ist „Ja“ ein Warnzeichen. Ein zweiter Klick nimmt die Antwort zurück.</p>
+<div id="checks"></div>
+<div class="row"><button type="button" class="btn" id="resetq">Antworten zurücksetzen</button></div>
+<div class="panel" style="margin-top:10px"><h3>Dein Urteil</h3><div id="judge"></div></div>
+
+<div class="note">
+<p>Maschinen-Signale und dein Urteil bleiben absichtlich getrennt. Es gibt keine Gesamtnote „Slop-Score“, weil keine Quelle belegt, wie man solche Signale mischen darf.</p>
+<p>Die Zahlen sind Hinweise, kein Beweis. Detektoren irren auch: Liang et al. fanden bei Aufsätzen von Nicht-Muttersprachlern im Schnitt 61,22 % falsche KI-Markierungen<a class="cite" href="sources/A_liang_html.md">[Liang]</a>. Silben im Deutschen schätzen wir über Vokalgruppen, das ist eine Annahme. Kurze Texte machen alle Zahlen unsicher.</p>
+</div>
+</div>
+<h2>Was Detektoren können und was nicht</h2>
+<p>Detektoren sind Software, die rät, ob ein Text von einer KI stammt. Für Einzelne taugen sie als Stichprobe bei langen, unbearbeiteten Texten. Mehr geben die Belege nicht her.</p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Befund</th><th>Zahl</th><th>Einschränkung</th></tr></thead>
+<tbody>
+<tr><th>OpenAI-Detektor, zurückgezogen am 20.07.2023</th><td>26 % der KI-Texte erkannt, 9 % der Menschentexte falsch markiert</td><td>Eigene Zahlen von OpenAI, englischer Testsatz<a class="cite" href="sources/A_openai_classifier.md">[OpenAI]</a></td></tr>
+<tr><th>Liang et al. 2023, 7 Detektoren</th><td>61,22 % der TOEFL-Aufsätze von Nicht-Muttersprachlern als KI markiert; bei 18 von 91 sagten alle 7 Detektoren „KI“</td><td>Ältere Detektoren, die Vorhersagbarkeit messen<a class="cite" href="sources/A_liang_html.md">[Liang]</a></td></tr>
+<tr><th>Weber-Wulff et al. 2023, 14 Werkzeuge</th><td>Alle unter 80 % Genauigkeit, nur 5 über 70 %. Etwa 20 % der KI-Texte galten als menschlich, nach Umschreiben etwa 50 %</td><td>Test mit ChatGPT von 2023, kein Deutschtest. Die Werkzeuge sind inzwischen neu<a class="cite" href="sources/D_weberwulff.txt">[Weber-Wulff]</a></td></tr>
+<tr><th>Angriffe</th><td>Geführtes Umschreiben senkte die Erkennung im Mittel um 87,88 %</td><td>NeurIPS 2025, „Adversarial Paraphrasing“<a class="cite" href="sources/A_adv_paraphrasing.md">[NeurIPS]</a></td></tr>
+<tr><th>Pangram, Eigenangabe</th><td>0,0090 % Falsch-Positive auf englischen Webtexten</td><td>Herstellerzahl. Unabhängige Tests melden 0 bis 2 %<a class="cite" href="sources/A_pangram_model_card.md">[Pangram]</a><a class="cite" href="sources/A_studytexter.md">[StudyTexter]</a></td></tr>
+<tr><th>Chicago (Becker Friedman Institute), Sept. 2025</th><td>Falsch-Positive: Pangram 0,10 %, Originality.ai 0,46 %, GPTZero 0,72 %, RoBERTa 57 %. Nach einem „Humanizer“ verpasste GPTZero 56 % der KI-Texte</td><td>Zahlen aus der Zusammenfassung von Pangram, also vom Hersteller. Frühe Pangram-Version<a class="cite" href="sources/D_pangram_thirdparty.md">[Pangram-Sammlung]</a></td></tr>
+<tr><th>Menschen als Detektoren</th><td>Laut Wikipedia kaum besser als Zufall. Studie zu deutschen Abschlussarbeiten: 57 % bei KI-Texten, 64 % bei Menschentexten</td><td>Aus zweiter Hand über die Wikipedia-Seite, Originale nicht geprüft<a class="cite" href="sources/A_wikipedia_signs.md">[Wikipedia]</a></td></tr>
+</tbody></table></div>
+<p>Zwei Bilder stehen nebeneinander. Neue, trainierte Detektoren melden sehr gute Werte bei langen, unveränderten Texten. Bei kurzen, gemischten, umgeschriebenen Texten und bei Nicht-Muttersprachlern bleibt die Unsicherheit. Fast alle Bestwerte stammen von Herstellern oder von einer einzigen Bestenliste.</p>
+<p>Wasserzeichen helfen nur, wenn der Anbieter sie einbaut. Google sagt selbst, dass die Sicherheit von SynthID-Text nach gründlichem Umschreiben oder Übersetzen stark sinkt<a class="cite" href="sources/A_synthid_deepmind_blog.md">[DeepMind]</a>. Für Deutsch gibt es keine große unabhängige Messung der kommerziellen Detektoren<a class="cite" href="sources/D_manuskriptmentor.md">[Übersicht Juni 2026]</a>.</p>
+
+<h2>Wie viel Slop gibt es?</h2>
+<p>Die Firma Graphite schätzt mit drei Detektoren, wie viele neue englische Artikel überwiegend von KI stammen. Seit dem ersten Quartal 2025 liegt der Anteil bei rund 50 %.</p>
+<svg class="chart" viewBox="0 0 640 260" role="img" aria-label="Anteil überwiegend KI-geschriebener neuer englischer Artikel nach Graphite: 35,9 Prozent im November 2023, 48 Prozent im November 2024, 49,6 Prozent im ersten Quartal 2025, 50,9 Prozent im vierten Quartal 2025, 49,9 Prozent im ersten Quartal 2026.">
+<line class="ax" x1="50" y1="220" x2="620" y2="220"/>
+<line class="ax" x1="50" y1="20" x2="50" y2="220"/>
+<text x="44" y="224" text-anchor="end">0 %</text>
+<text x="44" y="157" text-anchor="end">20 %</text>
+<text x="44" y="91" text-anchor="end">40 %</text>
+<text x="44" y="24" text-anchor="end">60 %</text>
+<line class="ax" x1="50" y1="53.3" x2="620" y2="53.3" stroke-dasharray="3 4"/>
+<line class="ax" x1="50" y1="220" x2="50" y2="225"/><text x="50" y="240" text-anchor="middle">2023</text>
+<line class="ax" x1="230" y1="220" x2="230" y2="225"/><text x="230" y="240" text-anchor="middle">2024</text>
+<line class="ax" x1="410" y1="220" x2="410" y2="225"/><text x="410" y="240" text-anchor="middle">2025</text>
+<line class="ax" x1="590" y1="220" x2="590" y2="225"/><text x="590" y="240" text-anchor="middle">2026</text>
+<polyline class="ln" points="208,100.3 388,60.0 425,54.7 568,50.3 605,53.7"/>
+<circle class="pt" cx="208" cy="100.3" r="4"/>
+<text class="lb" x="208" y="122.3" text-anchor="middle">35,9 %</text>
+<circle class="pt" cx="388" cy="60.0" r="4"/>
+<text class="lb" x="388" y="48.0" text-anchor="middle">48 %</text>
+<circle class="pt" cx="425" cy="54.7" r="4"/>
+<text class="lb" x="425" y="42.7" text-anchor="middle">49,6 %</text>
+<circle class="pt" cx="568" cy="50.3" r="4"/>
+<text class="lb" x="568" y="38.3" text-anchor="middle">50,9 %</text>
+<circle class="pt" cx="605" cy="53.7" r="4"/>
+<text class="lb" x="611" y="71.7" text-anchor="end">49,9 %</text>
+</svg>
+<div class="tablewrap"><table>
+<thead><tr><th>Zeitpunkt</th><th class="num">Anteil überwiegend KI</th></tr></thead>
+<tbody>
+<tr><td>12 Monate nach ChatGPT (etwa Nov. 2023)</td><td class="num">35,9 %</td></tr>
+<tr><td>24 Monate nach ChatGPT (etwa Nov. 2024)</td><td class="num">48 %</td></tr>
+<tr><td>1. Quartal 2025</td><td class="num">49,6 %</td></tr>
+<tr><td>4. Quartal 2025</td><td class="num">50,9 %</td></tr>
+<tr><td>1. Quartal 2026</td><td class="num">49,9 %</td></tr>
+</tbody></table></div>
+<p class="small">Quelle: Graphite, Stand 15.05.2026, 55.400 URLs aus Common Crawl, Mittel aus Pangram, GPTZero und Copyleaks<a class="cite" href="sources/D_graphite.md">[Graphite]</a>. Die frühere Fassung mit nur einem Detektor lag im Schnitt 3,3 Prozentpunkte höher<a class="cite" href="sources/D_graphite_2025.md">[Graphite 2025]</a>.</p>
+<div class="note"><p>Alle Anteilszahlen stammen von Detektor-Firmen oder SEO-Firmen, die selbst Produkte verkaufen. Sie sind Schätzungen, keine Messung der Wahrheit. Die Definitionen unterscheiden sich („überwiegend KI“ bei Graphite, „irgendein KI-Anteil“ bei Ahrefs mit 74,2 %). Einen Mittelwert über die Studien zu bilden wäre falsch<a class="cite" href="sources/D_groundy_graphite2026.md">[Groundy]</a>.</p></div>
+<p>Was bei dir ankommt, ist weniger. In Google-Ergebnissen sind laut Graphite 14 % der gerankten Artikel von KI, laut Originality 19,1 % der Top-20-Treffer<a class="cite" href="sources/D_graphite_search.md">[Graphite]</a><a class="cite" href="sources/D_originality_deadinternet.md">[Originality]</a>. In sozialen Netzen streuen die Zahlen stark. Originality schätzt für LinkedIn 78 bis 81 % und für Reddit 15 bis 29 %. Pangram kommt bei LinkedIn auf „über 40 %“, die Zahl ist nur aus zweiter Hand belegt<a class="cite" href="sources/D_originality_tracker_sep.md">[Originality]</a><a class="cite" href="sources/D_linkedin_studies.md">[LinkedIn-Studien]</a>.</p>
+<div class="hbars" aria-label="Anteil Likely AI bei Langtext-Posts nach Originality, Stand September 2026">
+<div class="hb"><span>LinkedIn</span><span class="track"><i style="width:78%"></i></span><b>78 %</b></div>
+<div class="hb"><span>X</span><span class="track"><i style="width:62%"></i></span><b>62 %</b></div>
+<div class="hb"><span>Threads</span><span class="track"><i style="width:62%"></i></span><b>62 %</b></div>
+<div class="hb"><span>Facebook</span><span class="track"><i style="width:54%"></i></span><b>54 %</b></div>
+<div class="hb"><span>Reddit</span><span class="track"><i style="width:29%"></i></span><b>29 %</b></div>
+</div>
+<p class="small">Originality, September 2026, Posts ab 100 Wörtern, „Likely AI“ bei 15 % Toleranz. Die Stichprobe sind öffentliche Posts aus Suchen, nicht dein persönlicher Feed. Eine begutachtete Studie zu Reddit (La Cava et al.) fand dagegen nur geringe Anteile, in einzelnen Gruppen bis 9 %<a class="cite" href="sources/D_reddit_arxiv.md">[arXiv]</a>.</p>
+<p>Eine Studie zu 14.419 selbst veröffentlichten Romanen auf Amazon fand, dass Bücher mit wesentlichem KI-Anteil im zweiten Quartal 2026 etwa 20 % der Verkäufe ausmachten. Keines der Bücher legte KI-Nutzung offen. Das ist ein Preprint, nicht begutachtet<a class="cite" href="sources/D_arxiv_books.md">[arXiv 2607.20349]</a>.</p>
+
+<h2>Wie die KI-Labore selbst filtern</h2>
+<p>Die Labore haben dasselbe Problem wie du, nur im Maßstab von Billionen Wörtern. Sie müssen aus dem Netz die brauchbaren Texte holen. Ihre Antworten zeigen, was Maschinen über Qualität wissen und was nicht.</p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Filter</th><th>Wie er arbeitet</th><th>Schwelle</th></tr></thead>
+<tbody>
+<tr><th>Gopher (DeepMind, 2021)</th><td>Zählregeln. Wortzahl, Wortlänge, Stoppwörter und der Anteil wiederholter Wortfolgen<a class="cite" href="sources/B_gopher.txt">[Gopher]</a></td><td>50 bis 100.000 Wörter; häufigstes 2-, 3-, 4-Gramm höchstens 20, 18, 16 % der Zeichen</td></tr>
+<tr><th>C4 (Google, 2019)</th><td>Zeilenregeln. Nur Zeilen mit Satzzeichen am Ende, Seiten mit mindestens 3 Sätzen<a class="cite" href="sources/B_t5_c4.txt">[C4]</a></td><td>Regeln für Webseiten, nicht für Fließtext</td></tr>
+<tr><th>CCNet (Facebook, 2019)</th><td>Perplexität unter einem Wikipedia-Sprachmodell. Die Daten werden nur in head, middle, tail geteilt<a class="cite" href="sources/B_ccnet.txt">[CCNet]</a></td><td>Pro Sprache verschieden. Jargon und Keyword-Listen landen im tail</td></tr>
+<tr><th>FineWeb-Edu (Hugging Face, 2024)</th><td>Ein großes Sprachmodell gibt Bildungsnoten von 0 bis 5 für 460.000 Seiten. Ein kleines Modell lernt das nach<a class="cite" href="sources/B_fineweb.txt">[FineWeb]</a></td><td>Note ab 3 bleibt, F1 82 %</td></tr>
+<tr><th>DCLM (2024)</th><td>fastText-Klassifikator. Vorbild sind Anweisungsdaten und gut bewertete Posts aus r/ExplainLikeImFive<a class="cite" href="sources/B_dclm.txt">[DCLM]</a></td><td>Beste 10 % der Dokumente</td></tr>
+<tr><th>Nemotron-CC (NVIDIA, 2024)</th><td>Drei Klassifikatoren im Verbund, Maximum zählt. Schlechte Texte werden umgeschrieben<a class="cite" href="sources/B_nemotron_cc.txt">[Nemotron-CC]</a></td><td>20 Töpfe je Klassifikator</td></tr>
+</tbody></table></div>
+<p>Die Filter sind Stellvertreter. Regeln prüfen Form. Klassifikatoren prüfen die Ähnlichkeit zu einem Vorbild wie Wikipedia, Lehrbuch oder ELI5. Das Ziel ist am Ende immer, ob das Training bessere Testwerte bringt. Das ist keine Aussage über Wahrheit oder Originalität. Gopher selbst schreibt, dass hohe Wahrscheinlichkeit unter einem Modell nicht automatisch hohe Qualität heißt, denn Wiederholungen sind für ein Modell wahrscheinlich.</p>
+<p>Auch die Perplexität, das Standardmaß der Detektoren, ist unzuverlässig. Wiederholte Textstücke senken sie, obwohl der Text dadurch nicht besser wird<a class="cite" href="sources/B_ppl_unreliable.md">[Wang et al.]</a>. Die Grenze der Maschinen ist also dieselbe wie die der Detektoren, und sie führt zurück zur Kurzantwort. Maschinen sehen die Oberfläche. Absender und Risiko sehen sie nicht.</p>
+
+<h2>Werkzeuge für dich</h2>
+<p>Preise in US-Dollar, abgerufen am 22.12.2026. „H“ heißt Herstellerangabe.</p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Werkzeug</th><th>Preis</th><th>Belegte Genauigkeit</th><th>Deutsch</th></tr></thead>
+<tbody>
+<tr><th>Pangram</th><td>Individual 20 $/Monat, 7 Tage gratis<a class="cite" href="sources/D_pangram_pricing.md">[Preise]</a></td><td>Beste Werte in Drittstudien, aber kleine Stichproben und frühe Versionen. Bei stark bearbeiteten Texten verpasste es laut Nature (über Olive) 41 %<a class="cite" href="sources/D_olive_pangram.md">[Olive]</a></td><td>Ja. H: 99,44 % und 99,95 % Genauigkeit, 0,0052 % Falsch-Positive<a class="cite" href="sources/D_pangram_multiling.md">[Pangram]</a></td></tr>
+<tr><th>GPTZero</th><td>Gratis bis 10.000 Wörter/Monat, ab etwa 15 $/Monat (Sekundärquelle)</td><td>Weber-Wulff 2023: Falsch-Positive bis 50 %. Chicago: 56 % Falsch-Negative nach „Humanizer“</td><td>Ja. H: 98,9 % bei 0,62 % Falsch-Positiven<a class="cite" href="sources/D_gptzero_german.md">[GPTZero]</a></td></tr>
+<tr><th>Originality.ai</th><td>Pro 12,95 $/Monat (jährlich), 200.000 Wörter<a class="cite" href="sources/D_originality_pricing.md">[Preise]</a></td><td>Chicago: gut vor „Humanizer“. Hadra 2026: 69 % Gesamtgenauigkeit (nur aus zweiter Hand)</td><td>30 und mehr Sprachen laut Hersteller</td></tr>
+<tr><th>Copyleaks</th><td>Personal 13,99 $/Monat (jährlich), Stand 29.11.2026 laut Drittseite</td><td>VUB-Studie: 0 % bei komplett KI-geschriebenen Arbeiten. Hersteller: über 99 %</td><td>Ja, laut Hersteller</td></tr>
+<tr><th>ZeroGPT</th><td>Gratis</td><td>Deutscher Mini-Test eines Konkurrenten: 22 von 40 richtig, 7 von 20 Menschentexten falsch als KI<a class="cite" href="sources/D_de_walterwrites.md">[Walter Writes]</a></td><td>Ja</td></tr>
+<tr><th>Binoculars (Open Source)</th><td>Kostenlos, braucht Rechenleistung</td><td>Paper (H): über 90 % bei 0,01 % Falsch-Positiven, Englisch. Durch einfache Umschreibe-Tricks deutlich schwächer<a class="cite" href="sources/D_binoculars_paper.md">[Paper]</a></td><td>Nicht belegt</td></tr>
+</tbody></table></div>
+<p>Der Test von Walter Writes (60 deutsche Texte) stammt von einem Konkurrenten mit Interessenkonflikt. GPTZero schnitt dort mit 39 von 40 gut ab. Für Deutsch ist das der einzige unabhängig anmutende Test, und er ist klein.</p>
+
+<p><b>Filter für Suche und Feeds</b></p>
+<div class="tablewrap"><table class="wide">
+<thead><tr><th>Anbieter</th><th>Was es tut</th><th>Kosten</th></tr></thead>
+<tbody>
+<tr><th>Kagi</th><td>SlopStop: Nutzer melden Seiten, Kagi prüft. Domains mit überwiegend KI (typischerweise über 80 % der Seiten) werden heruntergestuft, nicht entfernt<a class="cite" href="sources/D_kagi_slopstop_doc.md">[Kagi]</a>. Small Web: Liste mit über 30.000 persönlichen Seiten<a class="cite" href="sources/D_kagi_smallweb.md">[Small Web]</a>. Eine Trefferquote nennt Kagi nicht</td><td>Ab 5 $/Monat. Der RSS-Feed der Small Web ist gratis<a class="cite" href="sources/D_kagi_smallweb_rss.md">[RSS]</a></td></tr>
+<tr><th>DuckDuckGo</th><td>Einstellung „KI-Bilder ausblenden“, seit 18.07.2025. Sie beruht auf einer Domain-Liste, nicht auf Bilderkennung<a class="cite" href="sources/D_ddg.md">[DDG]</a></td><td>Gratis</td></tr>
+<tr><th>TikTok, Pinterest</th><td>Regler für weniger KI im Feed<a class="cite" href="sources/D_tiktok_tc.md">[TikTok]</a><a class="cite" href="sources/D_pinterest.md">[Pinterest]</a></td><td>Gratis</td></tr>
+<tr><th>uBlock-Liste „HUGE AI Blocklist“</th><td>Von Hand gepflegte Liste von Seiten mit KI-Bildern<a class="cite" href="sources/D_ublock_huge_ai.md">[GitHub]</a></td><td>Gratis</td></tr>
+</tbody></table></div>
+<p>Herkunftsnachweise wie C2PA helfen nur, wenn der Ersteller mitmacht. Der Datenschutzbeauftragte der EU nennt als Grenze das verbreitete Entfernen der Metadaten durch Plattformen<a class="cite" href="sources/D_c2pa_edps.md">[EDPS]</a>. Für normalen Webtext bekommst du als Leser kein solches Zeichen.</p>
+
+<h2>Strategie für den Alltag</h2>
+<p>Die Belege für Leserstrategien sind dünner als die für Detektoren. Vieles hier ist Schlussfolgerung aus den Befunden und so gekennzeichnet.</p>
+<ul class="habits">
+<li><b>Wähle Quellen, bevor du liest.</b> Abonniere Absender, die du kennst, statt Suchtreffer und Feeds zu lesen. Eine Studie zur Wirkung auf den Slop-Anteil gibt es nicht. Es ist eine Schlussfolgerung.</li>
+<li><b>Lies lateral.</b> Öffne neue Tabs, statt auf der Seite zu bleiben. Professioneller Name, Logo und viele Verweise täuschten in der Stanford-Studie Historiker und Studenten<a class="cite" href="sources/C_stanford_ed_news_lateral.md">[Stanford]</a>. Slop besteht den CRAAP-Test oft mühelos. Das ist unsere Folgerung.</li>
+<li><b>Such den Absender mit Risiko.</b> Ein Mensch mit Namen, Ruf und Haftung hat einen Grund, sich um Wahrheit zu sorgen. Frankfurt nennt Text bullshit, dem die Wahrheit egal ist<a class="cite" href="sources/C_frankfurt_wiki.md">[Frankfurt]</a>. Hicks et al. wenden das auf Sprachmodelle an<a class="cite" href="sources/C_hicks_glasgow_pdf.md">[Hicks]</a>. Taleb nennt das „Skin in the Game“.</li>
+<li><b>Mach den Vorhersage-Test.</b> Schließt der Text etwas aus? Nennt er Zahl, Frist, Bedingung? Wer vage bleibt, kann nicht verlieren. Tetlock fand, dass berühmte, selbstsichere Experten oft schlechte Vorhersager waren<a class="cite" href="sources/C_tetlock_wharton.md">[Wharton]</a>.</li>
+<li><b>Schreib deine Vorhersage auf, bevor du liest.</b> Was wird der Text als Nächstes sagen? Trifft es zu, hat er dir wenig gegeben. Das ist Bhogals Übung aus Teil IV, und sie kostet nichts.</li>
+<li><b>Nimm alte Bücher und Archive.</b> Text von vor Ende 2022 ist laut Wikipedia nicht von heutigen Chatbots. Lowbackgroundsteel.ai katalogisiert solche Quellen für Forscher<a class="cite" href="sources/D_lowbgsteel.md">[Low-background steel]</a>. Für Leser ist das abgeleitet. Und Lindy: Was lange überlebt hat, hat eine Auslese bestanden. Ein Signal, kein Beweis.</li>
+<li><b>Teste an deinem Fachgebiet.</b> Stimmt eine Quelle dort nicht, vertrau ihr auch anderswo nicht (Gell-Mann-Amnesie, ein Gedankenexperiment, keine Studie).</li>
+<li><b>Rechne mit Brandolini.</b> Widerlegen kostet viel mehr als Behaupten. Prüf deshalb billig und früh, am Absender und nicht am Einzelsatz.</li>
+<li><b>Nutze Regler und Listen.</b> Sie sind gratis und unvollständig. Neue Slop-Seiten entstehen vermutlich schneller, als Listen wachsen. Dafür haben wir keinen Beleg.</li>
+<li><b>Nimm Detektoren als Stichprobe.</b> Nur für lange Texte, und nur als Hinweis. Ein Detektor sagt „KI-ähnlich“, nicht „schlecht“. Es gibt gute KI-gestützte Texte und schlechte Menschentexte.</li>
+</ul>
+<p>Sturgeons Gesetz erinnert daran, dass 90 % von allem Mist sind, auch ohne KI. Slop ändert das Verhältnis nicht, sondern die Menge und die Oberfläche<a class="cite" href="sources/C_sturgeon_wiki.md">[Sturgeon]</a>.</p>
+
+<h2>Details</h2>
+<details><summary>Wikipedia: Zeichen für KI-Text und ihre Grenzen</summary>
+<p>Die Seite „Signs of AI writing“ ist die genaueste öffentliche Merkmalsliste<a class="cite" href="sources/A_wikipedia_signs.md">[Wikipedia]</a>. Sie warnt selbst, dass nicht alles mit diesen Merkmalen von einer KI stammt, weil Modelle von Menschen lernten. Erst die Häufung mehrerer Zeichen zählt.</p>
+<ul>
+<li>Aufgeblasene Bedeutung („stands as“, „a pivotal moment“), Werbesprache, oberflächliche „-ing“-Analysen, vage Zuschreibungen („experts argue“).</li>
+<li>Negative Parallelismen („not only … but“) und die Regel der Drei.</li>
+<li>Chatbot-Reste und Absicherungssätze („I hope this helps“, „as of my last knowledge update“). Laut Seite die sichersten Zeichen.</li>
+<li>Erfundene Quellen: tote Links, Links nur auf Startseiten, ungültige DOIs.</li>
+<li>Formatierung: Title Case in Überschriften, viel Fettdruck, Emoji vor Überschriften.</li>
+</ul>
+<p>Die Wortlisten altern. „delve“ war 2023 bis Anfang 2024 berüchtigt und fiel 2025 stark ab. Die Liste der „GPT-6-Epoche“ ist auf der Seite selbst als unsichere Quelle markiert. Der Gedankenstrich ist modellabhängig und für Deutsch widersprüchlich belegt. In deutschen Fachtexten wurde kein Anstieg gemessen<a class="cite" href="sources/A_korrektur_satzbauten.md">[korrektur.de]</a>.</p>
+<p>Belegt für Deutsch sind „nicht nur … sondern auch“ (28 bis 68 % der KI-Artikel gegen 7 bis 21 % der Menschenseiten, 7 Sprachen<a class="cite" href="sources/A_hastewire.md">[Hastewire]</a>), „ist nicht X, sondern Y“ und Schlussformeln. Die besten deutschen Zahlen kommen von einem Korrekturdienst, einem Detektor-Hersteller und einem privaten Ranking. Peer-Review-Studien zu deutschen KI-Floskeln haben wir nicht gefunden.</p>
+</details>
+<details><summary>Slop in der Forschung</summary>
+<p>Shaib et al. (COLM 2026) entwickelten aus Interviews mit 19 Fachleuten sieben Kriterien für Slop: Dichte, Relevanz, Faktentreue, Bias, Struktur, Kohärenz und Ton. Menschen markierten 35 % der Texte als Slop. Wichtig für diesen Bericht ist ihr Befund, dass Text auch Slop sein kann, wenn Menschen ihn schrieben<a class="cite" href="sources/A_slop_shaib.md">[Shaib et al.]</a>.</p>
+<p>Wortlisten-Ansätze wie Antislop messen nur den Wort-Teil. Bei Fiktion fiel „elara“ in einem Modell 85.513-mal häufiger als bei Menschen<a class="cite" href="sources/A_antislop_html.md">[Antislop]</a>. In Fachtexten fand Kobak (Science Advances 2025) deutlich überrepräsentierte Wörter wie „delves“ (Faktor 28,0)<a class="cite" href="sources/A_kobak_html.md">[Kobak]</a>.</p>
+</details>
+<details><summary>Lesbarkeitsformeln im Werkzeug</summary>
+<p>Flesch (Englisch): 206,835 minus 1,015 mal Wörter je Satz minus 84,6 mal Silben je Wort. Flesch-Amstad (Deutsch, 1978): 180 minus Wörter je Satz minus 58,5 mal Silben je Wort<a class="cite" href="sources/B_de_wiki_lesbarkeitsindex.md">[Wikipedia]</a>.</p>
+<p>Beide messen nur Satz- und Wortlänge. Ein sinnloser Text mit kurzen Wörtern und Sätzen gilt als „leicht“. Es gibt keine geprüfte Quelle dafür, dass diese Formeln Slop erkennen. Eine deutsche Deutungsskala für Flesch-Amstad konnten wir nicht aus einer gesicherten Quelle ziehen, deshalb zeigt das Werkzeug keine.</p>
+<p>MTLD (McCarthy 2005) geht Wort für Wort durch den Text und zählt einen Faktor, sobald die laufende Typ-Token-Rate auf 0,72 fällt. Das Ergebnis ist Wortzahl durch Faktorenzahl, vorwärts und rückwärts gemittelt<a class="cite" href="sources/B_mtld_pmc.md">[Fergadiotis et al.]</a>.</p>
+</details>
+<details><summary>Widersprüche und Lücken</summary>
+<ul>
+<li>Keine unabhängige, große Messung der Detektoren auf deutschem Text. Deutsche Zahlen sind Hersteller- oder Konkurrenz-Tests.</li>
+<li>Pangram 4 und 4.1 sind nur vom Hersteller geprüft. Drittstudien betreffen ältere Versionen.</li>
+<li>Kagi SlopStop hat keine veröffentlichte Trefferquote.</li>
+<li>Für gzip-Rate bei Reintext, MTLD und Satzlängen-Streuung gibt es keine belegte Slop-Schwelle. Die Schwelle 4,0 von Ntoulas gilt für HTML-Seiten<a class="cite" href="sources/B_ntoulas_spam.txt">[Ntoulas]</a>. Die Streuung der Satzlängen ist eine eigene Kennzahl.</li>
+<li>Die Gopher-Zeilenregeln und die FineWeb-Regeln sind für Webseiten gedacht. Für Fließtext ohne Zeilenumbrüche gibt es keine belegte Anpassung. Wie wir Wörter und Absätze trennen, ist eine Annahme.</li>
+<li>Keine Studie testet Lateral Reading oder SIFT speziell an KI-Slop. Keine misst Konkretheit oder Überraschung als Slop-Test. Das sind Übertragungen.</li>
+<li>Die Zeitangaben für die Prüfebenen in unserer Quellenarbeit sind grobe Schätzungen. Nur die 60 Sekunden für die Quellenprüfung stammen aus der Quelle.</li>
+<li>Nicht abrufbar oder nur aus zweiter Hand: der Nature-Artikel zu Pangram, Hadra 2026, die VUB-Studie, das Buch von Tetlock, das Buch von Frankfurt.</li>
+<li>Die Zahl „57 % des Online-Materials sind GenAI“ von Pinterest hat keine erkennbare Quelle.</li>
+<li>Bhogals Essay „Perverse Incentives“ haben wir nicht gefunden. Seine Zahlen (mehr KI- als Menschenartikel) stammen aus Graphite und sind oben mit den neueren Werten eingeordnet.</li>
+</ul>
+</details>
+
+<h2>Quellen</h2>
+<p>Alle Quellen liegen als lokale Kopie im Ordner <code>sources/</code>. Die Links nennen die Originaladresse und die Kopie. Die Dateinamen beginnen mit A (Erkennen), B (Qualität messen), C (menschliche Prüfung) und D (Werkzeuge und Zahlen).</p>
+<details><summary>Alle Quellen anzeigen</summary>
+<ul class="srclist">
+<li><a href="https://proceedings.neurips.cc/paper_files/paper/2025/file/443f314cd420ce621b6e748fd1194ed8-Paper-Conference.pdf">https://proceedings.neurips.cc/paper_files/paper/2025/file/443f314cd420ce621b6e748fd1194ed8-Paper-Conference.pdf</a> · <a href="sources/A_adv_paraphrasing.md">lokale Kopie</a></li>
+<li><a href="https://aidetectorbenchmarks.com/studies/raid-benchmark">https://aidetectorbenchmarks.com/studies/raid-benchmark</a> · <a href="sources/A_aidetectorbench_raid.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2510.15061">https://arxiv.org/abs/2510.15061</a> · <a href="sources/A_antislop.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2510.15061v2">https://arxiv.org/html/2510.15061v2</a> · <a href="sources/A_antislop_html.md">lokale Kopie</a></li>
+<li><a href="https://arstechnica.com/ai/2024/07/the-telltale-words-that-could-identify-generative-ai-text">https://arstechnica.com/ai/2024/07/the-telltale-words-that-could-identify-generative-ai-text</a> · <a href="sources/A_ars_kobak.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2401.12070">https://arxiv.org/abs/2401.12070</a> · <a href="sources/A_binoculars.md">lokale Kopie</a></li>
+<li><a href="https://www.charismarcom.de/post/typische-ki-formulierungen-vermeiden">https://www.charismarcom.de/post/typische-ki-formulierungen-vermeiden</a> · <a href="sources/A_charisma.md">lokale Kopie</a></li>
+<li><a href="https://aclanthology.org/2025.coling-main.426.pdf">https://aclanthology.org/2025.coling-main.426.pdf</a> · <a href="sources/A_coling_delve.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2301.11305">https://arxiv.org/abs/2301.11305</a> · <a href="sources/A_detectgpt.md">lokale Kopie</a></li>
+<li><a href="https://eqbench.com/creative_writing.html">https://eqbench.com/creative_writing.html</a> · <a href="sources/A_eqbench_slop.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2310.05130">https://arxiv.org/abs/2310.05130</a> · <a href="sources/A_fastdetectgpt.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2305.15047">https://arxiv.org/abs/2305.15047</a> · <a href="sources/A_ghostbuster.md">lokale Kopie</a></li>
+<li><a href="https://gptzero.me/news/perplexity-and-burstiness-what-is-it">https://gptzero.me/news/perplexity-and-burstiness-what-is-it</a> · <a href="sources/A_gptzero_perplexity.md">lokale Kopie</a></li>
+<li><a href="https://hastewire.com/de/press/words-that-give-ai-away">https://hastewire.com/de/press/words-that-give-ai-away</a> · <a href="sources/A_hastewire.md">lokale Kopie</a></li>
+<li><a href="https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup">https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup</a> · <a href="sources/A_ieee_wikipedia.md">lokale Kopie</a></li>
+<li><a href="https://ki-praxisbeispiele.de/typische-ki-formulierungen-2/">https://ki-praxisbeispiele.de/typische-ki-formulierungen-2/</a> · <a href="sources/A_ki_praxis.md">lokale Kopie</a></li>
+<li><a href="https://ki-schreibranking.de/analysen/welche-ki-klingt-am-wenigsten-nach-ki">https://ki-schreibranking.de/analysen/welche-ki-klingt-am-wenigsten-nach-ki</a> · <a href="sources/A_ki_schreibranking.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2301.10226">https://arxiv.org/abs/2301.10226</a> · <a href="sources/A_kirchenbauer.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2406.07016">https://arxiv.org/abs/2406.07016</a> · <a href="sources/A_kobak.md">lokale Kopie</a></li>
+<li><a href="https://github.com/berenslab/llm-excess-vocab">https://github.com/berenslab/llm-excess-vocab</a> · <a href="sources/A_kobak_github.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2406.07016v5">https://arxiv.org/html/2406.07016v5</a> · <a href="sources/A_kobak_html.md">lokale Kopie</a></li>
+<li><a href="https://korrektur.de/abschlussarbeiten-vor-nach-chatgpt-statistik">https://korrektur.de/abschlussarbeiten-vor-nach-chatgpt-statistik</a> · <a href="sources/A_korrektur_abschluss.md">lokale Kopie</a></li>
+<li><a href="https://korrektur.de/chatgpt-text-erkennen-anleitung">https://korrektur.de/chatgpt-text-erkennen-anleitung</a> · <a href="sources/A_korrektur_anleitung.md">lokale Kopie</a></li>
+<li><a href="https://korrektur.de/ki-sprache-pressemitteilungen-statistik">https://korrektur.de/ki-sprache-pressemitteilungen-statistik</a> · <a href="sources/A_korrektur_pressemitt.md">lokale Kopie</a></li>
+<li><a href="https://korrektur.de/ki-satzbauten-statistik">https://korrektur.de/ki-satzbauten-statistik</a> · <a href="sources/A_korrektur_satzbauten.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2304.02819">https://arxiv.org/abs/2304.02819</a> · <a href="sources/A_liang_arxiv.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2304.02819v3">https://arxiv.org/html/2304.02819v3</a> · <a href="sources/A_liang_html.md">lokale Kopie</a></li>
+<li><a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/">https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/</a> · <a href="sources/A_openai_classifier.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2023/07/25/openai-scuttles-ai-written-text-detector-over-low-rate-of-accuracy">https://techcrunch.com/2023/07/25/openai-scuttles-ai-written-text-detector-over-low-rate-of-accuracy</a> · <a href="sources/A_openai_techcrunch.md">lokale Kopie</a></li>
+<li><a href="https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/">https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/</a> · <a href="sources/A_openai_withdrawn.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/blog/how-accurate-is-pangram-ai-detection-on-esl">https://www.pangram.com/blog/how-accurate-is-pangram-ai-detection-on-esl</a> · <a href="sources/A_pangram_esl.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/research/model-card/pangram-4-1">https://www.pangram.com/research/model-card/pangram-4-1</a> · <a href="sources/A_pangram_model_card.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2402.14873">https://arxiv.org/abs/2402.14873</a> · <a href="sources/A_pangram_paper.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/blog/third-party-pangram-evals">https://www.pangram.com/blog/third-party-pangram-evals</a> · <a href="sources/A_pangram_thirdparty.md">lokale Kopie</a></li>
+<li><a href="https://aclanthology.org/2024.acl-long.674.pdf">https://aclanthology.org/2024.acl-long.674.pdf</a> · <a href="sources/A_raid_acl.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2405.07940">https://arxiv.org/abs/2405.07940</a> · <a href="sources/A_raid_arxiv.md">lokale Kopie</a></li>
+<li><a href="https://raid-bench.xyz/">https://raid-bench.xyz/</a> · <a href="sources/A_raid_site.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2303.11156">https://arxiv.org/abs/2303.11156</a> · <a href="sources/A_sadasivan.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2303.11156v4">https://arxiv.org/html/2303.11156v4</a> · <a href="sources/A_sadasivan_html.md">lokale Kopie</a></li>
+<li><a href="https://www.khoury.northeastern.edu/ai-slop-is-a-common-online-nuisance-but-what-makes-a-piece-of-text-slop">https://www.khoury.northeastern.edu/ai-slop-is-a-common-online-nuisance-but-what-makes-a-piece-of-text-slop</a> · <a href="sources/A_slop_khoury.md">lokale Kopie</a></li>
+<li><a href="https://proceedings.colm.cc/paper_files/paper/2026/file/c9028f7874df04843e7bf435ee4cd3c3-Paper-Conference.pdf">https://proceedings.colm.cc/paper_files/paper/2026/file/c9028f7874df04843e7bf435ee4cd3c3-Paper-Conference.pdf</a> · <a href="sources/A_slop_shaib.md">lokale Kopie</a></li>
+<li><a href="https://github.com/sam-paech/slop-forensics">https://github.com/sam-paech/slop-forensics</a> · <a href="sources/A_slopforensics.md">lokale Kopie</a></li>
+<li><a href="https://sounds-human.de/ki-text-erkennen.html">https://sounds-human.de/ki-text-erkennen.html</a> · <a href="sources/A_sounds_human.md">lokale Kopie</a></li>
+<li><a href="https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers">https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers</a> · <a href="sources/A_stanford_hai.md">lokale Kopie</a></li>
+<li><a href="https://www.studytexter.com/academic-writing/pangram-ai-detector-review">https://www.studytexter.com/academic-writing/pangram-ai-detector-review</a> · <a href="sources/A_studytexter.md">lokale Kopie</a></li>
+<li><a href="https://aclanthology.org/2024.swisstext-1.9.pdf">https://aclanthology.org/2024.swisstext-1.9.pdf</a> · <a href="sources/A_swisstext.md">lokale Kopie</a></li>
+<li><a href="https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid">https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid</a> · <a href="sources/A_synthid_deepmind_blog.md">lokale Kopie</a></li>
+<li><a href="https://deepmind.google/models/synthid/">https://deepmind.google/models/synthid/</a> · <a href="sources/A_synthid_google.md">lokale Kopie</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/search/?term=Scalable+watermarking+for+identifying+large+language+model+outputs">https://pmc.ncbi.nlm.nih.gov/search/?term=Scalable+watermarking+for+identifying+large+language+model+outputs</a> · <a href="sources/A_synthid_pmc.md">lokale Kopie</a></li>
+<li><a href="https://t3n.de/news/ki-texte-erkennen-floskeln-buzzwords-gedankenstriche-chatgpt-1745388">https://t3n.de/news/ki-texte-erkennen-floskeln-buzzwords-gedankenstriche-chatgpt-1745388</a> · <a href="sources/A_t3n_floskeln.md">lokale Kopie</a></li>
+<li><a href="https://t3n.de/news/ki-texte-erkennen-gedankenstrich-floskeln-struktur-1736947">https://t3n.de/news/ki-texte-erkennen-gedankenstrich-floskeln-struktur-1736947</a> · <a href="sources/A_t3n_gedankenstrich.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2025/11/20/the-best-guide-to-spotting-ai-writing-comes-from-wikipedia">https://techcrunch.com/2025/11/20/the-best-guide-to-spotting-ai-writing-comes-from-wikipedia</a> · <a href="sources/A_techcrunch_wiki.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:Pangram">https://en.wikipedia.org/wiki/Wikipedia:Pangram</a> · <a href="sources/A_wikipedia_ai_detection_pangram.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup/Guide_and_resources">https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup/Guide_and_resources</a> · <a href="sources/A_wikipedia_guide.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing</a> · <a href="sources/A_wikipedia_signs.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing</a> · <a href="sources/A_wikipedia_signs_raw.wiki">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style">https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style</a> · <a href="sources/A_wikipedia_style.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style">https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style</a> · <a href="sources/A_wikipedia_style_raw.wiki">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/1911.00359">https://arxiv.org/abs/1911.00359</a> · <a href="sources/B_ccnet.txt">lokale Kopie</a> · <a href="sources/B_ccnet.pdf">PDF</a></li>
+<li><a href="https://arxiv.org/abs/2406.11794">https://arxiv.org/abs/2406.11794</a> · <a href="sources/B_dclm.txt">lokale Kopie</a> · <a href="sources/B_dclm.pdf">PDF</a></li>
+<li><a href="https://de.wikipedia.org/wiki/Lesbarkeitsindex">https://de.wikipedia.org/wiki/Lesbarkeitsindex</a> · <a href="sources/B_de_wiki_lesbarkeitsindex.md">lokale Kopie</a></li>
+<li><a href="https://de.wikipedia.org/wiki/Lix_(Lesbarkeitsindex)">https://de.wikipedia.org/wiki/Lix_(Lesbarkeitsindex)</a> · <a href="sources/B_de_wiki_lix.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2309.10668">https://arxiv.org/abs/2309.10668</a> · <a href="sources/B_deletang.txt">lokale Kopie</a> · <a href="sources/B_deletang.pdf">PDF</a></li>
+<li><a href="https://arxiv.org/abs/2406.17557">https://arxiv.org/abs/2406.17557</a> · <a href="sources/B_fineweb.txt">lokale Kopie</a> · <a href="sources/B_fineweb.pdf">PDF</a></li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content">https://developers.google.com/search/docs/fundamentals/using-gen-ai-content</a> · <a href="sources/B_google_genai.md">lokale Kopie</a></li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">https://developers.google.com/search/docs/fundamentals/creating-helpful-content</a> · <a href="sources/B_google_helpful.md">lokale Kopie</a></li>
+<li><a href="https://developers.google.com/search/docs/essentials/spam-policies">https://developers.google.com/search/docs/essentials/spam-policies</a> · <a href="sources/B_google_spam.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2112.11446">https://arxiv.org/abs/2112.11446</a> · <a href="sources/B_gopher.txt">lokale Kopie</a> · <a href="sources/B_gopher.pdf">PDF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Hutter_Prize">https://en.wikipedia.org/wiki/Hutter_Prize</a> · <a href="sources/B_hutter.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2305.17926">https://arxiv.org/abs/2305.17926</a> · <a href="sources/B_judge_position.txt">lokale Kopie</a> · <a href="sources/B_judge_position.pdf">PDF</a></li>
+<li><a href="https://arxiv.org/abs/2306.05685">https://arxiv.org/abs/2306.05685</a> · <a href="sources/B_judge_zheng.txt">lokale Kopie</a> · <a href="sources/B_judge_zheng.pdf">PDF</a></li>
+<li><a href="https://arxiv.org/html/2404.04475">https://arxiv.org/html/2404.04475</a> · <a href="sources/B_lc_alpacaeval.md">lokale Kopie</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4490052">https://pmc.ncbi.nlm.nih.gov/articles/PMC4490052</a> · <a href="sources/B_mtld_pmc.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2412.02595">https://arxiv.org/abs/2412.02595</a> · <a href="sources/B_nemotron_cc.txt">lokale Kopie</a> · <a href="sources/B_nemotron_cc.pdf">PDF</a></li>
+<li><a href="https://cs.brynmawr.edu/Courses/cs380/fall2006/ntoulas_spam.pdf">https://cs.brynmawr.edu/Courses/cs380/fall2006/ntoulas_spam.pdf</a> · <a href="sources/B_ntoulas_spam.txt">lokale Kopie</a> · <a href="sources/B_ntoulas_spam.pdf">PDF</a></li>
+<li><a href="https://arxiv.org/html/2210.05892v2">https://arxiv.org/html/2210.05892v2</a> · <a href="sources/B_ppl_unreliable.md">lokale Kopie</a></li>
+<li><a href="https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf">https://guidelines.raterhub.com/searchqualityevaluatorguidelines.pdf</a> · <a href="sources/B_qrg.txt">lokale Kopie</a> · <a href="sources/B_qrg.pdf">PDF</a></li>
+<li><a href="https://www.searchenginejournal.com/how-compression-can-be-used-to-detect-low-quality-pages/530916">https://www.searchenginejournal.com/how-compression-can-be-used-to-detect-low-quality-pages/530916</a> · <a href="sources/B_sej_compression.md">lokale Kopie</a></li>
+<li><a href="https://www.searchenginejournal.com/google-updates-search-quality-rater-guidelines-what-to-know/538259">https://www.searchenginejournal.com/google-updates-search-quality-rater-guidelines-what-to-know/538259</a> · <a href="sources/B_sej_qrg_update.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2404.13076">https://arxiv.org/abs/2404.13076</a> · <a href="sources/B_selfpref.txt">lokale Kopie</a> · <a href="sources/B_selfpref.pdf">PDF</a></li>
+<li><a href="https://arxiv.org/abs/1910.10683">https://arxiv.org/abs/1910.10683</a> · <a href="sources/B_t5_c4.txt">lokale Kopie</a> · <a href="sources/B_t5_c4.pdf">PDF</a></li>
+<li><a href="https://www.leichtlesbar.de/wiener-sachtextformel.html">https://www.leichtlesbar.de/wiener-sachtextformel.html</a> · <a href="sources/B_wsf_leichtlesbar.md">lokale Kopie</a></li>
+<li><a href="https://github.com/pablotheissen/wstf">https://github.com/pablotheissen/wstf</a> · <a href="sources/B_wstf_github.md">lokale Kopie</a></li>
+<li><a href="https://aiimpacts.org/evidence-on-good-forecasting-practices-from-the-good-judgment-project-an-accompanying-blog-post/">https://aiimpacts.org/evidence-on-good-forecasting-practices-from-the-good-judgment-project-an-accompanying-blog-post/</a> · <a href="sources/C_aiimpacts_gjp.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brandolini%27s_law">https://en.wikipedia.org/wiki/Brandolini%27s_law</a> · <a href="sources/C_brandolini_wiki.md">lokale Kopie</a></li>
+<li><a href="https://misinforeview.hks.harvard.edu/article/lateral-reading-college-students-learn-to-critically-evaluate-internet-sources-in-an-online-course/">https://misinforeview.hks.harvard.edu/article/lateral-reading-college-students-learn-to-critically-evaluate-internet-sources-in-an-online-course/</a> · <a href="sources/C_breakstone_lateral_2021.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Brier_score">https://en.wikipedia.org/wiki/Brier_score</a> · <a href="sources/C_brier_wiki.md">lokale Kopie</a></li>
+<li><a href="https://hapgood.us/2018/09/14/a-short-history-of-craap/">https://hapgood.us/2018/09/14/a-short-history-of-craap/</a> · <a href="sources/C_caulfield_short_craap.md">lokale Kopie</a></li>
+<li><a href="https://hapgood.us/2016/12/19/yes-digital-literacy-but-which-one/">https://hapgood.us/2016/12/19/yes-digital-literacy-but-which-one/</a> · <a href="sources/C_caulfield_which.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/CRAAP_test">https://en.wikipedia.org/wiki/CRAAP_test</a> · <a href="sources/C_craap_wiki.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/On_Bullshit">https://en.wikipedia.org/wiki/On_Bullshit</a> · <a href="sources/C_frankfurt_wiki.md">lokale Kopie</a></li>
+<li><a href="https://www.algernonproject.com/p/gell-mann-amnesia">https://www.algernonproject.com/p/gell-mann-amnesia</a> · <a href="sources/C_gell_mann_crichton.md">lokale Kopie</a></li>
+<li><a href="https://cdn.aaai.org/ocs/5570/5570-23868-1-PB.pdf">https://cdn.aaai.org/ocs/5570/5570-23868-1-PB.pdf</a> · <a href="sources/C_gjp_aaai.md">lokale Kopie</a></li>
+<li><a href="https://goodjudgment.com/wp-content/uploads/2021/10/Superforecasters-A-Decade-of-Stochastic-Dominance.pdf">https://goodjudgment.com/wp-content/uploads/2021/10/Superforecasters-A-Decade-of-Stochastic-Dominance.pdf</a> · <a href="sources/C_gjp_decade.md">lokale Kopie</a></li>
+<li><a href="https://goodjudgment.com/resources/the-superforecasters-track-record/the-first-championship-season">https://goodjudgment.com/resources/the-superforecasters-track-record/the-first-championship-season</a> · <a href="sources/C_gjp_first_season.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/p/10-ways-to-avoid-being-fooled">https://www.gurwinder.blog/p/10-ways-to-avoid-being-fooled</a> · <a href="sources/C_gurwinder_10_ways.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/p/26-useful-concepts-for-2026">https://www.gurwinder.blog/p/26-useful-concepts-for-2026</a> · <a href="sources/C_gurwinder_26_concepts.md">lokale Kopie</a></li>
+<li><a href="https://gurwinder.substack.com/about">https://gurwinder.substack.com/about</a> · <a href="sources/C_gurwinder_about.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/archive">https://www.gurwinder.blog/archive</a> · <a href="sources/C_gurwinder_archive.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/p/why-you-cant-trust-fact-checks">https://www.gurwinder.blog/p/why-you-cant-trust-fact-checks</a> · <a href="sources/C_gurwinder_factcheck.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/p/why-everything-is-becoming-a-game">https://www.gurwinder.blog/p/why-everything-is-becoming-a-game</a> · <a href="sources/C_gurwinder_game.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/p/how-to-find-good-information">https://www.gurwinder.blog/p/how-to-find-good-information</a> · <a href="sources/C_gurwinder_good_info.md">lokale Kopie</a></li>
+<li><a href="https://www.gurwinder.blog/p/the-intellectual-obesity-crisis">https://www.gurwinder.blog/p/the-intellectual-obesity-crisis</a> · <a href="sources/C_gurwinder_obesity.md">lokale Kopie</a></li>
+<li><a href="https://unherd.com/2026/01/how-to-navigate-the-year-of-slop">https://unherd.com/2026/01/how-to-navigate-the-year-of-slop</a> · <a href="sources/C_gurwinder_unherd_slop.md">lokale Kopie</a></li>
+<li><a href="https://eprints.gla.ac.uk/327588/1/327588.pdf">https://eprints.gla.ac.uk/327588/1/327588.pdf</a> · <a href="sources/C_hicks_glasgow_pdf.md">lokale Kopie</a></li>
+<li><a href="https://www.inthelibrarywiththeleadpipe.org/2021/dismantling-evaluation">https://www.inthelibrarywiththeleadpipe.org/2021/dismantling-evaluation</a> · <a href="sources/C_leadpipe_craap.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lindy_effect">https://en.wikipedia.org/wiki/Lindy_effect</a> · <a href="sources/C_lindy_wiki.md">lokale Kopie</a></li>
+<li><a href="https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/</a> · <a href="sources/C_orwell_politics.md">lokale Kopie</a></li>
+<li><a href="https://journal.sjdm.org/15/15923a/jdm15923a.pdf">https://journal.sjdm.org/15/15923a/jdm15923a.pdf</a> · <a href="sources/C_pennycook_bs.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Bullshit#Pseudo-profound_bullshit">https://en.wikipedia.org/wiki/Bullshit#Pseudo-profound_bullshit</a> · <a href="sources/C_pennycook_wiki_bs.md">lokale Kopie</a></li>
+<li><a href="https://www.paulgraham.com/best.html">https://www.paulgraham.com/best.html</a> · <a href="sources/C_pg_best_essay.md">lokale Kopie</a></li>
+<li><a href="https://www.paulgraham.com/goodwriting.html">https://www.paulgraham.com/goodwriting.html</a> · <a href="sources/C_pg_good_writing.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Falsifiability">https://en.wikipedia.org/wiki/Falsifiability</a> · <a href="sources/C_popper_wiki.md">lokale Kopie</a></li>
+<li><a href="https://www.poynter.org/fact-checking/2017/want-to-be-a-better-online-sleuth-learn-to-read-webpages-like-a-fact-checker">https://www.poynter.org/fact-checking/2017/want-to-be-a-better-online-sleuth-learn-to-read-webpages-like-a-fact-checker</a> · <a href="sources/C_poynter_lateral.md">lokale Kopie</a></li>
+<li><a href="https://salovey.yale.edu/writings-and-speeches/speeches/thinking-fox">https://salovey.yale.edu/writings-and-speeches/speeches/thinking-fox</a> · <a href="sources/C_salovey_fox.md">lokale Kopie</a></li>
+<li><a href="https://www.npr.org/2016/11/22/503052574/stanford-study-finds-most-students-vulnerable-to-fake-news">https://www.npr.org/2016/11/22/503052574/stanford-study-finds-most-students-vulnerable-to-fake-news</a> · <a href="sources/C_sheg_2016_report_npr.md">lokale Kopie</a></li>
+<li><a href="https://hapgood.us/2019/06/19/sift-the-four-moves/">https://hapgood.us/2019/06/19/sift-the-four-moves/</a> · <a href="sources/C_sift_caulfield.md">lokale Kopie</a></li>
+<li><a href="https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online">https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online</a> · <a href="sources/C_stanford_ed_news_lateral.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Straw_man#Steelmanning">https://en.wikipedia.org/wiki/Straw_man#Steelmanning</a> · <a href="sources/C_steelman_wiki.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Sturgeon%27s_law">https://en.wikipedia.org/wiki/Sturgeon%27s_law</a> · <a href="sources/C_sturgeon_wiki.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Skin_in_the_Game_(book)">https://en.wikipedia.org/wiki/Skin_in_the_Game_(book)</a> · <a href="sources/C_taleb_sitg_wiki.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Expert_Political_Judgment">https://en.wikipedia.org/wiki/Expert_Political_Judgment</a> · <a href="sources/C_tetlock_epj_wiki.md">lokale Kopie</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Philip_E._Tetlock">https://en.wikipedia.org/wiki/Philip_E._Tetlock</a> · <a href="sources/C_tetlock_person_wiki.md">lokale Kopie</a></li>
+<li><a href="https://magazine.wharton.upenn.edu/issues/spring-2016/how-to-see-the-future-and-know-it-when-you-see-it">https://magazine.wharton.upenn.edu/issues/spring-2016/how-to-see-the-future-and-know-it-when-you-see-it</a> · <a href="sources/C_tetlock_wharton.md">lokale Kopie</a></li>
+<li><a href="https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online">https://ed.stanford.edu/news/stanford-scholars-observe-experts-see-how-they-evaluate-credibility-information-online</a> · <a href="sources/C_wineburg_lateral_search.md">lokale Kopie</a></li>
+<li><a href="https://ahrefs.com/blog/what-percentage-of-new-content-is-ai-generated">https://ahrefs.com/blog/what-percentage-of-new-content-is-ai-generated</a> · <a href="sources/D_ahrefs.md">lokale Kopie</a></li>
+<li><a href="https://aisloplist.com/">https://aisloplist.com/</a> · <a href="sources/D_aislop_yt.md">lokale Kopie</a></li>
+<li><a href="https://originality.ai/blog/amazon-health-books-study">https://originality.ai/blog/amazon-health-books-study</a> · <a href="sources/D_amazon_health.md">lokale Kopie</a></li>
+<li><a href="https://arstechnica.com/ai/2025/06/why-one-man-is-archiving-human-made-content-from-before-the-ai-explosion/">https://arstechnica.com/ai/2025/06/why-one-man-is-archiving-human-made-content-from-before-the-ai-explosion/</a> · <a href="sources/D_ars_steel.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/html/2607.20349">https://arxiv.org/html/2607.20349</a> · <a href="sources/D_arxiv_books.md">lokale Kopie</a></li>
+<li><a href="https://github.com/ahans30/Binoculars">https://github.com/ahans30/Binoculars</a> · <a href="sources/D_binoculars.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2401.12070">https://arxiv.org/abs/2401.12070</a> · <a href="sources/D_binoculars_paper.md">lokale Kopie</a></li>
+<li><a href="https://www.edps.europa.eu/our-work/our-role-technology-monitoring/techsonar/digital-content-provenance-and-authenticity_en">https://www.edps.europa.eu/our-work/our-role-technology-monitoring/techsonar/digital-content-provenance-and-authenticity_en</a> · <a href="sources/D_c2pa_edps.md">lokale Kopie</a></li>
+<li><a href="https://www.edps.europa.eu/our-work/our-role-technology-monitoring/techsonar/digital-content-provenance-and-authenticity_en">https://www.edps.europa.eu/our-work/our-role-technology-monitoring/techsonar/digital-content-provenance-and-authenticity_en</a> · <a href="sources/D_c2pa_edps_2.md">lokale Kopie</a></li>
+<li><a href="https://worldprivacyforum.org/media/documents/c2pa_report.pdf">https://worldprivacyforum.org/media/documents/c2pa_report.pdf</a> · <a href="sources/D_c2pa_wpf.md">lokale Kopie</a></li>
+<li><a href="https://humanizernerd.com/detectors/copyleaks/pricing">https://humanizernerd.com/detectors/copyleaks/pricing</a> · <a href="sources/D_copyleaks_pricing_hn.md">lokale Kopie</a></li>
+<li><a href="https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results">https://duckduckgo.com/duckduckgo-help-pages/results/how-to-filter-out-ai-images-in-duckduckgo-search-results</a> · <a href="sources/D_ddg.md">lokale Kopie</a></li>
+<li><a href="https://walterwrites.ai/de/ki-detektor-benchmark/">https://walterwrites.ai/de/ki-detektor-benchmark/</a> · <a href="sources/D_de_walterwrites.md">lokale Kopie</a></li>
+<li><a href="https://the-decoder.de/neuer-pangram-3-0-ki-text-detektor-soll-fast-fehlerlos-sein">https://the-decoder.de/neuer-pangram-3-0-ki-text-detektor-soll-fast-fehlerlos-sein</a> · <a href="sources/D_decoder_pangram3.md">lokale Kopie</a></li>
+<li><a href="https://blog.google/products/search/google-search-update-march-2024">https://blog.google/products/search/google-search-update-march-2024</a> · <a href="sources/D_google_blog_mar2024.md">lokale Kopie</a></li>
+<li><a href="https://developers.google.com/search/blog/2024/03/core-update-spam-policies">https://developers.google.com/search/blog/2024/03/core-update-spam-policies</a> · <a href="sources/D_google_spam2024.md">lokale Kopie</a></li>
+<li><a href="https://gptzero.me/news/multilingual-detection-update-german-portuguese">https://gptzero.me/news/multilingual-detection-update-german-portuguese</a> · <a href="sources/D_gptzero_german.md">lokale Kopie</a></li>
+<li><a href="https://gptzero.me/pricing">https://gptzero.me/pricing</a> · <a href="sources/D_gptzero_pricing.md">lokale Kopie</a></li>
+<li><a href="https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do">https://graphite.io/research/ai-now-writes-as-many-online-articles-as-humans-do</a> · <a href="sources/D_graphite.md">lokale Kopie</a></li>
+<li><a href="https://graphite.io/research/more-articles-are-now-created-by-ai-than-humans">https://graphite.io/research/more-articles-are-now-created-by-ai-than-humans</a> · <a href="sources/D_graphite_2025.md">lokale Kopie</a></li>
+<li><a href="https://graphite.io/research/ai-content-in-search-and-llms">https://graphite.io/research/ai-content-in-search-and-llms</a> · <a href="sources/D_graphite_search.md">lokale Kopie</a></li>
+<li><a href="https://groundy.com/articles/dead-internet-no-longer-theory-ai-content-has-taken/">https://groundy.com/articles/dead-internet-no-longer-theory-ai-content-has-taken/</a> · <a href="sources/D_groundy_graphite2026.md">lokale Kopie</a></li>
+<li><a href="https://www.imperva.com/blog/2025-imperva-bad-bot-report-how-ai-is-supercharging-the-bot-threat">https://www.imperva.com/blog/2025-imperva-bad-bot-report-how-ai-is-supercharging-the-bot-threat</a> · <a href="sources/D_imperva.md">lokale Kopie</a></li>
+<li><a href="https://kagi.com/pricing">https://kagi.com/pricing</a> · <a href="sources/D_kagi_pricing.md">lokale Kopie</a></li>
+<li><a href="https://blog.kagi.com/slopstop">https://blog.kagi.com/slopstop</a> · <a href="sources/D_kagi_slopstop.md">lokale Kopie</a></li>
+<li><a href="https://help.kagi.com/kagi/features/slopstop.html">https://help.kagi.com/kagi/features/slopstop.html</a> · <a href="sources/D_kagi_slopstop_doc.md">lokale Kopie</a></li>
+<li><a href="https://blog.kagi.com/small-web-updates">https://blog.kagi.com/small-web-updates</a> · <a href="sources/D_kagi_smallweb.md">lokale Kopie</a></li>
+<li><a href="https://help.kagi.com/kagi/search-details/small-web-in-search-results.html">https://help.kagi.com/kagi/search-details/small-web-in-search-results.html</a> · <a href="sources/D_kagi_smallweb_doc.md">lokale Kopie</a></li>
+<li><a href="https://help.kagi.com/kagi/api/smallweb.html">https://help.kagi.com/kagi/api/smallweb.html</a> · <a href="sources/D_kagi_smallweb_rss.md">lokale Kopie</a></li>
+<li><a href="https://levelui.com/resources/how-much-of-the-web-is-ai">https://levelui.com/resources/how-much-of-the-web-is-ai</a> · <a href="sources/D_levelui_overview.md">lokale Kopie</a></li>
+<li><a href="https://linkedinformatpro.com/en/blog/linkedin-ai-content">https://linkedinformatpro.com/en/blog/linkedin-ai-content</a> · <a href="sources/D_linkedin_studies.md">lokale Kopie</a></li>
+<li><a href="https://lowbackgroundsteel.ai/about">https://lowbackgroundsteel.ai/about</a> · <a href="sources/D_lowbgsteel.md">lokale Kopie</a></li>
+<li><a href="https://lowbackgroundsteel.ai/">https://lowbackgroundsteel.ai/</a> · <a href="sources/D_lowbgsteel_home.md">lokale Kopie</a></li>
+<li><a href="https://manuskriptmentor.com/blog/ki-detektor-vergleich">https://manuskriptmentor.com/blog/ki-detektor-vergleich</a> · <a href="sources/D_manuskriptmentor.md">lokale Kopie</a></li>
+<li><a href="https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content">https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content</a> · <a href="sources/D_meta_ig_label.md">lokale Kopie</a></li>
+<li><a href="https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/">https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/</a> · <a href="sources/D_meta_label.md">lokale Kopie</a></li>
+<li><a href="https://ide.mit.edu/insights/ai-assisted-writing-is-it-good-for-authors-and-book-publishing">https://ide.mit.edu/insights/ai-assisted-writing-is-it-good-for-authors-and-book-publishing</a> · <a href="sources/D_mit_books.md">lokale Kopie</a></li>
+<li><a href="https://www.technologyreview.com/2023/07/07/1075982/ai-text-detection-tools-are-really-easy-to-fool">https://www.technologyreview.com/2023/07/07/1075982/ai-text-detection-tools-are-really-easy-to-fool</a> · <a href="sources/D_mit_tr.md">lokale Kopie</a></li>
+<li><a href="https://aclanthology.org/2025.findings-naacl.271">https://aclanthology.org/2025.findings-naacl.271</a> · <a href="sources/D_naacl_detectors.md">lokale Kopie</a></li>
+<li><a href="https://olive.is/news/is-pangram-accurate">https://olive.is/news/is-pangram-accurate</a> · <a href="sources/D_olive_pangram.md">lokale Kopie</a></li>
+<li><a href="https://originality.ai/blog/dead-internet-tracker-september">https://originality.ai/blog/dead-internet-tracker-september</a> · <a href="sources/D_originality_deadinternet.md">lokale Kopie</a></li>
+<li><a href="https://originality.ai/blog/ai-content-published-linkedin">https://originality.ai/blog/ai-content-published-linkedin</a> · <a href="sources/D_originality_linkedin.md">lokale Kopie</a></li>
+<li><a href="https://originality.ai/pricing">https://originality.ai/pricing</a> · <a href="sources/D_originality_pricing.md">lokale Kopie</a></li>
+<li><a href="https://originality.ai/blog/ai-reddit-posts-study">https://originality.ai/blog/ai-reddit-posts-study</a> · <a href="sources/D_originality_reddit.md">lokale Kopie</a></li>
+<li><a href="http://originality.ai/blog/ai-slopaganda-statistics">http://originality.ai/blog/ai-slopaganda-statistics</a> · <a href="sources/D_originality_slopaganda.md">lokale Kopie</a></li>
+<li><a href="https://originality.ai/blog/social-media-tracker-september">https://originality.ai/blog/social-media-tracker-september</a> · <a href="sources/D_originality_tracker_sep.md">lokale Kopie</a></li>
+<li><a href="https://bfi.uchicago.edu/working-papers/artificial-writing-and-automated-detection">https://bfi.uchicago.edu/working-papers/artificial-writing-and-automated-detection</a> · <a href="sources/D_pangram_bfi.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/solutions/chrome-extension">https://www.pangram.com/solutions/chrome-extension</a> · <a href="sources/D_pangram_ext.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/de/research/model-card/pangram-4-1">https://www.pangram.com/de/research/model-card/pangram-4-1</a> · <a href="sources/D_pangram_modelcard.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/de/blog/pangram-text-multilingual">https://www.pangram.com/de/blog/pangram-text-multilingual</a> · <a href="sources/D_pangram_multiling.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/pricing">https://www.pangram.com/pricing</a> · <a href="sources/D_pangram_pricing.md">lokale Kopie</a></li>
+<li><a href="https://www.pangram.com/blog/third-party-pangram-evals">https://www.pangram.com/blog/third-party-pangram-evals</a> · <a href="sources/D_pangram_thirdparty.md">lokale Kopie</a></li>
+<li><a href="https://newsroom.pinterest.com/news/pinterest-rolls-out-new-tools-to-give-users-more-control-over-gen-ai-content">https://newsroom.pinterest.com/news/pinterest-rolls-out-new-tools-to-give-users-more-control-over-gen-ai-content</a> · <a href="sources/D_pinterest.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/pdf/2510.07226">https://arxiv.org/pdf/2510.07226</a> · <a href="sources/D_reddit_arxiv.md">lokale Kopie</a></li>
+<li><a href="https://sloptotal.com/research/multilingual-ai-detection-14-languages/">https://sloptotal.com/research/multilingual-ai-detection-14-languages/</a> · <a href="sources/D_sloptotal_multiling.md">lokale Kopie</a></li>
+<li><a href="https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid">https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid</a> · <a href="sources/D_synthid_deepmind.md">lokale Kopie</a></li>
+<li><a href="https://deepmind.google/models/synthid">https://deepmind.google/models/synthid</a> · <a href="sources/D_synthid_model.md">lokale Kopie</a></li>
+<li><a href="https://ai.google.dev/responsible/docs/safeguards/synthid">https://ai.google.dev/responsible/docs/safeguards/synthid</a> · <a href="sources/D_synthid_text.md">lokale Kopie</a></li>
+<li><a href="https://techcrunch.com/2025/11/18/tiktok-now-lets-you-choose-how-much-ai-generated-content-you-want-to-see">https://techcrunch.com/2025/11/18/tiktok-now-lets-you-choose-how-much-ai-generated-content-you-want-to-see</a> · <a href="sources/D_tiktok_tc.md">lokale Kopie</a></li>
+<li><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist</a> · <a href="sources/D_ublock2.md">lokale Kopie</a></li>
+<li><a href="https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist">https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist</a> · <a href="sources/D_ublock_huge_ai.md">lokale Kopie</a></li>
+<li><a href="https://arxiv.org/abs/2306.15666">https://arxiv.org/abs/2306.15666</a> · <a href="sources/D_weberwulff.txt">lokale Kopie</a> · <a href="sources/D_weberwulff.pdf">PDF</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup">https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup</a> · <a href="sources/D_wiki_cleanup.md">lokale Kopie</a></li>
+<li><a href="https://support.google.com/youtube/answer/1311392?hl=en">https://support.google.com/youtube/answer/1311392?hl=en</a> · <a href="sources/D_yt_monetization.md">lokale Kopie</a></li>
+<li><a href="https://www.theverge.com/news/703772/youtube-monetization-policy-update-ai-spam">https://www.theverge.com/news/703772/youtube-monetization-policy-update-ai-spam</a> · <a href="sources/D_yt_verge.md">lokale Kopie</a></li>
+<li><a href="https://www.zerogpt.com/pricing">https://www.zerogpt.com/pricing</a> · <a href="sources/D_zerogpt_pricing.md">lokale Kopie</a></li>
+<li><a href="https://zerotell.com/blog/ai/ai-detection-in-other-languages">https://zerotell.com/blog/ai/ai-detection-in-other-languages</a> · <a href="sources/D_zerotell.md">lokale Kopie</a></li>
+</ul>
+</details>
+
+<div class="note">
+<p>Stand 22.12.2026. Diese Recherche wurde mit KI-Helfern erstellt. Herstellerzahlen sind als solche gekennzeichnet. Zahlen aus zweiter Hand sind markiert. Preise und Plattform-Regeln ändern sich schnell.</p>
+</div>
+
+</div>
+<script>
+/* Daten des Text-Prüfers. Quellen: work/A (§5), work/B (FUER_BROWSER_WERKZEUG), work/C (PRUEFFRAGEN) */
+var HL_GROUPS = [
+  /* lang: en/de; kind: w = Wortliste, p = Phrasen, r = Regex; str = Stärke; cls = Farbklasse A/B/C */
+  {lang:'en',kind:'w',cls:'B',str:'B',why:'KI-Vokabular laut Wikipedia "Signs of AI writing"',
+   items:["additionally","align with","boasts","bolstered","crucial","deep dive","delve","delves","delving","emphasizing","enduring","enhance","fostering","garner","highlight","interplay","intricate","intricacies","landscape","meticulous","meticulously","pivotal","robust","showcase","showcasing","tapestry","testament","underscore","underscores","valuable","vibrant"]},
+  {lang:'en',kind:'w',cls:'C',str:'C, auf der Wikipedia-Seite selbst als unsichere Quelle markiert',why:'Wort der "GPT-6-Epoche" laut Wikipedia',
+   items:["challenge","clearer","dependable","echoed","foster","leverage","matters","multifaceted","practical","prioritize","quietly","steady","universally"]},
+  {lang:'en',kind:'p',cls:'B',str:'B',why:'Aufgeblasene Bedeutung und Vermächtnis (Wikipedia)',
+   items:["stands as","serves as","is a testament","is a reminder","a pivotal moment","a crucial role","a vital role","a significant role","underscores its importance","highlights its importance","reflects broader","setting the stage for","marks a shift","key turning point","evolving landscape","focal point","indelible mark","deeply rooted","enduring legacy","lasting impact","has shaped discussions about","has shaped conversations about"]},
+  {lang:'en',kind:'p',cls:'B',str:'B',why:'Werbesprache (Wikipedia; 2023 bis 2025, danach seltener)',
+   items:["boasts a","nestled","in the heart of","rich tapestry","groundbreaking","renowned","diverse array","commitment to","natural beauty","exemplifies","profound"]},
+  {lang:'en',kind:'p',cls:'B',str:'B',why:'Oberflächliche Analyse (Wikipedia)',
+   items:["valuable insights","contributing to the","resonate with","fostering a","cultivating","encompassing","ensuring that"]},
+  {lang:'en',kind:'p',cls:'B',str:'B',why:'Vage Zuschreibung (Wikipedia)',
+   items:["industry reports","observers have cited","experts argue","some critics argue","several sources"]},
+  {lang:'en',kind:'p',cls:'B',str:'B',why:'Schlussteil im Stil "Herausforderungen und Zukunft" (Wikipedia)',
+   items:["despite its","faces several challenges","despite these challenges","challenges and legacy","future outlook","future prospects"]},
+  {lang:'en',kind:'p',cls:'B',str:'B',why:'Zusammenfassungs-Schluss (Wikipedia, eher ältere Modelle)',
+   items:["in summary","in conclusion","overall,"]},
+  {lang:'en',kind:'p',cls:'A',str:'A, sicherstes Zeichen laut Wikipedia',why:'Chatbot-Rest',
+   items:["i hope this helps","of course!","certainly!","you're absolutely right","would you like","is there anything else","let me know","here is a","as of my last knowledge update","up to my last training update","based on available information","in the provided sources","while specific details are limited","not widely available","as an ai language model","contentReference[oaicite","utm_source=chatgpt.com"]},
+  {lang:'en',kind:'w',cls:'A',str:'A, gemessen (Kobak, Science Advances 2025)',why:'Wort, das in Fachtexten seit 2023 stark überrepräsentiert ist',
+   items:["delves","underscores","showcasing","delved"]},
+  {lang:'en',kind:'p',cls:'A',str:'A, nur für Fiktion sinnvoll (Antislop, Paech et al.)',why:'Typisches Wort oder Muster in KI-Fiktion',
+   items:["flickered","flicker","flickering","leaned","muttered","gaze","grinned","containment","gestured","addendum","murmured","nodded","glint","hesitated","whispered","blinked","hummed","faintly","unreadable","unsettlingly","shimmered","stammered","elara","kael","voice barely above a whisper","said voice low","air thick with the scent","took a deep breath","smile playing on her lips","heart hammered against her ribs","a profound sense","voice trembling slightly"]},
+  {lang:'en',kind:'r',cls:'B',str:'B',why:'Negativer Parallelismus ("not only ... but", "it\'s not X, it\'s Y"; Wikipedia, Antislop)',
+   items:["\\bnot only\\b.{1,80}\\bbut (also)?\\b","\\bit('s| is) not (just|merely|only) .{1,60}(,|;|\u2014) ?(it('s| is)|but)\\b","\\bno [a-z]+, no [a-z]+, (just|only)\\b"]},
+
+  {lang:'de',kind:'r',cls:'A',str:'A (Hastewire: 28 bis 68 % der KI-Artikel gegen 7 bis 21 % der Menschenseiten, 7 Sprachen)',why:'"nicht nur ... sondern auch"',
+   items:["\\bnicht nur\\b.{1,100}\\bsondern auch\\b"]},
+  {lang:'de',kind:'r',cls:'A',str:'A (korrektur.de: 8,8 auf 16,1 je 1000 Sätze in Fachartikeln)',why:'"ist nicht X, sondern Y"',
+   items:["\\b(ist|sind|war|waren|geht) (es )?(nicht|kein|keine)\\b.{1,80}[,;\u2013\u2014-] ?(sondern|vielmehr)\\b"]},
+  {lang:'de',kind:'r',cls:'B',str:'A, aber schwach und sehr unspezifisch (korrektur.de); zählt nur als Dichte',why:'Dreierliste "X, Y und Z"',
+   items:["\\b[\\wäöüÄÖÜß-]+, [\\wäöüÄÖÜß-]+ und [\\wäöüÄÖÜß-]+\\b"]},
+  {lang:'de',kind:'p',cls:'A',str:'A (korrektur.de: 2,3 auf 3,4 je 1000 Sätze)',why:'Schlussformel',
+   items:["zusammenfassend lässt sich sagen","zusammenfassend","insgesamt zeigt sich","abschließend","fazit:"]},
+  {lang:'de',kind:'w',cls:'B',str:'A, schwach (korrektur.de; der Anstieg begann teils vor ChatGPT)',why:'Stilwort in Pressemitteilungen und Abstracts',
+   items:["entscheidend","insbesondere","gezielte","zentrale","zentralen","herausforderungen","betont","betonen","methodische","strukturierte"]},
+  {lang:'de',kind:'p',cls:'C',str:'C (Ratgeber-Beobachtung, nicht gemessen)',why:'Typischer Einstieg',
+   items:["in der heutigen schnelllebigen welt","in der heutigen zeit","in einer zunehmend digitalisierten welt","es ist wichtig zu beachten, dass","es gilt zu beachten","es liegt auf der hand","werfen wir nun einen genaueren blick","tauchen wir (gemeinsam )?ein","eintauchen in","in diesem artikel beleuchten wir","stell dir vor"],rx:true},
+  {lang:'de',kind:'p',cls:'C',str:'C (Ratgeber-Beobachtung, nicht gemessen)',why:'Typischer Übergang',
+   items:["darüber hinaus","des weiteren","zudem","nicht zu vergessen","es versteht sich von selbst","abschließend sei angemerkt"]},
+  {lang:'de',kind:'p',cls:'C',str:'C (Ratgeber-Beobachtung, nicht gemessen)',why:'Modewort',stem:true,
+   items:["nahtlos","ganzheitlich","facettenreich","vielschichtig","tiefgreifend","wegweisend","bahnbrechend","transformativ","skalierbar","zukunftssicher","maßgeschneidert","gamechanger","synergie","akribisch","vielfältige möglichkeiten","integraler bestandteil","digitale landschaft","volles potenzial","schlüssel zum erfolg","auf das nächste level"]},
+  {lang:'de',kind:'w',cls:'C',str:'C (Ratgeber-Beobachtung, nicht gemessen)',why:'Typisches Verb',
+   items:["unterstreichen","verdeutlichen","hervorheben","erschließen","beleuchten","darstellen","aufzeigen"]},
+  {lang:'de',kind:'r',cls:'C',str:'C (Ratgeber-Beobachtung, nicht gemessen)',why:'Typisches Satzmuster',
+   items:["\\bdas ergebnis\\?","\\bund genau hier liegt\\b","\\beines ist sicher\\b","\\bes bleibt abzuwarten\\b","\\bletztendlich liegt es an\\b","\\bschnell\\. einfach\\. \\w+\\."]},
+  {lang:'de',kind:'p',cls:'A',str:'C laut Quelle, aber ein sicheres Zeichen, wenn es im Text steht',why:'Chatbot-Rest',
+   items:["gute frage!","ich hoffe, diese informationen helfen","möchtest du, dass ich","hier ist eine überarbeitete version","als ki-sprachmodell","du hast völlig recht","gerne! hier"]},
+  {lang:'de',kind:'p',cls:'C',str:'C, modellabhängig und widersprüchlich (in deutschen Abstracts kein Anstieg gemessen)',why:'Gedankenstrich',
+   items:["\u2014"],raw:true}
+];
+
+var STOP_DE = ['der','die','das','und','ist','nicht','ein','eine','zu','den','mit','von','auf','für','sich','auch','als','dem','im','es','wird','dass','aber','wie','oder','nur','bei','aus','wir','ich','du'];
+var STOP_EN = ['the','be','to','of','and','that','have','with','is','in','it','for','as','on','are','this','not','or','but','by','at'];
+
+var CHECK_GROUPS = [
+ {name:'Absender und Quelle',ids:[1,2,3,4,13,14,15]},
+ {name:'Überraschung',ids:[5,11,12]},
+ {name:'Verdichtung',ids:[6,9,10]},
+ {name:'Vorhersage',ids:[7,8]}
+];
+var PRUEFFRAGEN = [
+ {n:1,w:3,inv:false,q:'Kenne ich den Absender, oder konnte ich in unter 60 Sekunden klären, wer das ist und was er davon hat?',src:'SIFT, Schritt "Investigate the source" (Caulfield)'},
+ {n:2,w:3,inv:false,q:'Bestätigen unabhängige Seiten (nicht nur Links auf der Seite selbst) die Kernbehauptung oder den Absender?',src:'Lateral Reading (Wineburg, McGrew), SIFT "Find better coverage"'},
+ {n:3,w:3,inv:false,q:'Lassen sich Zitate, Zahlen und Bilder bis zur Originalquelle zurückverfolgen, und stimmen sie dort?',src:'SIFT, Schritt "Trace"'},
+ {n:4,w:2,inv:true,q:'Hat der Absender keinerlei Nachteil, wenn der Text falsch ist (anonym, ohne Namen, ohne Haftung, ohne Ruf)?',src:'Frankfurt (Wahrheit egal), Taleb "Skin in the Game"'},
+ {n:5,w:2,inv:false,q:'Enthält der Text mindestens eine Aussage, die ich nicht schon erwartet habe?',src:'Graham "surprising", Bhogal nach Shannon'},
+ {n:6,w:2,inv:false,q:'Erklärt der Text viel mit wenigen klaren Grundgedanken, ohne den Kern zu verfälschen?',src:'Bhogal, Teil II (Verdichtung)'},
+ {n:7,w:3,inv:false,q:'Schließt der Text etwas aus? Nennt er Zahlen, Fristen oder Bedingungen, unter denen er falsch wäre?',src:'Popper, Tetlock, Bhogal "Postdiktion"'},
+ {n:8,w:3,inv:true,q:'Passt jede mögliche Zukunft oder jeder mögliche Befund zum Text (vage, biegsam, hinterher passend gedeutet)?',src:'Bhogal "Postdiktion", Popper'},
+ {n:9,w:3,inv:true,q:'Klingen Sätze tief, aber ich kann nicht sagen, was sie konkret behaupten (Buzzword-Ketten, "Resonanz", "Feld", "Transformation")?',src:'Pennycook "pseudo-profound bullshit", Orwell'},
+ {n:10,w:2,inv:false,q:'Enthält der Text konkrete, prüfbare Angaben (Namen, Daten, Zahlen, Orte), und halten Stichproben davon stand?',src:'Orwell (Präzision), Pennycook (Vagheit), SIFT "Trace"'},
+ {n:11,w:2,inv:true,q:'Besteht der Text aus Floskeln, toten Metaphern, aufgeblasenen Wörtern und Phrasen, die man schon oft gelesen hat?',src:'Orwell "Politics and the English Language", Bhogal "gleichklingende Information"'},
+ {n:12,w:2,inv:false,q:'Stellt der Autor die stärkste Gegenposition fair dar, statt einen Strohmann zu bauen?',src:'Steelmanning, Munger (bei Bhogal, "10 Ways")'},
+ {n:13,w:2,inv:false,q:'Ist der Autor oder die Quelle in einem Gebiet, das ich selbst gut kenne, verlässlich?',src:'Gell-Mann-Amnesie (Crichton)'},
+ {n:14,w:1,inv:false,q:'Hat der Gedanke oder die Quelle Zeit überstanden, oder hat sich eine frühere Prognose des Autors bewahrheitet?',src:'Lindy-Effekt (Taleb), Tetlock, Bhogal; Gewicht in der Quelle 1 bis 2, hier 1'},
+ {n:15,w:1,inv:true,q:'Ist der Text auffällig empörend, schnell und neu, ohne dass die Quelle bekannt ist (genau das, was Feeds bevorzugen)?',src:'Bhogal "Survivorship", "Wittgenstein\'s Ruler", "Never-Ending Now"'}
+];
+
+/* Gopher, Tabelle A1 */
+var GOPHER_TOP = {2:0.20,3:0.18,4:0.16};
+var GOPHER_DUP = {5:0.15,6:0.14,7:0.13,8:0.12,9:0.11,10:0.10};
+
+var DEMOS = {
+ slop:{label:'Typischer KI-Slop (Deutsch, von uns geschrieben)',text:
+'In der heutigen schnelllebigen Welt ist es wichtig zu beachten, dass erfolgreiche Teams nicht nur effizient arbeiten, sondern auch nahtlos zusammenarbeiten. Ein ganzheitlicher Ansatz unterstreicht die zentrale Rolle von Kommunikation, Vertrauen und Transparenz. Darüber hinaus verdeutlichen vielschichtige Herausforderungen, dass es keine einfachen Antworten gibt. Eines ist sicher: Wer das volle Potenzial seines Teams erschließen will, muss tiefgreifende Veränderungen wagen. Zudem spielt die digitale Landschaft eine entscheidende Rolle, denn sie eröffnet vielfältige Möglichkeiten für Wachstum, Innovation und Zusammenarbeit. Zusammenfassend lässt sich sagen, dass der Schlüssel zum Erfolg in einer klaren Vision liegt. Es bleibt abzuwarten, wie sich diese Entwicklung in Zukunft entfalten wird.'},
+ gut:{label:'Konkreter Text (Deutsch, Zahlen aus dieser Recherche)',text:
+'Liang und Kollegen von der Stanford University ließen 2023 sieben Detektoren auf 91 TOEFL-Aufsätze los. Die Texte stammten von Menschen. Im Schnitt markierten die Detektoren trotzdem 61,22 Prozent davon als KI. Bei 18 der 91 Aufsätze sagten sogar alle sieben Detektoren "KI". Bei Aufsätzen von US-Achtklässlern passierte das kaum. OpenAI nahm seinen eigenen Detektor am 20. Juli 2023 vom Netz. Er hatte nur 26 Prozent der KI-Texte erkannt und 9 Prozent der Menschentexte falsch markiert. Die Autoren erklären den Fehler so: Nicht-Muttersprachler nutzen weniger verschiedene Wörter, und ihre Texte wirken für die Software dadurch vorhersagbar.'},
+ bhogal:{label:'Zitat von Gurwinder Bhogal (deutsche Übersetzung, Teil I)',text:
+'Wenn Information Überraschung ist und Chatbots den Text der Welt insgesamt weniger überraschend machen, dann verdünnen Chatbots die Information. Für uns einzeln mögen sie informativ sein, aber insgesamt vermitteln sie die Kultur zur Mittelmäßigkeit und machen unser kollektives Gedächtnis zum statistischen Durchschnitt seiner selbst. Sie schaffen eine Zukunft, in der sogar die Geschichten, die wir über uns selbst erzählen, von ihrer geheimen Arithmetik diktiert werden, eine Zukunft, in der die Geschichte von den Vektoren geschrieben wird. Wie in der Bibliothek von Babel verliert unsere Welt ihren Sinn in einem Schneesturm aus Text, aber auf entgegengesetzte Weise.'}
+};
+
+/* Text-Prüfer: alles läuft lokal im Browser */
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function reEsc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function fmt(x,d){return (Math.round(x*Math.pow(10,d))/Math.pow(10,d)).toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d});}
+
+function detectLang(text){
+  var w=(text.toLowerCase().match(/[a-zäöüß]+/g)||[]);
+  if(!w.length) return 'de';
+  var de=0,en=0,sd={},se={};
+  STOP_DE.forEach(function(s){sd[s]=1;}); STOP_EN.forEach(function(s){se[s]=1;});
+  w.forEach(function(x){if(sd[x])de++; if(se[x])en++;});
+  return de>=en?'de':'en';
+}
+
+function buildHL(lang){
+  var out=[];
+  HL_GROUPS.forEach(function(g,gi){
+    if(g.lang!==lang) return;
+    g.items.forEach(function(it){
+      var src;
+      if(g.kind==='r'||g.rx) src=it;
+      else if(g.raw) src=reEsc(it);
+      else if(g.kind==='w'||g.stem) src='\\b'+reEsc(it)+(g.stem?'\\w*':'')+'\\b';
+      else src=(/^\w/.test(it)?'\\b':'')+reEsc(it)+(/\w$/.test(it)?'\\b':'');
+      out.push({src:src,g:gi});
+    });
+  });
+  return out;
+}
+
+function findHits(text,lang){
+  var hits=[];
+  buildHL(lang).forEach(function(h){
+    var re;
+    try{re=new RegExp(h.src,'gi');}catch(e){return;}
+    var m;
+    while((m=re.exec(text))){
+      if(m[0].length===0){re.lastIndex++;continue;}
+      hits.push({s:m.index,e:m.index+m[0].length,g:h.g,t:m[0]});
+    }
+  });
+  hits.sort(function(a,b){return a.s-b.s||(b.e-b.s)-(a.e-a.s);});
+  var res=[],last=-1;
+  hits.forEach(function(h){if(h.s>=last){res.push(h);last=h.e;}});
+  return res;
+}
+
+function renderHL(text,hits){
+  var html='',pos=0;
+  hits.forEach(function(h){
+    var g=HL_GROUPS[h.g];
+    html+=esc(text.slice(pos,h.s));
+    html+='<mark class="'+g.cls+'" data-why="'+esc(g.why+'. Belegstärke: '+g.str+'.')+'" title="'+esc(g.why+'. Belegstärke: '+g.str+'.')+'">'+esc(text.slice(h.s,h.e))+'</mark>';
+    pos=h.e;
+  });
+  html+=esc(text.slice(pos));
+  return html;
+}
+
+function words(text){return (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu)||[]);}
+function sentences(text){
+  return text.split(/(?<=[.!?…])\s+(?=[\p{Lu}"„»(\d])/u).map(function(s){return s.trim();}).filter(function(s){return s.length>0;});
+}
+
+function mtld(tokens,th){
+  th=th||0.72;
+  function one(t){
+    var f=0,types={},cnt=0,n=0;
+    for(var i=0;i<t.length;i++){
+      n++; if(!types[t[i]]){types[t[i]]=1;cnt++;}
+      if(cnt/n<=th){f++;types={};cnt=0;n=0;}
+    }
+    if(n>0) f+=(1-cnt/n)/(1-th);
+    return f>0?t.length/f:NaN;
+  }
+  var a=one(tokens),b=one(tokens.slice().reverse());
+  return (a+b)/2;
+}
+
+function ngramStats(ws){
+  var low=ws.map(function(w){return w.toLowerCase();});
+  var total=0;low.forEach(function(w){total+=w.length;});
+  var res={top:{},dup:{},total:total};
+  for(var n=2;n<=10;n++){
+    if(low.length<n){continue;}
+    var cnt={};
+    for(var i=0;i<=low.length-n;i++){var k=low.slice(i,i+n).join(' ');cnt[k]=(cnt[k]||0)+1;}
+    if(n<=4){
+      var best=0,bk='';
+      for(var k2 in cnt){if(cnt[k2]>best){best=cnt[k2];bk=k2;}}
+      var chars=bk.replace(/ /g,'').length*best;
+      res.top[n]={frac:total?chars/total:0,key:bk,count:best};
+    } else {
+      var cov=new Uint8Array(low.length);
+      for(var i2=0;i2<=low.length-n;i2++){
+        if(cnt[low.slice(i2,i2+n).join(' ')]>1){for(var j=i2;j<i2+n;j++)cov[j]=1;}
+      }
+      var c=0;low.forEach(function(w,ix){if(cov[ix])c+=w.length;});
+      res.dup[n]=total?c/total:0;
+    }
+  }
+  return res;
+}
+
+function syllDE(w){var m=w.toLowerCase().match(/[aeiouyäöü]+/g);return Math.max(1,m?m.length:0);}
+function syllEN(w){
+  w=w.toLowerCase().replace(/[^a-z]/g,'');
+  if(!w) return 1;
+  if(w.length<=3) return 1;
+  w=w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/,'').replace(/^y/,'');
+  var m=w.match(/[aeiouy]{1,2}/g);
+  return Math.max(1,m?m.length:1);
+}
+
+function concreteShare(text,ws,lang){
+  var nums=(text.match(/\d+[\d.,]*/g)||[]).length;
+  var years=(text.match(/\b(1[5-9]\d\d|20\d\d)\b/g)||[]).length;
+  var urls=(text.match(/https?:\/\/\S+|www\.\S+/g)||[]).length;
+  var caps=0;
+  if(lang==='en'){
+    sentences(text).forEach(function(s){
+      var t=s.split(/\s+/).slice(1);
+      t.forEach(function(w){if(/^[A-Z][a-z]+/.test(w.replace(/^["'(]/,'')))caps++;});
+    });
+  }
+  return {nums:nums,years:years,urls:urls,caps:caps,total:ws.length};
+}
+
+function gzipRatio(text){
+  if(typeof CompressionStream==='undefined') return Promise.resolve(null);
+  try{
+    var raw=new TextEncoder().encode(text);
+    var cs=new Blob([raw]).stream().pipeThrough(new CompressionStream('gzip'));
+    return new Response(cs).arrayBuffer().then(function(b){return raw.length/b.byteLength;}).catch(function(){return null;});
+  }catch(e){return Promise.resolve(null);}
+}
+
+function analyze(text){
+  var lang=detectLang(text);
+  var ws=words(text);
+  var n=ws.length;
+  var res={lang:lang,n:n};
+  var hits=findHits(text,lang);
+  res.hits=hits;
+  var byCls={A:0,B:0,C:0};hits.forEach(function(h){byCls[HL_GROUPS[h.g].cls]++;});
+  res.byCls=byCls;
+  res.hitsPer1000=n?hits.length/n*1000:0;
+  var low=ws.map(function(w){return w.toLowerCase();});
+  res.mtld=n>=10?mtld(low,0.72):NaN;
+  var sents=sentences(text);
+  var lens=sents.map(function(s){return words(s).length;}).filter(function(x){return x>0;});
+  res.sentN=lens.length;
+  if(lens.length){
+    var mean=lens.reduce(function(a,b){return a+b;},0)/lens.length;
+    var varr=lens.reduce(function(a,b){return a+(b-mean)*(b-mean);},0)/lens.length;
+    res.asl=mean;res.sd=Math.sqrt(varr);res.cv=mean?res.sd/mean:0;
+  }
+  var chars=0;ws.forEach(function(w){chars+=w.length;});
+  res.meanWL=n?chars/n:0;
+  if(n&&lens.length){
+    var syl=0;ws.forEach(function(w){syl+=(lang==='de'?syllDE(w):syllEN(w));});
+    res.asw=syl/n;
+    res.flesch=lang==='de'?180-res.asl-58.5*res.asw:206.835-1.015*res.asl-84.6*res.asw;
+  }
+  res.ng=ngramStats(ws);
+  res.conc=concreteShare(text,ws,lang);
+  var stop=0;
+  if(lang==='en'){var set={the:1,be:1,to:1,of:1,and:1,that:1,have:1,with:1};var seen={};low.forEach(function(w){if(set[w])seen[w]=1;});stop=Object.keys(seen).length;}
+  res.stopEn=stop;
+  return res;
+}
+
+function metricHTML(name,value,note,status){
+  var chip='';
+  if(status==='ok') chip='<span class="chip">im Rahmen</span>';
+  else if(status==='out') chip='<span class="chip out">außerhalb der Quellgrenze</span>';
+  else chip='<span class="chip none">keine belegte Schwelle</span>';
+  return '<div class="metric"><div class="mh"><span>'+name+'</span><span class="mv">'+value+'</span></div><div>'+chip+'</div><p>'+note+'</p></div>';
+}
+
+function renderMetrics(r,gz){
+  var h='';
+  var shortNote=r.n<50?' Der Text ist kürzer als 50 Wörter. Bei so wenig Text sind alle Zahlen unsicher.':'';
+  h+=metricHTML('Wortzahl',String(r.n),'Gopher (DeepMind 2021) sortiert Texte unter 50 und über 100.000 Wörtern aus. Das ist eine Regel für Trainingsdaten, kein Qualitätsmaß.'+shortNote,r.n>=50&&r.n<=100000?'ok':'out');
+  h+=metricHTML('Mittlere Wortlänge',fmt(r.meanWL,2)+' Zeichen','Gopher-Grenze: 3 bis 10 Zeichen. Deutsche Wörter sind länger als englische. Die Grenze gilt dort für Englisch.',(r.meanWL>=3&&r.meanWL<=10)?'ok':'out');
+  if(gz===undefined){}
+  else if(gz===null){}
+  else{
+    var note='Rohgröße geteilt durch gzip-Größe. Ntoulas (2006) fand bei Webseiten Mittel 2,11; 70 % der Seiten mit Rate ab 4,0 waren Spam. Das gilt für HTML-Seiten. Für reinen Text gibt es keine belegte Schwelle. Erkennt Wiederholung, keinen Wortsalat.';
+    if(r.n<50) note+=' Bei sehr kurzen Texten verzerrt der gzip-Kopf die Rate.';
+    h+=metricHTML('gzip-Rate',fmt(gz,2),note,'none');
+  }
+  if(!isNaN(r.mtld)){
+    var nn=r.n<100?' Unter 100 Wörtern hängt MTLD noch von der Länge ab.':'';
+    h+=metricHTML('Wortvielfalt (MTLD)',fmt(r.mtld,1),'Mittlere Länge einer Wortfolge, bis die laufende Typ-Token-Rate auf 0,72 fällt, vorwärts und rückwärts gemittelt. Höher heißt mehr verschiedene Wörter. Eigene Messung der Recherche: normaler Text 67,2, ein 150-mal wiederholter Satz 12,0. Eine hohe Vielfalt kann auch Wortsalat sein.'+nn,'none');
+  }
+  if(r.sentN){
+    h+=metricHTML('Satzlänge, Streuung',fmt(r.asl,1)+' Wörter im Mittel, Streuung '+fmt(r.cv*100,0)+' %','Variationskoeffizient der Satzlängen (Standardabweichung durch Mittel). Das ist eine eigene Kennzahl dieses Werkzeugs, keine Quelle nennt dafür eine Schwelle. Sehr gleichmäßige Sätze können ein Hinweis auf Schablonen sein, müssen es aber nicht. '+r.sentN+' Sätze erkannt; Abkürzungen können die Zählung verfälschen.','none');
+  }
+  var g=r.ng;
+  var rows=[];
+  [2,3,4].forEach(function(k){if(g.top[k]){var lim=GOPHER_TOP[k];rows.push({k:k+'-Gramm (häufigstes)',v:g.top[k].frac,l:lim,extra:' ("'+esc(g.top[k].key)+'", '+g.top[k].count+'x)'});}});
+  [5,6,7,8,9,10].forEach(function(k){if(g.dup[k]!==undefined){rows.push({k:k+'-Gramme doppelt',v:g.dup[k],l:GOPHER_DUP[k],extra:''});}});
+  if(rows.length){
+    var bad=rows.filter(function(x){return x.v>x.l;});
+    var detail=rows.map(function(x){return x.k+': '+fmt(x.v*100,1)+' % (Grenze '+fmt(x.l*100,0)+' %)'+x.extra;}).join('<br>');
+    h+=metricHTML('Wiederholte Wortfolgen',bad.length?bad.length+' von '+rows.length+' Grenzen überschritten':'alle Grenzen eingehalten','Anteil der Zeichen in wiederholten Wortfolgen, mit den Grenzen aus Gopher (Tabelle A1). Die Wortzerlegung ist unsere Annahme. Sehr kurze Texte erreichen die Grenzen kaum.<br>'+detail,bad.length?'out':'ok');
+  }
+  if(r.flesch!==undefined){
+    var nm=r.lang==='de'?'Lesbarkeit (Flesch-Amstad, Deutsch)':'Lesbarkeit (Flesch Reading Ease, Englisch)';
+    var form=r.lang==='de'?'180 - Wörter je Satz - 58,5 x Silben je Wort.':'206,835 - 1,015 x Wörter je Satz - 84,6 x Silben je Wort.';
+    h+=metricHTML(nm,fmt(r.flesch,0),'Formel: '+form+' Die Silben sind geschätzt ('+(r.lang==='de'?'Vokalgruppen':'einfache Näherung')+'). Höher heißt leichter. Eine deutsche Deutungsskala ist in unseren Quellen nicht belegt, darum zeigen wir keine. Lesbarkeit misst nur Satz- und Wortlänge, nicht Wahrheit und nicht Slop.','none');
+  }
+  var c=r.conc;
+  var sig=c.nums+c.urls+c.caps;
+  h+=metricHTML('Konkrete Signale',sig+' ('+c.nums+' Zahlen, davon '+c.years+' Jahre, '+c.urls+' Links'+(r.lang==='en'?', '+c.caps+' Großschreibungen mitten im Satz':'')+')','Zahlen, Jahre und Links zählen wir. '+(r.lang==='de'?'Namen erkennen wir im Deutschen nicht, weil alle Hauptwörter groß sind. ':'')+'Orwell und Pennycook nennen Konkretheit als Gegenmittel zu Vagheit. Ob sie Slop empirisch trennt, ist nicht gemessen. Erfundene Details sind auch konkret.','none');
+  if(r.lang==='en'){
+    h+=metricHTML('Englische Stoppwörter',r.stopEn+' von 8','Gopher verlangt mindestens 2 von {the, be, to, of, and, that, have, with}. Das ist ein Filter für englische Texte.',r.stopEn>=2?'ok':'out');
+  }
+  return h;
+}
+
+function renderMachine(r,gz){
+  var h='<h3>Maschinen-Signale</h3>';
+  h+='<p class="small">Erkannte Sprache: '+(r.lang==='de'?'Deutsch':'Englisch')+' (nach Anteil häufiger Wörter geschätzt). Es sind Hinweise, kein Beweis.</p>';
+  h+='<div class="metric"><div class="mh"><span>Treffer aus Wort- und Mustersuche</span><span class="mv">'+r.hits.length+' ('+fmt(r.hitsPer1000,1)+' je 1.000 Wörter)</span></div>';
+  h+='<p>Stark belegt (A): '+r.byCls.A+'. Beobachtet (B): '+r.byCls.B+'. Ratgeber (C): '+r.byCls.C+'. Ein einzelner Treffer sagt wenig. Zählen darf nur die Dichte und die Häufung. Eine belegte Schwelle gibt es nicht. Auch Menschen schreiben so, weil die Modelle von Menschen lernten.</p></div>';
+  h+=renderMetrics(r,gz);
+  return h;
+}
+
+/* Checkliste */
+var answers={};
+function renderChecklist(){
+  var h='';
+  CHECK_GROUPS.forEach(function(g){
+    h+='<div class="grp">'+g.name+'</div>';
+    g.ids.forEach(function(id){
+      var q=PRUEFFRAGEN[id-1];
+      var a=answers[id];
+      h+='<div class="q"><div class="qt">'+(q.inv?'Warnfrage: ':'')+esc(q.q)+'<small>Gewicht '+q.w+'. '+esc(q.src)+'</small></div>'+
+         '<div class="seg" data-q="'+id+'"><button type="button" data-v="1" aria-pressed="'+(a===1)+'">Ja</button><button type="button" data-v="0" aria-pressed="'+(a===0)+'">Nein</button></div></div>';
+    });
+  });
+  return h;
+}
+function renderJudgement(){
+  var good=0,max=0,warns=[],answered=0,unans=0;
+  PRUEFFRAGEN.forEach(function(q){
+    var a=answers[q.n];
+    if(a===undefined){unans++;return;}
+    answered++;
+    max+=q.w;
+    var positive=q.inv?(a===0):(a===1);
+    if(positive) good+=q.w; else warns.push(q);
+  });
+  var el=document.getElementById('judge');
+  if(!answered){el.innerHTML='<p class="small">Beantworte die Fragen, die du beantworten kannst. Wo du es nicht weißt, lass sie offen. Offene Fragen zählen nicht.</p>';return;}
+  var pct=max?good/max*100:0;
+  var h='<div class="mv" style="font-size:1.05rem">'+good+' von '+max+' Gewichtspunkten sprechen für den Text</div>';
+  h+='<div class="bigbar"><i style="width:'+pct.toFixed(0)+'%"></i></div>';
+  h+='<p class="small">'+answered+' von 15 Fragen beantwortet, '+unans+' offen. Die Gewichte (3, 2, 1) sind ein Vorschlag aus unserer Quellenarbeit, keine gemessene Größe.</p>';
+  if(warns.length){
+    h+='<p><b>Das spricht gegen den Text:</b></p><ul>'+warns.map(function(q){return '<li>'+(q.inv?'Warnfrage '+q.n+' mit Ja beantwortet: ':'Frage '+q.n+' mit Nein beantwortet: ')+esc(q.q.replace(/\?$/,''))+'</li>';}).join('')+'</ul>';
+  }
+  if(!(answers[1]!==undefined&&answers[2]!==undefined&&answers[3]!==undefined)) h+='<p class="small">Die Fragen 1 bis 3 haben die beste Beleglage (Stanford-Studien). Fang mit ihnen an.</p>';
+  el.innerHTML=h;
+}
+
+var curText='';
+function runCheck(){
+  var ta=document.getElementById('inp');
+  var text=ta.value.replace(/\r/g,'');
+  var out=document.getElementById('out');
+  if(!text.trim()){out.hidden=true;return;}
+  curText=text;
+  var r=analyze(text);
+  document.getElementById('hl').innerHTML=renderHL(text,r.hits);
+  document.getElementById('machine').innerHTML=renderMachine(r,undefined);
+  out.hidden=false;
+  gzipRatio(text).then(function(gz){
+    if(curText!==text) return;
+    document.getElementById('machine').innerHTML=renderMachine(r,gz);
+  });
+}
+
+function initTool(){
+  var ta=document.getElementById('inp');
+  document.getElementById('go').addEventListener('click',runCheck);
+  document.getElementById('clr').addEventListener('click',function(){ta.value='';document.getElementById('out').hidden=true;});
+  Array.prototype.forEach.call(document.querySelectorAll('[data-demo]'),function(b){
+    b.addEventListener('click',function(){ta.value=DEMOS[b.getAttribute('data-demo')].text;document.getElementById('demonote').textContent='Demo-Text geladen: '+DEMOS[b.getAttribute('data-demo')].label+'.';runCheck();});
+  });
+  ta.addEventListener('input',function(){document.getElementById('demonote').textContent='';});
+  document.getElementById('checks').innerHTML=renderChecklist();
+  document.getElementById('checks').addEventListener('click',function(ev){
+    var b=ev.target.closest('button[data-v]');if(!b)return;
+    var id=+b.parentNode.getAttribute('data-q');
+    var v=+b.getAttribute('data-v');
+    if(answers[id]===v) delete answers[id]; else answers[id]=v;
+    var sc=window.scrollY;
+    document.getElementById('checks').innerHTML=renderChecklist();
+    window.scrollTo(0,sc);
+    renderJudgement();
+  });
+  document.getElementById('resetq').addEventListener('click',function(){answers={};document.getElementById('checks').innerHTML=renderChecklist();renderJudgement();});
+  renderJudgement();
+  var why=document.getElementById('why');
+  document.getElementById('hl').addEventListener('mouseover',function(e){
+    var m=e.target.closest('mark');why.textContent=m?m.getAttribute('data-why'):'';
+  });
+  document.getElementById('hl').addEventListener('click',function(e){
+    var m=e.target.closest('mark');why.textContent=m?m.getAttribute('data-why'):'';
+  });
+}
+
+/* Theme */
+(function(){
+  var tb=document.getElementById('theme'),order=['auto','dark','light'];
+  var names={auto:'Farben: Auto',dark:'Farben: Dunkel',light:'Farben: Hell'};
+  function theme(t){
+    if(t==='auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme=t;
+    tb.textContent=names[t];
+    try{if(t==='auto') localStorage.removeItem('slop-theme'); else localStorage.setItem('slop-theme',t);}catch(e){}
+  }
+  tb.addEventListener('click',function(){var c=document.documentElement.dataset.theme||'auto';theme(order[(order.indexOf(c)+1)%3]);});
+  theme(document.documentElement.dataset.theme||'auto');
+})();
+initTool();
+
+</script>
+</body>
+</html>

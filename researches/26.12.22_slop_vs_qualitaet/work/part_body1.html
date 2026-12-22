@@ -1,0 +1,75 @@
+<div class="top"><a href="../../index.html">← Zur Übersicht</a><button type="button" class="theme" id="theme" title="Farbschema wechseln">Farben: Auto</button></div>
+<h1>Wie unterscheide ich Slop von Qualität?</h1>
+<p class="sub">Recherche · 22.12.2026 · 4 Recherche-Stränge, ~200 Quellen</p>
+
+<div class="box">
+<p><b>Kurzantwort</b></p>
+<p>Frag nicht, ob eine KI den Text geschrieben hat. Frag, was der Text leistet und wer dafür geradesteht.</p>
+<p>Slop ist Text ohne Absender, ohne Risiko und ohne Überraschung, egal wer ihn schrieb. Das ist unsere Zusammenfassung der Quellen, kein Zitat.</p>
+<p>Google schreibt in seinen Richtlinien für Qualitätsprüfer, dass der Einsatz von KI-Werkzeugen allein die Seitenqualität nicht bestimmt<a class="cite" href="sources/B_qrg.txt">[Google Rater Guidelines]</a>. Wikipedia nennt ihre Liste der KI-Zeichen „descriptive, not prescriptive“<a class="cite" href="sources/A_wikipedia_signs.md">[Wikipedia]</a>. Und Forscher zeigen, dass auch Menschen Slop schreiben<a class="cite" href="sources/A_slop_shaib.md">[Shaib et al.]</a>.</p>
+<p>Detektoren raten. Der Detektor von OpenAI erkannte 26 % der KI-Texte und markierte 9 % der Menschentexte falsch. OpenAI nahm ihn zurück<a class="cite" href="sources/A_openai_classifier.md">[OpenAI]</a>.</p>
+<p>Am besten belegt ist die Prüfung des Umfelds: Wer sagt das, und was sagen andere dazu? Am Text selbst helfen drei Fragen. Überrascht er mich, verdichtet er, und schließt er etwas aus?</p>
+<p>Der beste Schutz für Einzelne ist deshalb weniger Erkennen als Auswählen. Du wählst Quellen, die du kennst, statt Suchergebnisse und Feeds zu lesen.</p>
+</div>
+
+<p>Den Rahmen liefert Gurwinder Bhogal in seinem Essay über die Information, die wir nie lesen (<a href="../26.12.21_gurwinder_erhellende_worte/bericht.html">unser Bericht dazu</a>). Gute Information ist demnach Überraschung, Verdichtung und Vorhersage. Wer einen Text nur mit Wissen ergänzt, das er schon hat, liest nicht, er schreibt mit. Lesen ist Schreiben. Dieser Bericht fragt, wie du das im Alltag prüfst.</p>
+
+<h2>Drei Ebenen der Prüfung</h2>
+<p>Die Ebenen unterscheiden sich in Kosten und Beleglage. Je weiter unten du prüfst, desto schwächer ist die Beweislage.</p>
+<div class="cards">
+<div class="card">
+<h3>Herkunft und Umfeld</h3>
+<p>SIFT heißt: anhalten, Quelle prüfen, bessere Berichte suchen, Aussagen bis zum Original zurückverfolgen. Für die Quelle reichen laut Caulfield 60 Sekunden<a class="cite" href="sources/C_sift_caulfield.md">[Caulfield]</a>.</p>
+<p>Faktenchecker lasen unbekannte Seiten kaum und öffneten neue Tabs. Sie waren in der Stanford-Studie schneller und genauer als Historiker und Studenten. Es waren 45 Personen, also ein starker Hinweis, kein Beweis<a class="cite" href="sources/C_stanford_ed_news_lateral.md">[Stanford]</a>.</p>
+<p class="meta">Grenze: Es gibt keine Studie, die das speziell an KI-Slop testet. Und wenn Slop-Netzwerke sich gegenseitig zitieren, fehlen unabhängige Quellen.</p>
+</div>
+<div class="card">
+<h3>Der Text selbst</h3>
+<p>Muster wie Floskeln, vage Zuschreibungen und Dreierlisten. Konkretheit: Namen, Zahlen, Daten. Überraschung nach Graham und Shannon. Aussagen, die etwas ausschließen, nach Popper und Tetlock.</p>
+<p>Pseudo-tiefe Sätze erkennt man schlecht. In der Studie von Pennycook (279 Personen) lag die mittlere Tiefgründigkeits-Note für zufällige Buzzword-Sätze bei 2,6 von 5<a class="cite" href="sources/C_pennycook_bs.md">[Pennycook]</a>.</p>
+<p class="meta">Grenze: Wortlisten altern. „delve“ fiel 2025 laut Wikipedia stark ab. Konkrete Details können erfunden sein.</p>
+</div>
+<div class="card">
+<h3>Maschinen-Kennzahlen</h3>
+<p>Kompressionsrate, Wortvielfalt, Wiederholungsanteile und Lesbarkeit lassen sich im Browser rechnen. KI-Labore nutzen ähnliche Zähler, um Trainingsdaten zu sortieren<a class="cite" href="sources/B_gopher.txt">[Gopher]</a>.</p>
+<p>Alle diese Filter sind Stellvertreter. Sie messen Form und Ähnlichkeit zu einem Vorbild, nicht Wahrheit und nicht Originalität.</p>
+<p class="meta">Grenze: Für Slop gibt es bei den meisten Kennzahlen keine belegte Schwelle.</p>
+</div>
+</div>
+
+<h2>Text-Prüfer</h2>
+<p>Füge einen Text ein oder lade einen Demo-Text. Das Werkzeug markiert bekannte Muster, rechnet Kennzahlen und führt dich durch 15 Prüffragen. Alles läuft lokal in deinem Browser, nichts wird gesendet.</p>
+<div class="tool">
+<h3>Text eingeben</h3>
+<textarea id="inp" placeholder="Text hier einfügen. Mindestens 50 Wörter geben brauchbarere Zahlen." aria-label="Text zum Prüfen"></textarea>
+<div class="row">
+<button type="button" class="btn main" id="go">Prüfen</button>
+<button type="button" class="btn" id="clr">Leeren</button>
+</div>
+<div class="row"><span class="demo-label">Demo-Texte:</span>
+<button type="button" class="btn" data-demo="slop">Typischer KI-Slop</button>
+<button type="button" class="btn" data-demo="gut">Konkreter Text</button>
+<button type="button" class="btn" data-demo="bhogal">Zitat Bhogal</button>
+</div>
+<p class="small" id="demonote"></p>
+
+<div id="out" hidden>
+<h3>Markierte Muster</h3>
+<div class="legend"><span><mark class="A">Stark belegt</mark> Stufe A</span><span><mark class="B">Beobachtet</mark> Stufe B</span><span><mark class="C">Ratgeber</mark> Stufe C</span></div>
+<div class="hltext" id="hl"></div>
+<p class="why" id="why">Fahre mit der Maus über eine Markierung oder tippe darauf, um den Grund zu sehen.</p>
+<p class="small">Stufe A: in einer Quelle gemessen. B: von Wikipedia-Redakteuren beobachtet. C: Ratgeber ohne Messung. Ein Treffer ist nur ein Hinweis, erst die Häufung zählt.</p>
+<div class="panel" id="machine"></div>
+</div>
+
+<h3 style="margin-top:20px">Prüffragen und dein Urteil</h3>
+<p class="small">Antworte nur, was du weißt. „Ja“ ist das gute Ergebnis. Bei Warnfragen ist „Ja“ ein Warnzeichen. Ein zweiter Klick nimmt die Antwort zurück.</p>
+<div id="checks"></div>
+<div class="row"><button type="button" class="btn" id="resetq">Antworten zurücksetzen</button></div>
+<div class="panel" style="margin-top:10px"><h3>Dein Urteil</h3><div id="judge"></div></div>
+
+<div class="note">
+<p>Maschinen-Signale und dein Urteil bleiben absichtlich getrennt. Es gibt keine Gesamtnote „Slop-Score“, weil keine Quelle belegt, wie man solche Signale mischen darf.</p>
+<p>Die Zahlen sind Hinweise, kein Beweis. Detektoren irren auch: Liang et al. fanden bei Aufsätzen von Nicht-Muttersprachlern im Schnitt 61,22 % falsche KI-Markierungen<a class="cite" href="sources/A_liang_html.md">[Liang]</a>. Silben im Deutschen schätzen wir über Vokalgruppen, das ist eine Annahme. Kurze Texte machen alle Zahlen unsicher.</p>
+</div>
+</div>
